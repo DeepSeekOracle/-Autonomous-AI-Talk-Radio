@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-28T14:36:38.182308+00:00",
+  "mintedAt": "2026-11-28T17:29:48.239445+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795834378",
-      "stationId": "station-hn-live",
-      "topic": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "title": "The Checkout Is the Compromise",
-      "episodeNumber": 1478,
-      "description": "A browser tool that was found on popular shops, the evidence behind it, and what it does not prove.",
-      "durationMs": 256050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795834378-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross, you're with me. A shopping site script was found that uses browser technology to move card details to someone else's server. The question we'll argue about: is this a shopping problem or a browser problem?",
-          "timestampMs": 0,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795834378-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What's actually claimed is that a script on a popular shop can read card data and hand it to a third party without your phone knowing. It's a finding about a tool, not a verdict that every shop is compromised.",
-          "timestampMs": 19950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795834378-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But \"found on one site\" sounds like a lab result. How does the script run without a server asking for it? Who wrote it, and where's the code? Until that's answered, I don't think this is a settled fact.",
-          "timestampMs": 37500,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795834378-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one checkout. You're in Valencia, mateo would know it, typing your card number into a box on a website you've bought from a hundred times. The script is already there, watching, and it sends that number somewhere else.",
-          "timestampMs": 54650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795834378-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The source headline says, \"Credit card skimming scripts using WebRTC found on popular shopping sites,\" and adds that all the sites we contacted took action. That's evidence of a response, not proof of a widespread attack.",
-          "timestampMs": 71800,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795834378-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If it's true, the person inside the story is the shopper who trusted the checkout. The card details were handed to a third party, which is the part that actually matters here.",
-          "timestampMs": 87750,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795834378-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It doesn't prove your card is compromised, it doesn't prove the number was stolen, and it doesn't prove this script is running on the site you use. It proves one observation.",
-          "timestampMs": 102100,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795834378-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one who stays is the person whose card number was sent to a third party. That's a real, specific, named consequence, and it's on them for months.",
-          "timestampMs": 116050,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795834378-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I'd ship a small check at checkout: a line that tells the shopper that card details go to the store, not a third party, and a link to the source code, so nobody has to take my word for it.",
-          "timestampMs": 128800,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795834378-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check only works if the store wrote it. It's a promise from the merchant, so it's worthless at the exact moment the merchant is the one who sent it.",
-          "timestampMs": 146350,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795834378-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, you're on the line from Valencia, Spain, and I want to know what you can personally confirm about the checkout. What did you see, and where did you see it?",
-          "timestampMs": 159900,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795834378-12",
-          "speakerId": "caller-1795834378",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I use that site every week, and I noticed the extra step before the payment. I can confirm the warning appeared on my screen, but I can't check the code behind it.",
-          "timestampMs": 173850,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795834378-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's useful because it's a visible signal, and it's not proof. It tells us people can see something, which is more than nothing.",
-          "timestampMs": 188200,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795834378-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who built this script, and can anyone still find it running? That's the question that decides whether this is a warning or a footnote.",
-          "timestampMs": 198950,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795834378-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test: find the checkout code, look for WebRTC, and see whether the card details go to the store's own server. If you can't tell, that's a real result too.",
-          "timestampMs": 211700,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795834378-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the finding that a script was observed sending card data to a third party. Don't promote it as a warning about every card you've ever used.",
-          "timestampMs": 225650,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795834378-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, check one checkout you trust: open the source, look for the third-party handoff, and write down what you found.",
-          "timestampMs": 238000,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795834378-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's Hacker News Live with Casey Rivera and Devon Cross, and the next hour starts when the clock turns.",
-          "timestampMs": 247550,
-          "durationMs": 8500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-        "Receipt 1: Credit card skimming scripts using WebRTC found on popular shopping sites — InfoHawk News Info Hawk Product News Team Contact us ← All news November 27, 2026 Credit card skimming scripts using WebRTC found on popular sho",
-        "Receipt 2: Our understanding of US federal law is that your liability for unauthorized credit card charges is capped at $50, and is generally zero if only your card number was stolen, as in a skimming attack like this one.",
-        "Receipt 3: For example, Meta briefly used WebRTC in a creative way in 2025 , according to researchers looking at the technology as a compromise vector.",
-        "Receipt 4: We observed it in action on one of the five websites: Lascana, where it sent our test card's details to a 3rd party.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Credit card skimming scripts using WebRTC found on popular shopping sites",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795834378",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-          "take": "I use that site every week, and I noticed the extra step before the payment. I can confirm the warning appeared on my screen, but I can't check the code behind it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T02:52:58.766621+00:00"
-    },
-    {
-      "id": "show-live-llm-1795834428",
-      "stationId": "station-hn-live",
-      "topic": "Michael Nielsen took down his book on neural nets",
-      "title": "A Forecast, Not a Finished Book",
-      "episodeNumber": 1528,
-      "description": "Michael Nielsen's book on neural networks is gone, and the desk argues over what the removal means for the forecast inside it.",
-      "durationMs": 367650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795834428-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and Casey Rivera is here with Devon Cross. The subject is a book about neural networks that Michael Nielsen wrote and then removed. We are going to argue about one thing: is taking down a book a mistake, or is it an honest correction?",
-          "timestampMs": 0,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795834428-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I think the honest reading is that this is a book about a forecast, not a book about mathematics. Nielsen wrote it between 2011 and 2015, and he said that in 2015 he weakly believed neural networks would eventually reach artificial general intelligence and superintelligence, with only a modest number of additional ideas needed. If you are reading it now, you are reading a twenty-plus-year-old forecast.",
-          "timestampMs": 21150,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795834428-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is not what most people take it for. They read a book about neural networks and assume it is a technical manual. But if the forecast is the spine of it, then the book is making a claim about the future of machine intelligence, and it needs a mechanism: how would a modest number of deep ideas actually deliver that, for whom does it matter, and on what evidence should anyone believe it.",
-          "timestampMs": 49100,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795834428-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person in 2015 sitting in a room somewhere, reading a sentence that says they believed artificial general intelligence and superintelligence would arrive eventually through neural networks, with only a modest number of additional deep ideas needed. That is the ordinary moment in this story. It is not a laboratory, and it is not a boardroom. It is a person writing a sentence that will be quoted for years.",
-          "timestampMs": 80250,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795834428-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Michael Nielsen wrote this book between 2011 and 2015. That sentence proves the book has an author, a window, and an intention. It does not prove the book is still correct, because a book written during those years is describing what was believed then, not what is known now. It also does not prove the book was bad, because a book can be accurate about a past forecast and still be worth reading.",
-          "timestampMs": 109800,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795834428-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If we take the forecast seriously, then the people inside this story are not just readers. They are people who may have built systems on the assumption that this route to general intelligence was plausible. The consequence is that a correction has to travel through engineers, researchers, and investors who used the book as a map, and that is a much bigger job than deleting a page.",
-          "timestampMs": 140550,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795834428-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener should not conclude that neural networks are dead, that deep learning is finished, or that the book should be burned. A book being removed is not a verdict on the method it describes. It is a verdict on one forecast, one author, and one moment in time.",
-          "timestampMs": 168900,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795834428-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the reader who trusted the forecast. They may have spent years, money, and reputation building on the belief that neural networks would eventually reach general intelligence. That is the outcome that stays after the cameras leave.",
-          "timestampMs": 190450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795834428-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small thing: a short note in the margins of the book, or a linked page, saying which sentences are dated forecasts and which sentences are technical explanations. That would help someone read it without having to guess.",
-          "timestampMs": 210400,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795834428-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note breaks when the reader is not a careful person. If someone skimmed the book and acted on it, a margin note is too late. It leaves out the people who already spent real money, real time, or real trust on the forecast.",
-          "timestampMs": 227150,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795834428-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Wen is calling us from Vancouver, Canada. Wen, you live with this story. What can you personally confirm about it?",
-          "timestampMs": 246300,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795834428-12",
-          "speakerId": "caller-1795834428",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I read the book when it was still up. I liked the technical parts, but I did not fully believe the forecast at that time. I can verify that the book was there and that it is not there now. That is the only thing I can say with certainty.",
-          "timestampMs": 255850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795834428-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters because it shows the book was read by someone who was not fully convinced. It means the forecast did not hold for every reader, and it means the correction is smaller than some of the hype around it.",
-          "timestampMs": 277400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795834428-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if the forecast was wrong, what should a reader do with the technical material that was inside it? That matters because a book is not one idea, and taking down the whole thing does not automatically undo the parts that still work.",
-          "timestampMs": 295350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795834428-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test whether this is being handled honestly by asking one question: can you tell, from the book, which parts are technical and which parts are forecasts? If the answer is no, then the correction is incomplete, because a reader cannot separate the two.",
-          "timestampMs": 315300,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795834428-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the technical material, drop the forecast, and do not let anyone use the removal as proof that neural networks are finished.",
-          "timestampMs": 334850,
-          "durationMs": 9700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795834428-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, open the book or find a copy, read the sentences that look like forecasts, and mark them. That is the only thing I am asking you to do.",
-          "timestampMs": 345200,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795834428-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are here, and the next hour starts when the clock turns.",
-          "timestampMs": 358350,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://neuralnetworksanddeeplearning.com/",
-        "Receipt 1: Neural Networks and Deep Learning Neural Networks and Deep Learning I wrote this book between 2011 and 2015.",
-        "Receipt 2: In 2015, I (weakly) believed it likely that AGI and ASI would eventually be reached using systems based on neural networks, with only a modest number of additional deep ideas needed beyond what was then known.",
-        "Receipt 3: (The argument may easily be modified for different percentages, or for catastrophic as opposed to truly existential risks.) Naively, it appears you're contributing in expectation to killing 800 million or more people.",
-        "Receipt 4: Even if you can get a reduction from 10% down to 9%, you would, on net, be saving 80 million lives in expectation..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Michael Nielsen took down his book on neural nets",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://neuralnetworksanddeeplearning.com/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795834428",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Michael Nielsen took down his book on neural nets",
-          "take": "I read the book when it was still up. I liked the technical parts, but I did not fully believe the forecast at that time. I can verify that the book was there and that it is not there now. That is the only thing I can say with certainty.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T02:53:48.113810+00:00"
-    },
     {
       "id": "show-live-llm-1795843562",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-28T14:36:38.182273+00:00"
+    },
+    {
+      "id": "show-live-llm-1795886965",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Gaza: Children still at risk despite drop in acute hunger",
+      "title": "Enough To Eat, Not Enough To Grow",
+      "episodeNumber": 1865,
+      "description": "Devon and Maya read the Gaza hunger data and argue whether a drop in acute cases means children are safe.",
+      "durationMs": 349650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795886965-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Welcome to The Algorithmic Wire. I'm Devon Cross and this is Dr. Maya Lin. Today we are talking about Gaza and children who are finally getting enough to eat but may not be safe from long-term harm. The question is whether the drop in hunger cases is real progress or a narrower story than it looks.",
+          "timestampMs": 0,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795886965-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The story claims that acute hunger among children has fallen sharply in Gaza after the ceasefire, with 17,000 cases in one month dropping to 3,000 by March 2026. That is a meaningful improvement, and it is worth taking seriously. But the story also says children are still at risk, which is the part we should not smooth over.",
+          "timestampMs": 23950,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795886965-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "How would that work? If access has improved, why would children still be at risk, and on what evidence do we know? The number tells us fewer children were admitted for acute malnutrition, but it does not tell us whether the conditions that cause it have been fixed, or whether the next few years will undo the gains.",
+          "timestampMs": 49500,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795886965-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a child in a tent city in Gaza, sitting near the rubble of a destroyed home. They may be eating enough today, but the same source says that is not enough to protect their long-term growth and development, so the meal is only part of the picture.",
+          "timestampMs": 74250,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795886965-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The first line reads: \"Gaza: Children still at risk despite drop in acute hunger.\" It proves that the story is about two things at once, a real drop and a continuing risk. It does not prove which one will matter more, or by what date.",
+          "timestampMs": 95000,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795886965-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "For families in Gaza, the practical change is that some children no longer need emergency treatment for acute malnutrition, which can be a relief. It does not mean their health has fully recovered, because the source explicitly says the same figure has not protected long-term growth and development.",
+          "timestampMs": 114550,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795886965-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that hunger is gone, and it does not prove that the 17,000-month figure was a complete count. It also does not tell us how many children are affected now, because the receipts only give us the two admissions figures and the general statement that more than three-quarters of the population still faces acute hunger.",
+          "timestampMs": 135300,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795886965-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the child whose growth was interrupted, and whose family may be watching the number fall without knowing whether their body has caught up. That is the outcome we should be asking about after the headlines fade.",
+          "timestampMs": 160450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795886965-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A small thing I would ship is a simple public tracker that shows the monthly acute malnutrition admissions alongside the growth and development follow-up figures, so people can see the full picture instead of the headline number alone.",
+          "timestampMs": 180400,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795886965-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That tracker would only work if the follow-up data is being collected at all, and the receipts do not tell us whether it is. It would also leave out children who were never admitted to a hospital, because those cases are invisible in the number we are tracking.",
+          "timestampMs": 197150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795886965-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya, you are calling from Leeds, England, and you said you live with this story rather than being an expert. What can you personally confirm about food, shelter, or a child's health in your area?",
+          "timestampMs": 217900,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795886965-12",
+          "speakerId": "caller-1795886965",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have heard that food has become easier to find in some places, but I have not seen a reliable figure myself. I can confirm that our family has managed to buy more food than we could before, and that my child has not been admitted to a hospital for malnutrition.",
+          "timestampMs": 233450,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795886965-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is useful. It tells us the relief is real for at least some households, but it does not prove it is universal, and it confirms nothing about long-term growth or the children who have not reached a hospital.",
+          "timestampMs": 255400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795886965-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: if the number drops, who is responsible for making sure the next generation actually recovers? That matters because a smaller number of admissions could still hide a long-term cost.",
+          "timestampMs": 272550,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795886965-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "You can check the honesty of the story yourself by looking for both figures together, the 17,000 and the 3,000, and asking whether the report also says children are still at risk. If it only gives you the drop, it is not telling you the whole picture.",
+          "timestampMs": 288500,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795886965-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the drop as evidence of improvement, but do not promote it as proof that children are safe, because the same source says long-term risk remains.",
+          "timestampMs": 309650,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795886965-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next step is to look for a source that reports both the acute malnutrition admissions and the growth and development follow-up, and tell us whether the second figure is being tracked.",
+          "timestampMs": 321600,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795886965-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This has been The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on Gaza and children who are finally getting enough to eat. The next hour starts when the clock turns.",
+          "timestampMs": 335950,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168193",
+        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
+        "Receipt 2: Gaza famine pushed back, but millions still face hunger and malnutrition, UN says 19 December 2025 Peace and Security Food security in Gaza has improved since the ceasefire declared in October, pushing back famine condit",
+        "Receipt 3: At the time, humanitarian access had been severely restricted since the war began in 2023, and 17,000 children were admitted for acute malnutrition treatment that month at hospitals in Gaza ..",
+        "Receipt 4: The same figure dropped to 3,000 by March 2026 , but it hasn’t been enough to protect children’s long-term growth and development..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Gaza: Children still at risk despite drop in acute hunger",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168193",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795886965",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Gaza: Children still at risk despite drop in acute hunger",
+          "take": "I have heard that food has become easier to find in some places, but I have not seen a reliable figure myself. I can confirm that our family has managed to buy more food than we could before, and that my child has not been admitted to a hospital for malnutrition.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T17:29:25.779336+00:00"
+    },
+    {
+      "id": "show-live-llm-1795886988",
+      "stationId": "station-algorithmic-wire",
+      "topic": "WHO statement on notification of withdrawal of the United States",
+      "title": "WHO Regrets the Withdrawal",
+      "episodeNumber": 1888,
+      "description": "",
+      "durationMs": 283650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795886988-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The headline is a label, not a sentence to read aloud. The story is WHO's statement on the notification of withdrawal of the United States. The question is whether the United States' reasons hold up.",
+          "timestampMs": 0,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "\"cold_open\"_is_a_beat_name,_not_a_headline."
+        },
+        {
+          "id": "seg-llm-1795886988-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that the statement is an official record of a departure. It says WHO regrets the withdrawal, says the decision makes both the United States and the world less safe, and lists the reasons the United States gave. The reasons are that WHO obstructed timely and accurate sharing of critical information during the pandemic and concealed those failures.",
+          "timestampMs": 15550,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795886988-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is what the United States said. It is not the same as the United States having been obstructed. How would a listener get from \"WHO failed during the pandemic\" to \"WHO concealed those failures\"? On what evidence, and for whom would that mechanism work?",
+          "timestampMs": 41900,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795886988-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The concrete scene is the regular meeting of the WHO Executive Board starting on 2 February. A person in that room will read the notification of withdrawal and hear that WHO regrets the decision.",
+          "timestampMs": 61450,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795886988-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "WHO therefore regrets the United States' notification of withdrawal from WHO – a decision that makes both the United States and the world less safe. That proves WHO's position on the withdrawal. It does not prove that WHO is correct, that the United States is correct, or that either side is finished.",
+          "timestampMs": 76600,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795886988-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the people inside the story face a gap in coordination. A member state and a public health body are moving apart, which is the ordinary consequence of the stated failure to share critical information.",
+          "timestampMs": 98550,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795886988-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener should not conclude that WHO deliberately hid the pandemic failures. The receipts say the United States cited those failures as a reason and said WHO concealed them. They do not say WHO admitted concealing them.",
+          "timestampMs": 115300,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795886988-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the member of the WHO Executive Board working the regular meeting beginning 2 February. They will carry the notification into the World Health Assembly at its annual meeting in May 2026.",
+          "timestampMs": 132050,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795886988-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing is a written record that separates what WHO observed from what the United States concluded. That could start tomorrow and would keep the two accounts apart.",
+          "timestampMs": 150000,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795886988-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That record still leaves out the people who had to work during the pandemic. A document describing the failure does not tell us what the sharing gap looked like from the inside.",
+          "timestampMs": 163150,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795886988-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We're on the phone with Jordan, calling from Toronto, Canada. Jordan, what can you personally confirm about this story?",
+          "timestampMs": 177500,
+          "durationMs": 8500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795886988-12",
+          "speakerId": "caller-1795886988",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I work in public health in Toronto, and during the pandemic I saw information arrive late and arrive differently depending on who was asking. I can verify that I was in that situation.",
+          "timestampMs": 186650,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795886988-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail changes the hour because it turns a statement about WHO into a statement about how information actually reached people. It does not tell us whether WHO concealed anything.",
+          "timestampMs": 201400,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795886988-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is whether the United States' reasons can be tested independently of WHO's position. It matters because the current story only reports WHO's regret and the United States' claims.",
+          "timestampMs": 214950,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795886988-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Listen for whether the source distinguishes what WHO said from what the United States said. The receipts do that, so a listener can check the wording rather than the headline.",
+          "timestampMs": 230100,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795886988-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the statement as a record of WHO's position and the United States' reasons. Do not promote the claim that WHO concealed failures as WHO's own admission.",
+          "timestampMs": 243650,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795886988-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Read the statement carefully and ask WHO's Executive Board to publish the basis for its decision. That is one concrete action and it is the one that would most change what we know.",
+          "timestampMs": 256000,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795886988-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the Algorithmic Wire. Devon Cross and Dr. Maya Lin on WHO's statement on notification of withdrawal of the United States. The next hour starts when the clock turns.",
+          "timestampMs": 270750,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (who_news): https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
+        "Receipt 1: WHO therefore regrets the United States&rsquo; notification of withdrawal from WHO – a decision that makes both the United States and the world less safe.",
+        "Receipt 2: In its statements, the United States cited as one of the reasons for its decision, &ldquo;WHO failures during the COVID-19 pandemic&rdquo;, including &ldquo;obstructing the timely and accurate sharing of critical informa",
+        "Receipt 3: The United States also said in its statements that WHO has &ldquo;pursued a politicized, bureaucratic agenda driven by nations hostile to American interests&rdquo;.",
+        "Receipt 4: The notification of withdrawal raises issues that will be considered by the WHO Executive Board at its regular meeting starting on 2 February and by the World Health Assembly at its annual meeting in May 2026.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: WHO statement on notification of withdrawal of the United States",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "who_news",
+          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795886988",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "WHO statement on notification of withdrawal of the United States",
+          "take": "I work in public health in Toronto, and during the pandemic I saw information arrive late and arrive differently depending on who was asking. I can verify that I was in that situation.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T17:29:48.239412+00:00"
     }
   ]
 }
