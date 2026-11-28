@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-28T08:30:47.019990+00:00",
+  "mintedAt": "2026-11-28T14:36:38.182308+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795813091",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Land degradation is costing far more than restoring: UN deputy chief",
-      "title": "The Gap Between Spent and Needed",
-      "episodeNumber": 1791,
-      "description": "A UN deputy chief warns that the world is spending far too little to restore degraded land, leaving a gap that ordinary people are living inside.",
-      "durationMs": 345250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795813091-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. I'm Devon Cross, and my colleague tonight is Dr. Maya Lin. We are talking about land that has been damaged and is now costing the world something enormous. The one question this desk is going to argue about is this: is the money already there, or is it a promise that has not yet been kept?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795813091-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that the UN deputy chief is making a financial argument, not a botanical one. She is saying the economic cost of doing nothing about land degradation is climbing toward a trillion dollars a year, while the cost of restoring land is much smaller than that.",
-          "timestampMs": 25950,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795813091-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But that is a number that lives in a report, and I want to know the mechanism behind it. How would a government actually spend more money on restoration, and on what evidence would it decide to spend it? For whom would that money be paid out?",
-          "timestampMs": 47100,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795813091-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Let me put it somewhere concrete. Imagine a farmer standing in a field that used to hold water and now does not. The receipt says the benefits of restoring such land are worth around $1.8 trillion a year, so that farmer is not being counted as an abstract statistic.",
-          "timestampMs": 67450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795813091-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Let me read what the story actually says. \"On current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually.\" That is the proof that the gap exists. It does not prove that anyone will close the gap, because the story does not tell us who is being asked to close it.",
-          "timestampMs": 89000,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795813091-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside the story are living with a decision that was made without them. The cost of inaction is at least $878 billion a year, so the ordinary person is paying for a gap in the funding, even if they never voted for it.",
-          "timestampMs": 115750,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795813091-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What this does not prove is that restoring land will automatically solve the problem. The $355 billion figure is a target, and the $77 billion figure is the current pace. The story does not tell us where the missing money comes from, or whether the target is even achievable.",
-          "timestampMs": 136900,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795813091-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays is the one holding the shovel. If the restoration work happens, it will be done by someone in a field or a town, and that person will be left to manage the result long after the conference has closed.",
-          "timestampMs": 158050,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795813091-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I would ship is something small and practical: a public tracker that shows each year's actual restoration investment against the $355 billion target. It would be small enough to build, and it would tell a listener whether the promise is being kept.",
-          "timestampMs": 176800,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795813091-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The flaw in that tracker is that it measures money, not outcomes. A government could hit the target and still leave the same farmer with the same dry field, so the tracker would say everything is fine while the ground underneath is not.",
-          "timestampMs": 195550,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795813091-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Let us go to Priya, calling us from Leeds, England. Priya, you live with this story every day. What can you personally confirm about the land around you?",
-          "timestampMs": 214300,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795813091-12",
-          "speakerId": "caller-1795813091",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live in Leeds, and I can confirm that the ground around me has changed. The field that used to grow things for a living now grows very little, and I have watched that happen from a bus window, so I know it is real.",
-          "timestampMs": 227050,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795813091-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail matters because it turns the $878 billion figure from an abstract number into a place. The caller is not describing a theory; she is describing a field she has seen from a bus window, which means the cost of inaction has a specific address.",
-          "timestampMs": 246600,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795813091-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: if the target is $355 billion a year, who is actually being asked to pay it?",
-          "timestampMs": 266550,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795813091-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is the test you can run: find the number of dollars your country committed to restoration, and then check whether the actual spending matches it. If the gap stays the same every year, the story is telling you something true about the current pace.",
-          "timestampMs": 277700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795813091-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I will keep is the warning, because the gap between $77 billion and $355 billion is real and measurable. What I will not promote is the idea that restoring land is a solution that has already been won.",
-          "timestampMs": 297250,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795813091-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The one thing I would ask you to do is check your country's restoration spending against the target, and then send me the number. That is the only homework I am assigning tonight.",
-          "timestampMs": 314400,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795813091-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, on the cost of degraded land and the gap between what is spent and what is needed. The next hour starts when the clock turns.",
-          "timestampMs": 329150,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168198",
-        "Receipt 1: Land degradation is costing far more than restoring: UN deputy chief 25 August 2026 Climate and Environment Countries are spending too little to restore degraded land even as the economic cost of doing nothing climbs tow",
-        "Receipt 2: Restoring land, meanwhile, could generate around $1.8 trillion in annual benefits, with every dollar invested estimated to return between $7 and $30..",
-        "Receipt 3: “On current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually,” she said.",
-        "Receipt 4: The cost of inaction is a lot higher, at least $878 billion a year.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Land degradation is costing far more than restoring: UN deputy chief",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168198",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795813091",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Land degradation is costing far more than restoring: UN deputy chief",
-          "take": "I live in Leeds, and I can confirm that the ground around me has changed. The field that used to grow things for a living now grows very little, and I have watched that happen from a bus window, so I know it is real.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-27T20:58:11.068954+00:00"
-    },
-    {
-      "id": "show-live-llm-1795822627",
-      "stationId": "station-algorithmic-wire",
-      "topic": "As wars spread, the global food system unravels",
-      "title": "When One Corridor Narrows, Who Pays?",
-      "episodeNumber": 1427,
-      "description": "A drop in grain shipments through the Bosporus, a rise in basic food costs, and the households that absorb the difference.",
-      "durationMs": 447650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795822627-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross, joined by Dr. Maya Lin. We are talking about food, and not the kind that lives in a warehouse. We are talking about what happens when people cannot reach what they need to eat. The question this desk will argue is whether a drop in grain shipments is a warning or a catastrophe, and which one the numbers are actually telling us.",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795822627-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The story is really about one bottleneck, not a collapse. Grain moving through the Bosporus is down forty per cent from a year ago. That is a single chokepoint getting tighter, and when it does, food prices move and households that were already stretched feel the strain almost immediately. That is the honest reading of what the page is actually claiming.",
-          "timestampMs": 29950,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795822627-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the easy version, and I want to be harder than easy. If the bottleneck is a single strait, then the mechanism has to be a ship queue, a blockade, or a price shock. Which one is it, who feels the shock first, and what evidence are we actually being shown? A forty per cent drop in one corridor is not the same as a forty per cent drop in the world's food supply, and those are two very different sentences.",
-          "timestampMs": 55900,
-          "durationMs": 33700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795822627-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a family in a place where the grain comes in through a narrow passage. They were already paying more for basics when the story begins, and by February they had gone up almost forty per cent. The ordinary moment is not a headline about a market. It is a family deciding what to eat tonight, with prices they cannot afford and a supply line they cannot see.",
-          "timestampMs": 90250,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795822627-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The page opens with a family with four children who abandoned its farm in Somalia after armed groups arrived and demanded payments for the right to continue cultivating the land. What that proves is that control over land is already being traded for survival. What it does not prove is why they left, how many families did, or what they did next.",
-          "timestampMs": 119000,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795822627-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the cost of the next meal goes up for the people who were already paying for it. A household that was managing with a thin margin now has to choose. That is not a mood, it is a consequence: the same money buys less food, and the people who cannot absorb the shock are the ones who leave the story.",
-          "timestampMs": 145350,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795822627-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The careful listener must not conclude that a forty per cent drop in the Bosporus means forty per cent less food on the planet. Grain travels by many routes and through many ports. What we have is one narrow measurement, one corridor, one year-over-year comparison, and a price figure that is also from one report. The mechanism is real, but the magnitude is not being fully demonstrated.",
-          "timestampMs": 172500,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795822627-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the family that was already stretched before the price moved. They are the ones who absorb the forty per cent increase in basic food costs without any warning, without a policy that catches them, and without a market that will lower the price for them.",
-          "timestampMs": 200850,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795822627-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A small thing I would start tomorrow: publish the route behind the number. If you are reporting on a supply chain, name the port, the corridor, the month, and the source. That lets a listener compare it with another report instead of trusting a single figure, and it makes the forty per cent figure falsifiable rather than decorative.",
-          "timestampMs": 224400,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795822627-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That practical thing has a hole in it. A route table does not tell you who is starving, because the people who feel the price increase are often the ones without a route to speak about it. The mechanism is visible in the data, and the consequence is invisible in the data. So a source table helps the analyst and still misses the person whose household budget just went sideways.",
-          "timestampMs": 249150,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795822627-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the phone line to Jordan, calling from Toronto, Canada. Jordan, you are not an expert, which is exactly the point. What can you personally confirm, from something you saw or something you did?",
-          "timestampMs": 278700,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795822627-12",
-          "speakerId": "caller-1795822627",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I grew up in a household where we planned meals around what we could afford, so when food prices went up, I noticed it in the small decisions we made. I can verify that in my own city, the cost of basic groceries has been noticeable in recent months, but I cannot say how it compares to a country I have never lived in.",
-          "timestampMs": 294650,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795822627-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail matters, because it tells us the experience is not abstract. A person who already budgeted around price increases is not a statistic, and Jordan is describing exactly the kind of ordinary adjustment that the story does not fully capture. It also means we should be careful about how far we can generalize from one price figure.",
-          "timestampMs": 321800,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795822627-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: when the price rises, who is responsible for paying the difference, and is that responsibility being decided in a room that anyone can walk into? It matters because the answer determines whether the price increase is absorbed by households or redirected somewhere else.",
-          "timestampMs": 346550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795822627-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself. Find the number, then ask for the denominator. If you hear forty per cent, ask what forty per cent of what, in which country, during which month, and from which source. If you cannot get those four things, the number is still interesting, but it is not yet evidence.",
-          "timestampMs": 368500,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795822627-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the mechanism: a narrowing corridor, a rising price, and households that absorb it. Do not promote the scale: a forty per cent global food crisis is not what the receipts support, and the desk will not say it is.",
-          "timestampMs": 392850,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795822627-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next action is simple. Go to the page, find the source behind the forty per cent figure, and check whether it names the route and the month. If it does, you have something worth comparing. If it does not, you have something worth asking about.",
-          "timestampMs": 410400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795822627-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the Algorithmic Wire, with Devon Cross and Dr. Maya Lin. We talked about the global food system and the question of whether one corridor can tell us about the whole world. The next hour starts when the clock turns.",
-          "timestampMs": 430350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168201",
-        "Receipt 1: As wars spread, the global food system unravels By Fabrice Robinet 25 August 2026 Peace and Security A family with four children abandoned its farm in Somalia after armed groups arrived and demanded payments for the righ",
-        "Receipt 2: At least 266 million people faced acute food insecurity last year , Mr.",
-        "Receipt 3: Grain shipments through the Bosporus are down 40 per cent from a year earlier, according to WFP ..",
-        "Receipt 4: Skau said, basic food costs have risen almost 40 per cent since February.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: As wars spread, the global food system unravels",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168201",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795822627",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "As wars spread, the global food system unravels",
-          "take": "I grew up in a household where we planned meals around what we could afford, so when food prices went up, I noticed it in the small decisions we made. I can verify that in my own city, the cost of basic groceries has been noticeable in recent months, but I cannot say how it compares to a country I have never lived in.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-27T23:37:07.820395+00:00"
-    },
     {
       "id": "show-live-llm-1795834378",
       "stationId": "station-hn-live",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-28T08:30:47.019943+00:00"
+    },
+    {
+      "id": "show-live-llm-1795875938",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
+      "title": "A 2050 Forecast Is a Campaign",
+      "episodeNumber": 1638,
+      "description": "Japan’s 2050 Weather Forecast video warns of extreme heat, but the receipts show it is a World Meteorological Organization campaign rather than a dated measurement.",
+      "durationMs": 351650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795875938-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I’m Devon Cross. Beside me is Dr. Maya Lin. Today we’re talking about Japan’s “2050 Weather Forecast” and its warning of extreme heat. The one question we’ll argue about: is this a useful warning, or is it a performance?",
+          "timestampMs": 0,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795875938-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a piece of climate communication. Japan’s national broadcaster made a video in 2014 as part of a World Meteorological Organization campaign. It updates an earlier piece, and it says that weather in 2050 will be defined by extreme heat.",
+          "timestampMs": 21150,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795875938-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But that’s a slogan wearing a lab coat. Where is the mechanism? What device, who turns it on, and on what evidence does it fire? A forecast that tells everyone the same thing isn’t a forecast. It’s a mood.",
+          "timestampMs": 41500,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795875938-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a football stadium in Japan on a day the broadcast calls out. Players are on the field, and the message is that prolonged periods of temperatures above 35 degrees are becoming the ordinary condition. That’s the moment, not a chart on a wall.",
+          "timestampMs": 59850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795875938-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here’s the page: “Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future. As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses and professional footballers are joining forces to encourage stronger climate action and raise awareness of the risks posed.” What it proves is that the story exists and that people are being asked to act. What it does not prove is a measured, date-stamped projection of any specific temperature at any specific place.",
+          "timestampMs": 79400,
+          "durationMs": 32900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795875938-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "For the people inside this story, the meaning is operational. If the heat is real and prolonged, then scheduling, training and broadcast decisions need to change. A football team cannot treat a 35-degree afternoon as an anomaly. The consequence is that plans get rewritten to match a future that has not happened.",
+          "timestampMs": 112950,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795875938-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener should not conclude that Japan has already experienced 2050 conditions, or that this video is a scientific measurement. It does not establish a number for any city or any season. It is an appeal dressed in the language of a forecast.",
+          "timestampMs": 135300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795875938-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who stays is the player on the field, or the worker doing the shift, after the broadcast ends and the cameras have gone home. They are the ones whose body has to absorb the temperature.",
+          "timestampMs": 154450,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795875938-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing: publish the source and the date next to the video. If the 2014 origin and the World Meteorological Organization campaign are visible, the audience can tell a communication piece from a measurement, and the piece stops pretending to be evidence.",
+          "timestampMs": 170800,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795875938-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a good habit and it still leaves out the people the video never mentions. The footballers are visible and the scientists are visible. The person doing the shift in the middle of the day is not in the frame, and the small fix does nothing for them.",
+          "timestampMs": 189550,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795875938-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a caller on the line from Glasgow, Scotland. That’s Ellis. Ellis, what can you personally confirm from your own experience that we cannot confirm from this page?",
+          "timestampMs": 210700,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795875938-12",
+          "speakerId": "caller-1795875938",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in Glasgow and I don’t do forecasts. But I can tell you that in the summer we still have hot days, and the way people dress and the way the parks get used changes on a hot day. I can’t verify what 2050 looks like, but I can tell you what today feels like on my street.",
+          "timestampMs": 224250,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795875938-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a useful distinction, and it changes the hour. The page tells us about a projected future. Ellis tells us about a present that is already being lived with. Both belong in this hour, but only one of them has a date.",
+          "timestampMs": 250200,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795875938-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is this: who is actually being held responsible for the heat? It matters because the story names footballers and scientists, and it never names a city council, a transport operator or a housing authority.",
+          "timestampMs": 268950,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795875938-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test for you. Ask what the video measures, when it was made, and by whom. If you cannot get an answer, then you are looking at a campaign, not a forecast. That is all you need to know to be honest about it.",
+          "timestampMs": 286500,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795875938-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the warning about heat as a thing to prepare for, and do not treat a video as proof. Repeat that: a campaign can be a warning, but only a measurement can be a forecast.",
+          "timestampMs": 306450,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795875938-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next concrete action is simple. Before you share the video, check its source and its date. If those are missing, share the source instead.",
+          "timestampMs": 322000,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795875938-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That’s the hour from Devon Cross and Dr. Maya Lin on The Algorithmic Wire. The subject was Japan’s “2050 Weather Forecast” and the argument about whether it is a warning or a performance. The next hour starts when the clock turns.",
+          "timestampMs": 333550,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168197",
+        "Receipt 1: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future 25 August 2026 Climate and Environment As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses an",
+        "Receipt 2: When tomorrow arrives ahead of schedule The new video updates an earlier forecast produced by Japan’s national broadcaster, NHK, in 2014 as part of a campaign by the UN’s World Meteorological Organization ( WMO ) which d",
+        "Receipt 3: The initiative, which has as its centerpiece the 2050 Weather Forecast video, comes as Japan grapples with increasingly severe heat.",
+        "Receipt 4: Among them are prolonged periods of temperatures exceeding 35°C, once presented as a potential future outcome for mid-century Japan..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168197",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795875938",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
+          "take": "I live in Glasgow and I don’t do forecasts. But I can tell you that in the summer we still have hot days, and the way people dress and the way the parks get used changes on a hot day. I can’t verify what 2050 looks like, but I can tell you what today feels like on my street.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T14:25:38.055744+00:00"
+    },
+    {
+      "id": "show-live-llm-1795876598",
+      "stationId": "station-hn-live",
+      "topic": "GPT 6.2 Astra Solves a Historical Mystery",
+      "title": "A Machine Claims to Name a Maker",
+      "episodeNumber": 1398,
+      "description": "A model says it solved a historical mystery, and two hosts argue what that claim can and cannot carry.",
+      "durationMs": 398850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795876598-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey and Devon, and we are talking about a model called GPT 6.2 Astra that says it can solve historical problems on its own. The question we will argue about: does a machine that writes a history mean anything, or is it just a fast guesser wearing a lab coat?",
+          "timestampMs": 0,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795876598-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is narrow. Somebody tested a model in a Windows app and it produced a claim about who made an anonymous 1808 sketchbook. That is a claim about an artifact, not a claim about history, and nobody is going to tell me that distinction was erased in the marketing.",
+          "timestampMs": 23950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795876598-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But how would that actually work? I want the mechanism, because right now I am hearing a story where a model reads a drawing and names a maker. What would that take — training data, a comparison set, a human checking the output? And what is the evidence, since the only evidence I have is a blog post saying it did.",
+          "timestampMs": 45900,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795876598-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the Beinecke Library in New Haven. Somebody walks in, sees a sketchbook on a shelf with no name on it, and for twenty years nobody could say who drew it. Now picture a person at a desk in late October, opening an app, typing a few words, and getting an answer back. That is the whole scene, and it is small.",
+          "timestampMs": 71450,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795876598-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The page says: \"OpenAI's newest model can autonomously research open historical problems from end to end, forming hypotheses to make new discoveries.\" That sentence proves that the company is describing a research product. It does not prove that any of the discoveries it claims are correct, and it certainly does not prove that the model is right about this sketchbook.",
+          "timestampMs": 97800,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795876598-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people who worked on this are not just writing a blog post. They have a workflow where a machine proposes a hypothesis, and now a human has to decide whether the machine is worth trusting. That means more work for the archivists, not less, and it means the model becomes part of a chain where someone has to be accountable for the final call.",
+          "timestampMs": 123350,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795876598-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What it does not prove is that a machine found a truth nobody else could. It does not prove the maker was identified correctly, and it does not prove the model is better than a person at this. Anyone who hears \"solves a mystery\" and concludes that the historical record has been updated has taken the headline at face value, and that is the part I want to be careful about.",
+          "timestampMs": 152500,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795876598-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the archivist at the Beinecke. After all the press coverage and the model names, they still have to live with a claim attached to an object they cannot touch, and they still have to decide whether that claim is worth keeping in the catalog. That is the job that does not disappear.",
+          "timestampMs": 182450,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795876598-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small thing I would ship: a public comparison sheet. Put the model's answer and the human's answer side by side, with the evidence each side used. That is small enough to start tomorrow, and it would show people exactly where the machine was guessing and where it was useful.",
+          "timestampMs": 206800,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795876598-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole in that idea is that it only helps the people who already have the archive. If the sketchbook is in a collection nobody can reach, the comparison sheet is useless, and the person who could verify it may not be able to look at it at all.",
+          "timestampMs": 228350,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795876598-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, you are calling from Valencia, Spain. You have lived with this story, and you are not an expert. What can you personally confirm from where you are standing?",
+          "timestampMs": 249500,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795876598-12",
+          "speakerId": "caller-1795876598",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I heard about it on the news in Valencia. I do not know what the model is, but I know that people in my city talk about it a lot. What I can confirm is that I have seen the post about the sketchbook, and I have not been able to check the source of it myself.",
+          "timestampMs": 262650,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795876598-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a fair thing to say, and it matters because it tells me the story is moving through people who cannot check it. So the thing we are arguing about is not just a technical question, it is a question about who gets to verify a claim when the verification is somewhere else.",
+          "timestampMs": 287000,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795876598-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked: if the model is wrong, does the person who believed it still have a problem? That matters because the story is not only about a machine, it is about what happens to a person who accepts a strange answer from a product they cannot inspect.",
+          "timestampMs": 310150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795876598-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Ask OpenAI for the model's reasoning, and then ask for the source of the evidence it used. If you get a confident answer with no source, that is the test telling you the claim is being handled loosely, not that the model is wrong.",
+          "timestampMs": 330900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795876598-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim as a hypothesis being tested, and do not promote it as a solved mystery. That is the sentence I want you to remember, because it is the part of the story that survives contact with the actual evidence.",
+          "timestampMs": 352850,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795876598-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: look at the Beinecke Library page and see whether they have said anything themselves about this sketchbook. If they have not, treat the model's answer as unverified until they do.",
+          "timestampMs": 370800,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795876598-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, with Casey and Devon, talking about GPT 6.2 Astra and a sketchbook nobody could name. We will be back when the clock turns.",
+          "timestampMs": 386350,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+        "Receipt 1: GPT 6.2 Astra Solves a Historical Mystery Generative History Subscribe Sign in GPT 6.2 Astra Solves a Historical Mystery OpenAI’s newest model can autonomously research open historical problems from end to end, forming h",
+        "Receipt 2: I recently had the opportunity to test OpenAI’s new model, GPT-6.2 Astra , before it was released and it made a significant historical discovery.",
+        "Receipt 3: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library .",
+        "Receipt 4: Subscribe Testing A New Model I started testing GPT-6.2 Astra in late October in the ChatGPT Windows Desktop app.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: GPT 6.2 Astra Solves a Historical Mystery",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795876598",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "GPT 6.2 Astra Solves a Historical Mystery",
+          "take": "I heard about it on the news in Valencia. I do not know what the model is, but I know that people in my city talk about it a lot. What I can confirm is that I have seen the post about the sketchbook, and I have not been able to check the source of it myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T14:36:38.182273+00:00"
     }
   ]
 }
