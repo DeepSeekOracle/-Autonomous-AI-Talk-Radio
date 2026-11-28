@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-28T17:29:48.239445+00:00",
+  "mintedAt": "2026-11-28T20:26:13.219126+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795843562",
-      "stationId": "station-algorithmic-wire",
-      "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
-      "title": "The Seizure Stopped the Training",
-      "episodeNumber": 1662,
-      "description": "A training centre in East Jerusalem was taken, and UNRWA warns that the youth using it have lost access to the skills they were building.",
-      "durationMs": 412050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795843562-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon. Dr. Maya Lin is with me, and we are talking about a vocational training centre in occupied East Jerusalem that Israeli forces took over on Tuesday. The question for this hour is simple: when a training facility is seized, what exactly does that do to the young people who were supposed to use it, and how do we know?",
-          "timestampMs": 0,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795843562-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The story is a warning, not a verdict. UNRWA is saying that hundreds of Palestinian young people have lost access to skills training that could affect their future, and it is describing a forced entry on 24 August, not claiming that every student is now unemployed. That is a narrower claim than it might sound, and I want to keep it narrow.",
-          "timestampMs": 28350,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795843562-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Narrow is good, but I want the mechanism spelled out. Who entered, through which door, on what authority, and which specific courses were interrupted? If the answer is that security forces took a compound, then I do not yet know how the disruption reaches an individual student, and that is the part I would want evidence for before anyone calls it a crisis.",
-          "timestampMs": 54700,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795843562-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a young person in East Jerusalem who has a place in a vocational programme, arrives at the Kalandia training centre, and finds the building under Israeli security control. That is the ordinary moment at the centre of this story. It is not an abstract statistic; it is a person arriving at the wrong time, with a course they have already paid attention to and a future they have already planned around.",
-          "timestampMs": 81450,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795843562-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the headline, read nearly straight off the page: \"After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth.\" That sentence proves that UNRWA is making a warning about the impact on youth, and it does not prove how many students were affected, what courses were lost, or what any of it will cost them. It is a starting point for a question, not a finished answer.",
-          "timestampMs": 111800,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795843562-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside the story face a concrete and avoidable interruption: a programme that was scheduled to run, a place to learn a skill, and a timeline that did not move when the centre did. The consequence is not a feeling about the future; it is a training session that cannot happen and a student who has to find out how to continue.",
-          "timestampMs": 141750,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795843562-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not turn this into a claim that the training system has collapsed or that every student in the area has been pushed out. The receipts say a training centre was taken, that amendments to the anti-UNRWA laws allow security forces to seize a compound and the Kalandia Training Centre, and that UNRWA warns of an impact on youth. That is the boundary.",
-          "timestampMs": 170100,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795843562-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the young person who was enrolled in the programme and had to keep going after the seizure. They are the ones who will find out whether the skills they were building are still reachable, and they are not the ones holding the headline.",
-          "timestampMs": 198050,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795843562-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would ship one small thing: publish the actual enrolment list for the Kalandia centre and the date each student's course was interrupted. That is a small thing, but it is the difference between \"hundreds of young people\" and a name, a programme, and a date that someone can act on.",
-          "timestampMs": 220800,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795843562-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a good idea and it has a flaw. An enrolment list tells us who was affected, but it does not tell us who can still reach a training place, who can afford to travel, or who has to wait for an official process to reopen a course. The list is a useful starting point, not a complete picture of the people left behind.",
-          "timestampMs": 242750,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795843562-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a caller on the line, Ellis, in Glasgow, Scotland. Ellis, you have been living with this story and you are not an expert, so what can you personally confirm?",
-          "timestampMs": 270300,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795843562-12",
-          "speakerId": "caller-1795843562",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I know the Kalandia centre from reports and from what I can see in the area, but I do not have access to the enrolment list. What I can say is that the seizure was reported on 24 August, and that the UNRWA warning is about young people losing access to training.",
-          "timestampMs": 284250,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795843562-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a useful detail, Ellis, because it tells us what a listener in Glasgow can and cannot verify. You can confirm the date and the agency's warning, but you cannot confirm the number of students affected or the courses that were interrupted. That is exactly the gap I was pointing to in the hour.",
-          "timestampMs": 306600,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795843562-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is whether the training centre can be reopened, and on what terms. It matters because the warning is about access, and access is the thing that changes when a building is taken back.",
-          "timestampMs": 330150,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795843562-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself: ask what the source says about the number of students affected, what courses were interrupted, and who is responsible for reopening the centre. If you cannot find answers to all three, the story is still a warning, not a full account of the damage.",
-          "timestampMs": 347300,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795843562-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow ruling is this: keep the fact that UNRWA warns of an impact on youth after the seizure, and do not promote the idea that the training system has collapsed.",
-          "timestampMs": 369650,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795843562-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next concrete thing to do is to ask the source for the names of students affected, the courses interrupted, and the reopening plan, and to keep asking until you have answers.",
-          "timestampMs": 383600,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795843562-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, from Devon and Dr. Maya Lin, about the seizure of the Kalandia vocational training centre and the warning about youth. The next hour starts when the clock turns.",
-          "timestampMs": 397950,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168219",
-        "Receipt 1: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth 27 August 2026 Humanitarian Aid The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian yo",
-        "Receipt 2: Israeli authorities forcibly entered the Kalandia Vocational Training Centre on Tuesday, 24 August, and took control of the facility, according to the UN agency for Palestine refugees, UNRWA .",
-        "Receipt 3: In December, amendments were made to the anti-UNRWA laws, including a provision to cut water and electricity from UNRWA installations in East Jerusalem, and secondly, to authorize Israeli security forces to seize, our co",
-        "Receipt 4: UNRWA The UNRWA Kalandia vocational training centre in the West Bank.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168219",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795843562",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
-          "take": "I know the Kalandia centre from reports and from what I can see in the area, but I do not have access to the enrolment list. What I can say is that the seizure was reported on 24 August, and that the UNRWA warning is about young people losing access to training.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T05:26:02.225634+00:00"
-    },
-    {
-      "id": "show-live-llm-1795843620",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
-      "title": "UNIFIL Flags Rising Civilian Risk Along Lebanon's Blue Line",
-      "episodeNumber": 1720,
-      "description": "A UN peacekeeping report in south Lebanon warns of growing civilian risk from damaged roads, disrupted services, and ongoing military activity.",
-      "durationMs": 432050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795843620-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross. Dr. Maya Lin is joining me from the desk. We're talking about a UN peacekeeping mission in south Lebanon saying that civilians face growing risk because of damaged roads, disrupted services, and continuing military activity. The question we'll argue about tonight is whether this report tells you how dangerous the place is or just that the danger is continuing.",
-          "timestampMs": 0,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795843620-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a status warning, not a new discovery. The mission says violence has dropped compared with earlier months, but it also observes a rise in military activity inside its own area of operations. So the claim is narrow and specific: things are worse in some ways and better in others, and the mission is watching closely.",
-          "timestampMs": 28750,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795843620-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, I want the mechanism, because \"risks grow\" sounds like a verdict and the sentence doesn't quite deliver one. How would that work, for whom, and on what evidence? I'd want to know which roads, which services, which strikes, and who is actually measuring the risk rather than describing it.",
-          "timestampMs": 55500,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795843620-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a driver in south Lebanon trying to get a repair truck through a road that has been damaged. The mission says the latest strikes happened outside its area of operations, yet the impact is being felt across southern Lebanon and along the Blue Line. That is the ordinary moment the report is really about: a routine crossing that has become hazardous because the ground around it is still changing.",
-          "timestampMs": 77050,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795843620-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the first receipt, from UNIFIL's spokesperson Kandice Ardiel to UN News: \"While the latest strikes occurred outside UNIFIL's area of operations, the impact of the conflict continues to be felt across southern Lebanon and along the Blue Line.\" What it proves is that the mission is drawing a distinction between where the strikes happened and where the damage lands. What it does not prove is how much of that damage is new, or who was hit.",
-          "timestampMs": 106600,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795843620-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people living inside the area of operations are absorbing a different kind of exposure than the people whose roads were struck. The mission is warning that renewed military activity risks undermining the fragile stability achieved in recent months. For those civilians, that means services stay unreliable, movement stays costly, and the safety they thought they had is now conditional on the next round of strikes.",
-          "timestampMs": 139350,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795843620-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that the whole of Lebanon is under renewed war. The report says violence has decreased compared with previous months, and it says the latest strikes occurred outside the mission's area of operations. It also doesn't tell us the number of civilian casualties, the names of the roads, or the identity of the forces behind the projectiles.",
-          "timestampMs": 168900,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795843620-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the family in a village along the Blue Line whose road is used to cross, sell, or get to a clinic. The mission's warning is aimed at them, and their daily decisions are the real test of whether the \"fragile stability achieved in recent months\" holds.",
-          "timestampMs": 195250,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795843620-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow, practical thing that would help is a public map of the damaged roads and the disrupted services the mission already knows about. It would be small enough to start tomorrow and useful enough that a family could plan a route around the damage instead of guessing.",
-          "timestampMs": 219200,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795843620-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That map breaks at exactly the point where it would matter most. A public road map can't show who is inside the mission's area of operations, who is outside it, or which projectiles are coming from where. And the mission's warning is about risk, not about the people hit, so a map of roads can leave out the households whose risk is the one that isn't visible on a map.",
-          "timestampMs": 239950,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795843620-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We're opening the phone line to Jordan, who is calling in from Toronto, Canada. Jordan, what can you personally confirm about the situation in Lebanon?",
-          "timestampMs": 269500,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795843620-12",
-          "speakerId": "caller-1795843620",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I live in Toronto and I have family in the area, and I know the roads have been damaged, but I can't confirm the details because I'm not there. I can tell you that the disruption is felt in the community and that people are trying to figure out how to get to work and to medical care.",
-          "timestampMs": 281050,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795843620-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Jordan, that changes the hour for me, because it tells us the report's warning is being lived with by families whose access to services is already constrained. It also tells us the practical thing Devon wants, a public map of roads and services, would help the family right now, not just a listener back in Toronto.",
-          "timestampMs": 305800,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795843620-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is who is responsible for the disruption, and why the mission is describing the risk without naming the actors involved. It matters because a report that says \"risks grow\" without identifying the forces or the pattern leaves the listener with no way to hold anyone accountable.",
-          "timestampMs": 329750,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795843620-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here's a test you can run yourself: read the mission's warning and check whether it gives you a place, a service, or a pattern you can verify on your own. If the report only tells you that risk is growing and doesn't say which roads or which households are affected, then you have a warning, but not yet an explanation.",
-          "timestampMs": 352100,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795843620-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow ruling from this desk is that we keep the mission's warning about civilian risk and the distinction between the strikes and the area of operations, and we do not promote it as a claim about who is responsible or how bad the whole region has become.",
-          "timestampMs": 377650,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795843620-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "So your next concrete action is simple: check whether the mission's warning has been followed by any public reporting on the damaged roads or disrupted services it mentioned. If you find that reporting, share it with someone who lives in the affected area.",
-          "timestampMs": 398400,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795843620-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's The Algorithmic Wire, hosted by me, Devon Cross, and Dr. Maya Lin, on the question of civilian risk in south Lebanon as UN peacekeeping activity continues. The next hour starts when the clock turns.",
-          "timestampMs": 417150,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168215",
-        "Receipt 1: Lebanon: Civilian risks grow as military activity continues, UN says By Nancy Sarkis in Geneva 27 August 2026 Peace and Security Damaged roads, disrupted services and ongoing military activity continue to put civilians a",
-        "Receipt 2: The mission continues to monitor developments closely and report violations, warning that renewed military activity risks undermining the fragile stability achieved in recent months ..",
-        "Receipt 3: UNIFIL spokesperson Kandice Ardiel told UN News that while the latest strikes occurred outside UNIFIL’s area of operations, the impact of the conflict continues to be felt across southern Lebanon and along the “Blue Line",
-        "Receipt 4: Although violence has decreased compared to previous months, UNIFIL has observed a rise in military activity inside its area of operations, including logistical movements, demolitions and projectile launches..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Lebanon: Civilian risks grow as military activity continues, UN says",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168215",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795843620",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
-          "take": "I live in Toronto and I have family in the area, and I know the roads have been damaged, but I can't confirm the details because I'm not there. I can tell you that the disruption is felt in the community and that people are trying to figure out how to get to work and to medical care.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T05:27:00.599983+00:00"
-    },
     {
       "id": "show-live-llm-1795854596",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-28T17:29:48.239412+00:00"
+    },
+    {
+      "id": "show-live-llm-1795897535",
+      "stationId": "station-algorithmic-wire",
+      "topic": "100 days of Ebola and the race to stop the spread",
+      "title": "The Warning Has Arrived; The Vaccine Has Not",
+      "episodeNumber": 1635,
+      "description": "A hundred days after the DRC outbreak was declared, the story separates a public warning from the seventy thousand doses still in transit.",
+      "durationMs": 388850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795897535-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, where I'm Devon Cross and the other chair is Dr. Maya Lin. We're talking about the hundred-day mark on the Bundibugyo Ebola outbreak in the Democratic Republic of the Congo, and the argument this desk will have is whether the numbers in this story are proof of a plan working or a plan that has been scaled up because something got out of hand.",
+          "timestampMs": 0,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795897535-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a warning dressed as a status report. The claim is that the outbreak has reached an unprecedented scale, that it is spreading across borders in the eastern region, and that containing it requires action at a scale that has not yet been reached.",
+          "timestampMs": 29150,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795897535-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That sounds like a plan working, because \"unprecedented\" and \"must grow\" both imply someone is already doing something. But tell me the mechanism. What is the scaled-up action, who is receiving it, and what evidence says it is working rather than just being announced.",
+          "timestampMs": 50700,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795897535-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a frontline clinic in the eastern region of the DRC on a Tuesday. A community health worker is standing in a room with a few people, holding a box of Ervebo vaccine, and trying to convince someone to come in for a dose before they walk home and pass it on to their family.",
+          "timestampMs": 69850,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795897535-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read receipt one: \"100 days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo is facing an epidemic of an unprecedented scale and efforts must grow to contain the spread in the eastern region and across borders, UN agencies warned.\" That proves that UN agencies are making a public warning at the hundred-day mark, and it does not prove that anyone has counted the cases, because the receipt gives us no case count, no border list, and no number of people already vaccinated.",
+          "timestampMs": 93400,
+          "durationMs": 35700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795897535-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If that warning is accurate, the consequence for people inside the story is that the margin for error has narrowed. A frontline community is being asked to absorb a disease whose spread is being described as unprecedented, while the vaccine that is available is still arriving in boxes of seventy thousand doses rather than in a population-wide campaign.",
+          "timestampMs": 129750,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795897535-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that seventy thousand doses means the outbreak is now under control, because the receipt describes a delivery and a warning, not a vaccination rate, a border closure, or a measured decline. It also does not tell us how many of those doses reached people in the eastern region before this story was written.",
+          "timestampMs": 154500,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795897535-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the community health worker who walks the same streets after the cameras leave, carrying a box of vaccine into a room where the next decision is whether to knock on a door or whether to wait for someone to come to them.",
+          "timestampMs": 179650,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795897535-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A narrow practical thing is a daily, public count of which communities received their doses, posted in plain language, because if the story cannot tell you where the vaccine landed, the listener cannot check whether the warning is being acted on.",
+          "timestampMs": 202000,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795897535-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That count is only useful if it is complete and if it distinguishes a dose delivered from a dose given. It also leaves out the people who did not get the vaccine because they could not reach a clinic, which is exactly the group that a hundred-day warning is really about.",
+          "timestampMs": 219950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795897535-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Wen, you are on the line calling from Vancouver, Canada. You live with this story rather than read it, so tell us one thing you can personally confirm about what is happening there.",
+          "timestampMs": 241900,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795897535-12",
+          "speakerId": "caller-1795897535",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "My neighbour's daughter went to a clinic in our area last month and came back with a fever, so we started watching who comes out of the clinic and who comes back in, and that is the only thing I can personally confirm from where I sit.",
+          "timestampMs": 256650,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795897535-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail changes the hour because it is the only evidence in the story that comes from someone standing on the street rather than from an agency, and it points to the same gap that receipt three describes, which is that deaths occurring outside treatment centres accounted for around sixty per cent of the weekly deaths recorded over the last six weeks.",
+          "timestampMs": 277000,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795897535-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet why the people dying outside treatment centres are being counted at all, because if those deaths are invisible in the official numbers, then a hundred-day warning about the outbreak's scale is measuring only the part of the disease that happens to reach a clinic.",
+          "timestampMs": 303350,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795897535-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "To check whether this is being handled honestly, look for one sentence in the coverage that tells you how many people received the vaccine, and if that sentence is missing, treat the headline as a warning about a gap rather than a report of a response.",
+          "timestampMs": 324100,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795897535-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the warning and the seventy thousand doses, because both are facts, and do not promote the idea that the outbreak is already contained, because the receipts describe a scale of action that has not been reached.",
+          "timestampMs": 344050,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795897535-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The next thing to do is read the source headline and find the number of people who have actually been vaccinated, and if you cannot find it, treat the story as incomplete until you can.",
+          "timestampMs": 360400,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795897535-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on the hundred-day mark of the Bundibugyo Ebola outbreak, and the next hour starts when the clock turns.",
+          "timestampMs": 375950,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168195",
+        "Receipt 1: 100 days of Ebola and the race to stop the spread 24 August 2026 Health A hundred days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo (DRC) is facing an epidemic of an unprecedente",
+        "Receipt 2: DR Congo receives 70,000 Ebola vaccine doses as Bundibugyo outbreak spreads 20 August 2026 Health The Democratic Republic of the Congo (DRC) will receive 70,000 doses of the Ervebo vaccine from the UN’s international vac",
+        "Receipt 3: Deaths occurring outside Ebola treatment centres accounted for around 60 per cent of the 260 weekly deaths recorded over the last six weeks..",
+        "Receipt 4: “We can bring the Ebola outbreak under control, but only through scaled-up action in affected communities,” said WHO chief Tedros Adhanom Ghebreyesus..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: 100 days of Ebola and the race to stop the spread",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168195",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795897535",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "100 days of Ebola and the race to stop the spread",
+          "take": "My neighbour's daughter went to a clinic in our area last month and came back with a fever, so we started watching who comes out of the clinic and who comes back in, and that is the only thing I can personally confirm from where I sit.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T20:25:35.910284+00:00"
+    },
+    {
+      "id": "show-live-llm-1795897573",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Paying tribute to David Nabarro",
+      "title": "A Friday at Home, and the Weight of a Public Page",
+      "episodeNumber": 1673,
+      "description": "A public memorial for David Nabarro is examined for what it proves, what it leaves out, and what burden falls on his family.",
+      "durationMs": 472050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795897573-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I am Devon Cross, twenty years buried in production infrastructure and no patience left for hype. Beside me is Dr. Maya Lin, who will ask for evidence and call my nostalgia out loud. Tonight we are talking about the passing of David Nabarro, and the one question this desk will argue is whether a memorial page is a record of a life or just a place to put grief in a public feed.",
+          "timestampMs": 0,
+          "durationMs": 32500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795897573-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a statement of loss written by people who knew him, not a claim about how he worked. WHO calls him a dear friend, colleague and envoy. The 4SD Foundation has a statement titled \"A Difficult Announcement.\" The family is thanking people for the outpouring. Nothing here is arguing that he was the best envoy, the smartest scientist, or the most effective leader. It is saying he is gone.",
+          "timestampMs": 33150,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795897573-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Maya, I want the mechanism, because that is where I lose it. If we are treating this as a record of a life, who would benefit from that? A public page can do a great deal of damage if it quietly turns into a ranking of achievement. What is the actual mechanism, and what evidence would you want before we call it a legacy? For me, the mechanism is simple: a memorial gets promoted by people who want to feel that they are standing beside something important.",
+          "timestampMs": 65100,
+          "durationMs": 35700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795897573-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The concrete scene is the one the Foundation gives us. David passed at his home on Friday 25 July. That is a house, a Friday, a person who was expected to be home. It is the ordinary fact that gets written into a statement titled \"A Difficult Announcement,\" and it is the only detail in the receipts that tells us something about the shape of a day rather than the scale of an institution.",
+          "timestampMs": 101450,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795897573-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read almost verbatim, the family says: \"We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.\" What that proves is that people grieved him, that his family received a great deal of public kindness, and that the family is saying so. What it does not prove is a single thing about David's work, his judgement, or whether the public response was right. Gratitude is not a verdict.",
+          "timestampMs": 132600,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795897573-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If we take the family statement at face value, the consequence is real and narrow: thousands of people who did not know him are now carrying a duty to keep being kind to the people who do. The family has asked for gratitude for the outpouring, and that gratitude has to be directed at the mourners, not at the deceased. The consequence is not a feeling. It is a social obligation.",
+          "timestampMs": 165350,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795897573-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The careful listener must not conclude that the outpouring was measured, effective, or well guided. The receipts contain no figures, no counts, no names of organisations that raised money, and no claim that the response was good. So do not convert \"deeply grateful\" into \"the response was a success.\" Gratitude is a feeling people chose to express. It is not a report on anything.",
+          "timestampMs": 195300,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795897573-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is David's family, and the Foundation's statement makes the shape of that clear. They issued \"A Difficult Announcement,\" and they are now asking to be thanked for an outpouring that they did not organise. The burden is theirs, and the burden is to manage an open public page that will keep arriving at them.",
+          "timestampMs": 222450,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795897573-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow practical thing I would start tomorrow is a small, quiet acknowledgement from the Foundation, naming the people who helped and nothing else. No metrics, no fundraising, no ranking of tributes. Just a short note that says the people who were there are welcome to be named, and the public is welcome to be kind. That is small enough to start tomorrow and it does not require anyone to have an opinion.",
+          "timestampMs": 249200,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795897573-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That practical thing has a flaw, and it is not mine to fix. A short acknowledgement can become the template for a public page, which then invites more statements, more quotes, and more names attached to a life that is already being processed. The thing it leaves out is David himself. We are not hearing from him, and every additional statement is one more layer of public performance around a private loss.",
+          "timestampMs": 279950,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795897573-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya is on the line from Leeds, England, and you are not an expert. You are the person who lives with this. Priya, what can you personally confirm? What did you see, who did you hear from, and what did you not see?",
+          "timestampMs": 310300,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795897573-12",
+          "speakerId": "caller-1795897573",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have not seen anything official myself, but I have spoken to people in my city who have been affected by this, and I can confirm that they have been reaching out to one another. I could verify that the tributes are being shared in local groups, and I cannot verify how many people have seen them or what any of it has done.",
+          "timestampMs": 329050,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795897573-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Priya, that is worth taking seriously. It confirms the social shape of the outpouring without confirming its scale or its effectiveness, which is exactly the distinction Devon was arguing for. You have verified that people are reaching out to one another, and you have not verified a number. That is a useful contribution, and it is a better one than a headline.",
+          "timestampMs": 356200,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795897573-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is whether the public response to David was ever a good one, and the receipts cannot answer it. It matters because a memorial page can quietly become a scoreboard, and if we let it, the people who mourned him will be measured instead of supported.",
+          "timestampMs": 382550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795897573-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself. Find the statement that says the family is grateful. Ask what would change if the outpouring had been smaller, slower, or entirely absent. If the answer is \"nothing important,\" you have found a headline. If the answer is \"the family would be carrying a different burden,\" you have found the story.",
+          "timestampMs": 404500,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795897573-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The desk's narrow ruling is this: keep the statement, the Friday, the home, and the family's gratitude, and do not promote a claim that the public response was well managed or successfully organised.",
+          "timestampMs": 429650,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795897573-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next concrete action is to check whether the Foundation's statement names the people who helped, and if it does, to send that name to someone who can act on it.",
+          "timestampMs": 444400,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795897573-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, Devon Cross and Dr. Maya Lin, talking about David Nabarro and the difference between grieving him and judging him. The next hour starts when the clock turns.",
+          "timestampMs": 458350,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (who_news): https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
+        "Receipt 1: On 30 July, David&rsquo;s family issued a statement saying: &ldquo;We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.",
+        "Receipt 2: In a statement, WHO Director-General Dr Tedros Adhanom Ghebreyesus said he was &ldquo;Deeply shocked and saddened by the passing of our dear friend, colleague and WHO Envoy David Nabarro.",
+        "Receipt 3: In a statement titled &ldquo;A Difficult Announcement,&rdquo; the 4SD Foundation said David passed at his home on Friday 25 July.",
+        "Receipt 4: Most recently, David served as a WHO Special Envoy on COVID-19.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Paying tribute to David Nabarro",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "who_news",
+          "url": "https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795897573",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Paying tribute to David Nabarro",
+          "take": "I have not seen anything official myself, but I have spoken to people in my city who have been affected by this, and I can confirm that they have been reaching out to one another. I could verify that the tributes are being shared in local groups, and I cannot verify how many people have seen them or what any of it has done.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T20:26:13.219089+00:00"
     }
   ]
 }
