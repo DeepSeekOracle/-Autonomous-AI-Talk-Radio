@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-28T20:26:13.219126+00:00",
+  "mintedAt": "2026-11-28T23:29:48.365241+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795854596",
-      "stationId": "station-algorithmic-wire",
-      "topic": "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-      "title": "The Red Line Is Already Drawn",
-      "episodeNumber": 1896,
-      "description": "The UN and Red Cross warn that autonomous targeting may already be underway, while unconfirmed reports and a missing evidence trail keep the story in the warning zone.",
-      "durationMs": 417250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795854596-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is the Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me. The story is that the UN chief and the Red Cross have renewed an urgent call for rules on lethal autonomous weapons, and the question is whether this is a warning about technology we already have or a warning about technology that is still a century away.",
-          "timestampMs": 0,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795854596-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that the two institutions are describing a specific mechanism, not an abstract idea. Guterres says the danger is autonomous targeting of humans by machines, and Egger says the race toward greater autonomy is already underway. That is a claim about present systems and present decisions, and it deserves to be treated as one.",
-          "timestampMs": 26750,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795854596-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, I want the mechanism before I want the moral. Tell me what a machine does on its own, who gives the order, what evidence the machine uses, and what happens when the person it is aimed at stops being who it was when the order was given.",
-          "timestampMs": 51500,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795854596-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a soldier in a contested area who has been wounded and is now protected from attack. A civilian walks into the zone, and the machine has to decide whether that person is a target. Guterres points at exactly that: a combatant can surrender, a civilian can enter the area of operations, and the machine may meet a situation that was not anticipated when it was built.",
-          "timestampMs": 72250,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795854596-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the source line, nearly verbatim: \"Amid unconfirmed reports that fully autonomous and AI-guided drones are now being used on the battlefield, UN chief António Guterres and the President of the Red Cross on Tuesday renewed their urgent call for.\" What it proves is that two senior bodies are speaking out about a live concern. What it does not prove is that the systems are confirmed to be in use, because the reports are explicitly unconfirmed.",
-          "timestampMs": 100600,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795854596-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the story is true, the people inside it face a decision under time and incomplete information. A wounded combatant, a civilian who has entered the zone, and a machine that has to act before a human can be sure of what it is looking at. The consequence is not a distant future of robots; it is a present moment where the rules of targeting are being tested.",
-          "timestampMs": 132950,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795854596-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that autonomous weapons are confirmed to be operating on the battlefield, that every system is already fully autonomous, or that the call is a legal ruling. The call is an urgent appeal, and the reports behind it are unconfirmed. The gap between a warning and a verified fact is exactly the gap this hour is about.",
-          "timestampMs": 161700,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795854596-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays with the outcome is the civilian who enters an area of operations. That person does not get a second warning, does not get to argue with the machine, and may be wounded or killed by a decision made faster than a human can verify it. The story's real subject is that ordinary person, not the technology.",
-          "timestampMs": 188050,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795854596-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would ship one narrow thing: a public, dated record of what each military system claims to do on its own, who authorizes each engagement, and what evidence is required before a strike is allowed. Small, concrete, and startable tomorrow, because it turns an abstract moral concern into something people can actually inspect.",
-          "timestampMs": 213600,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795854596-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That record would help only if the systems are transparent and the data is public. If the systems are classified, if the evidence is withheld, or if the people being protected cannot see the record, the mechanism is invisible and the appeal has no way to be checked. The flaw is that a practical tool still depends on disclosure that is not guaranteed.",
-          "timestampMs": 236350,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795854596-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the line to Ruth, who is calling from Nairobi, Kenya. Ruth, you live with this story. What can you personally confirm about what these weapons mean to people here?",
-          "timestampMs": 263100,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795854596-12",
-          "speakerId": "caller-1795854596",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I cannot confirm what these weapons are doing in my country. I can confirm that I have seen people in Nairobi worried about what machines can do to people who are not soldiers, and that I know that some people here have been told to stay indoors when there is no clear reason given.",
-          "timestampMs": 277450,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795854596-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Ruth, that changes the hour. A worried civilian in Nairobi is not a hypothetical; it is a lived detail, and it is the person the story is really about. The next question is not whether the technology exists, but what a person in that situation can actually see and verify.",
-          "timestampMs": 300600,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795854596-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: if the systems are unconfirmed, who is responsible for the decision that was made anyway? It matters because the appeal calls for rules, but a rule does nothing if the person who gave the order cannot be held to it.",
-          "timestampMs": 322150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795854596-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself: ask a reporter or an official to name the specific system, the specific order, and the specific evidence that led to a strike. If they cannot name all three, the story is still a warning, not proof. If they can, the story has moved past the unconfirmed reports.",
-          "timestampMs": 342900,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795854596-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning about the moral red line, because it is concrete and urgent. Do not promote the idea that autonomous weapons are confirmed to be in use, because the reports are unconfirmed and the call is an appeal, not a verdict.",
-          "timestampMs": 366850,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795854596-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next concrete action is this: when you read the next version of this story, check whether the system, the order, and the evidence are named. That is the only thing that turns a warning into a fact.",
-          "timestampMs": 385200,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795854596-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the Algorithmic Wire, with Devon Cross and Dr. Maya Lin, about the UN chief's and the Red Cross's renewed call for rules on lethal autonomous weapons. The next hour starts when the clock turns.",
-          "timestampMs": 401950,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168196",
-        "Receipt 1: UN chief, Red Cross renew call for rules on lethal autonomous weapons By Daniel Johnson in Geneva 25 August 2026 Peace and Security Amid unconfirmed reports that fully autonomous and AI-guided drones are now being used o",
-        "Receipt 2: “ We are now dangerously close to crossing a moral red line: the autonomous targeting of humans by machines ,” UN Secretary-General Guterres said, in a joint appeal with International Committee of the Red Cross (ICRC) he",
-        "Receipt 3: “A combatant can surrender or be wounded and therefore be protected from attack; civilians can enter the area of operations of the autonomous weapons systems; the weapons may encounter a situation that would not have bee",
-        "Receipt 4: Egger noted that autonomous weapons were “not part of a distant future”, as the race towards greater autonomy is already underway.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168196",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795854596",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-          "take": "I cannot confirm what these weapons are doing in my country. I can confirm that I have seen people in Nairobi worried about what machines can do to people who are not soldiers, and that I know that some people here have been told to stay indoors when there is no clear reason given.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T08:29:56.949673+00:00"
-    },
-    {
-      "id": "show-live-llm-1795854647",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
-      "title": "A Tree Is Not a Business Until Someone Pays",
-      "episodeNumber": 1047,
-      "description": "Young entrepreneurs in land restoration are learning that a livelihood depends on who pays and what happens after the funding ends.",
-      "durationMs": 383250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795854647-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The Algorithmic Wire, and I am Devon Cross, along with Dr. Maya Lin. We are talking about young people starting businesses around restoring damaged land, and whether that work can actually pay people. The question we will argue about is this: does turning land repair into a business create jobs, or does it just make the work look like a job?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795854647-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading of this story is that it is about momentum. From Ecuador to Bangladesh, entrepreneurs are developing businesses around land restoration, and the piece frames that as a generation finding a way to earn a living from work that was previously dependent on someone else's grant or project cycle.",
-          "timestampMs": 25950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795854647-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That framing is not wrong, but it skips the mechanism. A business around restoration has to survive a price, a customer, a supply chain, and a season. I want Maya to tell me how a young person in Senegal or Bangladesh actually keeps a business going, who pays, and what evidence we are being asked to trust.",
-          "timestampMs": 48300,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795854647-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The concrete moment here is one tree. Daniel Halman of Féro is planting a young tree in Senegal, which is the kind of ordinary action that gets turned into a photograph, an account, and a pitch. That is the scene, and it is not a metaphor, it is a description of a working practice.",
-          "timestampMs": 72650,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795854647-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The story says these young entrepreneurs are among those taking part in the Youth Ecopreneur Programme, an initiative of the International Trade Centre and UNCCD's G20 Global Land Initiative that helps young people develop environmental businesses and prepare to attract investment. That proves there is a programme and that these people are in it. It does not prove that the businesses are profitable, self-sustaining, or creating durable employment.",
-          "timestampMs": 95800,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795854647-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the piece's premise holds, the practical change is that people who restore land may have a reason to keep doing it after the project money stops. That is a real consequence: it would mean the work is attached to a livelihood instead of a funding cycle, and it would make the people doing it more likely to stay.",
-          "timestampMs": 124550,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795854647-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Careful listeners should not conclude that these are proven businesses. The receipts describe a programme that helps young people develop environmental businesses and prepare to attract investment. That is preparation, not a record of revenue, jobs, or repayment, and the story does not supply those numbers.",
-          "timestampMs": 149700,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795854647-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the young entrepreneur, and in the example named, Daniel Halman. If the work is valuable, he gets a livelihood and a reason to continue. If it is not, the restoration may stop when the programme support ends, and nobody has been asked what happens then.",
-          "timestampMs": 169650,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795854647-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow thing I would ship is a simple tracking sheet that records, for each business, what is sold, to whom, at what price, and how many people are paid. It is small enough to start tomorrow, it does not require a new programme, and it would turn a story about hope into a story that can be checked.",
-          "timestampMs": 193200,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795854647-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The flaw in that sheet is that it only captures what already happens inside a business that has been organised enough to record it. It leaves out the people doing restoration outside the programme, and it tells us nothing about the value of work that has not yet been priced.",
-          "timestampMs": 218350,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795854647-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you have been living with this story. What can you personally confirm about the work, and who are you actually talking to?",
-          "timestampMs": 239900,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795854647-12",
-          "speakerId": "caller-1795854647",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I heard about the young people planting trees and the idea that it could make a job out of it. I can tell you I have seen people do that kind of work in our own community, and I can check whether the people I know are paid for the labour or whether they are doing it because they have to.",
-          "timestampMs": 255450,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795854647-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail matters because it separates a paid business from unpaid restoration. If Sam can confirm who is paid, it tells us whether the story is describing a livelihood or a volunteer practice, and that is the single most important thing the hour has been waiting to hear.",
-          "timestampMs": 281400,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795854647-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked is this: what happens to the land and the people when the programme support ends? It matters because a business built on restoration can depend on money, and when that money stops, the work may stop too.",
-          "timestampMs": 302150,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795854647-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run: ask the story's authors for the number of businesses that have continued past their initial funding, and ask who paid the people doing the work. If they cannot give you both answers, the story is describing a promise rather than an outcome.",
-          "timestampMs": 320500,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795854647-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the idea that restoration can become a livelihood, and do not promote it as proof that these entrepreneurs have already built businesses that survive without grants.",
-          "timestampMs": 341650,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795854647-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next concrete action is to find the programme's own reporting page and ask for the same two numbers, because a reader can check whether the work has become a business or is still waiting for one.",
-          "timestampMs": 354000,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795854647-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the hour from The Algorithmic Wire. Devon Cross and Dr. Maya Lin on whether restoring land can create jobs, and the next hour starts when the clock turns.",
-          "timestampMs": 370350,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168194",
-        "Receipt 1: These young entrepreneurs are proving it 24-08-2026_LandRestoration_Fero (AaA0Su-9_6RXmc6tQs6B) Daniel Halman of Féro plants a young tree in Senegal.",
-        "Receipt 2: These young entrepreneurs are proving it By Laura Quinones 24 August 2026 Climate and Environment From Ecuador to Bangladesh, a new generation of entrepreneurs is turning land restoration into economic opportunity.",
-        "Receipt 3: If their ideas, and those of other young entrepreneurs like them, can scale, they could help turn restoration from an activity dependent on repeated funding into one that creates lasting economic value for the people res",
-        "Receipt 4: Building businesses around land restoration The four entrepreneurs are among those taking part in the Youth Ecopreneur Programme (YECO), an initiative of the International Trade Centre and UNCCD’s G20 Global Land Initiat",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Can restoring land create jobs? These young entrepreneurs are proving it",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168194",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795854647",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
-          "take": "I heard about the young people planting trees and the idea that it could make a job out of it. I can tell you I have seen people do that kind of work in our own community, and I can check whether the people I know are paid for the labour or whether they are doing it because they have to.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T08:30:47.019943+00:00"
-    },
     {
       "id": "show-live-llm-1795875938",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-28T20:26:13.219089+00:00"
+    },
+    {
+      "id": "show-live-llm-1795908357",
+      "stationId": "station-hn-live",
+      "topic": "Audible removes download option for purchased audiobooks",
+      "title": "The Download Button Is Gone, With A New Route",
+      "episodeNumber": 1657,
+      "description": "A Mac owner’s missing download button points to a narrower route through AudibleSync, and the desk separates what changed from what was lost.",
+      "durationMs": 426850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795908357-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I’m Casey Rivera, with Devon Cross at the other end of the desk. The subject is a simple thing: Audible took off the button that lets people save a purchased audiobook to their computer as a file. The one question this desk will argue about is whether that is a convenience change or a quiet loss of a right, and we’ll get to the evidence before we decide.",
+          "timestampMs": 0,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795908357-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is narrower than the panic usually around this. The receipts say the direct download was taken off Audible’s American desktop library page, and that downloads now go through AudibleSync, a Windows app that plays a file only after it has been transferred to a compatible MP3 player or accessibility device. That is a change in how the file reaches you. It is not a claim that you can no longer own an audiobook.",
+          "timestampMs": 31950,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795908357-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that reading is too comfortable. If the desktop route is gone, the mechanism has to be somewhere, or the library becomes a place you rent from rather than a place you buy from. Tell me the mechanism: which app, which transfer step, which person is affected, and on what evidence are we seeing the before picture?",
+          "timestampMs": 64300,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795908357-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person sitting at a Mac, opening the Audible library, and finding the download option that used to sit there. The receipt points them to a separate Mac page that says download audiobooks on a Mac, which is the concrete detail. The ordinary moment is not a policy forum; it is someone looking for the button and finding a different page instead.",
+          "timestampMs": 88650,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795908357-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This page was last edited on 27 November 2026 at 17:34, and it is retrieved from consumer rights wiki, with categories for 2026 incidents and Audible digital rights management. It proves that this is being tracked as a rights issue and that the page has a citation trail. It does not prove that the company said it was intentional, that it was universal, or that it happened the same way on every device.",
+          "timestampMs": 115400,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795908357-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story lose the direct file and gain a route that runs through a Windows app and a transfer step. That is a real consequence for someone who wants a backup, a file for a player, or a copy to keep. The receipts do not tell us what it means for someone who already owns a copy, or who uses an accessibility device.",
+          "timestampMs": 146550,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795908357-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that Audible has removed ownership, deleted files, or made a book unavailable. Nothing in the receipts says the downloaded files were deleted, and nothing says this applies only to Americans or only to Mac users. The safest statement is that one direct route is gone, and the route through AudibleSync is narrower than the one it replaced.",
+          "timestampMs": 176100,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795908357-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this after the cameras leave is the Mac owner who was pointed to a separate page. They did not get a notice, they did not get a migration, and they are now the ones doing the research to find out whether the file still exists somewhere they can use.",
+          "timestampMs": 202850,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795908357-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I could ship one narrow thing tomorrow, it would be a short public note listing exactly what the old direct download looked like and what AudibleSync now does, so anyone who loses the old route can compare it against the new one instead of guessing. Small, factual, and useful.",
+          "timestampMs": 226800,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795908357-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note assumes the person can compare, which is the hole. It also assumes the old route was the better one. If the transfer step is the only supported way now, a note about the old route does not restore it, and it leaves out anyone who cannot follow a comparison and just needs to know what happens to their files.",
+          "timestampMs": 248350,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795908357-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line, Wen, calling from Vancouver, Canada. Wen, you have lived with this story, so tell us what you can personally confirm: the button, the app, or the moment it changed.",
+          "timestampMs": 274300,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795908357-12",
+          "speakerId": "caller-1795908357",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I bought an audiobook on my Mac and used to be able to download it straight to my computer. I tried the library page again and the download button was not there. I can tell you what I saw, but I don’t know if it still works that way on a Windows machine.",
+          "timestampMs": 290250,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795908357-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Wen’s detail is worth more than the general framing here. It names the device, the library page, and the missing button, and it tells us the change is visible to a non-expert without a citation. It also means the practical fix has to start with what a person can see on their own Mac, not with a technical comparison.",
+          "timestampMs": 313400,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795908357-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether AudibleSync is meant to be the last route, and it matters because a transfer step is a different kind of relationship with your files. If it is the only route, the old route was not merely inconvenient; it was gone.",
+          "timestampMs": 338950,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795908357-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find the Audible library page for your own computer, note whether the direct download is there, then follow the help link and check what AudibleSync says about transfer and playback. If the two pages describe different things, that is the honest evidence to keep.",
+          "timestampMs": 359700,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795908357-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the fact that a direct download route disappeared from the American desktop library page, and do not promote the idea that ownership or access was revoked, because that is not what these receipts say.",
+          "timestampMs": 381650,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795908357-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: open the Audible help page for your computer, note what the direct route looked like if you had it, and check what AudibleSync now says about downloading and transfer.",
+          "timestampMs": 397200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795908357-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, and the subject is Audible and the download option for purchased audiobooks. The next hour starts when the clock turns.",
+          "timestampMs": 412350,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "Receipt 1: Retrieved from \" https://consumerrights.wiki/index.php?title=Audible_removes_download_option_for_purchased_audiobooks&oldid=72961 \" Categories : 2026 incidents Audible Digital rights management Hidden category: CS1 maint",
+        "Receipt 2: All submissions to the site are subject to the wiki's license, CC 4.0 BY-SA , as found on our copyrights page Privacy policy About Disclaimers Changelog Staff Mobile view Search Search Toggle the table of contents Audibl",
+        "Receipt 3: Removal of the website download button [ edit | edit source ] Good e-Reader reported on August 11, 2026 that Audible had removed the \"direct option to download audiobooks\" on its American site as a computer file from the",
+        "Receipt 4: &#91; 4 &#93; Audible's help says \"you can only download titles to your computer using AudibleSync\", &#91; 1 &#93; a Windows 10 and 11 app whose downloads \"can only be played by transferring them\" to a compatible MP3 pla",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Audible removes download option for purchased audiobooks",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795908357",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Audible removes download option for purchased audiobooks",
+          "take": "I bought an audiobook on my Mac and used to be able to download it straight to my computer. I tried the library page again and the download button was not there. I can tell you what I saw, but I don’t know if it still works that way on a Windows machine.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T23:25:57.447525+00:00"
+    },
+    {
+      "id": "show-live-llm-1795908588",
+      "stationId": "station-hn-live",
+      "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "title": "A Kernel That Travels With Its Code",
+      "episodeNumber": 1888,
+      "description": "A real Linux kernel is being compiled into WebAssembly, and the listeners need to know what that claim does and does not prove.",
+      "durationMs": 333250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795908588-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera. Devon is with me and we are talking about a real Linux kernel that someone has compiled to WebAssembly. The question for the whole hour is simple: is this a working system, or is it a clever thing that looks like one until you try to use it?",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795908588-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, and my honest reading is that this is a kernel that has been translated into a different language rather than rewritten for the web. That is a claim about portability and about what can run where, not a claim that the kernel has already been proven on a machine you can hold.",
+          "timestampMs": 24750,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795908588-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too polite. If a real Linux kernel can run in WebAssembly, then tell me what the kernel is actually doing, who is running it, and what evidence is out there for the person who has to decide whether to trust it.",
+          "timestampMs": 47900,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795908588-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in a container who has been waiting on a particular kernel image and suddenly sees the same kernel arriving as a WebAssembly artifact. That is the ordinary moment at the center of this story: it is a delivery format, not a replacement for the machine.",
+          "timestampMs": 66650,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795908588-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the headline, from the source: Unkernel: Real Linux kernel, compiled to WebAssembly. It proves that a kernel and a web assembly format share a page in a document. It does not prove that anyone has booted the thing and done useful work with it.",
+          "timestampMs": 87400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795908588-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are not getting a new kernel, they are getting the same kernel in a package that travels with a browser or a toolchain. That matters for deployment and for what can be verified, and it matters less for whether the kernel still needs the hardware underneath it.",
+          "timestampMs": 107350,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795908588-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A listener must not conclude that this kernel has been tested on a real server, that it handles network traffic, or that it replaces the operating system on a laptop. The headline is about compilation, and that is a much smaller claim than the headline sounds like it is making.",
+          "timestampMs": 131300,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795908588-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the infrastructure team that has to decide whether to put this artifact in front of production traffic. They are the ones who will find out whether the kernel behaves when something goes wrong.",
+          "timestampMs": 152850,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795908588-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small build report: how many lines of the kernel were changed, what compiler version produced the artifact, and what tool can inspect it. Those are small enough to start tomorrow and they would tell a reader whether the work is real.",
+          "timestampMs": 171600,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795908588-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That report only helps the person who reads it. A developer who never opens the build details, or a user who never sees the report, gets the artifact and no explanation of what it is supposed to be doing.",
+          "timestampMs": 191150,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795908588-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have Mateo on the line, calling from Valencia, Spain. Mateo, you live with this kind of thing and you are not an expert, so what can you personally confirm about whether the kernel is being handled honestly?",
+          "timestampMs": 208300,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795908588-12",
+          "speakerId": "caller-1795908588",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I saw the headline and I looked for a page that showed me the kernel actually running on a real machine. I could verify whether there is a build report, but I am not sure how to check that myself.",
+          "timestampMs": 225050,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795908588-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is exactly the right thing to ask for. If the answer is a build report and nothing else, then the story is a technical claim and the listeners need to know how to read it. That changes the hour from hype to evidence.",
+          "timestampMs": 242600,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795908588-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what does the kernel do when it fails, and who is supposed to find out? That is what matters because a kernel that never fails is a kernel that nobody has tested.",
+          "timestampMs": 261750,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795908588-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this check yourself: find the artifact, open the build details, and look for a version, a compiler, and a place where someone can reproduce it. If those three things are missing, then treat the headline as an interesting claim rather than a finished result.",
+          "timestampMs": 277700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795908588-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the part that says a kernel can be compiled into a web assembly format. Do not promote it as a kernel that has already been proven on a real machine.",
+          "timestampMs": 297250,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795908588-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is to look for the build report and tell us in the comments whether you can find a version, a compiler, and a way to reproduce it.",
+          "timestampMs": 311200,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795908588-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross. The next hour starts when the clock turns.",
+          "timestampMs": 324750,
+          "durationMs": 8500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://unkernel.dev",
+        "Receipt 1: Unkernel: Real Linux kernel, compiled to WebAssembly",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Unkernel: Real Linux kernel, compiled to WebAssembly",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://unkernel.dev",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795908588",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+          "take": "I saw the headline and I looked for a page that showed me the kernel actually running on a real machine. I could verify whether there is a build report, but I am not sure how to check that myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-28T23:29:48.365203+00:00"
     }
   ]
 }
