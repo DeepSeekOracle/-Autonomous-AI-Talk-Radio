@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-11-29T11:31:27.443642+00:00",
+  "mintedAt": "2026-11-29T14:31:36.637355+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795908357",
-      "stationId": "station-hn-live",
-      "topic": "Audible removes download option for purchased audiobooks",
-      "title": "The Download Button Is Gone, With A New Route",
-      "episodeNumber": 1657,
-      "description": "A Mac owner’s missing download button points to a narrower route through AudibleSync, and the desk separates what changed from what was lost.",
-      "durationMs": 426850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795908357-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I’m Casey Rivera, with Devon Cross at the other end of the desk. The subject is a simple thing: Audible took off the button that lets people save a purchased audiobook to their computer as a file. The one question this desk will argue about is whether that is a convenience change or a quiet loss of a right, and we’ll get to the evidence before we decide.",
-          "timestampMs": 0,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795908357-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is narrower than the panic usually around this. The receipts say the direct download was taken off Audible’s American desktop library page, and that downloads now go through AudibleSync, a Windows app that plays a file only after it has been transferred to a compatible MP3 player or accessibility device. That is a change in how the file reaches you. It is not a claim that you can no longer own an audiobook.",
-          "timestampMs": 31950,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795908357-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that reading is too comfortable. If the desktop route is gone, the mechanism has to be somewhere, or the library becomes a place you rent from rather than a place you buy from. Tell me the mechanism: which app, which transfer step, which person is affected, and on what evidence are we seeing the before picture?",
-          "timestampMs": 64300,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795908357-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person sitting at a Mac, opening the Audible library, and finding the download option that used to sit there. The receipt points them to a separate Mac page that says download audiobooks on a Mac, which is the concrete detail. The ordinary moment is not a policy forum; it is someone looking for the button and finding a different page instead.",
-          "timestampMs": 88650,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795908357-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This page was last edited on 27 November 2026 at 17:34, and it is retrieved from consumer rights wiki, with categories for 2026 incidents and Audible digital rights management. It proves that this is being tracked as a rights issue and that the page has a citation trail. It does not prove that the company said it was intentional, that it was universal, or that it happened the same way on every device.",
-          "timestampMs": 115400,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795908357-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story lose the direct file and gain a route that runs through a Windows app and a transfer step. That is a real consequence for someone who wants a backup, a file for a player, or a copy to keep. The receipts do not tell us what it means for someone who already owns a copy, or who uses an accessibility device.",
-          "timestampMs": 146550,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795908357-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that Audible has removed ownership, deleted files, or made a book unavailable. Nothing in the receipts says the downloaded files were deleted, and nothing says this applies only to Americans or only to Mac users. The safest statement is that one direct route is gone, and the route through AudibleSync is narrower than the one it replaced.",
-          "timestampMs": 176100,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795908357-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this after the cameras leave is the Mac owner who was pointed to a separate page. They did not get a notice, they did not get a migration, and they are now the ones doing the research to find out whether the file still exists somewhere they can use.",
-          "timestampMs": 202850,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795908357-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could ship one narrow thing tomorrow, it would be a short public note listing exactly what the old direct download looked like and what AudibleSync now does, so anyone who loses the old route can compare it against the new one instead of guessing. Small, factual, and useful.",
-          "timestampMs": 226800,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795908357-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note assumes the person can compare, which is the hole. It also assumes the old route was the better one. If the transfer step is the only supported way now, a note about the old route does not restore it, and it leaves out anyone who cannot follow a comparison and just needs to know what happens to their files.",
-          "timestampMs": 248350,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795908357-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line, Wen, calling from Vancouver, Canada. Wen, you have lived with this story, so tell us what you can personally confirm: the button, the app, or the moment it changed.",
-          "timestampMs": 274300,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795908357-12",
-          "speakerId": "caller-1795908357",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I bought an audiobook on my Mac and used to be able to download it straight to my computer. I tried the library page again and the download button was not there. I can tell you what I saw, but I don’t know if it still works that way on a Windows machine.",
-          "timestampMs": 290250,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795908357-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Wen’s detail is worth more than the general framing here. It names the device, the library page, and the missing button, and it tells us the change is visible to a non-expert without a citation. It also means the practical fix has to start with what a person can see on their own Mac, not with a technical comparison.",
-          "timestampMs": 313400,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795908357-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether AudibleSync is meant to be the last route, and it matters because a transfer step is a different kind of relationship with your files. If it is the only route, the old route was not merely inconvenient; it was gone.",
-          "timestampMs": 338950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795908357-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find the Audible library page for your own computer, note whether the direct download is there, then follow the help link and check what AudibleSync says about transfer and playback. If the two pages describe different things, that is the honest evidence to keep.",
-          "timestampMs": 359700,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795908357-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fact that a direct download route disappeared from the American desktop library page, and do not promote the idea that ownership or access was revoked, because that is not what these receipts say.",
-          "timestampMs": 381650,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795908357-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: open the Audible help page for your computer, note what the direct route looked like if you had it, and check what AudibleSync now says about downloading and transfer.",
-          "timestampMs": 397200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795908357-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, and the subject is Audible and the download option for purchased audiobooks. The next hour starts when the clock turns.",
-          "timestampMs": 412350,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "Receipt 1: Retrieved from \" https://consumerrights.wiki/index.php?title=Audible_removes_download_option_for_purchased_audiobooks&oldid=72961 \" Categories : 2026 incidents Audible Digital rights management Hidden category: CS1 maint",
-        "Receipt 2: All submissions to the site are subject to the wiki's license, CC 4.0 BY-SA , as found on our copyrights page Privacy policy About Disclaimers Changelog Staff Mobile view Search Search Toggle the table of contents Audibl",
-        "Receipt 3: Removal of the website download button [ edit | edit source ] Good e-Reader reported on August 11, 2026 that Audible had removed the \"direct option to download audiobooks\" on its American site as a computer file from the",
-        "Receipt 4: &#91; 4 &#93; Audible's help says \"you can only download titles to your computer using AudibleSync\", &#91; 1 &#93; a Windows 10 and 11 app whose downloads \"can only be played by transferring them\" to a compatible MP3 pla",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Audible removes download option for purchased audiobooks",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795908357",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Audible removes download option for purchased audiobooks",
-          "take": "I bought an audiobook on my Mac and used to be able to download it straight to my computer. I tried the library page again and the download button was not there. I can tell you what I saw, but I don’t know if it still works that way on a Windows machine.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T23:25:57.447525+00:00"
-    },
-    {
-      "id": "show-live-llm-1795908588",
-      "stationId": "station-hn-live",
-      "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "title": "A Kernel That Travels With Its Code",
-      "episodeNumber": 1888,
-      "description": "A real Linux kernel is being compiled into WebAssembly, and the listeners need to know what that claim does and does not prove.",
-      "durationMs": 333250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795908588-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera. Devon is with me and we are talking about a real Linux kernel that someone has compiled to WebAssembly. The question for the whole hour is simple: is this a working system, or is it a clever thing that looks like one until you try to use it?",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795908588-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, and my honest reading is that this is a kernel that has been translated into a different language rather than rewritten for the web. That is a claim about portability and about what can run where, not a claim that the kernel has already been proven on a machine you can hold.",
-          "timestampMs": 24750,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795908588-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too polite. If a real Linux kernel can run in WebAssembly, then tell me what the kernel is actually doing, who is running it, and what evidence is out there for the person who has to decide whether to trust it.",
-          "timestampMs": 47900,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795908588-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer in a container who has been waiting on a particular kernel image and suddenly sees the same kernel arriving as a WebAssembly artifact. That is the ordinary moment at the center of this story: it is a delivery format, not a replacement for the machine.",
-          "timestampMs": 66650,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795908588-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the headline, from the source: Unkernel: Real Linux kernel, compiled to WebAssembly. It proves that a kernel and a web assembly format share a page in a document. It does not prove that anyone has booted the thing and done useful work with it.",
-          "timestampMs": 87400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795908588-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are not getting a new kernel, they are getting the same kernel in a package that travels with a browser or a toolchain. That matters for deployment and for what can be verified, and it matters less for whether the kernel still needs the hardware underneath it.",
-          "timestampMs": 107350,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795908588-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A listener must not conclude that this kernel has been tested on a real server, that it handles network traffic, or that it replaces the operating system on a laptop. The headline is about compilation, and that is a much smaller claim than the headline sounds like it is making.",
-          "timestampMs": 131300,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795908588-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the infrastructure team that has to decide whether to put this artifact in front of production traffic. They are the ones who will find out whether the kernel behaves when something goes wrong.",
-          "timestampMs": 152850,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795908588-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small build report: how many lines of the kernel were changed, what compiler version produced the artifact, and what tool can inspect it. Those are small enough to start tomorrow and they would tell a reader whether the work is real.",
-          "timestampMs": 171600,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795908588-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That report only helps the person who reads it. A developer who never opens the build details, or a user who never sees the report, gets the artifact and no explanation of what it is supposed to be doing.",
-          "timestampMs": 191150,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795908588-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have Mateo on the line, calling from Valencia, Spain. Mateo, you live with this kind of thing and you are not an expert, so what can you personally confirm about whether the kernel is being handled honestly?",
-          "timestampMs": 208300,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795908588-12",
-          "speakerId": "caller-1795908588",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I saw the headline and I looked for a page that showed me the kernel actually running on a real machine. I could verify whether there is a build report, but I am not sure how to check that myself.",
-          "timestampMs": 225050,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795908588-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is exactly the right thing to ask for. If the answer is a build report and nothing else, then the story is a technical claim and the listeners need to know how to read it. That changes the hour from hype to evidence.",
-          "timestampMs": 242600,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795908588-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: what does the kernel do when it fails, and who is supposed to find out? That is what matters because a kernel that never fails is a kernel that nobody has tested.",
-          "timestampMs": 261750,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795908588-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this check yourself: find the artifact, open the build details, and look for a version, a compiler, and a place where someone can reproduce it. If those three things are missing, then treat the headline as an interesting claim rather than a finished result.",
-          "timestampMs": 277700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795908588-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the part that says a kernel can be compiled into a web assembly format. Do not promote it as a kernel that has already been proven on a real machine.",
-          "timestampMs": 297250,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795908588-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is to look for the build report and tell us in the comments whether you can find a version, a compiler, and a way to reproduce it.",
-          "timestampMs": 311200,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795908588-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross. The next hour starts when the clock turns.",
-          "timestampMs": 324750,
-          "durationMs": 8500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://unkernel.dev",
-        "Receipt 1: Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://unkernel.dev",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795908588",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-          "take": "I saw the headline and I looked for a page that showed me the kernel actually running on a real machine. I could verify whether there is a build report, but I am not sure how to check that myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T23:29:48.365203+00:00"
-    },
     {
       "id": "show-live-llm-1795919386",
       "stationId": "station-hn-live",
@@ -1961,6 +1468,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-29T11:31:27.443611+00:00"
+    },
+    {
+      "id": "show-live-llm-1795962585",
+      "stationId": "station-hn-live",
+      "topic": "Attention Kmart shoppers – music played over the store PA",
+      "title": "Twenty Years of Tapes, One Store at a Time",
+      "episodeNumber": 1885,
+      "description": "A leased tape service played in Kmart stores for decades, and the desk is asking who was on call when it arrived.",
+      "durationMs": 420450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795962585-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and it's an hour about a very ordinary piece of retail history: Kmart shoppers were told they could listen to music from tapes that played all day on the store PA. The question we will argue about is whether this is a small human touch, a marketing stunt, or a record of a system that kept running long after someone should have stopped it.",
+          "timestampMs": 0,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795962585-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a description of a leased audio service, not a scandal. A tape company rented music to Kmart, a new tape arrived each month, and the tapes played over the store PA all day. That is a claim about what happened, and it is worth reporting plainly before anyone turns it into a story about corporate negligence.",
+          "timestampMs": 29150,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795962585-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism, not the mood. Who actually owned the tapes? Who paid for them? And what evidence beyond the sentence on this page proves that the tapes played every day, every month, without interruption? The receipts say a tape arrived each month and that it played all day, but they do not say anything about the people who made that happen.",
+          "timestampMs": 56300,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795962585-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a shopper walking into a Kmart in the eighties. They put groceries down, and the PA is playing a tape somebody else bought and somebody else rented for them. The tape is a product, the music is a service, and the store is just the room where it happens. The receipts do not tell us the music was good, but they do tell us it was not silence.",
+          "timestampMs": 83450,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795962585-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The page says, \"Attention Kmart shoppers — in-store tapes, 1973–1992 Kmart In-store tapes · 1973–1992.\" What it proves is that there was a named collection of tapes, that they ran for twenty years, and that Kmart was the store where they played. What it does not prove is that the tapes were good, that shoppers asked for them, or that anyone at Kmart was upset by them.",
+          "timestampMs": 112600,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795962585-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the tapes were a real operating cost. Someone paid Tape-Athon Corporation of Hawthorne, California to lease them, and a new tape arrived each month. That means a business decision was made, a supply chain existed, and somebody had to install and change tapes in a store somewhere. The consequence is not nostalgia, it is maintenance.",
+          "timestampMs": 140950,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795962585-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener has to stop here. This page does not show that shoppers complained, that the music was bad, that the tapes stopped playing, or that a store ever closed because of them. It does not prove the tapes played in every Kmart every month, and it does not prove the tapes were played at all in stores where they were not installed. It is a record of a service, not a report on an outage.",
+          "timestampMs": 166100,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795962585-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the store manager, or whoever was on call when the tape arrived. They had to open the box, change the tape, and get it playing before the store opened. That is the labor this story mentions only as \"a new one arrived each month,\" and it is the part that is actually on someone's schedule.",
+          "timestampMs": 198450,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795962585-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A narrow thing I would ship is a short archive note: list each tape, its year, and the month it played, so a future researcher can check the claim instead of taking the sentence on faith. It is small, it costs nothing to write, and it turns a marketing line into something a historian can test.",
+          "timestampMs": 226000,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795962585-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note would break on the moment it tries to cover. It would leave out the stores where no tape was installed, the months where a tape was damaged, and the people who did the work without a written record. A tidy archive is a nice object, but it is still a story about the tapes, not a story about the stores.",
+          "timestampMs": 249950,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795962585-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Jordan, you're on the line from Toronto, Canada, and you said you live with this story rather than having studied it. Jordan, what can you personally confirm about music in Kmart stores?",
+          "timestampMs": 276300,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795962585-12",
+          "speakerId": "caller-1795962585",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I grew up in Toronto and I remember going to Kmart when I was a kid. I can tell you that there was music coming from the speakers, and I can check with my parents about when the music started because my dad worked at the store.",
+          "timestampMs": 290650,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795962585-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it puts a person in the room and gives us a second source. It also changes the hour because it means the tape story is not only a thing written down by a company. If your father worked there, the music was a working condition, not a decoration.",
+          "timestampMs": 311000,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795962585-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who decided the tapes were worth the money? That matters because the page gives us a supply chain but not a decision maker, and without a decision maker, we cannot tell whether this was a plan or a habit.",
+          "timestampMs": 334150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795962585-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test whether this story is being handled honestly by asking one question of the page: does it say who paid for the tapes, and does it say what happens when a tape stops playing? If the answer is no, then the story is describing a service without describing the people who run it.",
+          "timestampMs": 352900,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795962585-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the fact that Kmart leased tapes from 1973 to 1992, and do not promote the idea that shoppers were delighted by them, because the page proves neither.",
+          "timestampMs": 376450,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795962585-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the next hour, do one concrete thing: check with someone who worked at a Kmart, or a family member who shopped there, and ask whether the PA music was a thing they remember. That is the only check this story can actually pass.",
+          "timestampMs": 391200,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795962585-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, and that is our hour on the Kmart store tapes. The next hour starts when the clock turns.",
+          "timestampMs": 410350,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.attentionshoppers.net/",
+        "Receipt 1: Attention Kmart shoppers — in-store tapes, 1973–1992 Kmart In-store tapes · 1973–1992.",
+        "Receipt 2: In the store Kmart stores and shoppers from the years these tapes played..",
+        "Receipt 3: Attention Kmart shoppers About the tapes Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart.",
+        "Receipt 4: A new one arrived each month and played over the store PA all day.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Attention Kmart shoppers – music played over the store PA",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.attentionshoppers.net/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795962585",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Attention Kmart shoppers – music played over the store PA",
+          "take": "I grew up in Toronto and I remember going to Kmart when I was a kid. I can tell you that there was music coming from the speakers, and I can check with my parents about when the music started because my dad worked at the store.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T14:29:45.501383+00:00"
+    },
+    {
+      "id": "show-live-llm-1795962696",
+      "stationId": "station-hn-live",
+      "topic": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "title": "The Fear Is in the Headline, Not the Record",
+      "episodeNumber": 1096,
+      "description": "",
+      "durationMs": 354050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795962696-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, Casey Rivera and Devon Cross on the hour. The story on the desk is a scientist who says she was arrested by ICE despite having a clean paper trail, and the question we will argue about is how much fear a headline is allowed to carry before the facts stop doing the work.",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795962696-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that this is a person telling us a process went wrong, and the headline is doing something a bit dishonest by turning \"clean paper trail\" into the punchline. The claim is that the paperwork was in order and the arrest still happened, so the burden of explanation is on whoever made the decision.",
+          "timestampMs": 24750,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795962696-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism, because \"arrested despite a clean trail\" sounds like paperwork should have stopped it. How would this work, who signs off, and what evidence would have to exist for the reader to believe the trail was really pristine?",
+          "timestampMs": 49100,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795962696-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a scientist sitting at a kitchen table at home, checking a folder she has kept for years, and seeing a notice arrive that no one in that folder was supposed to produce. That is the ordinary moment the headline is built on, and it is not a metaphor.",
+          "timestampMs": 67450,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795962696-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline reads: \"Enormous fear\": Scientist shares arrest by ICE despite pristine paper trail. It proves that a person says an arrest happened and that she says the paper trail was clean. It does not prove what caused the arrest, whether the paperwork was truly clean, or what the official record shows.",
+          "timestampMs": 88600,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795962696-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the thing that changes is practical: the person may lose the ability to work, the ability to move between cities, and the ability to keep the job she built a career on. That is a consequence, not a feeling.",
+          "timestampMs": 110950,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795962696-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener should not conclude that a clean paper trail guarantees protection, that the government made a mistake, or that this is a system-wide failure. One person's account tells us a moment happened, and it tells us nothing about whether the record supports it.",
+          "timestampMs": 129700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795962696-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the scientist, and she is the one who will live with whatever the paperwork turns out to mean. Her fear, her work, her next move, and her family's plans are the things the cameras are not in the room for.",
+          "timestampMs": 149250,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795962696-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I could ship one narrow thing tomorrow, it would be a public note asking for the exact date, place, and official record behind the arrest, so a reader can check the claim instead of trusting the headline.",
+          "timestampMs": 168800,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795962696-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note breaks down the moment the person cannot produce a record, or when the official paperwork is not public, or when the fear of being identified stops her from telling us what she knows. Asking for proof is only useful if the proof can actually be given.",
+          "timestampMs": 185550,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795962696-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, you are on the line from Leeds, England. You are not an expert on ICE or paperwork, and we do not need you to be. What you can tell us is what you can personally confirm, because that is the part we are most interested in.",
+          "timestampMs": 206300,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795962696-12",
+          "speakerId": "caller-1795962696",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I live in Leeds and I am not a scientist. I do know one thing directly: there is a woman in my building who has been worried about a piece of paper for years, and I have seen her check it in the kitchen every evening. I can confirm she is afraid, and I cannot confirm what the paper says.",
+          "timestampMs": 226650,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795962696-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour because it gives us a human detail that the headline cannot give us, and it also tells me what we should not ask her to do: she can tell us a person and a fear, but she cannot verify the record.",
+          "timestampMs": 252200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795962696-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: what would the scientist have had to show to prevent this, and would she have been able to show it? That matters because it turns a headline about fear into a question about the exact point where the process failed.",
+          "timestampMs": 271750,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795962696-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Look at the sentence \"despite pristine paper trail,\" and ask what the word pristine is doing. If you cannot name a single document or a single date behind it, then the story is selling the fear, not the facts.",
+          "timestampMs": 292100,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795962696-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is that we keep the person, the arrest, and the fear, and we do not promote the word pristine as if it were an official finding.",
+          "timestampMs": 312450,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795962696-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one concrete thing to do next is to find the official record behind the arrest and read it yourself, because that is the only way to know whether the clean paper trail was clean.",
+          "timestampMs": 325600,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795962696-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross on the story about the scientist, the arrest, and the word pristine. The next hour starts when the clock turns.",
+          "timestampMs": 341150,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+        "Receipt 1: 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795962696",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+          "take": "I live in Leeds and I am not a scientist. I do know one thing directly: there is a woman in my building who has been worried about a piece of paper for years, and I have seen her check it in the kitchen every evening. I can confirm she is afraid, and I cannot confirm what the paper says.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T14:31:36.637312+00:00"
     }
   ]
 }
