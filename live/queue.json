@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-29T20:34:17.794694+00:00",
+  "mintedAt": "2026-11-29T23:28:00.698344+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795930432",
-      "stationId": "station-hn-live",
-      "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "title": "The Prompt Is the Variable",
-      "episodeNumber": 1232,
-      "description": "A preliminary study finds that how a task is framed changes how Claude Code behaves, which makes the request the thing worth testing.",
-      "durationMs": 342050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795930432-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I'm Casey Rivera, and Devon Cross is here with me. We're talking about a preliminary study asking whether the way a task is framed changes how Claude Code behaves. The question we will argue for an hour: does this tell you to write better prompts, or does it tell you to suspect the prompt?",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795930432-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: the honest reading is that the authors ran a small experiment, found a difference, and did not claim a mechanism. What they are claiming is that the instructions given to Claude Code can move its behavior. That is worth attention, because the default assumption on this desk is that the model is the variable, not the sentence.",
-          "timestampMs": 25150,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795930432-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: but that is the whole argument in one sentence, and the mechanism is missing. How would a framing shift work? Who is most exposed, and on what evidence would you stop believing the authors? We want the mechanism, the population, and the test, not the adjective.",
-          "timestampMs": 49900,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795930432-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: picture the person who wrote the request that is now in the system. It is an ordinary moment: someone tells Claude Code to fix a bug, and the framing of that request is the only thing anyone can change. The study is about that one sentence, not about the model.",
-          "timestampMs": 70250,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795930432-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey, read the title of the source: R1, \"A Preliminary Study Does Task Framing Change How Claude Code Works?\" So the first thing the page proves is that this is preliminary. What it does not prove is a number, a benchmark, or a conclusion about which framing is better.",
-          "timestampMs": 92200,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795930432-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: if it is true, the people inside the story are the ones writing the request. The cost is not a model update, it is a rewritten instruction, and the person who has to rewrite it is the one who has to live with the result.",
-          "timestampMs": 113350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795930432-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: do not conclude that the model is being gamed, that sabotage is now common, or that any prompt is safe. A preliminary study does not establish causation, and a single framing comparison does not establish which framing is correct.",
-          "timestampMs": 133300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795930432-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: the person who stays is the maintainer. They will not be in the study. They will be the one who reads the new request, notices it works differently, and decides whether to change the template or change the model.",
-          "timestampMs": 150850,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795930432-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: I would ship one small thing tomorrow: put the task framing in a separate field in the request template, so it can be tested without editing the code. That is a narrow change and it starts tomorrow.",
-          "timestampMs": 168400,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795930432-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: the hole is that the field assumes the framing is stable. If the framing moves with the person who wrote the request, the field captures a bias and calls it a setting. It leaves out the person who cannot edit the template.",
-          "timestampMs": 185150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795930432-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: Ellis, you are calling from Glasgow in Scotland. You live with this story, you are not an expert. What can you personally confirm from your own work, and what would you like to check?",
-          "timestampMs": 203900,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795930432-12",
-          "speakerId": "caller-1795930432",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "Ellis: I use Claude Code at work, and I have found that when I write the request more carefully, the result changes. I can verify that by looking at the same task twice and comparing the outputs. I am not an expert, but I have done it a few times.",
-          "timestampMs": 219450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795930432-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: that detail matters because it is the only thing in this hour that comes from someone doing the work rather than reading the paper. It changes the hour by making the question about the request, not the model, and it makes the claim about ordinary people more plausible.",
-          "timestampMs": 241000,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795930432-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: nobody has asked this yet: is the framing changing the model, or is it changing the person writing the request? It matters because the answer decides whether this is a prompt engineering problem or a measurement problem.",
-          "timestampMs": 262150,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795930432-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: you can check this yourself. Take one task, write two versions of the request with different framing, run them both, and record the difference. If the result is the same, the study is not describing your situation. If it is not, you have found a mechanism you can describe.",
-          "timestampMs": 278900,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795930432-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: the narrow ruling is this: keep the framing as a variable worth measuring, do not promote it as a way to game the model. That is the sentence you can repeat.",
-          "timestampMs": 300450,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795930432-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon: your next step is one thing. Open your own request template and write the task framing in a separate field, then run the same task twice and note the difference.",
-          "timestampMs": 314800,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795930432-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey: that is Hacker News Live, with Casey Rivera and Devon Cross. This was a preliminary study on task framing and Claude Code. The next hour starts when the clock turns.",
-          "timestampMs": 328750,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "Receipt 1: A Preliminary Study Does Task Framing Change How Claude Code Works?",
-        "Receipt 2: tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works.",
-        "Receipt 3: @misc{claudesabotage2026, title = {Does Task Framing Change How Claude Code Works?",
-        "Receipt 4: Does Task Framing Change How Claude Code Works?",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795930432",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "take": "Ellis: I use Claude Code at work, and I have found that when I write the request more carefully, the result changes. I can verify that by looking at the same task twice and comparing the outputs. I am not an expert, but I have done it a few times.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T05:33:52.594970+00:00"
-    },
-    {
-      "id": "show-live-llm-1795941863",
-      "stationId": "station-hn-live",
-      "topic": "PocketBase has moved off GitHub",
-      "title": "A Link Is Not a Launch",
-      "episodeNumber": 1863,
-      "description": "PocketBase moved its repository to a new address, and the evidence for what happens next is thinner than the headline suggests.",
-      "durationMs": 318850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795941863-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and Casey is here with Devon, and we are talking about PocketBase moving off GitHub. The question we will argue about all hour is simple: does moving a repository to its own domain prove the project is healthy, or does it just prove someone changed their mind about where to file a ticket?",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795941863-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading. Somebody owned this repository, they archived it, and they put a link to their own website at the top of the issue. That is not a launch announcement. It is an address change.",
-          "timestampMs": 24750,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795941863-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "And that is exactly what we should not let it become. I want the mechanism, because the archive is real, the issue is real, but a link pointing to a domain is not evidence of traffic, funding, or a team deciding to keep going.",
-          "timestampMs": 41500,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795941863-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I picture the repository page, October twenty-sixth, and one person sitting in Leeds opening it for the first time in a while. They see a repository marked archived, they see one issue titled New home, and they see a sentence that says Hello.",
-          "timestampMs": 60650,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795941863-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one, nearly verbatim: ganigeorgiev pinned this issue on Oct 26, 2026, changed the title to New home, and put the address at ganigeorgiev.com/pocketbase on that same date. What it proves is that the author took deliberate action and pointed somewhere. What it does not prove is what anyone at that site does with it.",
-          "timestampMs": 79400,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795941863-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, then the people who used to check GitHub for updates now have to know that address. If you are a contributor, your pull request queue moves with the repository. If you are a user, your upgrade path is whatever that website says.",
-          "timestampMs": 103750,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795941863-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove the project is being maintained by more than the one person who changed the title. It does not prove the archived repository is dead, because archived is not deleted, and it does not prove the new address is active, because a link is a claim.",
-          "timestampMs": 123700,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795941863-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the maintainer, because the cameras leave and the archive stays, and every time someone comes back asking whether the project still exists, they find this page first.",
-          "timestampMs": 144850,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795941863-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small thing I would ship tomorrow is a copy of the repository's README and the current issue list, sitting next to the archived repository, so nobody has to open the new address to know what the project was.",
-          "timestampMs": 160800,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795941863-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That breaks the moment the project actually changes again, and it leaves out everyone who never had the old address saved. If the new site is better, nobody will hear about the migration, because the migration is a link.",
-          "timestampMs": 177950,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795941863-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, we are opening the phone line to you, calling from Leeds, England, and I want to know what you can personally confirm about this move.",
-          "timestampMs": 195100,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795941863-12",
-          "speakerId": "caller-1795941863",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have used PocketBase for about two years now, and I mostly used it to host small internal tools for my own work, so I have not been watching the developer discussion. What I could verify is that the repository page now says it was archived on October twenty-sixth, and that there is one issue with a link to a new website.",
-          "timestampMs": 207050,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795941863-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it tells us the archive is visible to ordinary users and does not require them to be developers. It also tells us the caller could not tell us whether the new address works, which is the part that actually matters.",
-          "timestampMs": 233400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795941863-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who is paying for the new address, and what happens to the contributors who were building on GitHub?",
-          "timestampMs": 253350,
-          "durationMs": 9700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795941863-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The test is simple. Open the new address, try to find a pull request queue, and ask whether anything is being updated there. If you cannot find an answer, then the story is an address change, not a migration.",
-          "timestampMs": 263700,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795941863-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the archive and the link as a factual address change. Do not promote it as proof that PocketBase is growing, because a link is not a launch.",
-          "timestampMs": 280850,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795941863-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is to open the new address and check whether there is a pull request queue, because if there is not, that tells you the project has not moved in the way the headline suggests.",
-          "timestampMs": 293600,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795941863-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey and Devon, and we will come back to PocketBase when the clock turns.",
-          "timestampMs": 310350,
-          "durationMs": 8500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/pocketbase/pocketbase/issues/7872",
-        "Receipt 1: Activity ganigeorgiev pinned this issue on Oct 26, 2026 ganigeorgiev changed the title [-] New home [/-] [+] New home - https://ganigeorgiev.com/pocketbase [/+] on Oct 26, 2026 Sign up for free to join this conversation ",
-        "Receipt 2: pocketbase pocketbase Repository navigation Code Issues 1 ( 1 ) Pull requests Only collaborators can create PRs Discussions Actions Security and quality 3 ( 3 ) Insights More items This repository was archived by the own",
-        "Receipt 3: New home - https://ganigeorgiev.com/pocketbase #7872 Copy link Copy link Open Open New home - https://ganigeorgiev.com/pocketbase #7872 Copy link Description ganigeorgiev opened on Oct 26, 2026 Issue body actions Hello!.",
-        "Receipt 4: The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase ..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: PocketBase has moved off GitHub",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795941863",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "PocketBase has moved off GitHub",
-          "take": "I have used PocketBase for about two years now, and I mostly used it to host small internal tools for my own work, so I have not been watching the developer discussion. What I could verify is that the repository page now says it was archived on October twenty-sixth, and that there is one issue with a link to a new website.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T08:44:23.596352+00:00"
-    },
     {
       "id": "show-live-llm-1795951785",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-29T20:34:17.794574+00:00"
+    },
+    {
+      "id": "show-live-llm-1795994792",
+      "stationId": "station-hn-live",
+      "topic": "Why I can't sell you a €1 email inbox",
+      "title": "The One-Euro Floor",
+      "episodeNumber": 1692,
+      "description": "A man says he cannot sell you a €1 email inbox; this desk argues over the cost floor.",
+      "durationMs": 309650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795994792-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey Rivera is here with Devon Cross. We are opening the hour on something small and strange: a man says he cannot sell you a one-euro email inbox. The question for this desk is simple: is that a business failing, a market with a ceiling, or a story that stops before it should.",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795994792-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that he is describing a cost floor, not a sales pitch. If the inbox is the thing that gets sold, then the price is being set by whatever has to be true about sending, storage, and support before anybody trusts the address.",
+          "timestampMs": 25150,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795994792-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That sounds like a nice answer, but it does not tell us the mechanism. I want to know the exact moment where one euro stops being enough, who the customer is, and what evidence in the page supports the claim rather than just the number.",
+          "timestampMs": 45100,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795994792-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the ordinary moment: a small shop owner in a town that does not have a lot of people looking for email, sitting with the only inbox he can honestly pay for. The one euro is not a discount; it is the amount where the work stops being worth doing.",
+          "timestampMs": 64650,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795994792-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one, and I am going to read it nearly word for word: \"Why I can't sell you a €1 email inbox.\" It proves that the author is making a claim about selling, and it does not prove that he tried, failed, or what he did instead.",
+          "timestampMs": 86200,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795994792-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, it means the person inside the story is carrying a decision that nobody else is looking at. He has to keep the thing running, keep the promise of not overcharging, and absorb whatever it costs to stay honest at that price.",
+          "timestampMs": 106550,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795994792-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not take this to be evidence that email is broken, that one euro is a universal ceiling, or that a marketplace cannot be built. The page gives us a position, and a position is not a measurement.",
+          "timestampMs": 126100,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795994792-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the customer who decides not to buy. They are the one left holding the question of whether the inbox they need was really ever worth one euro.",
+          "timestampMs": 142850,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795994792-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship something small: a short page that states the price, the limits, and the reason, and nothing else. It gives people the one thing they need, which is the ability to decide for themselves.",
+          "timestampMs": 159200,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795994792-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That page has a flaw, because it is designed to be cheap and therefore it will never be read carefully. The person who reads it is the one most likely to be the customer who has to live with it.",
+          "timestampMs": 175150,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795994792-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line now, and Jordan is calling from Toronto, Canada. Jordan, you do not need to know anything about this to join us. What can you personally confirm?",
+          "timestampMs": 192700,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795994792-12",
+          "speakerId": "caller-1795994792",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I have run a small business here and I have used email for years. I can confirm that I have not seen any price like that, and I did look at several inbox services to see what they charge for the basic thing.",
+          "timestampMs": 207050,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795994792-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour for me, because it means the claim is not just about one euro; it is about whether the thing is actually available to people who need it.",
+          "timestampMs": 225800,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795994792-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked is what the one euro is for. Without an answer to that, we have a headline about a price and no way to tell if the business exists.",
+          "timestampMs": 240150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795994792-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: ask someone who sells email what happens if you need more than one euro, and see whether they have a real answer or only a price.",
+          "timestampMs": 254900,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795994792-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that one euro is a floor, and do not promote it as proof that email is broken or that the business was never real. That is the whole thing.",
+          "timestampMs": 269650,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795994792-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, go look at the receipts on the page and see whether the story says what it says, or only a number with no evidence behind it. Then decide for yourself what you will believe.",
+          "timestampMs": 284000,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795994792-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on the €1 email inbox. The next hour starts when the clock turns.",
+          "timestampMs": 299550,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "Receipt 1: Why I can't sell you a €1 email inbox",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Why I can't sell you a €1 email inbox",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795994792",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Why I can't sell you a €1 email inbox",
+          "take": "I have run a small business here and I have used email for years. I can confirm that I have not seen any price like that, and I did look at several inbox services to see what they charge for the basic thing.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T23:26:32.733460+00:00"
+    },
+    {
+      "id": "show-live-llm-1795994880",
+      "stationId": "station-hn-live",
+      "topic": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "title": "The Pages Are the Whole Story",
+      "episodeNumber": 1780,
+      "description": "A legal complaint alleges a PDF pipeline may have carried 250 million pages into a model, and the desk asks what that number actually proves.",
+      "durationMs": 378450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795994880-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, me Casey, and Devon, who has spent two decades in production infrastructure and has seen too much hype. The subject today is a legal complaint about a company accused of seeding pirated books and sharing them with Adobe through a project involving 250 million pages. The one question this desk will argue is whether this story proves a real pipeline problem or just a loud lawsuit.",
+          "timestampMs": 0,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795994880-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that authors say a complaint alleges NVIDIA extracted text from books, shared those books with Adobe, and did it to get tokens out of PDFs for differentiated models. That is a serious claim about copying material and putting it in a commercial pipeline. It is not proof that anyone has been caught doing it yet.",
+          "timestampMs": 29950,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795994880-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That reading is too comfortable, because it skips the mechanism entirely. How would a PDF extraction project reach into a customer's material, for whom would it run, and on what evidence would anyone know it happened. Until someone shows the plumbing, we are arguing about intent before we have shown the machine.",
+          "timestampMs": 55500,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795994880-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the complaint sitting on a table in a room where someone once ran a pipeline that pulled text out of documents for a model. The ordinary moment is a PDF arriving on a machine, pages flowing through it, and a project named on paper for extracting tokens. That is the scene, not an abstract claim about a company being bad.",
+          "timestampMs": 77850,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795994880-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, almost word for word: \"In addition to the seeding claims, the authors also allege that NVIDIA shared the pirated books with business partners, including Adobe, through a PDF Extraction Project involving 250 million pages.\" That proves the complaint makes specific allegations with a number attached. It does not prove the extraction project exists, that Adobe received anything, or that the pages are real.",
+          "timestampMs": 103800,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795994880-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, authors face a problem beyond selling books. Their material could end up in a model pipeline, and that has consequences for how their work is used, whether they get paid, and whether they can argue against a product built on it. The complaint is trying to make that cost visible to the company.",
+          "timestampMs": 132150,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795994880-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that NVIDIA has admitted anything, that Adobe has confirmed receipt, or that 250 million pages describes a verified set of documents. The word \"allege\" is doing all the work in that sentence, and the number is part of the claim rather than evidence.",
+          "timestampMs": 156500,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795994880-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the author, because they may be the one paying for the damage if a court finds the pipeline real. They are not waiting for a headline; they are waiting for a ruling.",
+          "timestampMs": 177650,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795994880-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The smallest practical thing is that anyone running a PDF pipeline should add a check that asks where each page came from before it goes into a model. That is a small change that would make the provenance of extracted text answerable later.",
+          "timestampMs": 197600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795994880-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check breaks at the moment the data moves between systems, because a pipeline that pulls from one place can lose that provenance before it finishes. It also leaves out the author entirely, since the check is something the pipeline runs, not something the author can perform.",
+          "timestampMs": 216350,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795994880-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line, Jordan, calling from Toronto, Canada. Jordan, you told us you live with this story and are not an expert. What can you personally confirm about a PDF or a book, and what would you be able to verify from your own end?",
+          "timestampMs": 236700,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795994880-12",
+          "speakerId": "caller-1795994880",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I don't know much about PDFs or AI. I know that I used to send PDFs to people in my work, and I would want to know where they went. I could verify that I sent some of them, but I couldn't tell you who got them or what happened after.",
+          "timestampMs": 257850,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795994880-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters because it is the ordinary version of the complaint. A person can confirm sending a file without knowing its destination, which is exactly the gap between what a pipeline does and what the author can see.",
+          "timestampMs": 279800,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795994880-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the 250 million pages figure has any meaning beyond being a number in a complaint. It matters because it is the only concrete detail in the story, and numbers people can check are the only way to separate a claim from a slogan.",
+          "timestampMs": 296950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795994880-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself: look at the complaint and ask what would have to be true for the pipeline to work, then check whether anyone has shown that thing. If the story does not answer the mechanism, treat the number as an allegation rather than a fact.",
+          "timestampMs": 318900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795994880-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the complaint and its specific allegations, and do not promote the 250 million pages figure as evidence.",
+          "timestampMs": 340850,
+          "durationMs": 8100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795994880-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one concrete thing to do next is read the full complaint and write down what each paragraph says the company did, then check whether the document includes a source for the page count.",
+          "timestampMs": 349600,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795994880-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour, Casey and Devon, on Hacker News Live, with the subject being the alleged piracy pipeline and its share with Adobe. The next hour starts when the clock turns.",
+          "timestampMs": 364750,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "Receipt 1: Pirated Books for Adobe In addition to the seeding claims, the authors also allege that NVIDIA shared the pirated books with business partners, including Adobe , through a &#8220;PDF Extraction Project&#8221; involving 2",
+        "Receipt 2: NVIDIA Seeded Pirated Books and Shared Them With Adobe, Authors Allege * TorrentFreak News Piracy Piracy Research Law and Politics Lawsuits Anti-Piracy Technology Contact Subscribe NVIDIA Seeded Pirated Books and Shared ",
+        "Receipt 3: According to the complaint, NVIDIA shared its pirated books with Adobe because it wanted to &#8220;get tokens out of PDFs to create differentiated models&#8221; and &#8220;include PDF extraction into our NeMo pipeline so",
+        "Receipt 4: The chip giant allegedly also shared pirated books with business partners, including Adobe.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795994880",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "take": "I don't know much about PDFs or AI. I know that I used to send PDFs to people in my work, and I would want to know where they went. I could verify that I sent some of them, but I couldn't tell you who got them or what happened after.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T23:28:00.698303+00:00"
     }
   ]
 }
