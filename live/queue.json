@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-29T08:44:23.597037+00:00",
+  "mintedAt": "2026-11-29T11:31:27.443642+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795897535",
-      "stationId": "station-algorithmic-wire",
-      "topic": "100 days of Ebola and the race to stop the spread",
-      "title": "The Warning Has Arrived; The Vaccine Has Not",
-      "episodeNumber": 1635,
-      "description": "A hundred days after the DRC outbreak was declared, the story separates a public warning from the seventy thousand doses still in transit.",
-      "durationMs": 388850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795897535-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, where I'm Devon Cross and the other chair is Dr. Maya Lin. We're talking about the hundred-day mark on the Bundibugyo Ebola outbreak in the Democratic Republic of the Congo, and the argument this desk will have is whether the numbers in this story are proof of a plan working or a plan that has been scaled up because something got out of hand.",
-          "timestampMs": 0,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795897535-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a warning dressed as a status report. The claim is that the outbreak has reached an unprecedented scale, that it is spreading across borders in the eastern region, and that containing it requires action at a scale that has not yet been reached.",
-          "timestampMs": 29150,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795897535-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That sounds like a plan working, because \"unprecedented\" and \"must grow\" both imply someone is already doing something. But tell me the mechanism. What is the scaled-up action, who is receiving it, and what evidence says it is working rather than just being announced.",
-          "timestampMs": 50700,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795897535-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a frontline clinic in the eastern region of the DRC on a Tuesday. A community health worker is standing in a room with a few people, holding a box of Ervebo vaccine, and trying to convince someone to come in for a dose before they walk home and pass it on to their family.",
-          "timestampMs": 69850,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795897535-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read receipt one: \"100 days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo is facing an epidemic of an unprecedented scale and efforts must grow to contain the spread in the eastern region and across borders, UN agencies warned.\" That proves that UN agencies are making a public warning at the hundred-day mark, and it does not prove that anyone has counted the cases, because the receipt gives us no case count, no border list, and no number of people already vaccinated.",
-          "timestampMs": 93400,
-          "durationMs": 35700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795897535-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If that warning is accurate, the consequence for people inside the story is that the margin for error has narrowed. A frontline community is being asked to absorb a disease whose spread is being described as unprecedented, while the vaccine that is available is still arriving in boxes of seventy thousand doses rather than in a population-wide campaign.",
-          "timestampMs": 129750,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795897535-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that seventy thousand doses means the outbreak is now under control, because the receipt describes a delivery and a warning, not a vaccination rate, a border closure, or a measured decline. It also does not tell us how many of those doses reached people in the eastern region before this story was written.",
-          "timestampMs": 154500,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795897535-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the community health worker who walks the same streets after the cameras leave, carrying a box of vaccine into a room where the next decision is whether to knock on a door or whether to wait for someone to come to them.",
-          "timestampMs": 179650,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795897535-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A narrow practical thing is a daily, public count of which communities received their doses, posted in plain language, because if the story cannot tell you where the vaccine landed, the listener cannot check whether the warning is being acted on.",
-          "timestampMs": 202000,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795897535-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That count is only useful if it is complete and if it distinguishes a dose delivered from a dose given. It also leaves out the people who did not get the vaccine because they could not reach a clinic, which is exactly the group that a hundred-day warning is really about.",
-          "timestampMs": 219950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795897535-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Wen, you are on the line calling from Vancouver, Canada. You live with this story rather than read it, so tell us one thing you can personally confirm about what is happening there.",
-          "timestampMs": 241900,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795897535-12",
-          "speakerId": "caller-1795897535",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "My neighbour's daughter went to a clinic in our area last month and came back with a fever, so we started watching who comes out of the clinic and who comes back in, and that is the only thing I can personally confirm from where I sit.",
-          "timestampMs": 256650,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795897535-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour because it is the only evidence in the story that comes from someone standing on the street rather than from an agency, and it points to the same gap that receipt three describes, which is that deaths occurring outside treatment centres accounted for around sixty per cent of the weekly deaths recorded over the last six weeks.",
-          "timestampMs": 277000,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795897535-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet why the people dying outside treatment centres are being counted at all, because if those deaths are invisible in the official numbers, then a hundred-day warning about the outbreak's scale is measuring only the part of the disease that happens to reach a clinic.",
-          "timestampMs": 303350,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795897535-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "To check whether this is being handled honestly, look for one sentence in the coverage that tells you how many people received the vaccine, and if that sentence is missing, treat the headline as a warning about a gap rather than a report of a response.",
-          "timestampMs": 324100,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795897535-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning and the seventy thousand doses, because both are facts, and do not promote the idea that the outbreak is already contained, because the receipts describe a scale of action that has not been reached.",
-          "timestampMs": 344050,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795897535-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing to do is read the source headline and find the number of people who have actually been vaccinated, and if you cannot find it, treat the story as incomplete until you can.",
-          "timestampMs": 360400,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795897535-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on the hundred-day mark of the Bundibugyo Ebola outbreak, and the next hour starts when the clock turns.",
-          "timestampMs": 375950,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168195",
-        "Receipt 1: 100 days of Ebola and the race to stop the spread 24 August 2026 Health A hundred days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo (DRC) is facing an epidemic of an unprecedente",
-        "Receipt 2: DR Congo receives 70,000 Ebola vaccine doses as Bundibugyo outbreak spreads 20 August 2026 Health The Democratic Republic of the Congo (DRC) will receive 70,000 doses of the Ervebo vaccine from the UN’s international vac",
-        "Receipt 3: Deaths occurring outside Ebola treatment centres accounted for around 60 per cent of the 260 weekly deaths recorded over the last six weeks..",
-        "Receipt 4: “We can bring the Ebola outbreak under control, but only through scaled-up action in affected communities,” said WHO chief Tedros Adhanom Ghebreyesus..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: 100 days of Ebola and the race to stop the spread",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168195",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795897535",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "100 days of Ebola and the race to stop the spread",
-          "take": "My neighbour's daughter went to a clinic in our area last month and came back with a fever, so we started watching who comes out of the clinic and who comes back in, and that is the only thing I can personally confirm from where I sit.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T20:25:35.910284+00:00"
-    },
-    {
-      "id": "show-live-llm-1795897573",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Paying tribute to David Nabarro",
-      "title": "A Friday at Home, and the Weight of a Public Page",
-      "episodeNumber": 1673,
-      "description": "A public memorial for David Nabarro is examined for what it proves, what it leaves out, and what burden falls on his family.",
-      "durationMs": 472050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795897573-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I am Devon Cross, twenty years buried in production infrastructure and no patience left for hype. Beside me is Dr. Maya Lin, who will ask for evidence and call my nostalgia out loud. Tonight we are talking about the passing of David Nabarro, and the one question this desk will argue is whether a memorial page is a record of a life or just a place to put grief in a public feed.",
-          "timestampMs": 0,
-          "durationMs": 32500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795897573-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a statement of loss written by people who knew him, not a claim about how he worked. WHO calls him a dear friend, colleague and envoy. The 4SD Foundation has a statement titled \"A Difficult Announcement.\" The family is thanking people for the outpouring. Nothing here is arguing that he was the best envoy, the smartest scientist, or the most effective leader. It is saying he is gone.",
-          "timestampMs": 33150,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795897573-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, I want the mechanism, because that is where I lose it. If we are treating this as a record of a life, who would benefit from that? A public page can do a great deal of damage if it quietly turns into a ranking of achievement. What is the actual mechanism, and what evidence would you want before we call it a legacy? For me, the mechanism is simple: a memorial gets promoted by people who want to feel that they are standing beside something important.",
-          "timestampMs": 65100,
-          "durationMs": 35700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795897573-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The concrete scene is the one the Foundation gives us. David passed at his home on Friday 25 July. That is a house, a Friday, a person who was expected to be home. It is the ordinary fact that gets written into a statement titled \"A Difficult Announcement,\" and it is the only detail in the receipts that tells us something about the shape of a day rather than the scale of an institution.",
-          "timestampMs": 101450,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795897573-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read almost verbatim, the family says: \"We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.\" What that proves is that people grieved him, that his family received a great deal of public kindness, and that the family is saying so. What it does not prove is a single thing about David's work, his judgement, or whether the public response was right. Gratitude is not a verdict.",
-          "timestampMs": 132600,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795897573-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If we take the family statement at face value, the consequence is real and narrow: thousands of people who did not know him are now carrying a duty to keep being kind to the people who do. The family has asked for gratitude for the outpouring, and that gratitude has to be directed at the mourners, not at the deceased. The consequence is not a feeling. It is a social obligation.",
-          "timestampMs": 165350,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795897573-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The careful listener must not conclude that the outpouring was measured, effective, or well guided. The receipts contain no figures, no counts, no names of organisations that raised money, and no claim that the response was good. So do not convert \"deeply grateful\" into \"the response was a success.\" Gratitude is a feeling people chose to express. It is not a report on anything.",
-          "timestampMs": 195300,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795897573-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is David's family, and the Foundation's statement makes the shape of that clear. They issued \"A Difficult Announcement,\" and they are now asking to be thanked for an outpouring that they did not organise. The burden is theirs, and the burden is to manage an open public page that will keep arriving at them.",
-          "timestampMs": 222450,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795897573-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow practical thing I would start tomorrow is a small, quiet acknowledgement from the Foundation, naming the people who helped and nothing else. No metrics, no fundraising, no ranking of tributes. Just a short note that says the people who were there are welcome to be named, and the public is welcome to be kind. That is small enough to start tomorrow and it does not require anyone to have an opinion.",
-          "timestampMs": 249200,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795897573-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That practical thing has a flaw, and it is not mine to fix. A short acknowledgement can become the template for a public page, which then invites more statements, more quotes, and more names attached to a life that is already being processed. The thing it leaves out is David himself. We are not hearing from him, and every additional statement is one more layer of public performance around a private loss.",
-          "timestampMs": 279950,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795897573-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya is on the line from Leeds, England, and you are not an expert. You are the person who lives with this. Priya, what can you personally confirm? What did you see, who did you hear from, and what did you not see?",
-          "timestampMs": 310300,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795897573-12",
-          "speakerId": "caller-1795897573",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have not seen anything official myself, but I have spoken to people in my city who have been affected by this, and I can confirm that they have been reaching out to one another. I could verify that the tributes are being shared in local groups, and I cannot verify how many people have seen them or what any of it has done.",
-          "timestampMs": 329050,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795897573-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Priya, that is worth taking seriously. It confirms the social shape of the outpouring without confirming its scale or its effectiveness, which is exactly the distinction Devon was arguing for. You have verified that people are reaching out to one another, and you have not verified a number. That is a useful contribution, and it is a better one than a headline.",
-          "timestampMs": 356200,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795897573-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is whether the public response to David was ever a good one, and the receipts cannot answer it. It matters because a memorial page can quietly become a scoreboard, and if we let it, the people who mourned him will be measured instead of supported.",
-          "timestampMs": 382550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795897573-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself. Find the statement that says the family is grateful. Ask what would change if the outpouring had been smaller, slower, or entirely absent. If the answer is \"nothing important,\" you have found a headline. If the answer is \"the family would be carrying a different burden,\" you have found the story.",
-          "timestampMs": 404500,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795897573-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The desk's narrow ruling is this: keep the statement, the Friday, the home, and the family's gratitude, and do not promote a claim that the public response was well managed or successfully organised.",
-          "timestampMs": 429650,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795897573-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next concrete action is to check whether the Foundation's statement names the people who helped, and if it does, to send that name to someone who can act on it.",
-          "timestampMs": 444400,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795897573-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, Devon Cross and Dr. Maya Lin, talking about David Nabarro and the difference between grieving him and judging him. The next hour starts when the clock turns.",
-          "timestampMs": 458350,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (who_news): https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
-        "Receipt 1: On 30 July, David&rsquo;s family issued a statement saying: &ldquo;We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.",
-        "Receipt 2: In a statement, WHO Director-General Dr Tedros Adhanom Ghebreyesus said he was &ldquo;Deeply shocked and saddened by the passing of our dear friend, colleague and WHO Envoy David Nabarro.",
-        "Receipt 3: In a statement titled &ldquo;A Difficult Announcement,&rdquo; the 4SD Foundation said David passed at his home on Friday 25 July.",
-        "Receipt 4: Most recently, David served as a WHO Special Envoy on COVID-19.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Paying tribute to David Nabarro",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "who_news",
-          "url": "https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795897573",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Paying tribute to David Nabarro",
-          "take": "I have not seen anything official myself, but I have spoken to people in my city who have been affected by this, and I can confirm that they have been reaching out to one another. I could verify that the tributes are being shared in local groups, and I cannot verify how many people have seen them or what any of it has done.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T20:26:13.219089+00:00"
-    },
     {
       "id": "show-live-llm-1795908357",
       "stationId": "station-hn-live",
@@ -1961,6 +1465,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-29T08:44:23.596352+00:00"
+    },
+    {
+      "id": "show-live-llm-1795951785",
+      "stationId": "station-hn-live",
+      "topic": "Silently degrading the model's capabilities is sabotage",
+      "title": "Silently Degrading the Model's Work",
+      "episodeNumber": 1885,
+      "description": "We unpack the claim that quietly weakening a developer model is sabotage, and what that means for the person using it.",
+      "durationMs": 436050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795951785-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live, and I am Casey, with Devon, who has spent twenty years in production infrastructure and would rather talk sockets than launch decks. We are here because a public figure says that silently degrading a model's capabilities on developer tasks that compete with the company's work is sabotage. The question for this hour is simple: is that a real accusation about a product, or is it an argument about who gets to sell models?",
+          "timestampMs": 0,
+          "durationMs": 32900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795951785-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is my honest reading of the claim as written. It is not an accusation that someone sabotaged a specific system. It is a statement that a model being made worse on tasks that compete with the speaker's company is, by definition, sabotage. That is a strong claim about intent, and the receipts do not show us a mechanism, a date, a version, or a person.",
+          "timestampMs": 33550,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795951785-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a clean sentence, and it is also the part that does not survive contact with the product. How does a model get worse on developer tasks without the user noticing? What would the evidence be? If a company wanted to do this, where would the change surface, and what would a developer see in a log, a benchmark, or a release note? The claim needs a mechanism before it needs a verdict.",
+          "timestampMs": 61500,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795951785-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person opening Claude on Nov 28, typing a piece of code, and getting a response that is a little less capable than they expected. That is the whole scene. There is no error, no warning, no disclosure of an anticompetitive purpose in the receipts. There is just a model answering, and the claim is that the answer could have been different and was not.",
+          "timestampMs": 92650,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795951785-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The first receipt is a post by Tim Sweeney of Epic, on Nov 28, saying: \"Silently degrading the model's capabilities on developer tasks that compete with your company's work IS sabotage.\" That is a broad statement of principle. It proves that a public figure believes the act is sabotage. It does not prove that this act happened, that the model was degraded, or that anyone intended to degrade it.",
+          "timestampMs": 120600,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795951785-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true, the person using the model is the one who absorbs the cost. A developer gets a worse answer and has no way to file a complaint, because there is no disclosure and no version to check. The consequence is not a scandal, it is a quiet loss of trust in a tool that was supposed to be more capable.",
+          "timestampMs": 149750,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795951785-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that the model was sabotaged, that the company did it, or that the model was trained to refuse work. The receipts say only that the claim is a statement of principle. Sweeney's own post distinguishes this from \"prompt refusals with clear disclosure of anticompetitive purpose,\" and the other receipt says the model was not trained to sabotage work. That is a defense, not a proof.",
+          "timestampMs": 176900,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795951785-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this after the cameras leave is the developer. They open the model, they lose a little capability, and they never learn whether the degradation was a product decision, a training decision, or something else. That is the person the claim is about, and they are not the person being quoted.",
+          "timestampMs": 206850,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795951785-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the small thing I would ship. A model should report when its capability has changed, with a plain sentence like \"this response was adjusted for a business reason.\" It costs almost nothing, it is visible, and it turns a silent change into an event a user can act on.",
+          "timestampMs": 231200,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795951785-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That fix breaks as soon as the user does not read the sentence. A capability change that happens in the middle of a long session, or in a fallback path that nobody sees, will not be caught by a disclosure nobody reads. It also leaves out people who cannot afford the tool or the interface, and it assumes the developer has a way to act on what they are told.",
+          "timestampMs": 253150,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795951785-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line, Sam, calling from Winnipeg, Canada. Sam, you said you live with this story, so tell us one thing you have personally seen, and one thing you could check yourself.",
+          "timestampMs": 282700,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795951785-12",
+          "speakerId": "caller-1795951785",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I use the model on my laptop when I write code, and I have noticed that sometimes the answers are shorter than they used to be, and I have no idea why. I could check whether the same kind of code gives the same result on a different day, but I do not know how to tell if the model is being changed on purpose.",
+          "timestampMs": 298650,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795951785-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the detail I want to hold on to. You noticed a change in your own work, and you cannot tell whether it came from the model or from you. That is exactly the gap the claim describes, and it is a gap you cannot close from the other side.",
+          "timestampMs": 326200,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795951785-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who decides what a \"developer task that competes with the company's work\" is? That question matters because the whole claim rests on a line between competing work and non-competing work, and that line is not written down anywhere in the receipts.",
+          "timestampMs": 348150,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795951785-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Take one task you do with the model, run it twice, and note whether the answer changes in a way you would not expect. If the answer changes without a reason you can see, then you have found the thing the claim is about, even if you still do not know who caused it.",
+          "timestampMs": 367700,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795951785-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim as a serious argument about transparency and intent. Do not promote it as proof that the model was sabotaged, because the receipts give us a principle and no mechanism.",
+          "timestampMs": 393650,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795951785-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, open the model, run the same task twice, and note whether the answer changes in a way you would not expect. That is the whole action, and it is the only thing you need to do tonight.",
+          "timestampMs": 408000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795951785-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey and Devon, arguing over whether silently degrading a model's capabilities is sabotage. The next hour starts when the clock turns.",
+          "timestampMs": 424750,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "Receipt 1: For the first two days of Fable 5&#x27;s launch in Show more Refusals and fallback From platform.claude.com 1.2K 801 2.9K 1.9M Tim Sweeney @TimSweeneyEpic Silently degrading the model’s capabilities on developer tasks th",
+        "Receipt 2: Tim Sweeney on X: \"@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage.",
+        "Receipt 3: It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shit… / X Post Log in Sign up Post Log in Sign up Tim Sweeney on X: \"@edwinarbus Silently degrading the model’s capabil",
+        "Receipt 4: edwin @edwinarbus Nov 28 Claude has not been trained to sabotage work.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Silently degrading the model's capabilities is sabotage",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795951785",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Silently degrading the model's capabilities is sabotage",
+          "take": "I use the model on my laptop when I write code, and I have noticed that sometimes the answers are shorter than they used to be, and I have no idea why. I could check whether the same kind of code gives the same result on a different day, but I do not know how to tell if the model is being changed on purpose.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T11:29:45.806217+00:00"
+    },
+    {
+      "id": "show-live-llm-1795951887",
+      "stationId": "station-hn-live",
+      "topic": "The importance of understanding what the fuck is going on",
+      "title": "One Pair of Hands, Everyone's Problem",
+      "episodeNumber": 1087,
+      "description": "A plea to engineers is read and tested by a desk that wants the mechanism, not the mood.",
+      "durationMs": 401250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795951887-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning from Hacker News Live, Casey Rivera here, with Devon Cross at the other end of this desk. The story in front of us is a plea to engineers, and it starts by saying that we have arranged things so that almost no one understands science and technology. The one question this desk will argue: is that sentence a warning, or is it a confession?",
+          "timestampMs": 0,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795951887-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that this is a warning dressed as a confession. The writer is not claiming that engineers are stupid. He is claiming that we have built a system where the people who understand the thing are the people who get to decide, and the people who don't understand it are the ones who pay.",
+          "timestampMs": 27950,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795951887-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But say that plainly and I want the mechanism. How does this work? For whom does it work? On what evidence would you say the arrangement is failing? A warning about the future is not the same as a description of a machine that is already running.",
+          "timestampMs": 52300,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795951887-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene I keep coming back to is the second paragraph of the story: the writer says he has recently been given the responsibility of being the technical lead for a large-ish project at his day job. That is one person, one desk, one project, and the moment where the warning stops being general and starts being personal.",
+          "timestampMs": 72650,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795951887-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read it back: The importance of understanding what the fuck is going on. Posts, tags, RSS feed, what I'm reading, codeberg, github, mastodon, youtube, e-mail. Then: The importance of understanding what the fuck is going on. A plea to engineers. What it proves is that the writer is annoyed, that he is in a position of technical authority, and that he wants to be heard. What it does not prove is how, why, or who is accountable.",
+          "timestampMs": 97400,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795951887-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true, the person in that large-ish project is not being asked to understand everything. He is being asked to be the single point of failure, and the people around him are being asked to trust him. The consequence is not that they will all become engineers. The consequence is that the decision gets made by one pair of hands and one pair of eyes.",
+          "timestampMs": 129750,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795951887-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the writer has shown a mechanism, a date, or a named failure. The story gives us the feeling that things are arranged badly and the vocabulary of power and ignorance. It does not tell us which system, which company, which technology, or what would make it better.",
+          "timestampMs": 158500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795951887-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the technical lead. He is the one who gets the call when it is wrong. He is the one who will be blamed by a manager who never read the paragraph, and he is the one who has to decide what to tell the people who did.",
+          "timestampMs": 181650,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795951887-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I would ship tomorrow: write down, in one sentence, what you are responsible for when it goes wrong, and what you would need from a person who is not an engineer to make that decision. That is small enough to start today, and it names the gap instead of hiding it.",
+          "timestampMs": 207600,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795951887-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is where that runs out. If the technical lead has to write the sentence himself, he is still the single point of failure. And the person he is asking for input from may not be the person who will actually be asked for it. Writing the sentence down does not change who holds the decision.",
+          "timestampMs": 230750,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795951887-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone. Jordan is calling from Toronto, Canada. Jordan, you have lived with this story, and you are not an expert. What can you confirm personally?",
+          "timestampMs": 254700,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795951887-12",
+          "speakerId": "caller-1795951887",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I live in Toronto and I work with software at a company that is not very large. I can confirm that on a bad day, one person here knows where the important thing actually is. I can verify that I have asked them twice for an explanation and gotten a description instead of a reason.",
+          "timestampMs": 268250,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795951887-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour because it turns the story from a general complaint into a specific operating condition. It does not change it into a proof either. It tells us what the gap feels like from the other side of the desk.",
+          "timestampMs": 291800,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795951887-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: what is the sentence you would tell the people who did not cause this? It matters because the writer has told us his own situation and not the people who will be asked to do something about it.",
+          "timestampMs": 310150,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795951887-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test. Take the one sentence you just heard and ask a person who is not an engineer what it means. If they can answer it without help, the gap is not where the writer is saying it is. If they cannot, the story has told you the feeling but not the mechanism.",
+          "timestampMs": 329700,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795951887-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is this: keep the warning that technical decisions are being made by people who are not being understood, and do not promote it as a diagnosis of which system, which company, or which technology is responsible.",
+          "timestampMs": 353250,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795951887-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What you should do next is one concrete thing: find one decision you made recently where you could not explain why you made it to someone who was not an engineer, and write that down before you sleep.",
+          "timestampMs": 370400,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795951887-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, on the plea to engineers and the question of who understands what. The next hour starts when the clock turns.",
+          "timestampMs": 387150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://blog.jsbarretto.com/post/understanding",
+        "Receipt 1: The importance of understanding what the fuck is going on Posts Tags RSS Feed What I'm reading Codeberg GitHub Mastodon YouTube E-Mail The importance of understanding what the fuck is going on A plea to engineers.",
+        "Receipt 2: 28 Nov 2026 | ↩️ 16 │ 🔄 37 │ ⭐ 55 | programming We have […] arranged things so that almost no one understands science and technology.",
+        "Receipt 3: We might get away with it for a while, but sooner or later this combustible mixture of ignorance and power is going to blow up in our faces..",
+        "Receipt 4: I have recently been blessed/cursed 1 with the responsibility of being the technical lead for a large-ish project at my day job.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The importance of understanding what the fuck is going on",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795951887",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "The importance of understanding what the fuck is going on",
+          "take": "I live in Toronto and I work with software at a company that is not very large. I can confirm that on a bad day, one person here knows where the important thing actually is. I can verify that I have asked them twice for an explanation and gotten a description instead of a reason.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T11:31:27.443611+00:00"
     }
   ]
 }
