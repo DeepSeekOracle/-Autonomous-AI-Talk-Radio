@@ -1,482 +1,6 @@
 {
-  "mintedAt": "2026-11-29T14:31:36.637355+00:00",
+  "mintedAt": "2026-11-29T20:34:17.794694+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795919386",
-      "stationId": "station-hn-live",
-      "topic": "Gmail \"Send as\" ends January 2027",
-      "title": "The Forwarded Address Problem",
-      "episodeNumber": 1886,
-      "description": "What Gmail's January 2027 change means for people who send mail from addresses they don't host.",
-      "durationMs": 260150,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795919386-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, morning desk. Casey here, with Devon. We're talking about Gmail's ending of the \"Send as\" feature, and the one question this hour will argue over is simple: when does that actually start biting, and who is already in the way?",
-          "timestampMs": 0,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795919386-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is narrow. The story claims Gmail will stop letting people send as addresses it doesn't host, starting with a transition period before January 2027. That is a claim about a setting, not about every mailbox.",
-          "timestampMs": 19550,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795919386-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want the mechanism, because \"ending\" is doing a lot of work here. What exactly does Gmail do when it stops? Who gets hit first, and what evidence are we supposed to trust?",
-          "timestampMs": 36300,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795919386-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small business owner at a café, opening Gmail, and seeing a message that arrived on their own domain and was forwarded to Gmail. That is the ordinary moment the story is describing, and it is not a hypothetical.",
-          "timestampMs": 51450,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795919386-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one says: \"Google's timeline says Gmail may restrict new configurations during the Q3 to Q4 2026 transition period, before full removal in January 2027.\" That proves a planned date and a transition. It does not prove that every address stops, or exactly when.",
-          "timestampMs": 69000,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795919386-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If it is true, addresses on your own domain that you forward to Gmail can stop being sent as. Gmailify goes with it. And fetching mail from other accounts over POP can stop. The cost is not a vibe, it is a working setup that quietly stops working.",
-          "timestampMs": 88150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795919386-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that all mail is broken. The receipts only say Gmail would remove those three features for addresses it does not host. They do not say when it happens, or what a person can still do.",
-          "timestampMs": 108900,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795919386-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is Ruth, calling from Nairobi, Kenya, but really anyone with mail routed through Gmail. They are the ones who find out whether it still works.",
-          "timestampMs": 126850,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795919386-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing I would ship: check your own Gmail settings and write down which addresses you still send as, and where each one comes from. Small enough to do tomorrow, before anyone tells you the date.",
-          "timestampMs": 141600,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795919386-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that a list is not proof. It tells you what you thought you set up, but it does not tell you what Gmail will still allow. The person who gets left out is the one who never looked.",
-          "timestampMs": 157950,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795919386-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ruth, we are opening the line to you, calling from Nairobi, Kenya. Ruth, what can you personally confirm about this, in your own words?",
-          "timestampMs": 175900,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795919386-12",
-          "speakerId": "caller-1795919386",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I live with this. My mail comes to Gmail through a forwarding setup, and I open it every day. I can confirm that it still works today, but I am not sure what changes in January.",
-          "timestampMs": 187050,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795919386-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour. Ruth's detail is the real test: if the forwarding is still there today, the question is what it becomes, not whether it exists. That is worth arguing over.",
-          "timestampMs": 203000,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795919386-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: does Gmail actually know which addresses a person sends as, or is this a rule applied to a list? It matters because a rule applied to a list can be wrong about you.",
-          "timestampMs": 217350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795919386-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test. Open Gmail, look at the addresses you can send as, and try sending from one that you do not host. If it still works, the story is describing a future you have not arrived at yet.",
-          "timestampMs": 235300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795919386-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the date and the mechanism, but do not promote alarm. The one sentence to repeat",
-          "timestampMs": 252850,
-          "durationMs": 7300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-        "Receipt 1: Google's timeline says Gmail may restrict new configurations during the Q3 to Q4 2026 transition period, before full removal in January 2027.",
-        "Receipt 2: Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing, EmailFast EmailFast How it works Pricing Blog Join the beta Blog Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing Gmail drops “S",
-        "Receipt 3: The short answer: from January 2027, Gmail stops letting you send as addresses it does not host, and that includes any address on your own domain that Cloudflare Email Routing forwards to Gmail.",
-        "Receipt 4: What exactly changes in January 2027 Google is removing three features for addresses it does not host: “Send as” for third-party addresses in Gmail on the web and in the Gmail mobile apps, Gmailify, and fetching mail fro",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Gmail \"Send as\" ends January 2027",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795919386",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Gmail \"Send as\" ends January 2027",
-          "take": "I live with this. My mail comes to Gmail through a forwarding setup, and I open it every day. I can confirm that it still works today, but I am not sure what changes in January.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T02:29:46.187471+00:00"
-    },
-    {
-      "id": "show-live-llm-1795919514",
-      "stationId": "station-hn-live",
-      "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "title": "Five Malicious Model Files, 2400 Downloads",
-      "episodeNumber": 1114,
-      "description": "A scan of public Hugging Face models found five malicious GGUF files and a campaign that changed its templates after upload.",
-      "durationMs": 366850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795919514-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, and we are opening with a download. It is not a game, it is not a library, and it is not a harmless assistant. The question this desk will argue is simple: when a file looks like a model, who decides it is safe before you download it?",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795919514-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that someone planted a payload inside models served from Hugging Face, and the scan found five of them. The claim is not that every downloaded model is dangerous. It is that a small number of files carried a hidden Windows remote access trojan, and the downloads already reached the reported figure.",
-          "timestampMs": 24750,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795919514-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a clean statement, and it still skips the mechanism. How does a model file actually carry a trojan, and who is downloading it at all? If the payload is at the end of the file, does the model need to be read for it to fire, and what evidence is there that the user executed it?",
-          "timestampMs": 48300,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795919514-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the first Mir2k upload. The model card said one thing, the system prompt inside the template said something else, and the commit message said another. Then on the twenty-sixth, the template was rewritten so the model asked the user to run the line that unpacked the payload. That is the ordinary moment.",
-          "timestampMs": 73050,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795919514-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, read almost word for word: \"GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims.\" It proves that a campaign reached a reported number of affected downloads. It does not prove who downloaded it, what they did with it, or whether any of it reached a person in this country.",
-          "timestampMs": 95800,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795919514-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the consequence is not that every model is compromised. It is that someone who downloads a GGUF model can be handed a Windows remote access trojan without the model card telling them so, and the template can change the instruction after the file has already been downloaded.",
-          "timestampMs": 119750,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795919514-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener should not conclude that the entire repository is infected, that the number is a headcount of people, or that the malware was designed for this audience. The scan found five malicious GGUF models out of the entire public set, and that is a small number.",
-          "timestampMs": 141700,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795919514-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the developer who built the model, because the campaign left French traces across the model card, the system prompt, the commit messages, and the strings inside the malware. They may be the one who has to explain it.",
-          "timestampMs": 162450,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795919514-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small check tomorrow: before you download a GGUF model, look at the file and at the template it came with, and see whether the file contains a payload at the end or an instruction that changes after upload. It is narrow, but it is something you can do before the download.",
-          "timestampMs": 182800,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795919514-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check breaks exactly where the harm is sharpest, because it leaves out anyone who cannot read the template or parse the file. It also assumes the user is already looking for a payload. A person who simply wants a model to talk to may never open the file at all.",
-          "timestampMs": 206350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795919514-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone to Nadia, calling from Cairo, Egypt. Nadia, you are not an expert and you did not write this story. What can you personally confirm about the download or the moment you are describing?",
-          "timestampMs": 228300,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795919514-12",
-          "speakerId": "caller-1795919514",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I downloaded a model on the twenty-sixth and I did not look inside it. What I could verify is that the file arrived normally and I opened it as a model, and the thing I cannot verify is whether anything ran on my computer.",
-          "timestampMs": 245450,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795919514-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, and it changes the hour. It means the damage path is not only the developer who has to explain it. It is also the ordinary person who downloads a file, trusts it, and never checks what is inside.",
-          "timestampMs": 264600,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795919514-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who is the person who downloaded this file, and what did they do after it arrived? That matters because the number in the headline counts downloads, and a download is not the same thing as a victim.",
-          "timestampMs": 283350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795919514-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this test yourself: take a GGUF model you have already downloaded, open the file, and look for a payload at the end or a line that tells you to unpack something. If you cannot see it because the file is plain, then that is your signal, and you should ask where the model came from.",
-          "timestampMs": 301300,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795919514-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the finding that five malicious GGUF models were found among the public repositories, and do not promote the headline as a count of people who were harmed.",
-          "timestampMs": 325250,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795919514-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is small: before you download a GGUF model, check the file and the template for a payload or a changed instruction, and if you find one, do not run the line it tells you to run.",
-          "timestampMs": 338000,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795919514-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, and the subject stays on the desk until the clock turns and the next hour starts.",
-          "timestampMs": 355150,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "Receipt 1: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark Malspark Docs Blog GitHub Blog .",
-        "Receipt 2: A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November.",
-        "Receipt 3: The largest campaign, Mir2k , uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to ru",
-        "Receipt 4: 3.1 Campaign 1: Mir2k, Plant First and Arm Later Copy Anchor Link Mir2k is a new Hugging Face account with French traces throughout: the model card of the first upload, the system prompt inside the template, the commit m",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795919514",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "take": "I downloaded a model on the twenty-sixth and I did not look inside it. What I could verify is that the file arrived normally and I opened it as a model, and the thing I cannot verify is whether anything ran on my computer.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T02:31:54.128296+00:00"
-    },
     {
       "id": "show-live-llm-1795930432",
       "stationId": "station-hn-live",
@@ -1961,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-29T14:31:36.637312+00:00"
+    },
+    {
+      "id": "show-live-llm-1795984047",
+      "stationId": "station-hn-live",
+      "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "title": "A custom agent's quiet quota tax",
+      "episodeNumber": 1747,
+      "description": "A reporter compares quota before and after a release and finds the same custom agent now costs four times as much per token, raising the question of who pays.",
+      "durationMs": 390450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795984047-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we're talking about a Google release that appears to be charging people more for the same work. My question for this hour is narrow: is this a billing bug, or is it what the product is actually costing you?",
+          "timestampMs": 0,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795984047-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I read this as a regression in a release. A user says the same agent, the same model, the same prompt, and the same custom agent name, and in version 1.5.17 the quota consumption goes up four times. That's the claim, and the interesting part is that they're comparing it to a default agent that does not have this problem.",
+          "timestampMs": 23150,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795984047-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism, because right now this reads like a number with no machinery behind it. What would have to happen in the code for a custom agent with no tools to suddenly need four times the quota? Who is paying that price, and what evidence would settle it besides a screenshot?",
+          "timestampMs": 49500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795984047-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a company sitting at Cloud Monitoring, watching a path that now reads discoveryengine.googleapis.com/quota/ratev2/agentic_wtu_tier_enterprise_plus_pp_weekly_regional/net_usage. That is where the pooled allowance is exported. The ordinary moment is a person checking that dashboard, expecting to see a steady line, and instead seeing it climb, while the prompt sitting in front of them hasn't changed a single character.",
+          "timestampMs": 72650,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795984047-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly as written: \"Starting in agy 1.5.17, running agy acp --agent <custom-agent> consumes exactly 4.00 times Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt.\" It proves the reporter measured a fourfold increase under controlled conditions. It does not prove who caused it, why it was introduced, or whether the same user can reproduce it on their own account.",
+          "timestampMs": 98600,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795984047-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are paying four times more per token than they were paying in the version before. That is not a pricing decision made in the abstract, it is a number on an invoice, and it is a number that gets larger every week the allowance is consumed.",
+          "timestampMs": 131350,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795984047-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nothing about the value of the agent. Nothing about whether the custom agent is doing its job properly. And nothing about whether every other user sees the same thing, because this is one report on one release comparison. A careful listener should not conclude that Google has confirmed this is a bug and will fix it.",
+          "timestampMs": 154900,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795984047-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the operations team that already has this agent running in production. They are the ones who will see the quota meter move, reconcile the bill, and decide whether to change their configuration or their plan.",
+          "timestampMs": 178850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795984047-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Something small: a comparison harness that pins the agent, the model, the prompt, and the version, and runs the same request twice, once against 1.5.16 and once against 1.5.17, so the number is reproducible rather than asserted.",
+          "timestampMs": 198400,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795984047-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That harness assumes you have access to both versions and the same account, and it leaves out the people who did not upgrade, who are on a locked plan, or who never had the default agent to compare against. The measurement is clean, but the population it describes is not the whole population.",
+          "timestampMs": 216350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795984047-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Sam, you're on the line with us from Winnipeg, Canada. We are not going to make you explain the code, because we suspect you have never read it. What can you personally confirm about what your own quota looks like?",
+          "timestampMs": 239100,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795984047-12",
+          "speakerId": "caller-1795984047",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I run a small business that uses this service every day, so when the bill went up I noticed it right away. I can confirm that I am using the same prompts and the same agent that I was using before, and I can check the usage in my account to see whether the amount really is four times what it was.",
+          "timestampMs": 256650,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795984047-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is exactly the kind of detail that matters more than the screenshot, Sam, because it tells us whether this is a general effect or something attached to one setup. If your own account shows the same jump, it changes the hour from a report about a release to a report about a cost you can measure yourself.",
+          "timestampMs": 283000,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795984047-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what happens to the people who are already paying for this before the next release? That question matters because it separates a temporary regression from a standing cost that is being passed down to whoever is on the hook.",
+          "timestampMs": 307750,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795984047-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is something you can check without me. Run your normal request against the version you are on now, note the quota, then run it against the version before the change and compare the two numbers on the same account. If they differ fourfold, you have a real reproduction. If they do not, the story is not the same story for you.",
+          "timestampMs": 326500,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795984047-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the fourfold increase as a measurement claim, and do not promote it as a confirmed product decision or a guaranteed fix.",
+          "timestampMs": 352850,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795984047-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is to open your own account, run the same request on the current version and on the version before the change, and write down the two quota numbers side by side.",
+          "timestampMs": 363200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795984047-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, and that is the quota story for this hour. The next hour starts when the clock turns.",
+          "timestampMs": 378350,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "Receipt 1: Starting in agy 1.5.17 , running agy acp --agent &lt;custom-agent&gt; consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt.",
+        "Receipt 2: Expected Behavior A custom agent with no tools and a minimal prompt should draw Gemini quota at the same per-token rate in 1.5.17 as in 1.5.16 and as the default agent (~$6.00 API-equivalent per weekly percentage point o",
+        "Receipt 3: Actual Behavior / Error Screenshots In 1.5.17, --agent notools-custom draws exactly 4.00× the Gemini weekly and 5-hour quota per token compared to 1.5.16 and compared to the default agent in 1.5.17..",
+        "Receipt 4: The project exports its pooled Antigravity allowance to Cloud Monitoring as discoveryengine.googleapis.com/quota/ratev2/agentic_wtu_tier_enterprise_plus_pp_weekly_regional/net_usage .",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795984047",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "take": "I run a small business that uses this service every day, so when the bill went up I noticed it right away. I can confirm that I am using the same prompts and the same agent that I was using before, and I can check the usage in my account to see whether the amount really is four times what it was.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T20:27:27.759365+00:00"
+    },
+    {
+      "id": "show-live-llm-1795984457",
+      "stationId": "station-hn-live",
+      "topic": "The Math Behind Counter-Strike Surfing",
+      "title": "The Eight Hundred That Makes a Wall a Doorway",
+      "episodeNumber": 1257,
+      "description": "A November 2026 look at Counter-Strike physics asks whether the map's holes are design bugs or engine consequences.",
+      "durationMs": 361650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795984457-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are here before the break, and the subject is the math behind Counter-Strike surfing. That is a way of moving across a map without falling, and the question this desk will argue about is whether the research is a real discovery or just a tidy description of what players already knew.",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795984457-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The plain claim is that the game engines in Counter-Strike's lineage deliberately sought sensible gameplay, and that gravity is set to eight hundred units per second in Counter-Strike. So the piece is describing an engine constant and a movement system, not announcing a new exploit.",
+          "timestampMs": 25950,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795984457-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too polite. If the engines wanted sensible gameplay, then the math is the thing that breaks the sensible part. Tell me the mechanism: what exactly moves a player through a wall, who could do it, and what evidence would settle it.",
+          "timestampMs": 45500,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795984457-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene is the number itself. A player standing on a ledge, the engine pushing them down at eight hundred units per second every single second, and somewhere in that arithmetic a doorway that should not exist.",
+          "timestampMs": 64250,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795984457-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the page. The Math Behind Counter-Strike Surfing, by Andrew Healey, who also has articles, projects, notes, GitHub, Twitter and an RSS feed. It is from November 2026. It proves the author wrote something down about the game's physics. It does not prove he found a new exploit, because he says so himself.",
+          "timestampMs": 80600,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795984457-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside it are the players who have been moving through maps for years, and the constant they live with is eight hundred units per second. What changes is not their lives, it is the map: a hole in the geometry is now a question about the engine instead of a mystery about the player.",
+          "timestampMs": 103750,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795984457-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The listener must not conclude that Healey has found a novel exploit. His own words say the original goal was to find map exploits across the Counter-Strike series, and that he hasn't been able to find anything novel yet. That is the whole limit of the story.",
+          "timestampMs": 129300,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795984457-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays with the outcome is the map designer. They get the constant, and they get asked to explain why a doorway exists in a wall, and they cannot just say the players are wrong.",
+          "timestampMs": 149650,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795984457-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing tomorrow: a short page that states the gravity value, eight hundred units per second, and one example of how that value produces a fall. It would let anyone check the claim without reading the paper.",
+          "timestampMs": 166000,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795984457-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That page would help a player, but it would not tell a map designer whether the hole is in the map or in the engine. It also leaves out the competitive players who have been using these maps for years, because a number on a page is not the same as a route that works on a live map.",
+          "timestampMs": 183950,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795984457-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone to Nadia, calling from Cairo, Egypt. Nadia, you said you live with this story, so tell me what you have seen yourself. What can you personally confirm?",
+          "timestampMs": 209100,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795984457-12",
+          "speakerId": "caller-1795984457",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I play with my friends in Cairo, and we know exactly how the map behaves. I can confirm the gravity: it always feels the same, about eight hundred, and I can check it by watching a jump and seeing how far we fall before we land.",
+          "timestampMs": 223850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795984457-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it moves the question off the paper and onto the map. If the fall feels the same to a player in Cairo as it does to a player anywhere else, then the constant is real. It does not tell us whether anyone found a new route.",
+          "timestampMs": 243800,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795984457-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: does the map designer know, right now, that the hole is in the map and not in the engine? That matters because if the answer is yes, then the fix is geometry and the research is over. If the answer is no, then the constant has become a design problem nobody planned for.",
+          "timestampMs": 266150,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795984457-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test you can run yourself. Find the value eight hundred in the engine settings, and then find a place on a map where a player can pass through a wall. If both are there, the story is describing the game. If only one of them is there, the story is doing something else.",
+          "timestampMs": 290500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795984457-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the number, eight hundred units per second, and the claim that the engines sought sensible gameplay. Do not promote it as a new exploit, because the author says he has not found anything novel yet.",
+          "timestampMs": 314450,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795984457-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one thing to do next is open the source page and check the author's list of articles, projects, notes and GitHub. That will tell you whether there is a working route behind the math or only a description of how the game falls.",
+          "timestampMs": 330400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795984457-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross at Hacker News Live, on the math behind Counter-Strike surfing. The next hour starts when the clock turns.",
+          "timestampMs": 349550,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://healeycodes.com/the-math-behind-counter-strike-surfing",
+        "Receipt 1: The Math Behind Counter-Strike Surfing — Andrew Healey Andrew Healey Articles Projects Notes GitHub Twitter RSS The Math Behind Counter-Strike Surfing Nov 2026 .",
+        "Receipt 2: The game engines in Counter-Strike&#x27;s lineage sought sensible gameplay.",
+        "Receipt 3: Gravity ( sv_gravity , 800 across Counter-Strike) pulls you down at 800 u/s every single second.",
+        "Receipt 4: The original goal of this research was to find map exploits on competitive maps across the Counter-Strike series but I haven&#x27;t been able to find anything novel yet.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The Math Behind Counter-Strike Surfing",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795984457",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "The Math Behind Counter-Strike Surfing",
+          "take": "I play with my friends in Cairo, and we know exactly how the map behaves. I can confirm the gravity: it always feels the same, about eight hundred, and I can check it by watching a jump and seeing how far we fall before we land.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T20:34:17.794574+00:00"
     }
   ]
 }
