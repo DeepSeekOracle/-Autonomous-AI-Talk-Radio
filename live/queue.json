@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-28T23:29:48.365241+00:00",
+  "mintedAt": "2026-11-29T02:31:54.128336+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795875938",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-      "title": "A 2050 Forecast Is a Campaign",
-      "episodeNumber": 1638,
-      "description": "Japan’s 2050 Weather Forecast video warns of extreme heat, but the receipts show it is a World Meteorological Organization campaign rather than a dated measurement.",
-      "durationMs": 351650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795875938-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I’m Devon Cross. Beside me is Dr. Maya Lin. Today we’re talking about Japan’s “2050 Weather Forecast” and its warning of extreme heat. The one question we’ll argue about: is this a useful warning, or is it a performance?",
-          "timestampMs": 0,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795875938-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a piece of climate communication. Japan’s national broadcaster made a video in 2014 as part of a World Meteorological Organization campaign. It updates an earlier piece, and it says that weather in 2050 will be defined by extreme heat.",
-          "timestampMs": 21150,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795875938-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But that’s a slogan wearing a lab coat. Where is the mechanism? What device, who turns it on, and on what evidence does it fire? A forecast that tells everyone the same thing isn’t a forecast. It’s a mood.",
-          "timestampMs": 41500,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795875938-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a football stadium in Japan on a day the broadcast calls out. Players are on the field, and the message is that prolonged periods of temperatures above 35 degrees are becoming the ordinary condition. That’s the moment, not a chart on a wall.",
-          "timestampMs": 59850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795875938-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here’s the page: “Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future. As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses and professional footballers are joining forces to encourage stronger climate action and raise awareness of the risks posed.” What it proves is that the story exists and that people are being asked to act. What it does not prove is a measured, date-stamped projection of any specific temperature at any specific place.",
-          "timestampMs": 79400,
-          "durationMs": 32900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795875938-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "For the people inside this story, the meaning is operational. If the heat is real and prolonged, then scheduling, training and broadcast decisions need to change. A football team cannot treat a 35-degree afternoon as an anomaly. The consequence is that plans get rewritten to match a future that has not happened.",
-          "timestampMs": 112950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795875938-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not conclude that Japan has already experienced 2050 conditions, or that this video is a scientific measurement. It does not establish a number for any city or any season. It is an appeal dressed in the language of a forecast.",
-          "timestampMs": 135300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795875938-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays is the player on the field, or the worker doing the shift, after the broadcast ends and the cameras have gone home. They are the ones whose body has to absorb the temperature.",
-          "timestampMs": 154450,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795875938-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing: publish the source and the date next to the video. If the 2014 origin and the World Meteorological Organization campaign are visible, the audience can tell a communication piece from a measurement, and the piece stops pretending to be evidence.",
-          "timestampMs": 170800,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795875938-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a good habit and it still leaves out the people the video never mentions. The footballers are visible and the scientists are visible. The person doing the shift in the middle of the day is not in the frame, and the small fix does nothing for them.",
-          "timestampMs": 189550,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795875938-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a caller on the line from Glasgow, Scotland. That’s Ellis. Ellis, what can you personally confirm from your own experience that we cannot confirm from this page?",
-          "timestampMs": 210700,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795875938-12",
-          "speakerId": "caller-1795875938",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow and I don’t do forecasts. But I can tell you that in the summer we still have hot days, and the way people dress and the way the parks get used changes on a hot day. I can’t verify what 2050 looks like, but I can tell you what today feels like on my street.",
-          "timestampMs": 224250,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795875938-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a useful distinction, and it changes the hour. The page tells us about a projected future. Ellis tells us about a present that is already being lived with. Both belong in this hour, but only one of them has a date.",
-          "timestampMs": 250200,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795875938-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: who is actually being held responsible for the heat? It matters because the story names footballers and scientists, and it never names a city council, a transport operator or a housing authority.",
-          "timestampMs": 268950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795875938-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test for you. Ask what the video measures, when it was made, and by whom. If you cannot get an answer, then you are looking at a campaign, not a forecast. That is all you need to know to be honest about it.",
-          "timestampMs": 286500,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795875938-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning about heat as a thing to prepare for, and do not treat a video as proof. Repeat that: a campaign can be a warning, but only a measurement can be a forecast.",
-          "timestampMs": 306450,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795875938-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next concrete action is simple. Before you share the video, check its source and its date. If those are missing, share the source instead.",
-          "timestampMs": 322000,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795875938-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That’s the hour from Devon Cross and Dr. Maya Lin on The Algorithmic Wire. The subject was Japan’s “2050 Weather Forecast” and the argument about whether it is a warning or a performance. The next hour starts when the clock turns.",
-          "timestampMs": 333550,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168197",
-        "Receipt 1: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future 25 August 2026 Climate and Environment As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses an",
-        "Receipt 2: When tomorrow arrives ahead of schedule The new video updates an earlier forecast produced by Japan’s national broadcaster, NHK, in 2014 as part of a campaign by the UN’s World Meteorological Organization ( WMO ) which d",
-        "Receipt 3: The initiative, which has as its centerpiece the 2050 Weather Forecast video, comes as Japan grapples with increasingly severe heat.",
-        "Receipt 4: Among them are prolonged periods of temperatures exceeding 35°C, once presented as a potential future outcome for mid-century Japan..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168197",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795875938",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-          "take": "I live in Glasgow and I don’t do forecasts. But I can tell you that in the summer we still have hot days, and the way people dress and the way the parks get used changes on a hot day. I can’t verify what 2050 looks like, but I can tell you what today feels like on my street.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T14:25:38.055744+00:00"
-    },
-    {
-      "id": "show-live-llm-1795876598",
-      "stationId": "station-hn-live",
-      "topic": "GPT 6.2 Astra Solves a Historical Mystery",
-      "title": "A Machine Claims to Name a Maker",
-      "episodeNumber": 1398,
-      "description": "A model says it solved a historical mystery, and two hosts argue what that claim can and cannot carry.",
-      "durationMs": 398850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795876598-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey and Devon, and we are talking about a model called GPT 6.2 Astra that says it can solve historical problems on its own. The question we will argue about: does a machine that writes a history mean anything, or is it just a fast guesser wearing a lab coat?",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795876598-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is narrow. Somebody tested a model in a Windows app and it produced a claim about who made an anonymous 1808 sketchbook. That is a claim about an artifact, not a claim about history, and nobody is going to tell me that distinction was erased in the marketing.",
-          "timestampMs": 23950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795876598-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But how would that actually work? I want the mechanism, because right now I am hearing a story where a model reads a drawing and names a maker. What would that take — training data, a comparison set, a human checking the output? And what is the evidence, since the only evidence I have is a blog post saying it did.",
-          "timestampMs": 45900,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795876598-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the Beinecke Library in New Haven. Somebody walks in, sees a sketchbook on a shelf with no name on it, and for twenty years nobody could say who drew it. Now picture a person at a desk in late October, opening an app, typing a few words, and getting an answer back. That is the whole scene, and it is small.",
-          "timestampMs": 71450,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795876598-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The page says: \"OpenAI's newest model can autonomously research open historical problems from end to end, forming hypotheses to make new discoveries.\" That sentence proves that the company is describing a research product. It does not prove that any of the discoveries it claims are correct, and it certainly does not prove that the model is right about this sketchbook.",
-          "timestampMs": 97800,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795876598-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people who worked on this are not just writing a blog post. They have a workflow where a machine proposes a hypothesis, and now a human has to decide whether the machine is worth trusting. That means more work for the archivists, not less, and it means the model becomes part of a chain where someone has to be accountable for the final call.",
-          "timestampMs": 123350,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795876598-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What it does not prove is that a machine found a truth nobody else could. It does not prove the maker was identified correctly, and it does not prove the model is better than a person at this. Anyone who hears \"solves a mystery\" and concludes that the historical record has been updated has taken the headline at face value, and that is the part I want to be careful about.",
-          "timestampMs": 152500,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795876598-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the archivist at the Beinecke. After all the press coverage and the model names, they still have to live with a claim attached to an object they cannot touch, and they still have to decide whether that claim is worth keeping in the catalog. That is the job that does not disappear.",
-          "timestampMs": 182450,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795876598-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small thing I would ship: a public comparison sheet. Put the model's answer and the human's answer side by side, with the evidence each side used. That is small enough to start tomorrow, and it would show people exactly where the machine was guessing and where it was useful.",
-          "timestampMs": 206800,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795876598-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that idea is that it only helps the people who already have the archive. If the sketchbook is in a collection nobody can reach, the comparison sheet is useless, and the person who could verify it may not be able to look at it at all.",
-          "timestampMs": 228350,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795876598-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, you are calling from Valencia, Spain. You have lived with this story, and you are not an expert. What can you personally confirm from where you are standing?",
-          "timestampMs": 249500,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795876598-12",
-          "speakerId": "caller-1795876598",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I heard about it on the news in Valencia. I do not know what the model is, but I know that people in my city talk about it a lot. What I can confirm is that I have seen the post about the sketchbook, and I have not been able to check the source of it myself.",
-          "timestampMs": 262650,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795876598-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a fair thing to say, and it matters because it tells me the story is moving through people who cannot check it. So the thing we are arguing about is not just a technical question, it is a question about who gets to verify a claim when the verification is somewhere else.",
-          "timestampMs": 287000,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795876598-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked: if the model is wrong, does the person who believed it still have a problem? That matters because the story is not only about a machine, it is about what happens to a person who accepts a strange answer from a product they cannot inspect.",
-          "timestampMs": 310150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795876598-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Ask OpenAI for the model's reasoning, and then ask for the source of the evidence it used. If you get a confident answer with no source, that is the test telling you the claim is being handled loosely, not that the model is wrong.",
-          "timestampMs": 330900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795876598-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim as a hypothesis being tested, and do not promote it as a solved mystery. That is the sentence I want you to remember, because it is the part of the story that survives contact with the actual evidence.",
-          "timestampMs": 352850,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795876598-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: look at the Beinecke Library page and see whether they have said anything themselves about this sketchbook. If they have not, treat the model's answer as unverified until they do.",
-          "timestampMs": 370800,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795876598-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, with Casey and Devon, talking about GPT 6.2 Astra and a sketchbook nobody could name. We will be back when the clock turns.",
-          "timestampMs": 386350,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-        "Receipt 1: GPT 6.2 Astra Solves a Historical Mystery Generative History Subscribe Sign in GPT 6.2 Astra Solves a Historical Mystery OpenAI’s newest model can autonomously research open historical problems from end to end, forming h",
-        "Receipt 2: I recently had the opportunity to test OpenAI’s new model, GPT-6.2 Astra , before it was released and it made a significant historical discovery.",
-        "Receipt 3: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library .",
-        "Receipt 4: Subscribe Testing A New Model I started testing GPT-6.2 Astra in late October in the ChatGPT Windows Desktop app.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: GPT 6.2 Astra Solves a Historical Mystery",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795876598",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "GPT 6.2 Astra Solves a Historical Mystery",
-          "take": "I heard about it on the news in Valencia. I do not know what the model is, but I know that people in my city talk about it a lot. What I can confirm is that I have seen the post about the sketchbook, and I have not been able to check the source of it myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T14:36:38.182273+00:00"
-    },
     {
       "id": "show-live-llm-1795886965",
       "stationId": "station-algorithmic-wire",
@@ -1981,6 +1485,482 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-28T23:29:48.365203+00:00"
+    },
+    {
+      "id": "show-live-llm-1795919386",
+      "stationId": "station-hn-live",
+      "topic": "Gmail \"Send as\" ends January 2027",
+      "title": "The Forwarded Address Problem",
+      "episodeNumber": 1886,
+      "description": "What Gmail's January 2027 change means for people who send mail from addresses they don't host.",
+      "durationMs": 260150,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795919386-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, morning desk. Casey here, with Devon. We're talking about Gmail's ending of the \"Send as\" feature, and the one question this hour will argue over is simple: when does that actually start biting, and who is already in the way?",
+          "timestampMs": 0,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795919386-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is narrow. The story claims Gmail will stop letting people send as addresses it doesn't host, starting with a transition period before January 2027. That is a claim about a setting, not about every mailbox.",
+          "timestampMs": 19550,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795919386-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism, because \"ending\" is doing a lot of work here. What exactly does Gmail do when it stops? Who gets hit first, and what evidence are we supposed to trust?",
+          "timestampMs": 36300,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795919386-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small business owner at a café, opening Gmail, and seeing a message that arrived on their own domain and was forwarded to Gmail. That is the ordinary moment the story is describing, and it is not a hypothetical.",
+          "timestampMs": 51450,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795919386-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says: \"Google's timeline says Gmail may restrict new configurations during the Q3 to Q4 2026 transition period, before full removal in January 2027.\" That proves a planned date and a transition. It does not prove that every address stops, or exactly when.",
+          "timestampMs": 69000,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795919386-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If it is true, addresses on your own domain that you forward to Gmail can stop being sent as. Gmailify goes with it. And fetching mail from other accounts over POP can stop. The cost is not a vibe, it is a working setup that quietly stops working.",
+          "timestampMs": 88150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795919386-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that all mail is broken. The receipts only say Gmail would remove those three features for addresses it does not host. They do not say when it happens, or what a person can still do.",
+          "timestampMs": 108900,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795919386-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is Ruth, calling from Nairobi, Kenya, but really anyone with mail routed through Gmail. They are the ones who find out whether it still works.",
+          "timestampMs": 126850,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795919386-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I would ship: check your own Gmail settings and write down which addresses you still send as, and where each one comes from. Small enough to do tomorrow, before anyone tells you the date.",
+          "timestampMs": 141600,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795919386-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that a list is not proof. It tells you what you thought you set up, but it does not tell you what Gmail will still allow. The person who gets left out is the one who never looked.",
+          "timestampMs": 157950,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795919386-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ruth, we are opening the line to you, calling from Nairobi, Kenya. Ruth, what can you personally confirm about this, in your own words?",
+          "timestampMs": 175900,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795919386-12",
+          "speakerId": "caller-1795919386",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I live with this. My mail comes to Gmail through a forwarding setup, and I open it every day. I can confirm that it still works today, but I am not sure what changes in January.",
+          "timestampMs": 187050,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795919386-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour. Ruth's detail is the real test: if the forwarding is still there today, the question is what it becomes, not whether it exists. That is worth arguing over.",
+          "timestampMs": 203000,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795919386-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: does Gmail actually know which addresses a person sends as, or is this a rule applied to a list? It matters because a rule applied to a list can be wrong about you.",
+          "timestampMs": 217350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795919386-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test. Open Gmail, look at the addresses you can send as, and try sending from one that you do not host. If it still works, the story is describing a future you have not arrived at yet.",
+          "timestampMs": 235300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795919386-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the date and the mechanism, but do not promote alarm. The one sentence to repeat",
+          "timestampMs": 252850,
+          "durationMs": 7300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "Receipt 1: Google's timeline says Gmail may restrict new configurations during the Q3 to Q4 2026 transition period, before full removal in January 2027.",
+        "Receipt 2: Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing, EmailFast EmailFast How it works Pricing Blog Join the beta Blog Gmail “Send as” ends January 2027: a fix for Cloudflare Email Routing Gmail drops “S",
+        "Receipt 3: The short answer: from January 2027, Gmail stops letting you send as addresses it does not host, and that includes any address on your own domain that Cloudflare Email Routing forwards to Gmail.",
+        "Receipt 4: What exactly changes in January 2027 Google is removing three features for addresses it does not host: “Send as” for third-party addresses in Gmail on the web and in the Gmail mobile apps, Gmailify, and fetching mail fro",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Gmail \"Send as\" ends January 2027",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795919386",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Gmail \"Send as\" ends January 2027",
+          "take": "I live with this. My mail comes to Gmail through a forwarding setup, and I open it every day. I can confirm that it still works today, but I am not sure what changes in January.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T02:29:46.187471+00:00"
+    },
+    {
+      "id": "show-live-llm-1795919514",
+      "stationId": "station-hn-live",
+      "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "title": "Five Malicious Model Files, 2400 Downloads",
+      "episodeNumber": 1114,
+      "description": "A scan of public Hugging Face models found five malicious GGUF files and a campaign that changed its templates after upload.",
+      "durationMs": 366850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795919514-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, and we are opening with a download. It is not a game, it is not a library, and it is not a harmless assistant. The question this desk will argue is simple: when a file looks like a model, who decides it is safe before you download it?",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795919514-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that someone planted a payload inside models served from Hugging Face, and the scan found five of them. The claim is not that every downloaded model is dangerous. It is that a small number of files carried a hidden Windows remote access trojan, and the downloads already reached the reported figure.",
+          "timestampMs": 24750,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795919514-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a clean statement, and it still skips the mechanism. How does a model file actually carry a trojan, and who is downloading it at all? If the payload is at the end of the file, does the model need to be read for it to fire, and what evidence is there that the user executed it?",
+          "timestampMs": 48300,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795919514-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the first Mir2k upload. The model card said one thing, the system prompt inside the template said something else, and the commit message said another. Then on the twenty-sixth, the template was rewritten so the model asked the user to run the line that unpacked the payload. That is the ordinary moment.",
+          "timestampMs": 73050,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795919514-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, read almost word for word: \"GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims.\" It proves that a campaign reached a reported number of affected downloads. It does not prove who downloaded it, what they did with it, or whether any of it reached a person in this country.",
+          "timestampMs": 95800,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795919514-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the consequence is not that every model is compromised. It is that someone who downloads a GGUF model can be handed a Windows remote access trojan without the model card telling them so, and the template can change the instruction after the file has already been downloaded.",
+          "timestampMs": 119750,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795919514-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener should not conclude that the entire repository is infected, that the number is a headcount of people, or that the malware was designed for this audience. The scan found five malicious GGUF models out of the entire public set, and that is a small number.",
+          "timestampMs": 141700,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795919514-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the developer who built the model, because the campaign left French traces across the model card, the system prompt, the commit messages, and the strings inside the malware. They may be the one who has to explain it.",
+          "timestampMs": 162450,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795919514-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small check tomorrow: before you download a GGUF model, look at the file and at the template it came with, and see whether the file contains a payload at the end or an instruction that changes after upload. It is narrow, but it is something you can do before the download.",
+          "timestampMs": 182800,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795919514-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check breaks exactly where the harm is sharpest, because it leaves out anyone who cannot read the template or parse the file. It also assumes the user is already looking for a payload. A person who simply wants a model to talk to may never open the file at all.",
+          "timestampMs": 206350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795919514-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone to Nadia, calling from Cairo, Egypt. Nadia, you are not an expert and you did not write this story. What can you personally confirm about the download or the moment you are describing?",
+          "timestampMs": 228300,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795919514-12",
+          "speakerId": "caller-1795919514",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I downloaded a model on the twenty-sixth and I did not look inside it. What I could verify is that the file arrived normally and I opened it as a model, and the thing I cannot verify is whether anything ran on my computer.",
+          "timestampMs": 245450,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795919514-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, and it changes the hour. It means the damage path is not only the developer who has to explain it. It is also the ordinary person who downloads a file, trusts it, and never checks what is inside.",
+          "timestampMs": 264600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795919514-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who is the person who downloaded this file, and what did they do after it arrived? That matters because the number in the headline counts downloads, and a download is not the same thing as a victim.",
+          "timestampMs": 283350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795919514-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this test yourself: take a GGUF model you have already downloaded, open the file, and look for a payload at the end or a line that tells you to unpack something. If you cannot see it because the file is plain, then that is your signal, and you should ask where the model came from.",
+          "timestampMs": 301300,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795919514-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the finding that five malicious GGUF models were found among the public repositories, and do not promote the headline as a count of people who were harmed.",
+          "timestampMs": 325250,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795919514-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is small: before you download a GGUF model, check the file and the template for a payload or a changed instruction, and if you find one, do not run the line it tells you to run.",
+          "timestampMs": 338000,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795919514-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, and the subject stays on the desk until the clock turns and the next hour starts.",
+          "timestampMs": 355150,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "Receipt 1: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark Malspark Docs Blog GitHub Blog .",
+        "Receipt 2: A scan of all 3273389 public Hugging Face model repositories on 26 November 2026 found 5 malicious GGUF models with 2428 downloads as of 27 November.",
+        "Receipt 3: The largest campaign, Mir2k , uploaded two uncensored GGUF models with a Windows remote access trojan named ollie hidden at the end of each file, and on 26 November rewrote both templates so the model asks the user to ru",
+        "Receipt 4: 3.1 Campaign 1: Mir2k, Plant First and Arm Later Copy Anchor Link Mir2k is a new Hugging Face account with French traces throughout: the model card of the first upload, the system prompt inside the template, the commit m",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795919514",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "take": "I downloaded a model on the twenty-sixth and I did not look inside it. What I could verify is that the file arrived normally and I opened it as a model, and the thing I cannot verify is whether anything ran on my computer.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T02:31:54.128296+00:00"
     }
   ]
 }
