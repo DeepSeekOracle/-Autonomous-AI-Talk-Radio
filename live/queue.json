@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-29T02:31:54.128336+00:00",
+  "mintedAt": "2026-11-29T08:44:23.597037+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795886965",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Gaza: Children still at risk despite drop in acute hunger",
-      "title": "Enough To Eat, Not Enough To Grow",
-      "episodeNumber": 1865,
-      "description": "Devon and Maya read the Gaza hunger data and argue whether a drop in acute cases means children are safe.",
-      "durationMs": 349650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795886965-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Welcome to The Algorithmic Wire. I'm Devon Cross and this is Dr. Maya Lin. Today we are talking about Gaza and children who are finally getting enough to eat but may not be safe from long-term harm. The question is whether the drop in hunger cases is real progress or a narrower story than it looks.",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795886965-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The story claims that acute hunger among children has fallen sharply in Gaza after the ceasefire, with 17,000 cases in one month dropping to 3,000 by March 2026. That is a meaningful improvement, and it is worth taking seriously. But the story also says children are still at risk, which is the part we should not smooth over.",
-          "timestampMs": 23950,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795886965-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "How would that work? If access has improved, why would children still be at risk, and on what evidence do we know? The number tells us fewer children were admitted for acute malnutrition, but it does not tell us whether the conditions that cause it have been fixed, or whether the next few years will undo the gains.",
-          "timestampMs": 49500,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795886965-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a child in a tent city in Gaza, sitting near the rubble of a destroyed home. They may be eating enough today, but the same source says that is not enough to protect their long-term growth and development, so the meal is only part of the picture.",
-          "timestampMs": 74250,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795886965-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The first line reads: \"Gaza: Children still at risk despite drop in acute hunger.\" It proves that the story is about two things at once, a real drop and a continuing risk. It does not prove which one will matter more, or by what date.",
-          "timestampMs": 95000,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795886965-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "For families in Gaza, the practical change is that some children no longer need emergency treatment for acute malnutrition, which can be a relief. It does not mean their health has fully recovered, because the source explicitly says the same figure has not protected long-term growth and development.",
-          "timestampMs": 114550,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795886965-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that hunger is gone, and it does not prove that the 17,000-month figure was a complete count. It also does not tell us how many children are affected now, because the receipts only give us the two admissions figures and the general statement that more than three-quarters of the population still faces acute hunger.",
-          "timestampMs": 135300,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795886965-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the child whose growth was interrupted, and whose family may be watching the number fall without knowing whether their body has caught up. That is the outcome we should be asking about after the headlines fade.",
-          "timestampMs": 160450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795886965-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A small thing I would ship is a simple public tracker that shows the monthly acute malnutrition admissions alongside the growth and development follow-up figures, so people can see the full picture instead of the headline number alone.",
-          "timestampMs": 180400,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795886965-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That tracker would only work if the follow-up data is being collected at all, and the receipts do not tell us whether it is. It would also leave out children who were never admitted to a hospital, because those cases are invisible in the number we are tracking.",
-          "timestampMs": 197150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795886965-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya, you are calling from Leeds, England, and you said you live with this story rather than being an expert. What can you personally confirm about food, shelter, or a child's health in your area?",
-          "timestampMs": 217900,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795886965-12",
-          "speakerId": "caller-1795886965",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have heard that food has become easier to find in some places, but I have not seen a reliable figure myself. I can confirm that our family has managed to buy more food than we could before, and that my child has not been admitted to a hospital for malnutrition.",
-          "timestampMs": 233450,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795886965-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is useful. It tells us the relief is real for at least some households, but it does not prove it is universal, and it confirms nothing about long-term growth or the children who have not reached a hospital.",
-          "timestampMs": 255400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795886965-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is: if the number drops, who is responsible for making sure the next generation actually recovers? That matters because a smaller number of admissions could still hide a long-term cost.",
-          "timestampMs": 272550,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795886965-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "You can check the honesty of the story yourself by looking for both figures together, the 17,000 and the 3,000, and asking whether the report also says children are still at risk. If it only gives you the drop, it is not telling you the whole picture.",
-          "timestampMs": 288500,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795886965-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the drop as evidence of improvement, but do not promote it as proof that children are safe, because the same source says long-term risk remains.",
-          "timestampMs": 309650,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795886965-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next step is to look for a source that reports both the acute malnutrition admissions and the growth and development follow-up, and tell us whether the second figure is being tracked.",
-          "timestampMs": 321600,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795886965-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This has been The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on Gaza and children who are finally getting enough to eat. The next hour starts when the clock turns.",
-          "timestampMs": 335950,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168193",
-        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
-        "Receipt 2: Gaza famine pushed back, but millions still face hunger and malnutrition, UN says 19 December 2025 Peace and Security Food security in Gaza has improved since the ceasefire declared in October, pushing back famine condit",
-        "Receipt 3: At the time, humanitarian access had been severely restricted since the war began in 2023, and 17,000 children were admitted for acute malnutrition treatment that month at hospitals in Gaza ..",
-        "Receipt 4: The same figure dropped to 3,000 by March 2026 , but it hasn’t been enough to protect children’s long-term growth and development..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Gaza: Children still at risk despite drop in acute hunger",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168193",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795886965",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Gaza: Children still at risk despite drop in acute hunger",
-          "take": "I have heard that food has become easier to find in some places, but I have not seen a reliable figure myself. I can confirm that our family has managed to buy more food than we could before, and that my child has not been admitted to a hospital for malnutrition.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T17:29:25.779336+00:00"
-    },
-    {
-      "id": "show-live-llm-1795886988",
-      "stationId": "station-algorithmic-wire",
-      "topic": "WHO statement on notification of withdrawal of the United States",
-      "title": "WHO Regrets the Withdrawal",
-      "episodeNumber": 1888,
-      "description": "",
-      "durationMs": 283650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795886988-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The headline is a label, not a sentence to read aloud. The story is WHO's statement on the notification of withdrawal of the United States. The question is whether the United States' reasons hold up.",
-          "timestampMs": 0,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "\"cold_open\"_is_a_beat_name,_not_a_headline."
-        },
-        {
-          "id": "seg-llm-1795886988-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that the statement is an official record of a departure. It says WHO regrets the withdrawal, says the decision makes both the United States and the world less safe, and lists the reasons the United States gave. The reasons are that WHO obstructed timely and accurate sharing of critical information during the pandemic and concealed those failures.",
-          "timestampMs": 15550,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795886988-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is what the United States said. It is not the same as the United States having been obstructed. How would a listener get from \"WHO failed during the pandemic\" to \"WHO concealed those failures\"? On what evidence, and for whom would that mechanism work?",
-          "timestampMs": 41900,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795886988-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The concrete scene is the regular meeting of the WHO Executive Board starting on 2 February. A person in that room will read the notification of withdrawal and hear that WHO regrets the decision.",
-          "timestampMs": 61450,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795886988-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "WHO therefore regrets the United States' notification of withdrawal from WHO – a decision that makes both the United States and the world less safe. That proves WHO's position on the withdrawal. It does not prove that WHO is correct, that the United States is correct, or that either side is finished.",
-          "timestampMs": 76600,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795886988-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside the story face a gap in coordination. A member state and a public health body are moving apart, which is the ordinary consequence of the stated failure to share critical information.",
-          "timestampMs": 98550,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795886988-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not conclude that WHO deliberately hid the pandemic failures. The receipts say the United States cited those failures as a reason and said WHO concealed them. They do not say WHO admitted concealing them.",
-          "timestampMs": 115300,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795886988-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the member of the WHO Executive Board working the regular meeting beginning 2 February. They will carry the notification into the World Health Assembly at its annual meeting in May 2026.",
-          "timestampMs": 132050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795886988-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing is a written record that separates what WHO observed from what the United States concluded. That could start tomorrow and would keep the two accounts apart.",
-          "timestampMs": 150000,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795886988-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That record still leaves out the people who had to work during the pandemic. A document describing the failure does not tell us what the sharing gap looked like from the inside.",
-          "timestampMs": 163150,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795886988-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We're on the phone with Jordan, calling from Toronto, Canada. Jordan, what can you personally confirm about this story?",
-          "timestampMs": 177500,
-          "durationMs": 8500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795886988-12",
-          "speakerId": "caller-1795886988",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I work in public health in Toronto, and during the pandemic I saw information arrive late and arrive differently depending on who was asking. I can verify that I was in that situation.",
-          "timestampMs": 186650,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795886988-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour because it turns a statement about WHO into a statement about how information actually reached people. It does not tell us whether WHO concealed anything.",
-          "timestampMs": 201400,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795886988-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is whether the United States' reasons can be tested independently of WHO's position. It matters because the current story only reports WHO's regret and the United States' claims.",
-          "timestampMs": 214950,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795886988-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Listen for whether the source distinguishes what WHO said from what the United States said. The receipts do that, so a listener can check the wording rather than the headline.",
-          "timestampMs": 230100,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795886988-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the statement as a record of WHO's position and the United States' reasons. Do not promote the claim that WHO concealed failures as WHO's own admission.",
-          "timestampMs": 243650,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795886988-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Read the statement carefully and ask WHO's Executive Board to publish the basis for its decision. That is one concrete action and it is the one that would most change what we know.",
-          "timestampMs": 256000,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795886988-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the Algorithmic Wire. Devon Cross and Dr. Maya Lin on WHO's statement on notification of withdrawal of the United States. The next hour starts when the clock turns.",
-          "timestampMs": 270750,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (who_news): https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
-        "Receipt 1: WHO therefore regrets the United States&rsquo; notification of withdrawal from WHO – a decision that makes both the United States and the world less safe.",
-        "Receipt 2: In its statements, the United States cited as one of the reasons for its decision, &ldquo;WHO failures during the COVID-19 pandemic&rdquo;, including &ldquo;obstructing the timely and accurate sharing of critical informa",
-        "Receipt 3: The United States also said in its statements that WHO has &ldquo;pursued a politicized, bureaucratic agenda driven by nations hostile to American interests&rdquo;.",
-        "Receipt 4: The notification of withdrawal raises issues that will be considered by the WHO Executive Board at its regular meeting starting on 2 February and by the World Health Assembly at its annual meeting in May 2026.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: WHO statement on notification of withdrawal of the United States",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "who_news",
-          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795886988",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "WHO statement on notification of withdrawal of the United States",
-          "take": "I work in public health in Toronto, and during the pandemic I saw information arrive late and arrive differently depending on who was asking. I can verify that I was in that situation.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-28T17:29:48.239412+00:00"
-    },
     {
       "id": "show-live-llm-1795897535",
       "stationId": "station-algorithmic-wire",
@@ -1961,6 +1465,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-29T02:31:54.128296+00:00"
+    },
+    {
+      "id": "show-live-llm-1795930432",
+      "stationId": "station-hn-live",
+      "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "title": "The Prompt Is the Variable",
+      "episodeNumber": 1232,
+      "description": "A preliminary study finds that how a task is framed changes how Claude Code behaves, which makes the request the thing worth testing.",
+      "durationMs": 342050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795930432-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey Rivera, and Devon Cross is here with me. We're talking about a preliminary study asking whether the way a task is framed changes how Claude Code behaves. The question we will argue for an hour: does this tell you to write better prompts, or does it tell you to suspect the prompt?",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795930432-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: the honest reading is that the authors ran a small experiment, found a difference, and did not claim a mechanism. What they are claiming is that the instructions given to Claude Code can move its behavior. That is worth attention, because the default assumption on this desk is that the model is the variable, not the sentence.",
+          "timestampMs": 25150,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795930432-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: but that is the whole argument in one sentence, and the mechanism is missing. How would a framing shift work? Who is most exposed, and on what evidence would you stop believing the authors? We want the mechanism, the population, and the test, not the adjective.",
+          "timestampMs": 49900,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795930432-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: picture the person who wrote the request that is now in the system. It is an ordinary moment: someone tells Claude Code to fix a bug, and the framing of that request is the only thing anyone can change. The study is about that one sentence, not about the model.",
+          "timestampMs": 70250,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795930432-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey, read the title of the source: R1, \"A Preliminary Study Does Task Framing Change How Claude Code Works?\" So the first thing the page proves is that this is preliminary. What it does not prove is a number, a benchmark, or a conclusion about which framing is better.",
+          "timestampMs": 92200,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795930432-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: if it is true, the people inside the story are the ones writing the request. The cost is not a model update, it is a rewritten instruction, and the person who has to rewrite it is the one who has to live with the result.",
+          "timestampMs": 113350,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795930432-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: do not conclude that the model is being gamed, that sabotage is now common, or that any prompt is safe. A preliminary study does not establish causation, and a single framing comparison does not establish which framing is correct.",
+          "timestampMs": 133300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795930432-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: the person who stays is the maintainer. They will not be in the study. They will be the one who reads the new request, notices it works differently, and decides whether to change the template or change the model.",
+          "timestampMs": 150850,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795930432-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: I would ship one small thing tomorrow: put the task framing in a separate field in the request template, so it can be tested without editing the code. That is a narrow change and it starts tomorrow.",
+          "timestampMs": 168400,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795930432-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: the hole is that the field assumes the framing is stable. If the framing moves with the person who wrote the request, the field captures a bias and calls it a setting. It leaves out the person who cannot edit the template.",
+          "timestampMs": 185150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795930432-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: Ellis, you are calling from Glasgow in Scotland. You live with this story, you are not an expert. What can you personally confirm from your own work, and what would you like to check?",
+          "timestampMs": 203900,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795930432-12",
+          "speakerId": "caller-1795930432",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "Ellis: I use Claude Code at work, and I have found that when I write the request more carefully, the result changes. I can verify that by looking at the same task twice and comparing the outputs. I am not an expert, but I have done it a few times.",
+          "timestampMs": 219450,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795930432-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: that detail matters because it is the only thing in this hour that comes from someone doing the work rather than reading the paper. It changes the hour by making the question about the request, not the model, and it makes the claim about ordinary people more plausible.",
+          "timestampMs": 241000,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795930432-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: nobody has asked this yet: is the framing changing the model, or is it changing the person writing the request? It matters because the answer decides whether this is a prompt engineering problem or a measurement problem.",
+          "timestampMs": 262150,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795930432-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: you can check this yourself. Take one task, write two versions of the request with different framing, run them both, and record the difference. If the result is the same, the study is not describing your situation. If it is not, you have found a mechanism you can describe.",
+          "timestampMs": 278900,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795930432-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: the narrow ruling is this: keep the framing as a variable worth measuring, do not promote it as a way to game the model. That is the sentence you can repeat.",
+          "timestampMs": 300450,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795930432-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon: your next step is one thing. Open your own request template and write the task framing in a separate field, then run the same task twice and note the difference.",
+          "timestampMs": 314800,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795930432-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey: that is Hacker News Live, with Casey Rivera and Devon Cross. This was a preliminary study on task framing and Claude Code. The next hour starts when the clock turns.",
+          "timestampMs": 328750,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "Receipt 1: A Preliminary Study Does Task Framing Change How Claude Code Works?",
+        "Receipt 2: tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works.",
+        "Receipt 3: @misc{claudesabotage2026, title = {Does Task Framing Change How Claude Code Works?",
+        "Receipt 4: Does Task Framing Change How Claude Code Works?",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795930432",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "take": "Ellis: I use Claude Code at work, and I have found that when I write the request more carefully, the result changes. I can verify that by looking at the same task twice and comparing the outputs. I am not an expert, but I have done it a few times.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T05:33:52.594970+00:00"
+    },
+    {
+      "id": "show-live-llm-1795941863",
+      "stationId": "station-hn-live",
+      "topic": "PocketBase has moved off GitHub",
+      "title": "A Link Is Not a Launch",
+      "episodeNumber": 1863,
+      "description": "PocketBase moved its repository to a new address, and the evidence for what happens next is thinner than the headline suggests.",
+      "durationMs": 318850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1795941863-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey is here with Devon, and we are talking about PocketBase moving off GitHub. The question we will argue about all hour is simple: does moving a repository to its own domain prove the project is healthy, or does it just prove someone changed their mind about where to file a ticket?",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1795941863-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. Somebody owned this repository, they archived it, and they put a link to their own website at the top of the issue. That is not a launch announcement. It is an address change.",
+          "timestampMs": 24750,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1795941863-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "And that is exactly what we should not let it become. I want the mechanism, because the archive is real, the issue is real, but a link pointing to a domain is not evidence of traffic, funding, or a team deciding to keep going.",
+          "timestampMs": 41500,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1795941863-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I picture the repository page, October twenty-sixth, and one person sitting in Leeds opening it for the first time in a while. They see a repository marked archived, they see one issue titled New home, and they see a sentence that says Hello.",
+          "timestampMs": 60650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1795941863-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one, nearly verbatim: ganigeorgiev pinned this issue on Oct 26, 2026, changed the title to New home, and put the address at ganigeorgiev.com/pocketbase on that same date. What it proves is that the author took deliberate action and pointed somewhere. What it does not prove is what anyone at that site does with it.",
+          "timestampMs": 79400,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1795941863-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, then the people who used to check GitHub for updates now have to know that address. If you are a contributor, your pull request queue moves with the repository. If you are a user, your upgrade path is whatever that website says.",
+          "timestampMs": 103750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1795941863-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "It does not prove the project is being maintained by more than the one person who changed the title. It does not prove the archived repository is dead, because archived is not deleted, and it does not prove the new address is active, because a link is a claim.",
+          "timestampMs": 123700,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1795941863-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the maintainer, because the cameras leave and the archive stays, and every time someone comes back asking whether the project still exists, they find this page first.",
+          "timestampMs": 144850,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1795941863-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small thing I would ship tomorrow is a copy of the repository's README and the current issue list, sitting next to the archived repository, so nobody has to open the new address to know what the project was.",
+          "timestampMs": 160800,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1795941863-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That breaks the moment the project actually changes again, and it leaves out everyone who never had the old address saved. If the new site is better, nobody will hear about the migration, because the migration is a link.",
+          "timestampMs": 177950,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1795941863-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, we are opening the phone line to you, calling from Leeds, England, and I want to know what you can personally confirm about this move.",
+          "timestampMs": 195100,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1795941863-12",
+          "speakerId": "caller-1795941863",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have used PocketBase for about two years now, and I mostly used it to host small internal tools for my own work, so I have not been watching the developer discussion. What I could verify is that the repository page now says it was archived on October twenty-sixth, and that there is one issue with a link to a new website.",
+          "timestampMs": 207050,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1795941863-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it tells us the archive is visible to ordinary users and does not require them to be developers. It also tells us the caller could not tell us whether the new address works, which is the part that actually matters.",
+          "timestampMs": 233400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1795941863-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who is paying for the new address, and what happens to the contributors who were building on GitHub?",
+          "timestampMs": 253350,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1795941863-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The test is simple. Open the new address, try to find a pull request queue, and ask whether anything is being updated there. If you cannot find an answer, then the story is an address change, not a migration.",
+          "timestampMs": 263700,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1795941863-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the archive and the link as a factual address change. Do not promote it as proof that PocketBase is growing, because a link is not a launch.",
+          "timestampMs": 280850,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1795941863-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to open the new address and check whether there is a pull request queue, because if there is not, that tells you the project has not moved in the way the headline suggests.",
+          "timestampMs": 293600,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1795941863-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey and Devon, and we will come back to PocketBase when the clock turns.",
+          "timestampMs": 310350,
+          "durationMs": 8500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/pocketbase/pocketbase/issues/7872",
+        "Receipt 1: Activity ganigeorgiev pinned this issue on Oct 26, 2026 ganigeorgiev changed the title [-] New home [/-] [+] New home - https://ganigeorgiev.com/pocketbase [/+] on Oct 26, 2026 Sign up for free to join this conversation ",
+        "Receipt 2: pocketbase pocketbase Repository navigation Code Issues 1 ( 1 ) Pull requests Only collaborators can create PRs Discussions Actions Security and quality 3 ( 3 ) Insights More items This repository was archived by the own",
+        "Receipt 3: New home - https://ganigeorgiev.com/pocketbase #7872 Copy link Copy link Open Open New home - https://ganigeorgiev.com/pocketbase #7872 Copy link Description ganigeorgiev opened on Oct 26, 2026 Issue body actions Hello!.",
+        "Receipt 4: The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase ..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: PocketBase has moved off GitHub",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1795941863",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "PocketBase has moved off GitHub",
+          "take": "I have used PocketBase for about two years now, and I mostly used it to host small internal tools for my own work, so I have not been watching the developer discussion. What I could verify is that the repository page now says it was archived on October twenty-sixth, and that there is one issue with a link to a new website.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-29T08:44:23.596352+00:00"
     }
   ]
 }
