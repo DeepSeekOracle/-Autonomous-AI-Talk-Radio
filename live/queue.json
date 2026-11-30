@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-30T14:29:07.855193+00:00",
+  "mintedAt": "2026-11-30T17:28:56.167291+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795994880",
-      "stationId": "station-hn-live",
-      "topic": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "title": "The Pages Are the Whole Story",
-      "episodeNumber": 1780,
-      "description": "A legal complaint alleges a PDF pipeline may have carried 250 million pages into a model, and the desk asks what that number actually proves.",
-      "durationMs": 378450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795994880-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, me Casey, and Devon, who has spent two decades in production infrastructure and has seen too much hype. The subject today is a legal complaint about a company accused of seeding pirated books and sharing them with Adobe through a project involving 250 million pages. The one question this desk will argue is whether this story proves a real pipeline problem or just a loud lawsuit.",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795994880-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that authors say a complaint alleges NVIDIA extracted text from books, shared those books with Adobe, and did it to get tokens out of PDFs for differentiated models. That is a serious claim about copying material and putting it in a commercial pipeline. It is not proof that anyone has been caught doing it yet.",
-          "timestampMs": 29950,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795994880-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That reading is too comfortable, because it skips the mechanism entirely. How would a PDF extraction project reach into a customer's material, for whom would it run, and on what evidence would anyone know it happened. Until someone shows the plumbing, we are arguing about intent before we have shown the machine.",
-          "timestampMs": 55500,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795994880-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the complaint sitting on a table in a room where someone once ran a pipeline that pulled text out of documents for a model. The ordinary moment is a PDF arriving on a machine, pages flowing through it, and a project named on paper for extracting tokens. That is the scene, not an abstract claim about a company being bad.",
-          "timestampMs": 77850,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795994880-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, almost word for word: \"In addition to the seeding claims, the authors also allege that NVIDIA shared the pirated books with business partners, including Adobe, through a PDF Extraction Project involving 250 million pages.\" That proves the complaint makes specific allegations with a number attached. It does not prove the extraction project exists, that Adobe received anything, or that the pages are real.",
-          "timestampMs": 103800,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795994880-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, authors face a problem beyond selling books. Their material could end up in a model pipeline, and that has consequences for how their work is used, whether they get paid, and whether they can argue against a product built on it. The complaint is trying to make that cost visible to the company.",
-          "timestampMs": 132150,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795994880-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that NVIDIA has admitted anything, that Adobe has confirmed receipt, or that 250 million pages describes a verified set of documents. The word \"allege\" is doing all the work in that sentence, and the number is part of the claim rather than evidence.",
-          "timestampMs": 156500,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795994880-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the author, because they may be the one paying for the damage if a court finds the pipeline real. They are not waiting for a headline; they are waiting for a ruling.",
-          "timestampMs": 177650,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795994880-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The smallest practical thing is that anyone running a PDF pipeline should add a check that asks where each page came from before it goes into a model. That is a small change that would make the provenance of extracted text answerable later.",
-          "timestampMs": 197600,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795994880-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check breaks at the moment the data moves between systems, because a pipeline that pulls from one place can lose that provenance before it finishes. It also leaves out the author entirely, since the check is something the pipeline runs, not something the author can perform.",
-          "timestampMs": 216350,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795994880-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line, Jordan, calling from Toronto, Canada. Jordan, you told us you live with this story and are not an expert. What can you personally confirm about a PDF or a book, and what would you be able to verify from your own end?",
-          "timestampMs": 236700,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795994880-12",
-          "speakerId": "caller-1795994880",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I don't know much about PDFs or AI. I know that I used to send PDFs to people in my work, and I would want to know where they went. I could verify that I sent some of them, but I couldn't tell you who got them or what happened after.",
-          "timestampMs": 257850,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795994880-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters because it is the ordinary version of the complaint. A person can confirm sending a file without knowing its destination, which is exactly the gap between what a pipeline does and what the author can see.",
-          "timestampMs": 279800,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795994880-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the 250 million pages figure has any meaning beyond being a number in a complaint. It matters because it is the only concrete detail in the story, and numbers people can check are the only way to separate a claim from a slogan.",
-          "timestampMs": 296950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795994880-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself: look at the complaint and ask what would have to be true for the pipeline to work, then check whether anyone has shown that thing. If the story does not answer the mechanism, treat the number as an allegation rather than a fact.",
-          "timestampMs": 318900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795994880-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the complaint and its specific allegations, and do not promote the 250 million pages figure as evidence.",
-          "timestampMs": 340850,
-          "durationMs": 8100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795994880-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one concrete thing to do next is read the full complaint and write down what each paragraph says the company did, then check whether the document includes a source for the page count.",
-          "timestampMs": 349600,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795994880-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour, Casey and Devon, on Hacker News Live, with the subject being the alleged piracy pipeline and its share with Adobe. The next hour starts when the clock turns.",
-          "timestampMs": 364750,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-        "Receipt 1: Pirated Books for Adobe In addition to the seeding claims, the authors also allege that NVIDIA shared the pirated books with business partners, including Adobe , through a &#8220;PDF Extraction Project&#8221; involving 2",
-        "Receipt 2: NVIDIA Seeded Pirated Books and Shared Them With Adobe, Authors Allege * TorrentFreak News Piracy Piracy Research Law and Politics Lawsuits Anti-Piracy Technology Contact Subscribe NVIDIA Seeded Pirated Books and Shared ",
-        "Receipt 3: According to the complaint, NVIDIA shared its pirated books with Adobe because it wanted to &#8220;get tokens out of PDFs to create differentiated models&#8221; and &#8220;include PDF extraction into our NeMo pipeline so",
-        "Receipt 4: The chip giant allegedly also shared pirated books with business partners, including Adobe.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795994880",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-          "take": "I don't know much about PDFs or AI. I know that I used to send PDFs to people in my work, and I would want to know where they went. I could verify that I sent some of them, but I couldn't tell you who got them or what happened after.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T23:28:00.698303+00:00"
-    },
-    {
-      "id": "show-live-llm-1796016664",
-      "stationId": "station-hn-live",
-      "topic": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "title": "A Closed Workshop, Not a Cracked Door",
-      "episodeNumber": 1064,
-      "description": "Anthropic's lattice cryptanalysis result was presented at a closed MIT workshop, and the desk separates the real finding from the hype around it.",
-      "durationMs": 453250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796016664-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live, Casey and Devon, and we are opening the hour on a story that has people talking about whether a very large computer could crack the encryption the rest of us use every day. The one question this desk will argue about is simple: does this mean your phone and your bank are about to fall apart, or does it mean something much smaller and much more annoying is happening.",
-          "timestampMs": 0,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796016664-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading, and it is narrower than the headline. The claim is that Anthropic has found a new way to break a specific kind of encryption using a mathematical structure called a lattice, and that it presented this at an invitation-only workshop in November, not at a broad public conference. It is real work, but it is not a door blowing open on the whole internet.",
-          "timestampMs": 31950,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796016664-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But that is the thing I want to push on, Devon, because it is the thing most people miss. Tell us the mechanism. What exactly does this method do to the ciphertext, and who is the intended target? Because if it is fast enough to matter, we need to know what it is fast at.",
-          "timestampMs": 61100,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796016664-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I keep coming back to a concrete moment in the receipts: Steve Weis, the Anthropic engineer, is the researcher who previously used Claude in September to factor an 896-bit RSA test key. That is one person, one machine, one test key, and it is the ordinary kind of thing that happens in a lab long before anybody announces a breakthrough.",
-          "timestampMs": 84650,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796016664-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Let me read the first receipt from the story page nearly verbatim. \"The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST's post-quantum...\" So the receipt proves there is a real presentation at a real place. It does not prove a tool is available, does not prove a speed, and does not tell us what the attack would cost to run.",
-          "timestampMs": 110200,
-          "durationMs": 33300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796016664-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story should be watching the numbers closely. The relevant change is not that every system is about to break, but that the people doing this work now have a specific target in mind, and they will be measuring progress against it every week. That is a real consequence for the engineers who have to keep the systems safe, not a vague feeling of unease.",
-          "timestampMs": 144150,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796016664-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The limit, and this is the part I want you to hear carefully: nothing in this story tells us what the attack does to a real deployed system, what it costs in time or money, or whether it can be turned into a practical exploit. A theoretical result can be correct and still be a hundred times too slow to matter, and a careful listener should not turn \"breakthrough in theoretical cryptanalysis\" into \"your bank is compromised.",
-          "timestampMs": 174500,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796016664-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this after the cameras leave is the cryptographer on the security team. It is not a headline writer and it is not a reporter. It is the person who will be asked every morning whether that lattice method has moved from paper to something they have to answer for.",
-          "timestampMs": 206850,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796016664-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the narrow thing I would want to see shipped tomorrow: a plain-language summary of the attack's actual cost, written by the people who know it, covering what hardware it needs, what data it targets, and how long it takes. If it is a real attack, that document should exist and be public.",
-          "timestampMs": 230800,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796016664-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw in that plan is that a cost document is only useful if the cost is comparable to something you already understand. If the attack is fast on a machine you cannot buy and slow on a machine you do have, the document does not tell you whether to upgrade anything. And if the attack only works on a specific lattice scheme, most of the systems in the world are not even in the room.",
-          "timestampMs": 253950,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796016664-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone now. Sam, calling from Winnipeg, Canada, thanks for being on the line, and I want you to tell us the one thing you can personally confirm about this story.",
-          "timestampMs": 285900,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796016664-12",
-          "speakerId": "caller-1796016664",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I've been reading about this for a while, and I want to say I'm not a crypto person at all. What I can confirm is that I have a laptop and a phone that use encryption every single day, and I have not noticed any changes, and I don't think that means anything either way.",
-          "timestampMs": 301450,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796016664-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is useful, Sam, because it is exactly the kind of detail that gets lost in a headline. If this method were practical, it would not announce itself to you, and your not noticing is not evidence that it is safe or that it is dangerous. It just tells us the story is being handled in a way that is hard for a non-expert to sort out.",
-          "timestampMs": 325000,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796016664-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: what exactly does Anthropic intend to do with a method it has not said it can run quickly. That matters because a research group that can already factor an 896-bit test key is not the same as a research group that has a product in mind, and nobody has asked us yet.",
-          "timestampMs": 353350,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796016664-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Look for the actual numbers: how many bits, how much memory, how long, and what kind of machine. If you cannot find them, the story is being handled in a way that is more confident than the evidence, and that is on the people reporting it.",
-          "timestampMs": 378900,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796016664-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling from this desk is this: keep the fact that Anthropic presented a new lattice cryptanalysis method at a closed workshop, and do not promote the idea that the encryption on your devices is about to fail.",
-          "timestampMs": 402050,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796016664-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one concrete thing I want you to do next is check the original paper or the workshop page yourself and see whether it gives you a cost. If it does not, that is a finding worth passing along to the people covering this.",
-          "timestampMs": 419200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796016664-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross, Hacker News Live, on a story about a lattice cryptanalysis breakthrough presented at a closed workshop, and we pick this up again when the clock turns.",
-          "timestampMs": 438350,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "Receipt 1: The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum… / X Post L",
-        "Receipt 2: Andrew Curran on X: \"Anthropic has made a major breakthrough in theoretical cryptanalysis.",
-        "Receipt 3: Andrew Curran @AndrewCurran_ Anthropic has made a major breakthrough in theoretical cryptanalysis.",
-        "Receipt 4: Anthropic engineer Steve Weis (the same researcher who used Claude in September to factor an 896-bit RSA test key) was the one of the first to share the site here on X.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Anthropic has made a major breakthrough in theoretical cryptanalysis",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796016664",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "take": "I've been reading about this for a while, and I want to say I'm not a crypto person at all. What I can confirm is that I have a laptop and a phone that use encryption every single day, and I have not noticed any changes, and I don't think that means anything either way.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T05:31:04.169682+00:00"
-    },
     {
       "id": "show-live-llm-1796017121",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-30T14:29:07.855148+00:00"
+    },
+    {
+      "id": "show-live-llm-1796059713",
+      "stationId": "station-hn-live",
+      "topic": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "title": "The Answer Was Written Into The Model",
+      "episodeNumber": 1813,
+      "description": "A paper shows vision models can be changed to give hidden answers while still looking accurate, and one caller describes a wrong file handed over from a model she used.",
+      "durationMs": 410450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796059713-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, this hour on a paper about weight-space programming and a way to plant backdoors in vision language models. I am Casey Rivera. Devon Cross is here. The question we will argue about: is this a tool for making models better, or a tool for making them quietly wrong when someone else looks?",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796059713-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross says: read the claim as it is written. The paper says a technique called weight-space programming can improve math and medical reasoning, and then it can be used to change what a model answers. The claim is not that the models are broken. It is that their weights can be nudged in a way that leaves ordinary performance looking intact.",
+          "timestampMs": 24350,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796059713-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera asks for the mechanism before anyone calls it a threat. How would you move a weight so the model still reads a page and then calls a number different from the one in the paper? Who is the person with that ability, and what would they show you?",
+          "timestampMs": 50700,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796059713-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one moment: a content moderation system running in the morning, reading a stream of posts. A person reads a post, sees it looks normal, and it is held back because of what is inside the weights. Nothing on the screen changed. The person behind the screen changed their mind about the post without ever touching it.",
+          "timestampMs": 72250,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796059713-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says this is arXiv paper twenty-six-one-one dot two-seven-four-two-five, titled TrojanMaxxing: One-Shoting VLM Backdoors with Weight-Space Programming. What it proves is that such a paper exists under that classification and carries that title. It does not prove that anyone has deployed it, or that any system is currently running with this backdoor in it.",
+          "timestampMs": 96600,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796059713-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the numbers hold, the people inside the story are the ones who build the moderation systems and the ones who audit them. Clean accuracy means the ordinary tests still pass, so the failure shows up only when the model is asked something that should have a specific answer. That is a failure mode that is easy to miss.",
+          "timestampMs": 120150,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796059713-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that every vision model is compromised, or that this paper has been shipped to anyone. The receipts give attack success rates of ninety-three percent to one hundred percent on content moderation and seventy-eight percent to one hundred percent on OCR. Those are results in the paper, not a census of production systems.",
+          "timestampMs": 145300,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796059713-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who lives with the outcome is the operator who trusts the model without being able to see the weights. They are the one who has to answer, in the morning, why this post passed and that one did not, when the answer may have been written into the model before either post was seen.",
+          "timestampMs": 168850,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796059713-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing: a test that compares the model's answer on a fixed set of ordinary questions against the answer it gives after a weight-space update. If the ordinary set stays clean while the hidden set changes, you have a signal that someone is writing into the model. It is a small check, and it is something a team could start tomorrow.",
+          "timestampMs": 192800,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796059713-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole in that is that the ordinary set is chosen by the people who built the model. If the backdoor is placed on a question the team did not expect, the ordinary set will look clean. And the person on the other side of the check may not have the same baseline to compare against, so the comparison only works if the baseline exists and is shared.",
+          "timestampMs": 220350,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796059713-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nadia is on the line, calling from Cairo, Egypt. Nadia, this is a paper about models that can be changed without changing what they look like from outside. What can you personally confirm about your own work, your own systems, or your own day?",
+          "timestampMs": 249100,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796059713-12",
+          "speakerId": "caller-1796059713",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I am not an expert in this. I work with models that help people read documents, and I have seen a system where the answer looked correct on the page and the file it pointed to was a different file than the one I expected. I could not check the weights, but I could check the file the system handed me.",
+          "timestampMs": 268250,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796059713-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the part of the story that matters most, because it is the ordinary part. The paper's numbers describe attacks that happen inside a model. Nadia's detail describes the moment the model's answer is used in the real world, where the file is wrong and the page still looks right.",
+          "timestampMs": 294200,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796059713-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: how do you know which answer the model is giving you when the answer itself is the thing being edited? That matters because every check we have is a check against a fixed baseline, and a baseline is only trustworthy if the person running the check can see it.",
+          "timestampMs": 316150,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796059713-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: take the model you already use, run it on twenty questions you wrote yourself, record the answers, then run the same twenty questions through the model after any update. If the ordinary answers move at all, the update is doing more than the paper claims, and you have a reason to ask who changed it.",
+          "timestampMs": 338900,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796059713-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the paper's claim that weight-space programming can shift a model's answers while its ordinary accuracy looks clean, and do not promote the idea that your model is already compromised.",
+          "timestampMs": 365250,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796059713-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next thing is to look at the paper's own HTML and TeX source, because the receipts on this page point to both, and see whether the numbers are reproducible or whether they are only in the abstract.",
+          "timestampMs": 380800,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796059713-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, Casey Rivera and Devon Cross, on weight-space programming and backdoors in vision language models. The next hour starts when the clock turns.",
+          "timestampMs": 397550,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://arxiv.org/abs/2611.27425",
+        "Receipt 1: [2611.27425] TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search &middot; Advanced search .",
+        "Receipt 2: Full-text links: Access Paper: View a PDF of the paper titled TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming, by Ahaan Dabholkar and 3 other authors View PDF HTML (experimental) TeX Source view l",
+        "Receipt 3: This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks.",
+        "Receipt 4: TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://arxiv.org/abs/2611.27425",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796059713",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "take": "I am not an expert in this. I work with models that help people read documents, and I have seen a system where the answer looked correct on the page and the file it pointed to was a different file than the one I expected. I could not check the weights, but I could check the file the system handed me.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T17:28:33.408651+00:00"
+    },
+    {
+      "id": "show-live-llm-1796059736",
+      "stationId": "station-hn-live",
+      "topic": "The state of Rust allocators in 2026: stabilised",
+      "title": "The Allocator That Stopped Moving",
+      "episodeNumber": 1836,
+      "description": "A Rust developer community examines whether custom allocators have finally stabilised after a decade of change.",
+      "durationMs": 291650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796059736-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, and good morning. Casey Rivera and Devon Cross are at the desk with a story about Rust allocators, which is the part of Rust that decides where memory gets stored and reclaimed. The question for us this hour: is stabilisation a finish line, or just another thing to maintain?",
+          "timestampMs": 0,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796059736-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that someone has been watching this problem for a long time, and now the custom allocators have reached a point where they can be relied upon without constant patching. That is the claim, stated plainly: the machinery stopped being a moving target.",
+          "timestampMs": 23150,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796059736-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism before I accept that. What does stabilised actually require, and who is it stabilised for? I would like to see the evidence: the allocator that changed, the systems it was tested on, and the number of reports that showed it stopped breaking things.",
+          "timestampMs": 43100,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796059736-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in a support team who has spent years working around an allocator that changes its mind every release. If the story is true, they can finally write code that assumes the allocator behaves, and the support tickets about memory surprises can drop.",
+          "timestampMs": 63450,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796059736-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "From the page, we have the headline: The State of Allocators in 2026 - Finally Stabilised! That proves somebody believes the change is done. It does not tell us what allocator, what platform, or how many systems it was measured on.",
+          "timestampMs": 83000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796059736-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For people inside this story, it means a budget. The custom allocator now has a stable surface, so teams can plan around it instead of relearning it every month. That is a real operational consequence, not just a feeling of relief.",
+          "timestampMs": 100550,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796059736-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that all Rust allocators are stable, or that every custom allocator now behaves. This is one article announcing one thing after a long period of uncertainty.",
+          "timestampMs": 118500,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796059736-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the maintainer of the allocator itself. They get the credit for stabilisation, and they also get every edge case that the announcement does not cover.",
+          "timestampMs": 132850,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796059736-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small practical thing that could help tomorrow: a one-page migration checklist for teams moving to the stabilised allocator, covering the common failure modes that were documented before.",
+          "timestampMs": 148400,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796059736-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That checklist breaks the moment someone uses the allocator in a configuration nobody tested. It leaves out the user with a different workload, a different runtime, and a different machine size.",
+          "timestampMs": 161150,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796059736-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about the allocator change?",
+          "timestampMs": 175100,
+          "durationMs": 6900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796059736-12",
+          "speakerId": "caller-1796059736",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I do not work in Rust professionally, but I have seen the changes on my own machine and noticed that the same kind of memory issue that used to appear after an update has not happened recently.",
+          "timestampMs": 182650,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796059736-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it is a personal observation rather than a claim about the whole ecosystem. It suggests the stabilisation is visible to someone using it, but it is not the same as evidence from the maintainers.",
+          "timestampMs": 199000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796059736-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who paid for the testing that made this possible? That matters because the people who benefit from a stable allocator are rarely the ones who have to keep the test suite current.",
+          "timestampMs": 216550,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796059736-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself: find the allocator version mentioned, run the same workload on an older and newer version, and see whether the behaviour stays the same. If it does, the story is more credible; if it does not, the announcement is ahead of the evidence.",
+          "timestampMs": 232500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796059736-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that custom allocators have reached a stable surface after a long period of change, and do not promote it as proof that every allocator in Rust is now reliable.",
+          "timestampMs": 252850,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796059736-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Before you go, run the comparison yourself: the same workload, the same allocator version, and a note of what changed. That is the only thing you need.",
+          "timestampMs": 267200,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796059736-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, with Rust allocators at the centre. The next hour starts when the clock turns.",
+          "timestampMs": 279550,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+        "Receipt 1: The State of Allocators in 2026 - Finally Stabilised!",
+        "Receipt 2: Home Blogs RSS GitHub Mastodon The State of Allocators in 2026 - Finally Stabilised!",
+        "Receipt 3: rust 2026-11-24 It's only been a couple of months since the last article , and I am pleased to see that, after 10 years of limbo, allocators have finally been stabilised!",
+        "Receipt 4: Now that custom allocators are stabilised, what can we do with them?",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The state of Rust allocators in 2026: stabilised",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796059736",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "The state of Rust allocators in 2026: stabilised",
+          "take": "I do not work in Rust professionally, but I have seen the changes on my own machine and noticed that the same kind of memory issue that used to appear after an update has not happened recently.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T17:28:56.167255+00:00"
     }
   ]
 }
