@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-11-30T20:27:35.796714+00:00",
+  "mintedAt": "2026-11-30T23:28:44.718841+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796038358",
-      "stationId": "station-hn-live",
-      "topic": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-      "title": "Ozempic and the Surprise Pregnancy Problem",
-      "episodeNumber": 1158,
-      "description": "A desk reads the story about Ozempic and fertility, weighs what the evidence supports, and asks who has to live with the answer.",
-      "durationMs": 315250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796038358-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey, with Devon, who has spent twenty years keeping production systems from falling down. We are talking about a drug that has become a household name and a story about fertility. The question we will argue this hour is simple: is this a real warning, or is it a number nobody has finished counting yet.",
-          "timestampMs": 0,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796038358-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The claim being made is that Ozempic, which is a GLP-1 agonist, may boost fertility and therefore raise the odds of getting pregnant. I read that as a claim about possibility, not a claim about a measured effect. It is a warning to notice, not a statistic you can repeat at dinner.",
-          "timestampMs": 26750,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796038358-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But how would that work? Which body, which hormone, which person? If we are going to talk about odds, we need a mechanism, a specific group, and an evidence base. Right now the story gives us the conclusion and asks us to trust the conclusion.",
-          "timestampMs": 49100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796038358-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a woman who takes the drug, sits on the couch, and does a pregnancy test in the morning. She is not looking for a surprise. The story says that the surprise is the finding, and she is the one holding the result.",
-          "timestampMs": 68650,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796038358-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the receipt, almost word for word: \"Researchers haven't yet quantified the exact effect of Ozempic and other GLP-1 agonists on fertility.\" That sentence proves that the effect is real enough to be named and not yet real enough to be measured. It does not prove that the effect is large, safe, dangerous, or common.",
-          "timestampMs": 87400,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796038358-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, a person already on the drug may need to make a decision about timing, contraception, and what to tell a partner. That is a concrete consequence for someone with a prescription, not an abstract public-health mood. It means planning changes, not panic.",
-          "timestampMs": 111350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796038358-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "You cannot conclude that every person on Ozempic will get pregnant, that the effect is strong, or that the drug is being used for fertility. The receipts say the effect is not quantified. Anyone telling you a percentage right now is quoting a story, not a study.",
-          "timestampMs": 131300,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796038358-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It is the woman with the pill in her bag who has to live with the outcome after this segment ends. The cameras leave, the headline goes stale, and she is the one deciding what to do with the information.",
-          "timestampMs": 151650,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796038358-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one narrow thing: if you are on a GLP-1 agonist and you are thinking about pregnancy, ask your clinician what is known and what is not. One sentence, one appointment, zero hype.",
-          "timestampMs": 169200,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796038358-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a good thing to do, but it does not help the person who cannot easily get an appointment, who does not have a clinician nearby, or who reads the story first and goes looking for advice afterward. The narrow fix leaves out the people least equipped to use it.",
-          "timestampMs": 184750,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796038358-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Wen is on the line from Vancouver, Canada. Wen, what can you personally confirm about this story?",
-          "timestampMs": 206700,
-          "durationMs": 7700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796038358-12",
-          "speakerId": "caller-1796038358",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I take a GLP-1 agonist for my own health and I know people who do. I was not looking for a surprise pregnancy, and I would like to know what the exact effect is before I decide anything about my own timing.",
-          "timestampMs": 215050,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796038358-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, Wen, and it is exactly why this matters: the person with the prescription is the one who has to act, and the story does not tell them how to act. It tells them to wait.",
-          "timestampMs": 233400,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796038358-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if the effect is real, which people are most affected, and what would you do about them first? That question matters because the answer tells you whether this is a warning or a rumor.",
-          "timestampMs": 250950,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796038358-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this test yourself: if someone tells you a percentage, ask where the study is and what sample says it. If they cannot name the evidence, the story is being handled less honestly than it should be.",
-          "timestampMs": 267700,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796038358-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the warning that the effect is not yet quantified, and do not promote the idea that Ozempic is a fertility booster or a fertility fix.",
-          "timestampMs": 284050,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796038358-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, find the study or the source behind the claim, and read the evidence before you repeat the conclusion to anyone.",
-          "timestampMs": 296000,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796038358-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey and Devon, on Ozempic and fertility. The next hour starts when the clock turns.",
-          "timestampMs": 305950,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://health.clevelandclinic.org/ozempic-babies",
-        "Receipt 1: Researchers haven’t yet quantified the exact effect of Ozempic and other GLP-1 agonists on fertility.",
-        "Receipt 2: And Ozempic and other GLP-1 agonists are helping people live healthier lives..",
-        "Receipt 3: Ozempic can boost fertility and, therefore, raise the odds of getting pregnant.",
-        "Receipt 4: Ozempic arguably has the most name recognition, but it isn’t the only GLP-1 agonist.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Ozempic indirectly boosts fertility, causing surprise pregnancies",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://health.clevelandclinic.org/ozempic-babies",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796038358",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
-          "take": "I take a GLP-1 agonist for my own health and I know people who do. I was not looking for a surprise pregnancy, and I would like to know what the exact effect is before I decide anything about my own timing.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T11:32:38.471440+00:00"
-    },
-    {
-      "id": "show-live-llm-1796038800",
-      "stationId": "station-hn-live",
-      "topic": "Borland's DOS compilers, rebuilt from their own binaries",
-      "title": "The Old Compiler Is Still Running",
-      "episodeNumber": 1600,
-      "description": "A rebuilt Borland DOS compiler reproduces its binaries byte for byte, and the real question is what that proves about the source.",
-      "durationMs": 308050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796038800-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, Hacker News Live, from Casey Rivera and Devon Cross. Today's subject is Borland's old DOS compilers, rebuilt from their own binaries, and the one question we will argue about is whether a compiler that reproduces a binary byte for byte is actually a compiler or a very clever archaeology project.",
-          "timestampMs": 0,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796038800-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that someone took published executables, pulled C and assembly source out of them, and now rebuilds those executables with the original Borland toolchain. That is a claim about the source, not about the compiler being improved.",
-          "timestampMs": 22350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796038800-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But where does the source come from? If it comes out of the binaries, what is the mechanism, who is it useful to, and what evidence would convince you that the recovered C and assembly are real source rather than reconstructed output?",
-          "timestampMs": 40300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796038800-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer in Winnipeg sitting down to compare two copies of the same compiler. One is the published executable, the other is the new build, and both have to produce identical binaries. That is the ordinary moment this story lives inside.",
-          "timestampMs": 58650,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796038800-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This repository recovers the source code of classic Borland compilers from the published executables, so that the recovered C and assembly rebuild each executable byte for byte with the original Borland toolchain. It proves that a rebuild exists and that a toolchain was specified. It does not prove that the recovered source is the original source, and it does not prove the compiler is better.",
-          "timestampMs": 77000,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796038800-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside the story, it changes the work. If the rebuild is real, the recovered source becomes a working set of files that can be edited, moved, and checked. That is a concrete toolchain change, not a claim that the old compiler was magic.",
-          "timestampMs": 104550,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796038800-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that the recovered source is the original source, that the new build is a better compiler, or that the byte-for-byte match proves anything about the original compiler's quality. The match is a check on the rebuild, and the check is against a target that already exists.",
-          "timestampMs": 124500,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796038800-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the person maintaining the repository and its tests. They are the one who decides whether the recovered source stays trustworthy when someone edits a file and the binary changes.",
-          "timestampMs": 146850,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796038800-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow, practical thing would be a script that shows a before and after for one small compiled file, with both binaries side by side, so a stranger can see exactly what changed.",
-          "timestampMs": 164000,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796038800-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That script leaves out the people who cannot run the toolchain, because the whole point is that the rebuild depends on the original Borland toolchain. A comparison that only works on a machine with the original toolchain is a comparison most listeners cannot do.",
-          "timestampMs": 178750,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796038800-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Sam, you are calling from Winnipeg, Canada. Sam, what can you personally confirm about this story?",
-          "timestampMs": 197900,
-          "durationMs": 7300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796038800-12",
-          "speakerId": "caller-1796038800",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I live in Winnipeg, and I have a copy of a Borland compiler that I use for old software. I can verify that the compiler still runs, and I can see the files that come with it.",
-          "timestampMs": 205850,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796038800-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam, that is a useful detail. It means the story can be checked by someone who actually has the old toolchain, which is exactly the evidence we were arguing about.",
-          "timestampMs": 222200,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796038800-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the recovered source was written by the same people who wrote the original compiler, because that is the difference between a rebuild and a reconstruction.",
-          "timestampMs": 235750,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796038800-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A listener can check whether this is being handled honestly by looking for the comparison that changes with a single edit. If a file is changed and the binary does not change, the claim needs a better explanation.",
-          "timestampMs": 250500,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796038800-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the rebuild as an engineering artifact, and do not promote it as a claim that the recovered source is the original source or that the compiler is better.",
-          "timestampMs": 267250,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796038800-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete action is to look at the repository and check the comparison script against one of the published binaries, because the script is the only part of the story that can be tested.",
-          "timestampMs": 280400,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796038800-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, discussing Borland's DOS compilers, rebuilt from their own binaries. The next hour starts when the clock turns.",
-          "timestampMs": 295950,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/abedegno/borland-reborn",
-        "Receipt 1: GitHub - abedegno/borland-reborn: Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte.",
-        "Receipt 2: It is checked by running 1836 compiles with both compilers (Borland's own example programs and old GCC and cfront tests among them) and comparing every output, with the code and the data moved in several ways and with ne",
-        "Receipt 3: About Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte.",
-        "Receipt 4: This repository recovers the source code of classic Borland compilers from the published executables, so that the recovered C and assembly rebuild each executable byte for byte with the original Borland toolchain.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Borland's DOS compilers, rebuilt from their own binaries",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/abedegno/borland-reborn",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796038800",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Borland's DOS compilers, rebuilt from their own binaries",
-          "take": "I live in Winnipeg, and I have a copy of a Borland compiler that I use for old software. I can verify that the compiler still runs, and I can see the files that come with it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T11:40:00.660993+00:00"
-    },
     {
       "id": "show-live-llm-1796048922",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-30T20:27:35.796680+00:00"
+    },
+    {
+      "id": "show-live-llm-1796081293",
+      "stationId": "station-hn-live",
+      "topic": "Cryptanalytic result from Anthropic: paper title leaked",
+      "title": "The Title Is Out; The Result Is Not",
+      "episodeNumber": 1793,
+      "description": "A leaked cryptanalytic paper title leaves one researcher waiting to see whether Anthropic publishes the result.",
+      "durationMs": 381650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796081293-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, where we take developer and security chatter apart at the desk. Today the subject is a leak: someone says they have a copy of a cryptanalytic result Anthropic plans to publish this week, and the paper title has already surfaced online. The question this hour argues about is simple: does a leaked title tell us anything about the result, or only about the timing?",
+          "timestampMs": 0,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796081293-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The plainest reading is that the paper exists, the analysis is done, and Anthropic has decided to wait before publishing. The title is the only evidence on the table, and it describes quasi-polynomial quantum algorithms for integral and module lattices over power-of-two cyclotomic rings. That is a specific claim about mathematics and quantum advantage, not a statement about any Anthropic system being broken.",
+          "timestampMs": 29150,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796081293-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want to press on that. What exactly would this work do? For whom does it matter, and what evidence would confirm it? A title tells us a research area and a timing, but it does not tell us a threshold, a key size, or a machine that already ran the attack. If we are going to argue about consequences, we need the mechanism first.",
+          "timestampMs": 55900,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796081293-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one person, maybe a researcher, sitting in front of a laptop late at night, reading a thread that says someone has a copy. They are not being sold anything. They are waiting to see whether Anthropic publishes the result, and the title is the only thing they have to go on. That is the ordinary moment in this story: waiting on a publisher who may not publish.",
+          "timestampMs": 83450,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796081293-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly verbatim: taoki, @justalexoki, writes, \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings. Nadim Kobeissi, @kaepora, twelve hours ago: I have obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.\" That proves a claim was made by a named person, and it does not prove that the copy is real, that Anthropic has a copy, or that the mathematics is sound.",
+          "timestampMs": 112200,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796081293-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the researcher who did the work, the person who obtained the copy, and the team that now has a leak to manage. The consequence is not a warning about a product. It is a change in timing: a result that was going to appear this week may now be published under different conditions, or defended differently.",
+          "timestampMs": 144950,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796081293-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that Anthropic is insecure, that a system is compromised, or that the result is wrong. The thread contains one self-report and a title. There is no published result, no key size, no quantum computer, and no independent verification in the receipts we have. That absence is the whole point of this hour.",
+          "timestampMs": 172900,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796081293-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the team at Anthropic, because they are the ones who will decide what gets published, when it gets published, and how much they say about the timing. They do not get a second chance to be careful.",
+          "timestampMs": 197650,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796081293-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A narrow thing that could help tomorrow: a plain-language status page saying whether the paper has been published and what the claimed result requires. Small enough to start tomorrow, and it gives readers one reliable place to check without trusting a thread.",
+          "timestampMs": 218000,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796081293-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That status page has a flaw. It only helps people who already know to look there. Someone who did not know Anthropic was involved, or who did not know a paper was coming, will not go looking for a page. And the page cannot answer the real question, which is whether the result is right.",
+          "timestampMs": 236350,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796081293-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a phone line open to Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about this story?",
+          "timestampMs": 259900,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796081293-12",
+          "speakerId": "caller-1796081293",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in Glasgow and I follow the thread because I read it on my phone. I cannot confirm anything technical, but I can confirm that people are talking about it at work, and that nobody in my building understands what the paper actually says.",
+          "timestampMs": 269850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796081293-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, Ellis. It changes the hour because it tells us the leak is now a conversation in ordinary workplaces, not only in the room where the work was done. It also means the plain-language explanation matters more than the title.",
+          "timestampMs": 289400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796081293-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet: if Anthropic publishes this week, will the result change how anyone thinks about their systems? It matters because the honest answer may be \"no,\" and pretending otherwise is worse than being quiet.",
+          "timestampMs": 308550,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796081293-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test whether this story is being handled honestly by checking one thing: look for the actual result, not the title. If you cannot find a published paper, a key size, or a running quantum computer, then the story is still a claim, and treating it as a fact is your problem.",
+          "timestampMs": 325300,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796081293-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our ruling: keep the timing, the title, and the self-report, and do not promote it as proof that Anthropic is insecure.",
+          "timestampMs": 348050,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796081293-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is small: check whether the paper has been published, and if it has not, wait for the real result before you repeat the claim at work.",
+          "timestampMs": 358000,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796081293-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross taking the title leak apart. The next hour starts when the clock turns.",
+          "timestampMs": 371150,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/justalexoki/status/2127397764250456277",
+        "Receipt 1: taoki @justalexoki \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\" Nadim Kobeissi @kaepora 12h I&#x27;ve obtained a copy of the cryptanalyt",
+        "Receipt 2: Perhaps uncharacteristically, and as much as I would honestly like to, I won&#x27;t share more until Anthropic publishes the result, which 1:42 PM · Nov 30, 2026 · 106.3K Views 46 74 1K 225 Log in or sign up for X See wh",
+        "Receipt 3: Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people taoki @ justalexoki Follow the worlds most favored sloth What’s happening Show more Terms · Privacy · Cookies ",
+        "Receipt 4: Anthropic fucked up comms on this BIG time.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cryptanalytic result from Anthropic: paper title leaked",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796081293",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Cryptanalytic result from Anthropic: paper title leaked",
+          "take": "I live in Glasgow and I follow the thread because I read it on my phone. I cannot confirm anything technical, but I can confirm that people are talking about it at work, and that nobody in my building understands what the paper actually says.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T23:28:13.193197+00:00"
+    },
+    {
+      "id": "show-live-llm-1796081324",
+      "stationId": "station-hn-live",
+      "topic": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "title": "A Game That Outlives Its Maker",
+      "episodeNumber": 1824,
+      "description": "",
+      "durationMs": 356850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796081324-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey Rivera, and Devon Cross is with me. Someone who made a game called Heretic has died, and we're going to talk about what this actually says and what it does not. The one question this desk is here to argue about is whether a game can be the reason people are still grieving a developer after the work is done.",
+          "timestampMs": 0,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796081324-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. The claim on this page is that Philip Emanuel Weidmann, the person who made Heretic, is dead. That is the whole of it. It is a notice about a person, not a claim about a codebase, and the honest thing is to treat it that way.",
+          "timestampMs": 28350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796081324-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, push back on that. A game is a thing people use, but the thing people feel about it is not the game. So tell me the mechanism: what would make someone still think about this developer after they are gone, and on what evidence?",
+          "timestampMs": 50300,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796081324-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I want to picture it concretely. There is a room somewhere, a person sitting at a desk, and they open a game called Heretic that they made. Nothing about that moment is dramatic. It is just a game, and the person who made it has gone.",
+          "timestampMs": 69850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796081324-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline reads: \"Philip Emanuel Weidmann, developer of Heretic, found dead.\" That is nearly the whole story, and it proves one thing: there is a person, Philip Emanuel Weidmann, who made a game, and that he is no longer alive. It does not prove where he died, why, who found him, or what anyone is supposed to do next.",
+          "timestampMs": 89800,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796081324-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story lose a person, and that is the only loss we are being asked to acknowledge. It does not mean a project has a future, it does not mean a community has a mandate, and it does not mean a game has a reason to keep running after the person who made it is gone.",
+          "timestampMs": 114950,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796081324-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Be careful. This is not a mystery to solve, and it is not evidence of anything about the game. We have no record of where he lived, no record of who found him, no record of what happened to the work. A careful listener must not turn this into a theory about a developer and a game.",
+          "timestampMs": 141700,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796081324-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after all of us have stopped looking is Philip Emanuel Weidmann, whoever is left around him, and whatever he leaves behind. That is the human end of the story, and it is the part nobody in this room can resolve.",
+          "timestampMs": 166050,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796081324-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is one small practical thing. Keep a plain record of what the game actually is, so that whatever happens to it, the work can be described in ordinary words and not rewritten as a legend.",
+          "timestampMs": 187200,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796081324-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That record has a flaw, and it is the whole point. It assumes the person who wrote it is still around, and it leaves out anyone who does not have the technical skill to keep it accurate. A description of a game is not the same as the person who made it.",
+          "timestampMs": 203150,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796081324-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya is joining us from Leeds, England, and has lived with this story for a while. Priya, what can you personally confirm about it?",
+          "timestampMs": 225500,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796081324-12",
+          "speakerId": "caller-1796081324",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I grew up playing Heretic, so when I saw the name it felt like a real person rather than a project. I can confirm that I have played it, and I have not made any claims about what happened to him.",
+          "timestampMs": 236650,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796081324-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters, because it shows the game has a life that does not depend on anyone declaring it a monument. It also means the listener can check the story against something they already know, rather than accepting a version of it.",
+          "timestampMs": 254600,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796081324-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet: what does it mean that a game can be the thing people keep alive after the person behind it is gone, and is that something we should be comfortable with? It matters because it decides whether we treat the developer as a person or the game as a product.",
+          "timestampMs": 272950,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796081324-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. If you cannot find out where he lived, who found him, or what happened to the work, then the honest answer is that you do not know, and you should not fill the gap with a story of your own.",
+          "timestampMs": 296500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796081324-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep this as a notice that a person died, and do not promote it as a reason for a game to become famous or a project to outlive its author.",
+          "timestampMs": 316850,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796081324-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next thing to do is to check the source yourself and to treat the headline as a fact about a person, not a prompt to invent a life for him.",
+          "timestampMs": 330400,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796081324-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour. Casey Rivera and Devon Cross at Hacker News Live, on the death of the developer of Heretic, and the next hour starts when the clock turns.",
+          "timestampMs": 344350,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+        "Receipt 1: Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Philip Emanuel Weidmann, developer of Heretic, found dead",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796081324",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+          "take": "I grew up playing Heretic, so when I saw the name it felt like a real person rather than a project. I can confirm that I have played it, and I have not made any claims about what happened to him.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T23:28:44.718803+00:00"
     }
   ]
 }
