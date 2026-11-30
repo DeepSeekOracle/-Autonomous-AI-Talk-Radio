@@ -1,747 +1,6 @@
 {
-  "mintedAt": "2026-11-30T05:38:41.113173+00:00",
+  "mintedAt": "2026-11-30T11:40:00.661078+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795962585",
-      "stationId": "station-hn-live",
-      "topic": "Attention Kmart shoppers – music played over the store PA",
-      "title": "Twenty Years of Tapes, One Store at a Time",
-      "episodeNumber": 1885,
-      "description": "A leased tape service played in Kmart stores for decades, and the desk is asking who was on call when it arrived.",
-      "durationMs": 420450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795962585-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and it's an hour about a very ordinary piece of retail history: Kmart shoppers were told they could listen to music from tapes that played all day on the store PA. The question we will argue about is whether this is a small human touch, a marketing stunt, or a record of a system that kept running long after someone should have stopped it.",
-          "timestampMs": 0,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795962585-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a description of a leased audio service, not a scandal. A tape company rented music to Kmart, a new tape arrived each month, and the tapes played over the store PA all day. That is a claim about what happened, and it is worth reporting plainly before anyone turns it into a story about corporate negligence.",
-          "timestampMs": 29150,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795962585-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want the mechanism, not the mood. Who actually owned the tapes? Who paid for them? And what evidence beyond the sentence on this page proves that the tapes played every day, every month, without interruption? The receipts say a tape arrived each month and that it played all day, but they do not say anything about the people who made that happen.",
-          "timestampMs": 56300,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795962585-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a shopper walking into a Kmart in the eighties. They put groceries down, and the PA is playing a tape somebody else bought and somebody else rented for them. The tape is a product, the music is a service, and the store is just the room where it happens. The receipts do not tell us the music was good, but they do tell us it was not silence.",
-          "timestampMs": 83450,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795962585-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The page says, \"Attention Kmart shoppers — in-store tapes, 1973–1992 Kmart In-store tapes · 1973–1992.\" What it proves is that there was a named collection of tapes, that they ran for twenty years, and that Kmart was the store where they played. What it does not prove is that the tapes were good, that shoppers asked for them, or that anyone at Kmart was upset by them.",
-          "timestampMs": 112600,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795962585-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the tapes were a real operating cost. Someone paid Tape-Athon Corporation of Hawthorne, California to lease them, and a new tape arrived each month. That means a business decision was made, a supply chain existed, and somebody had to install and change tapes in a store somewhere. The consequence is not nostalgia, it is maintenance.",
-          "timestampMs": 140950,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795962585-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener has to stop here. This page does not show that shoppers complained, that the music was bad, that the tapes stopped playing, or that a store ever closed because of them. It does not prove the tapes played in every Kmart every month, and it does not prove the tapes were played at all in stores where they were not installed. It is a record of a service, not a report on an outage.",
-          "timestampMs": 166100,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795962585-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the store manager, or whoever was on call when the tape arrived. They had to open the box, change the tape, and get it playing before the store opened. That is the labor this story mentions only as \"a new one arrived each month,\" and it is the part that is actually on someone's schedule.",
-          "timestampMs": 198450,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795962585-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A narrow thing I would ship is a short archive note: list each tape, its year, and the month it played, so a future researcher can check the claim instead of taking the sentence on faith. It is small, it costs nothing to write, and it turns a marketing line into something a historian can test.",
-          "timestampMs": 226000,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795962585-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note would break on the moment it tries to cover. It would leave out the stores where no tape was installed, the months where a tape was damaged, and the people who did the work without a written record. A tidy archive is a nice object, but it is still a story about the tapes, not a story about the stores.",
-          "timestampMs": 249950,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795962585-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Jordan, you're on the line from Toronto, Canada, and you said you live with this story rather than having studied it. Jordan, what can you personally confirm about music in Kmart stores?",
-          "timestampMs": 276300,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795962585-12",
-          "speakerId": "caller-1795962585",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I grew up in Toronto and I remember going to Kmart when I was a kid. I can tell you that there was music coming from the speakers, and I can check with my parents about when the music started because my dad worked at the store.",
-          "timestampMs": 290650,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795962585-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it puts a person in the room and gives us a second source. It also changes the hour because it means the tape story is not only a thing written down by a company. If your father worked there, the music was a working condition, not a decoration.",
-          "timestampMs": 311000,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795962585-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who decided the tapes were worth the money? That matters because the page gives us a supply chain but not a decision maker, and without a decision maker, we cannot tell whether this was a plan or a habit.",
-          "timestampMs": 334150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795962585-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test whether this story is being handled honestly by asking one question of the page: does it say who paid for the tapes, and does it say what happens when a tape stops playing? If the answer is no, then the story is describing a service without describing the people who run it.",
-          "timestampMs": 352900,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795962585-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the fact that Kmart leased tapes from 1973 to 1992, and do not promote the idea that shoppers were delighted by them, because the page proves neither.",
-          "timestampMs": 376450,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795962585-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the next hour, do one concrete thing: check with someone who worked at a Kmart, or a family member who shopped there, and ask whether the PA music was a thing they remember. That is the only check this story can actually pass.",
-          "timestampMs": 391200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795962585-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, and that is our hour on the Kmart store tapes. The next hour starts when the clock turns.",
-          "timestampMs": 410350,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.attentionshoppers.net/",
-        "Receipt 1: Attention Kmart shoppers — in-store tapes, 1973–1992 Kmart In-store tapes · 1973–1992.",
-        "Receipt 2: In the store Kmart stores and shoppers from the years these tapes played..",
-        "Receipt 3: Attention Kmart shoppers About the tapes Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart.",
-        "Receipt 4: A new one arrived each month and played over the store PA all day.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Attention Kmart shoppers – music played over the store PA",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.attentionshoppers.net/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795962585",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Attention Kmart shoppers – music played over the store PA",
-          "take": "I grew up in Toronto and I remember going to Kmart when I was a kid. I can tell you that there was music coming from the speakers, and I can check with my parents about when the music started because my dad worked at the store.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T14:29:45.501383+00:00"
-    },
-    {
-      "id": "show-live-llm-1795962696",
-      "stationId": "station-hn-live",
-      "topic": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "title": "The Fear Is in the Headline, Not the Record",
-      "episodeNumber": 1096,
-      "description": "",
-      "durationMs": 354050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795962696-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, Casey Rivera and Devon Cross on the hour. The story on the desk is a scientist who says she was arrested by ICE despite having a clean paper trail, and the question we will argue about is how much fear a headline is allowed to carry before the facts stop doing the work.",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795962696-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that this is a person telling us a process went wrong, and the headline is doing something a bit dishonest by turning \"clean paper trail\" into the punchline. The claim is that the paperwork was in order and the arrest still happened, so the burden of explanation is on whoever made the decision.",
-          "timestampMs": 24750,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795962696-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want the mechanism, because \"arrested despite a clean trail\" sounds like paperwork should have stopped it. How would this work, who signs off, and what evidence would have to exist for the reader to believe the trail was really pristine?",
-          "timestampMs": 49100,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795962696-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a scientist sitting at a kitchen table at home, checking a folder she has kept for years, and seeing a notice arrive that no one in that folder was supposed to produce. That is the ordinary moment the headline is built on, and it is not a metaphor.",
-          "timestampMs": 67450,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795962696-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline reads: \"Enormous fear\": Scientist shares arrest by ICE despite pristine paper trail. It proves that a person says an arrest happened and that she says the paper trail was clean. It does not prove what caused the arrest, whether the paperwork was truly clean, or what the official record shows.",
-          "timestampMs": 88600,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795962696-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the thing that changes is practical: the person may lose the ability to work, the ability to move between cities, and the ability to keep the job she built a career on. That is a consequence, not a feeling.",
-          "timestampMs": 110950,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795962696-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener should not conclude that a clean paper trail guarantees protection, that the government made a mistake, or that this is a system-wide failure. One person's account tells us a moment happened, and it tells us nothing about whether the record supports it.",
-          "timestampMs": 129700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795962696-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the scientist, and she is the one who will live with whatever the paperwork turns out to mean. Her fear, her work, her next move, and her family's plans are the things the cameras are not in the room for.",
-          "timestampMs": 149250,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795962696-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could ship one narrow thing tomorrow, it would be a public note asking for the exact date, place, and official record behind the arrest, so a reader can check the claim instead of trusting the headline.",
-          "timestampMs": 168800,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795962696-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note breaks down the moment the person cannot produce a record, or when the official paperwork is not public, or when the fear of being identified stops her from telling us what she knows. Asking for proof is only useful if the proof can actually be given.",
-          "timestampMs": 185550,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795962696-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, you are on the line from Leeds, England. You are not an expert on ICE or paperwork, and we do not need you to be. What you can tell us is what you can personally confirm, because that is the part we are most interested in.",
-          "timestampMs": 206300,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795962696-12",
-          "speakerId": "caller-1795962696",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live in Leeds and I am not a scientist. I do know one thing directly: there is a woman in my building who has been worried about a piece of paper for years, and I have seen her check it in the kitchen every evening. I can confirm she is afraid, and I cannot confirm what the paper says.",
-          "timestampMs": 226650,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795962696-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because it gives us a human detail that the headline cannot give us, and it also tells me what we should not ask her to do: she can tell us a person and a fear, but she cannot verify the record.",
-          "timestampMs": 252200,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795962696-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: what would the scientist have had to show to prevent this, and would she have been able to show it? That matters because it turns a headline about fear into a question about the exact point where the process failed.",
-          "timestampMs": 271750,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795962696-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Look at the sentence \"despite pristine paper trail,\" and ask what the word pristine is doing. If you cannot name a single document or a single date behind it, then the story is selling the fear, not the facts.",
-          "timestampMs": 292100,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795962696-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling is that we keep the person, the arrest, and the fear, and we do not promote the word pristine as if it were an official finding.",
-          "timestampMs": 312450,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795962696-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one concrete thing to do next is to find the official record behind the arrest and read it yourself, because that is the only way to know whether the clean paper trail was clean.",
-          "timestampMs": 325600,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795962696-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross on the story about the scientist, the arrest, and the word pristine. The next hour starts when the clock turns.",
-          "timestampMs": 341150,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-        "Receipt 1: 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795962696",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-          "take": "I live in Leeds and I am not a scientist. I do know one thing directly: there is a woman in my building who has been worried about a piece of paper for years, and I have seen her check it in the kitchen every evening. I can confirm she is afraid, and I cannot confirm what the paper says.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T14:31:36.637312+00:00"
-    },
-    {
-      "id": "show-live-llm-1795984047",
-      "stationId": "station-hn-live",
-      "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "title": "A custom agent's quiet quota tax",
-      "episodeNumber": 1747,
-      "description": "A reporter compares quota before and after a release and finds the same custom agent now costs four times as much per token, raising the question of who pays.",
-      "durationMs": 390450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795984047-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we're talking about a Google release that appears to be charging people more for the same work. My question for this hour is narrow: is this a billing bug, or is it what the product is actually costing you?",
-          "timestampMs": 0,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795984047-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I read this as a regression in a release. A user says the same agent, the same model, the same prompt, and the same custom agent name, and in version 1.5.17 the quota consumption goes up four times. That's the claim, and the interesting part is that they're comparing it to a default agent that does not have this problem.",
-          "timestampMs": 23150,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795984047-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want the mechanism, because right now this reads like a number with no machinery behind it. What would have to happen in the code for a custom agent with no tools to suddenly need four times the quota? Who is paying that price, and what evidence would settle it besides a screenshot?",
-          "timestampMs": 49500,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795984047-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a company sitting at Cloud Monitoring, watching a path that now reads discoveryengine.googleapis.com/quota/ratev2/agentic_wtu_tier_enterprise_plus_pp_weekly_regional/net_usage. That is where the pooled allowance is exported. The ordinary moment is a person checking that dashboard, expecting to see a steady line, and instead seeing it climb, while the prompt sitting in front of them hasn't changed a single character.",
-          "timestampMs": 72650,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795984047-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly as written: \"Starting in agy 1.5.17, running agy acp --agent <custom-agent> consumes exactly 4.00 times Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt.\" It proves the reporter measured a fourfold increase under controlled conditions. It does not prove who caused it, why it was introduced, or whether the same user can reproduce it on their own account.",
-          "timestampMs": 98600,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795984047-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are paying four times more per token than they were paying in the version before. That is not a pricing decision made in the abstract, it is a number on an invoice, and it is a number that gets larger every week the allowance is consumed.",
-          "timestampMs": 131350,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795984047-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nothing about the value of the agent. Nothing about whether the custom agent is doing its job properly. And nothing about whether every other user sees the same thing, because this is one report on one release comparison. A careful listener should not conclude that Google has confirmed this is a bug and will fix it.",
-          "timestampMs": 154900,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795984047-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the operations team that already has this agent running in production. They are the ones who will see the quota meter move, reconcile the bill, and decide whether to change their configuration or their plan.",
-          "timestampMs": 178850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795984047-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Something small: a comparison harness that pins the agent, the model, the prompt, and the version, and runs the same request twice, once against 1.5.16 and once against 1.5.17, so the number is reproducible rather than asserted.",
-          "timestampMs": 198400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795984047-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That harness assumes you have access to both versions and the same account, and it leaves out the people who did not upgrade, who are on a locked plan, or who never had the default agent to compare against. The measurement is clean, but the population it describes is not the whole population.",
-          "timestampMs": 216350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795984047-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Sam, you're on the line with us from Winnipeg, Canada. We are not going to make you explain the code, because we suspect you have never read it. What can you personally confirm about what your own quota looks like?",
-          "timestampMs": 239100,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795984047-12",
-          "speakerId": "caller-1795984047",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I run a small business that uses this service every day, so when the bill went up I noticed it right away. I can confirm that I am using the same prompts and the same agent that I was using before, and I can check the usage in my account to see whether the amount really is four times what it was.",
-          "timestampMs": 256650,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795984047-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is exactly the kind of detail that matters more than the screenshot, Sam, because it tells us whether this is a general effect or something attached to one setup. If your own account shows the same jump, it changes the hour from a report about a release to a report about a cost you can measure yourself.",
-          "timestampMs": 283000,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795984047-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: what happens to the people who are already paying for this before the next release? That question matters because it separates a temporary regression from a standing cost that is being passed down to whoever is on the hook.",
-          "timestampMs": 307750,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795984047-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is something you can check without me. Run your normal request against the version you are on now, note the quota, then run it against the version before the change and compare the two numbers on the same account. If they differ fourfold, you have a real reproduction. If they do not, the story is not the same story for you.",
-          "timestampMs": 326500,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795984047-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fourfold increase as a measurement claim, and do not promote it as a confirmed product decision or a guaranteed fix.",
-          "timestampMs": 352850,
-          "durationMs": 9700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795984047-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is to open your own account, run the same request on the current version and on the version before the change, and write down the two quota numbers side by side.",
-          "timestampMs": 363200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795984047-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, and that is the quota story for this hour. The next hour starts when the clock turns.",
-          "timestampMs": 378350,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/google-antigravity/antigravity-cli/issues/1890",
-        "Receipt 1: Starting in agy 1.5.17 , running agy acp --agent &lt;custom-agent&gt; consumes exactly 4.00× Gemini weekly and 5-hour quota per token compared to 1.5.16 on the exact same custom agent, model, and prompt.",
-        "Receipt 2: Expected Behavior A custom agent with no tools and a minimal prompt should draw Gemini quota at the same per-token rate in 1.5.17 as in 1.5.16 and as the default agent (~$6.00 API-equivalent per weekly percentage point o",
-        "Receipt 3: Actual Behavior / Error Screenshots In 1.5.17, --agent notools-custom draws exactly 4.00× the Gemini weekly and 5-hour quota per token compared to 1.5.16 and compared to the default agent in 1.5.17..",
-        "Receipt 4: The project exports its pooled Antigravity allowance to Cloud Monitoring as discoveryengine.googleapis.com/quota/ratev2/agentic_wtu_tier_enterprise_plus_pp_weekly_regional/net_usage .",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795984047",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "take": "I run a small business that uses this service every day, so when the bill went up I noticed it right away. I can confirm that I am using the same prompts and the same agent that I was using before, and I can check the usage in my account to see whether the amount really is four times what it was.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T20:27:27.759365+00:00"
-    },
     {
       "id": "show-live-llm-1795984457",
       "stationId": "station-hn-live",
@@ -1978,6 +1237,750 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-30T05:38:41.113101+00:00"
+    },
+    {
+      "id": "show-live-llm-1796027173",
+      "stationId": "station-hn-live",
+      "topic": "Claude and I found a dwarf planet candidate",
+      "title": "The Sky Is Not New, Only Labeled",
+      "episodeNumber": 1673,
+      "description": "A dwarf planet candidate surfaces in old data, and the desk argues what the word candidate is worth.",
+      "durationMs": 318450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796027173-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk this morning. The story is that Claude and I found a dwarf planet candidate, and we are going to ask what the word candidate is worth. The one question this desk will argue is whether this is an honest discovery or an honest use of a word.",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796027173-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The plain reading is that they took existing data, looked around, and came up with an object big enough to be a borderline dwarf planet. What is actually being claimed is not that we have a new planet, but that there is a plausible object sitting somewhere in the sky whose status is still being argued.",
+          "timestampMs": 25550,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796027173-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But how does that work, and for whom does it work? Where is the object, who points the telescope, and what evidence is there that this is not a catalog mistake? If the answer is a machine found it in a crowded field, then the mechanism needs to be shown.",
+          "timestampMs": 49500,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796027173-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one astronomer in a room with a screen, looking at a crowded strip of the Milky Way. The object turns up in traces in the 2025 data, which is the ordinary part. The part that matters is that the shape is still unknown while the size is already large enough to change how we label it.",
+          "timestampMs": 71050,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796027173-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly verbatim: It's the ~50th largest known object in our entire solar system. That proves the object is big and that the authors think it belongs near the top of the known list. It does not prove the object has been imaged, named, or confirmed to be round.",
+          "timestampMs": 95400,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796027173-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, people inside the story are not celebrating a new planet. They are deciding whether to add an object to the dwarf planet category, which changes what the object means for everyone else who is cataloguing the solar system.",
+          "timestampMs": 117750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796027173-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that there is now a new planet, or that the solar system's biggest objects have been rewritten. The story says we can't yet be sure of the object's shape, which is exactly why this is a candidate and not a verdict.",
+          "timestampMs": 136100,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796027173-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the astronomer behind the paper, Joshua Wolk, because the name and the method are attached to his work, and the correction, if there is one, will land on him.",
+          "timestampMs": 156450,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796027173-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing that would help tomorrow: a short public page listing the object's coordinates, the data year, and the exact size estimate, so anyone can check it themselves instead of trusting the headline.",
+          "timestampMs": 173600,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796027173-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That page breaks the moment the object is found elsewhere, because a second team would use the first team's numbers as a starting point and the error would travel with them. It also leaves out the people who cannot read a coordinate line.",
+          "timestampMs": 188750,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796027173-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nadia, calling us from Cairo, Egypt. What can you confirm from where you are, in your own life?",
+          "timestampMs": 207500,
+          "durationMs": 8100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796027173-12",
+          "speakerId": "caller-1796027173",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I live near the observatory here, so the sky is part of my ordinary life. I could check the night sky myself to see if anything new is visible, and I would tell you if I saw it.",
+          "timestampMs": 216250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796027173-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is worth taking seriously, because it turns the question from \"does the paper prove it\" to \"can someone actually see it.\" If the object is in a crowded strip, the ordinary answer may be no, and that is a real limitation.",
+          "timestampMs": 233000,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796027173-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what happens to the data that was already there before this paper? The answer matters because if the traces were known and ignored, then the discovery is partly a story about attention rather than about the sky.",
+          "timestampMs": 251350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796027173-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Find the object's coordinates, then ask whether the same data would have shown it to anyone else, and if the answer is no, the mechanism is thinner than the headline suggests.",
+          "timestampMs": 269300,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796027173-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the size and the candidate status; do not promote it as a confirmed new planet.",
+          "timestampMs": 286450,
+          "durationMs": 7300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796027173-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to open the paper, look at the coordinates and the shape uncertainty, and then tell us whether the word candidate felt honest to you.",
+          "timestampMs": 294400,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796027173-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, arguing about a dwarf planet candidate. The next hour starts when the clock turns.",
+          "timestampMs": 307550,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "Receipt 1: Claude and I Found a Dwarf Planet Candidate Astronomy NOVEMBER 11, 2026 Claude and I Found a Dwarf Planet Candidate It&#x27;s the ~50th largest known object in our entire solar system.",
+        "Receipt 2: By Joshua Wolk Claude and I found a dwarf planet candidate.",
+        "Receipt 3: While we can't yet be sure of the object's shape, its large size makes this a borderline candidate for dwarf planet status..",
+        "Receipt 4: We found traces of the object in its 2025 data, in a crowded strip of the Milky Way..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Claude and I found a dwarf planet candidate",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796027173",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Claude and I found a dwarf planet candidate",
+          "take": "I live near the observatory here, so the sky is part of my ordinary life. I could check the night sky myself to see if anything new is visible, and I would tell you if I saw it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T08:26:13.140262+00:00"
+    },
+    {
+      "id": "show-live-llm-1796038358",
+      "stationId": "station-hn-live",
+      "topic": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "title": "Ozempic and the Surprise Pregnancy Problem",
+      "episodeNumber": 1158,
+      "description": "A desk reads the story about Ozempic and fertility, weighs what the evidence supports, and asks who has to live with the answer.",
+      "durationMs": 315250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796038358-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey, with Devon, who has spent twenty years keeping production systems from falling down. We are talking about a drug that has become a household name and a story about fertility. The question we will argue this hour is simple: is this a real warning, or is it a number nobody has finished counting yet.",
+          "timestampMs": 0,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796038358-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The claim being made is that Ozempic, which is a GLP-1 agonist, may boost fertility and therefore raise the odds of getting pregnant. I read that as a claim about possibility, not a claim about a measured effect. It is a warning to notice, not a statistic you can repeat at dinner.",
+          "timestampMs": 26750,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796038358-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But how would that work? Which body, which hormone, which person? If we are going to talk about odds, we need a mechanism, a specific group, and an evidence base. Right now the story gives us the conclusion and asks us to trust the conclusion.",
+          "timestampMs": 49100,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796038358-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a woman who takes the drug, sits on the couch, and does a pregnancy test in the morning. She is not looking for a surprise. The story says that the surprise is the finding, and she is the one holding the result.",
+          "timestampMs": 68650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796038358-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the receipt, almost word for word: \"Researchers haven't yet quantified the exact effect of Ozempic and other GLP-1 agonists on fertility.\" That sentence proves that the effect is real enough to be named and not yet real enough to be measured. It does not prove that the effect is large, safe, dangerous, or common.",
+          "timestampMs": 87400,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796038358-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, a person already on the drug may need to make a decision about timing, contraception, and what to tell a partner. That is a concrete consequence for someone with a prescription, not an abstract public-health mood. It means planning changes, not panic.",
+          "timestampMs": 111350,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796038358-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "You cannot conclude that every person on Ozempic will get pregnant, that the effect is strong, or that the drug is being used for fertility. The receipts say the effect is not quantified. Anyone telling you a percentage right now is quoting a story, not a study.",
+          "timestampMs": 131300,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796038358-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It is the woman with the pill in her bag who has to live with the outcome after this segment ends. The cameras leave, the headline goes stale, and she is the one deciding what to do with the information.",
+          "timestampMs": 151650,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796038358-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one narrow thing: if you are on a GLP-1 agonist and you are thinking about pregnancy, ask your clinician what is known and what is not. One sentence, one appointment, zero hype.",
+          "timestampMs": 169200,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796038358-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a good thing to do, but it does not help the person who cannot easily get an appointment, who does not have a clinician nearby, or who reads the story first and goes looking for advice afterward. The narrow fix leaves out the people least equipped to use it.",
+          "timestampMs": 184750,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796038358-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Wen is on the line from Vancouver, Canada. Wen, what can you personally confirm about this story?",
+          "timestampMs": 206700,
+          "durationMs": 7700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796038358-12",
+          "speakerId": "caller-1796038358",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I take a GLP-1 agonist for my own health and I know people who do. I was not looking for a surprise pregnancy, and I would like to know what the exact effect is before I decide anything about my own timing.",
+          "timestampMs": 215050,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796038358-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, Wen, and it is exactly why this matters: the person with the prescription is the one who has to act, and the story does not tell them how to act. It tells them to wait.",
+          "timestampMs": 233400,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796038358-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if the effect is real, which people are most affected, and what would you do about them first? That question matters because the answer tells you whether this is a warning or a rumor.",
+          "timestampMs": 250950,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796038358-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this test yourself: if someone tells you a percentage, ask where the study is and what sample says it. If they cannot name the evidence, the story is being handled less honestly than it should be.",
+          "timestampMs": 267700,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796038358-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the warning that the effect is not yet quantified, and do not promote the idea that Ozempic is a fertility booster or a fertility fix.",
+          "timestampMs": 284050,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796038358-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, find the study or the source behind the claim, and read the evidence before you repeat the conclusion to anyone.",
+          "timestampMs": 296000,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796038358-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey and Devon, on Ozempic and fertility. The next hour starts when the clock turns.",
+          "timestampMs": 305950,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://health.clevelandclinic.org/ozempic-babies",
+        "Receipt 1: Researchers haven’t yet quantified the exact effect of Ozempic and other GLP-1 agonists on fertility.",
+        "Receipt 2: And Ozempic and other GLP-1 agonists are helping people live healthier lives..",
+        "Receipt 3: Ozempic can boost fertility and, therefore, raise the odds of getting pregnant.",
+        "Receipt 4: Ozempic arguably has the most name recognition, but it isn’t the only GLP-1 agonist.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Ozempic indirectly boosts fertility, causing surprise pregnancies",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://health.clevelandclinic.org/ozempic-babies",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796038358",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+          "take": "I take a GLP-1 agonist for my own health and I know people who do. I was not looking for a surprise pregnancy, and I would like to know what the exact effect is before I decide anything about my own timing.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T11:32:38.471440+00:00"
+    },
+    {
+      "id": "show-live-llm-1796038800",
+      "stationId": "station-hn-live",
+      "topic": "Borland's DOS compilers, rebuilt from their own binaries",
+      "title": "The Old Compiler Is Still Running",
+      "episodeNumber": 1600,
+      "description": "A rebuilt Borland DOS compiler reproduces its binaries byte for byte, and the real question is what that proves about the source.",
+      "durationMs": 308050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796038800-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, Hacker News Live, from Casey Rivera and Devon Cross. Today's subject is Borland's old DOS compilers, rebuilt from their own binaries, and the one question we will argue about is whether a compiler that reproduces a binary byte for byte is actually a compiler or a very clever archaeology project.",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796038800-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that someone took published executables, pulled C and assembly source out of them, and now rebuilds those executables with the original Borland toolchain. That is a claim about the source, not about the compiler being improved.",
+          "timestampMs": 22350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796038800-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But where does the source come from? If it comes out of the binaries, what is the mechanism, who is it useful to, and what evidence would convince you that the recovered C and assembly are real source rather than reconstructed output?",
+          "timestampMs": 40300,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796038800-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in Winnipeg sitting down to compare two copies of the same compiler. One is the published executable, the other is the new build, and both have to produce identical binaries. That is the ordinary moment this story lives inside.",
+          "timestampMs": 58650,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796038800-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This repository recovers the source code of classic Borland compilers from the published executables, so that the recovered C and assembly rebuild each executable byte for byte with the original Borland toolchain. It proves that a rebuild exists and that a toolchain was specified. It does not prove that the recovered source is the original source, and it does not prove the compiler is better.",
+          "timestampMs": 77000,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796038800-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside the story, it changes the work. If the rebuild is real, the recovered source becomes a working set of files that can be edited, moved, and checked. That is a concrete toolchain change, not a claim that the old compiler was magic.",
+          "timestampMs": 104550,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796038800-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that the recovered source is the original source, that the new build is a better compiler, or that the byte-for-byte match proves anything about the original compiler's quality. The match is a check on the rebuild, and the check is against a target that already exists.",
+          "timestampMs": 124500,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796038800-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the person maintaining the repository and its tests. They are the one who decides whether the recovered source stays trustworthy when someone edits a file and the binary changes.",
+          "timestampMs": 146850,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796038800-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow, practical thing would be a script that shows a before and after for one small compiled file, with both binaries side by side, so a stranger can see exactly what changed.",
+          "timestampMs": 164000,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796038800-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That script leaves out the people who cannot run the toolchain, because the whole point is that the rebuild depends on the original Borland toolchain. A comparison that only works on a machine with the original toolchain is a comparison most listeners cannot do.",
+          "timestampMs": 178750,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796038800-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Sam, you are calling from Winnipeg, Canada. Sam, what can you personally confirm about this story?",
+          "timestampMs": 197900,
+          "durationMs": 7300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796038800-12",
+          "speakerId": "caller-1796038800",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I live in Winnipeg, and I have a copy of a Borland compiler that I use for old software. I can verify that the compiler still runs, and I can see the files that come with it.",
+          "timestampMs": 205850,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796038800-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam, that is a useful detail. It means the story can be checked by someone who actually has the old toolchain, which is exactly the evidence we were arguing about.",
+          "timestampMs": 222200,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796038800-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the recovered source was written by the same people who wrote the original compiler, because that is the difference between a rebuild and a reconstruction.",
+          "timestampMs": 235750,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796038800-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A listener can check whether this is being handled honestly by looking for the comparison that changes with a single edit. If a file is changed and the binary does not change, the claim needs a better explanation.",
+          "timestampMs": 250500,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796038800-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the rebuild as an engineering artifact, and do not promote it as a claim that the recovered source is the original source or that the compiler is better.",
+          "timestampMs": 267250,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796038800-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete action is to look at the repository and check the comparison script against one of the published binaries, because the script is the only part of the story that can be tested.",
+          "timestampMs": 280400,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796038800-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, discussing Borland's DOS compilers, rebuilt from their own binaries. The next hour starts when the clock turns.",
+          "timestampMs": 295950,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/abedegno/borland-reborn",
+        "Receipt 1: GitHub - abedegno/borland-reborn: Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte.",
+        "Receipt 2: It is checked by running 1836 compiles with both compilers (Borland's own example programs and old GCC and cfront tests among them) and comparing every output, with the code and the data moved in several ways and with ne",
+        "Receipt 3: About Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte.",
+        "Receipt 4: This repository recovers the source code of classic Borland compilers from the published executables, so that the recovered C and assembly rebuild each executable byte for byte with the original Borland toolchain.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Borland's DOS compilers, rebuilt from their own binaries",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/abedegno/borland-reborn",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796038800",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Borland's DOS compilers, rebuilt from their own binaries",
+          "take": "I live in Winnipeg, and I have a copy of a Borland compiler that I use for old software. I can verify that the compiler still runs, and I can see the files that come with it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T11:40:00.660993+00:00"
     }
   ]
 }
