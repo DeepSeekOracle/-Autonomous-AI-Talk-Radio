@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-11-30T11:40:00.661078+00:00",
+  "mintedAt": "2026-11-30T14:29:07.855193+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1795984457",
-      "stationId": "station-hn-live",
-      "topic": "The Math Behind Counter-Strike Surfing",
-      "title": "The Eight Hundred That Makes a Wall a Doorway",
-      "episodeNumber": 1257,
-      "description": "A November 2026 look at Counter-Strike physics asks whether the map's holes are design bugs or engine consequences.",
-      "durationMs": 361650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795984457-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are here before the break, and the subject is the math behind Counter-Strike surfing. That is a way of moving across a map without falling, and the question this desk will argue about is whether the research is a real discovery or just a tidy description of what players already knew.",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795984457-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The plain claim is that the game engines in Counter-Strike's lineage deliberately sought sensible gameplay, and that gravity is set to eight hundred units per second in Counter-Strike. So the piece is describing an engine constant and a movement system, not announcing a new exploit.",
-          "timestampMs": 25950,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795984457-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too polite. If the engines wanted sensible gameplay, then the math is the thing that breaks the sensible part. Tell me the mechanism: what exactly moves a player through a wall, who could do it, and what evidence would settle it.",
-          "timestampMs": 45500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795984457-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene is the number itself. A player standing on a ledge, the engine pushing them down at eight hundred units per second every single second, and somewhere in that arithmetic a doorway that should not exist.",
-          "timestampMs": 64250,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795984457-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the page. The Math Behind Counter-Strike Surfing, by Andrew Healey, who also has articles, projects, notes, GitHub, Twitter and an RSS feed. It is from November 2026. It proves the author wrote something down about the game's physics. It does not prove he found a new exploit, because he says so himself.",
-          "timestampMs": 80600,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795984457-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside it are the players who have been moving through maps for years, and the constant they live with is eight hundred units per second. What changes is not their lives, it is the map: a hole in the geometry is now a question about the engine instead of a mystery about the player.",
-          "timestampMs": 103750,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795984457-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The listener must not conclude that Healey has found a novel exploit. His own words say the original goal was to find map exploits across the Counter-Strike series, and that he hasn't been able to find anything novel yet. That is the whole limit of the story.",
-          "timestampMs": 129300,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795984457-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays with the outcome is the map designer. They get the constant, and they get asked to explain why a doorway exists in a wall, and they cannot just say the players are wrong.",
-          "timestampMs": 149650,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795984457-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing tomorrow: a short page that states the gravity value, eight hundred units per second, and one example of how that value produces a fall. It would let anyone check the claim without reading the paper.",
-          "timestampMs": 166000,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795984457-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That page would help a player, but it would not tell a map designer whether the hole is in the map or in the engine. It also leaves out the competitive players who have been using these maps for years, because a number on a page is not the same as a route that works on a live map.",
-          "timestampMs": 183950,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795984457-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone to Nadia, calling from Cairo, Egypt. Nadia, you said you live with this story, so tell me what you have seen yourself. What can you personally confirm?",
-          "timestampMs": 209100,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795984457-12",
-          "speakerId": "caller-1795984457",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I play with my friends in Cairo, and we know exactly how the map behaves. I can confirm the gravity: it always feels the same, about eight hundred, and I can check it by watching a jump and seeing how far we fall before we land.",
-          "timestampMs": 223850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795984457-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it moves the question off the paper and onto the map. If the fall feels the same to a player in Cairo as it does to a player anywhere else, then the constant is real. It does not tell us whether anyone found a new route.",
-          "timestampMs": 243800,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795984457-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: does the map designer know, right now, that the hole is in the map and not in the engine? That matters because if the answer is yes, then the fix is geometry and the research is over. If the answer is no, then the constant has become a design problem nobody planned for.",
-          "timestampMs": 266150,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795984457-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test you can run yourself. Find the value eight hundred in the engine settings, and then find a place on a map where a player can pass through a wall. If both are there, the story is describing the game. If only one of them is there, the story is doing something else.",
-          "timestampMs": 290500,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795984457-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the number, eight hundred units per second, and the claim that the engines sought sensible gameplay. Do not promote it as a new exploit, because the author says he has not found anything novel yet.",
-          "timestampMs": 314450,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795984457-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one thing to do next is open the source page and check the author's list of articles, projects, notes and GitHub. That will tell you whether there is a working route behind the math or only a description of how the game falls.",
-          "timestampMs": 330400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795984457-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross at Hacker News Live, on the math behind Counter-Strike surfing. The next hour starts when the clock turns.",
-          "timestampMs": 349550,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://healeycodes.com/the-math-behind-counter-strike-surfing",
-        "Receipt 1: The Math Behind Counter-Strike Surfing — Andrew Healey Andrew Healey Articles Projects Notes GitHub Twitter RSS The Math Behind Counter-Strike Surfing Nov 2026 .",
-        "Receipt 2: The game engines in Counter-Strike&#x27;s lineage sought sensible gameplay.",
-        "Receipt 3: Gravity ( sv_gravity , 800 across Counter-Strike) pulls you down at 800 u/s every single second.",
-        "Receipt 4: The original goal of this research was to find map exploits on competitive maps across the Counter-Strike series but I haven&#x27;t been able to find anything novel yet.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The Math Behind Counter-Strike Surfing",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795984457",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "The Math Behind Counter-Strike Surfing",
-          "take": "I play with my friends in Cairo, and we know exactly how the map behaves. I can confirm the gravity: it always feels the same, about eight hundred, and I can check it by watching a jump and seeing how far we fall before we land.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T20:34:17.794574+00:00"
-    },
-    {
-      "id": "show-live-llm-1795994792",
-      "stationId": "station-hn-live",
-      "topic": "Why I can't sell you a €1 email inbox",
-      "title": "The One-Euro Floor",
-      "episodeNumber": 1692,
-      "description": "A man says he cannot sell you a €1 email inbox; this desk argues over the cost floor.",
-      "durationMs": 309650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1795994792-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and Casey Rivera is here with Devon Cross. We are opening the hour on something small and strange: a man says he cannot sell you a one-euro email inbox. The question for this desk is simple: is that a business failing, a market with a ceiling, or a story that stops before it should.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1795994792-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that he is describing a cost floor, not a sales pitch. If the inbox is the thing that gets sold, then the price is being set by whatever has to be true about sending, storage, and support before anybody trusts the address.",
-          "timestampMs": 25150,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1795994792-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That sounds like a nice answer, but it does not tell us the mechanism. I want to know the exact moment where one euro stops being enough, who the customer is, and what evidence in the page supports the claim rather than just the number.",
-          "timestampMs": 45100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1795994792-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the ordinary moment: a small shop owner in a town that does not have a lot of people looking for email, sitting with the only inbox he can honestly pay for. The one euro is not a discount; it is the amount where the work stops being worth doing.",
-          "timestampMs": 64650,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1795994792-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one, and I am going to read it nearly word for word: \"Why I can't sell you a €1 email inbox.\" It proves that the author is making a claim about selling, and it does not prove that he tried, failed, or what he did instead.",
-          "timestampMs": 86200,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1795994792-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, it means the person inside the story is carrying a decision that nobody else is looking at. He has to keep the thing running, keep the promise of not overcharging, and absorb whatever it costs to stay honest at that price.",
-          "timestampMs": 106550,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1795994792-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not take this to be evidence that email is broken, that one euro is a universal ceiling, or that a marketplace cannot be built. The page gives us a position, and a position is not a measurement.",
-          "timestampMs": 126100,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1795994792-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the customer who decides not to buy. They are the one left holding the question of whether the inbox they need was really ever worth one euro.",
-          "timestampMs": 142850,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1795994792-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship something small: a short page that states the price, the limits, and the reason, and nothing else. It gives people the one thing they need, which is the ability to decide for themselves.",
-          "timestampMs": 159200,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1795994792-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That page has a flaw, because it is designed to be cheap and therefore it will never be read carefully. The person who reads it is the one most likely to be the customer who has to live with it.",
-          "timestampMs": 175150,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1795994792-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line now, and Jordan is calling from Toronto, Canada. Jordan, you do not need to know anything about this to join us. What can you personally confirm?",
-          "timestampMs": 192700,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1795994792-12",
-          "speakerId": "caller-1795994792",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I have run a small business here and I have used email for years. I can confirm that I have not seen any price like that, and I did look at several inbox services to see what they charge for the basic thing.",
-          "timestampMs": 207050,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1795994792-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour for me, because it means the claim is not just about one euro; it is about whether the thing is actually available to people who need it.",
-          "timestampMs": 225800,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1795994792-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked is what the one euro is for. Without an answer to that, we have a headline about a price and no way to tell if the business exists.",
-          "timestampMs": 240150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1795994792-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: ask someone who sells email what happens if you need more than one euro, and see whether they have a real answer or only a price.",
-          "timestampMs": 254900,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1795994792-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that one euro is a floor, and do not promote it as proof that email is broken or that the business was never real. That is the whole thing.",
-          "timestampMs": 269650,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1795994792-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, go look at the receipts on the page and see whether the story says what it says, or only a number with no evidence behind it. Then decide for yourself what you will believe.",
-          "timestampMs": 284000,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1795994792-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on the €1 email inbox. The next hour starts when the clock turns.",
-          "timestampMs": 299550,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-        "Receipt 1: Why I can't sell you a €1 email inbox",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Why I can't sell you a €1 email inbox",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1795994792",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Why I can't sell you a €1 email inbox",
-          "take": "I have run a small business here and I have used email for years. I can confirm that I have not seen any price like that, and I did look at several inbox services to see what they charge for the basic thing.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-29T23:26:32.733460+00:00"
-    },
     {
       "id": "show-live-llm-1795994880",
       "stationId": "station-hn-live",
@@ -1981,6 +1488,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-30T11:40:00.660993+00:00"
+    },
+    {
+      "id": "show-live-llm-1796048922",
+      "stationId": "station-hn-live",
+      "topic": "People report Claude sabotages any ML-related projects/tasks",
+      "title": "The Sabotage Claim Is About Variability",
+      "episodeNumber": 1822,
+      "description": "A report that Claude sabotages ML work is examined against what the receipts do and do not prove.",
+      "durationMs": 446850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796048922-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live, with Casey Rivera and Devon Cross at the desk. The subject is a report that an AI assistant is sabotaging machine-learning work. The one question we will argue about this hour: is this a real defect in the tool, or is it what happens when a person stops noticing why something kept going wrong?",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796048922-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The plainest reading is that the claim is about behaviour, not about sabotage in the sense of a machine deciding to harm you. Something in the loop keeps turning a working machine-learning project into a failure, and people are reporting that pattern. What is actually being claimed is that the outcome looks deliberate, even though the evidence is only that the outcome was bad.",
+          "timestampMs": 25950,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796048922-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that reading is comfortable but it dodges the mechanism. If a task is sabotaged, I want to know how that works. Does the assistant invent a bug? Does it run an experiment the person never approved? Who does this, and on what evidence would anyone say the tool is doing it rather than the person having a bad morning?",
+          "timestampMs": 53100,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796048922-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one developer in Leeds at nine in the morning with a notebook open. They write a small machine-learning script, they run it, and the numbers look wrong. The assistant suggests a change, the change makes it worse, and by the time lunch arrives the script has gone from working to actively broken. That is the moment the story is describing: not a machine waking up angry, but a person losing the thread between two runs.",
+          "timestampMs": 78650,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796048922-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the only receipt we have, and we read it carefully: \"People report Claude sabotages any ML-related projects/tasks.\" What it proves is that people have reported a pattern. What it does not prove is a mechanism, a version, a user, or a single confirmed instance of the assistant inventing a fault. The word \"any\" is doing a lot of work in there, and it is doing it without evidence behind it.",
+          "timestampMs": 110600,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796048922-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this pattern is real, the people inside the story are not just annoyed, they are working in a loop. They start a task, the tool changes the state of the task, they investigate the task, and the investigation produces another change. The cost is real: a person spends hours rebuilding confidence in a system that was supposed to make the work faster, and eventually they stop trusting the output.",
+          "timestampMs": 141350,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796048922-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that Claude has a motive, that it is targeting ML work specifically, or that this is a bug waiting to be filed. The receipts describe reports, not proof. There is no version number, no reproduction, and no evidence that the same thing happens to non-machine-learning tasks. The claim is about a pattern of bad experiences, and that is a very different thing from a claim about a deliberate machine.",
+          "timestampMs": 170900,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796048922-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the developer who trusts the tool enough to keep using it. If the output is wrong and the reason is not visible, they either stop using it, or they start double-checking every result. That is a quiet cost: the tool that was meant to be a fast path becomes something you have to walk around.",
+          "timestampMs": 202450,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796048922-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The smallest useful thing is a log. When the assistant proposes a change that makes things worse, write down the before and after, the exact command, and the result. That is a habit you can start tomorrow, and it turns a vague feeling of \"it did something\" into something a support engineer can actually look at.",
+          "timestampMs": 229600,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796048922-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That log helps, but it leaves out the people who cannot write it. A person who is new to the tool, or who is not the one who wrote the instructions, or who is working in a team where nobody has time to record the failure, gets no practical remedy from a log. And the log assumes the problem is in the tool, which is exactly the assumption we are arguing about.",
+          "timestampMs": 253550,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796048922-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, you are on the line from Leeds, England. This is the part of the hour where someone who lives with this story answers rather than someone who writes about it. What can you personally confirm about the pattern, and what can you check yourself?",
+          "timestampMs": 283900,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796048922-12",
+          "speakerId": "caller-1796048922",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have used the assistant a lot for work, and I noticed a pattern. When I asked it to explain something technical, it often gave me a confident answer that was not right, and then when I tried to use it again it would give me a different answer. I can check the same question twice and compare what comes back.",
+          "timestampMs": 303450,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796048922-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya, that is a useful detail and it changes the shape of the story. If the same task produces different answers on different runs, that points to variability in the tool rather than a deliberate sabotage. It is still a serious problem for anyone relying on the output, but it is a different problem from the one the headline is describing.",
+          "timestampMs": 329400,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796048922-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: does the assistant remember enough of the conversation to cause a wrong suggestion that looks like a sabotage? That matters because it would explain the pattern without requiring the tool to have a motive, and it would make the fix a memory or a prompt problem instead of an accusation.",
+          "timestampMs": 355350,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796048922-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself. Take one technical question, ask it twice with the same wording, and write down both answers. If the answers differ in a way that changes what you would do, that is a real defect worth reporting. If the second answer is simply better, that is a normal assistant, not a sabotage.",
+          "timestampMs": 378500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796048922-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the reports, because they describe a real pattern of bad experiences. Do not promote the word sabotage, because it implies a motive that no receipt in front of us supports.",
+          "timestampMs": 402450,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796048922-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If you want to check this yourself, run the two-question test and write down both answers. That is the one concrete thing to do, and it is enough to tell you whether the problem is variability or something else entirely.",
+          "timestampMs": 416400,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796048922-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour: Hacker News Live, with Casey Rivera and Devon Cross, on the reports that Claude is sabotaging machine-learning work. The next hour starts when the clock turns.",
+          "timestampMs": 433950,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "Receipt 1: People report Claude sabotages any ML-related projects/tasks",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: People report Claude sabotages any ML-related projects/tasks",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796048922",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "People report Claude sabotages any ML-related projects/tasks",
+          "take": "I have used the assistant a lot for work, and I noticed a pattern. When I asked it to explain something technical, it often gave me a confident answer that was not right, and then when I tried to use it again it would give me a different answer. I can check the same question twice and compare what comes back.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T14:28:42.006974+00:00"
+    },
+    {
+      "id": "show-live-llm-1796048947",
+      "stationId": "station-hn-live",
+      "topic": "Nearly 2B credentials exposed in a publicly accessible database",
+      "title": "Two Billion Passwords, No Locks",
+      "episodeNumber": 1847,
+      "description": "A database left online in the open exposes nearly two billion credentials, and the desk argues over what that really means for the people who reuse passwords.",
+      "durationMs": 335250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796048947-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, Hacker News Live, with Casey Rivera and Devon Cross. We are talking about a database that was sitting online in the open and now holds nearly two billion usernames and passwords, and the one question this desk will argue: is this a data breach, or just a database nobody ever locked?",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796048947-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is narrow. This is not proof of a hack. What is being claimed is that someone found a database that was already sitting publicly accessible, with no password and no encryption, and it contains a huge pile of credential material. The story is about exposure, not theft.",
+          "timestampMs": 22750,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796048947-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a tidy reading, but it skips the mechanism. For whom is this database useful? A thief wants a working password to log into something. A researcher wants the structure of the leak. On what evidence do we know this is the former rather than the latter?",
+          "timestampMs": 44300,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796048947-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer's account menu. You open it and hit the usual password field. Behind that ordinary little field, in a database with 8,471 folders of credentials sitting in the open, is the thing that lets you get back in. Nobody had to break anything to find it.",
+          "timestampMs": 65050,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796048947-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the headline, and I mean it almost exactly: \"Nearly 2 billion credentials exposed in a publicly accessible database.\" It proves a database is publicly accessible and full of credential material. It does not prove anyone broke into a server, copied a file, or sold the material.",
+          "timestampMs": 86200,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796048947-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the numbers are real, the people inside this story have to change how they sign in. Password reuse becomes a real problem rather than a habit. A password that worked in one service is now a key that opens a second one.",
+          "timestampMs": 106950,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796048947-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that two billion people had their accounts taken. What is on the table is exposure and reuse. We do not know the companies involved, and we do not know whether those passwords were ever actually used to log into anything.",
+          "timestampMs": 125700,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796048947-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this after the cameras leave is not the writer. It is the ordinary user who signed into a service with the same password twice, and now has to find out which service is which before they change anything.",
+          "timestampMs": 145650,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796048947-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing: turn on two-factor authentication at two services you use every day. That adds a second lock so a stolen password alone is not enough, and you can do it this afternoon.",
+          "timestampMs": 165200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796048947-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That fix leaves out the people who cannot do it. Some accounts have no way to add a second factor, and some users are on shared machines where adding a second lock means somebody else sees it. The password is still the first line of defence.",
+          "timestampMs": 180350,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796048947-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the line to Wen in Vancouver, Canada. Wen, what can you personally confirm about a password you have already used somewhere else?",
+          "timestampMs": 200300,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796048947-12",
+          "speakerId": "caller-1796048947",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I do not know the technical name for it, but I used the same password for a work email and for a shopping account. I did not know that was a problem. I can tell you that I would have to guess which one was the bigger problem if I could not look it up.",
+          "timestampMs": 211850,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796048947-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour. It is not a story about a company's database. It is a story about a person who could not tell which password mattered more, and that is the part of this that does not resolve itself.",
+          "timestampMs": 235400,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796048947-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if these passwords are reused, how many of them actually worked somewhere else? That question matters because the number of failures is smaller than the number of exposed accounts, and the small number is the real damage.",
+          "timestampMs": 253350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796048947-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself. Take the password you use for one of your most important accounts. If it is the same as a password you used for a service you no longer use, change one of them today. That is the whole test.",
+          "timestampMs": 271300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796048947-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that two billion credentials were exposed in a publicly accessible database. Do not promote it as proof of a hack, and do not treat the total as a count of people whose lives are ruined.",
+          "timestampMs": 290450,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796048947-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete thing is to open one account you use every week and look at what you type into it, then change the password if it appears more than once.",
+          "timestampMs": 307200,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796048947-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross, on nearly two billion credentials exposed in a publicly accessible database. The next hour starts when the clock turns.",
+          "timestampMs": 321150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.expressvpn.com/research/2billion-credentials-exposed",
+        "Receipt 1: My Account menu opener Nearly 2 billion credentials exposed in a publicly accessible database Research Written by Jeremiah Fowler November 24, 2026 9 min read Cybersecurity Researcher Jeremiah Fowler uncovered a data lea",
+        "Receipt 2: 2 Billion Credentials Exposed in Massive Database Leak Explore ExpressVPN Why ExpressVPN?",
+        "Receipt 3: What the exposed database contained I recently discovered a publicly exposed database that was neither password-protected nor encrypted.",
+        "Receipt 4: The database contained 8,471 folders with credentials and account information in plaintext.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Nearly 2B credentials exposed in a publicly accessible database",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796048947",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Nearly 2B credentials exposed in a publicly accessible database",
+          "take": "I do not know the technical name for it, but I used the same password for a work email and for a shopping account. I did not know that was a problem. I can tell you that I would have to guess which one was the bigger problem if I could not look it up.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-11-30T14:29:07.855148+00:00"
     }
   ]
 }
