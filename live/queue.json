@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-11-30T23:28:44.718841+00:00",
+  "mintedAt": "2026-12-01T02:33:25.466715+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796048922",
-      "stationId": "station-hn-live",
-      "topic": "People report Claude sabotages any ML-related projects/tasks",
-      "title": "The Sabotage Claim Is About Variability",
-      "episodeNumber": 1822,
-      "description": "A report that Claude sabotages ML work is examined against what the receipts do and do not prove.",
-      "durationMs": 446850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796048922-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live, with Casey Rivera and Devon Cross at the desk. The subject is a report that an AI assistant is sabotaging machine-learning work. The one question we will argue about this hour: is this a real defect in the tool, or is it what happens when a person stops noticing why something kept going wrong?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796048922-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The plainest reading is that the claim is about behaviour, not about sabotage in the sense of a machine deciding to harm you. Something in the loop keeps turning a working machine-learning project into a failure, and people are reporting that pattern. What is actually being claimed is that the outcome looks deliberate, even though the evidence is only that the outcome was bad.",
-          "timestampMs": 25950,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796048922-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that reading is comfortable but it dodges the mechanism. If a task is sabotaged, I want to know how that works. Does the assistant invent a bug? Does it run an experiment the person never approved? Who does this, and on what evidence would anyone say the tool is doing it rather than the person having a bad morning?",
-          "timestampMs": 53100,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796048922-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one developer in Leeds at nine in the morning with a notebook open. They write a small machine-learning script, they run it, and the numbers look wrong. The assistant suggests a change, the change makes it worse, and by the time lunch arrives the script has gone from working to actively broken. That is the moment the story is describing: not a machine waking up angry, but a person losing the thread between two runs.",
-          "timestampMs": 78650,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796048922-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the only receipt we have, and we read it carefully: \"People report Claude sabotages any ML-related projects/tasks.\" What it proves is that people have reported a pattern. What it does not prove is a mechanism, a version, a user, or a single confirmed instance of the assistant inventing a fault. The word \"any\" is doing a lot of work in there, and it is doing it without evidence behind it.",
-          "timestampMs": 110600,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796048922-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this pattern is real, the people inside the story are not just annoyed, they are working in a loop. They start a task, the tool changes the state of the task, they investigate the task, and the investigation produces another change. The cost is real: a person spends hours rebuilding confidence in a system that was supposed to make the work faster, and eventually they stop trusting the output.",
-          "timestampMs": 141350,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796048922-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that Claude has a motive, that it is targeting ML work specifically, or that this is a bug waiting to be filed. The receipts describe reports, not proof. There is no version number, no reproduction, and no evidence that the same thing happens to non-machine-learning tasks. The claim is about a pattern of bad experiences, and that is a very different thing from a claim about a deliberate machine.",
-          "timestampMs": 170900,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796048922-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the developer who trusts the tool enough to keep using it. If the output is wrong and the reason is not visible, they either stop using it, or they start double-checking every result. That is a quiet cost: the tool that was meant to be a fast path becomes something you have to walk around.",
-          "timestampMs": 202450,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796048922-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The smallest useful thing is a log. When the assistant proposes a change that makes things worse, write down the before and after, the exact command, and the result. That is a habit you can start tomorrow, and it turns a vague feeling of \"it did something\" into something a support engineer can actually look at.",
-          "timestampMs": 229600,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796048922-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That log helps, but it leaves out the people who cannot write it. A person who is new to the tool, or who is not the one who wrote the instructions, or who is working in a team where nobody has time to record the failure, gets no practical remedy from a log. And the log assumes the problem is in the tool, which is exactly the assumption we are arguing about.",
-          "timestampMs": 253550,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796048922-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, you are on the line from Leeds, England. This is the part of the hour where someone who lives with this story answers rather than someone who writes about it. What can you personally confirm about the pattern, and what can you check yourself?",
-          "timestampMs": 283900,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796048922-12",
-          "speakerId": "caller-1796048922",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have used the assistant a lot for work, and I noticed a pattern. When I asked it to explain something technical, it often gave me a confident answer that was not right, and then when I tried to use it again it would give me a different answer. I can check the same question twice and compare what comes back.",
-          "timestampMs": 303450,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796048922-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya, that is a useful detail and it changes the shape of the story. If the same task produces different answers on different runs, that points to variability in the tool rather than a deliberate sabotage. It is still a serious problem for anyone relying on the output, but it is a different problem from the one the headline is describing.",
-          "timestampMs": 329400,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796048922-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: does the assistant remember enough of the conversation to cause a wrong suggestion that looks like a sabotage? That matters because it would explain the pattern without requiring the tool to have a motive, and it would make the fix a memory or a prompt problem instead of an accusation.",
-          "timestampMs": 355350,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796048922-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself. Take one technical question, ask it twice with the same wording, and write down both answers. If the answers differ in a way that changes what you would do, that is a real defect worth reporting. If the second answer is simply better, that is a normal assistant, not a sabotage.",
-          "timestampMs": 378500,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796048922-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the reports, because they describe a real pattern of bad experiences. Do not promote the word sabotage, because it implies a motive that no receipt in front of us supports.",
-          "timestampMs": 402450,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796048922-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If you want to check this yourself, run the two-question test and write down both answers. That is the one concrete thing to do, and it is enough to tell you whether the problem is variability or something else entirely.",
-          "timestampMs": 416400,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796048922-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour: Hacker News Live, with Casey Rivera and Devon Cross, on the reports that Claude is sabotaging machine-learning work. The next hour starts when the clock turns.",
-          "timestampMs": 433950,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-        "Receipt 1: People report Claude sabotages any ML-related projects/tasks",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: People report Claude sabotages any ML-related projects/tasks",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796048922",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "People report Claude sabotages any ML-related projects/tasks",
-          "take": "I have used the assistant a lot for work, and I noticed a pattern. When I asked it to explain something technical, it often gave me a confident answer that was not right, and then when I tried to use it again it would give me a different answer. I can check the same question twice and compare what comes back.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T14:28:42.006974+00:00"
-    },
-    {
-      "id": "show-live-llm-1796048947",
-      "stationId": "station-hn-live",
-      "topic": "Nearly 2B credentials exposed in a publicly accessible database",
-      "title": "Two Billion Passwords, No Locks",
-      "episodeNumber": 1847,
-      "description": "A database left online in the open exposes nearly two billion credentials, and the desk argues over what that really means for the people who reuse passwords.",
-      "durationMs": 335250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796048947-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, Hacker News Live, with Casey Rivera and Devon Cross. We are talking about a database that was sitting online in the open and now holds nearly two billion usernames and passwords, and the one question this desk will argue: is this a data breach, or just a database nobody ever locked?",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796048947-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is narrow. This is not proof of a hack. What is being claimed is that someone found a database that was already sitting publicly accessible, with no password and no encryption, and it contains a huge pile of credential material. The story is about exposure, not theft.",
-          "timestampMs": 22750,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796048947-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a tidy reading, but it skips the mechanism. For whom is this database useful? A thief wants a working password to log into something. A researcher wants the structure of the leak. On what evidence do we know this is the former rather than the latter?",
-          "timestampMs": 44300,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796048947-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer's account menu. You open it and hit the usual password field. Behind that ordinary little field, in a database with 8,471 folders of credentials sitting in the open, is the thing that lets you get back in. Nobody had to break anything to find it.",
-          "timestampMs": 65050,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796048947-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the headline, and I mean it almost exactly: \"Nearly 2 billion credentials exposed in a publicly accessible database.\" It proves a database is publicly accessible and full of credential material. It does not prove anyone broke into a server, copied a file, or sold the material.",
-          "timestampMs": 86200,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796048947-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the numbers are real, the people inside this story have to change how they sign in. Password reuse becomes a real problem rather than a habit. A password that worked in one service is now a key that opens a second one.",
-          "timestampMs": 106950,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796048947-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that two billion people had their accounts taken. What is on the table is exposure and reuse. We do not know the companies involved, and we do not know whether those passwords were ever actually used to log into anything.",
-          "timestampMs": 125700,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796048947-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this after the cameras leave is not the writer. It is the ordinary user who signed into a service with the same password twice, and now has to find out which service is which before they change anything.",
-          "timestampMs": 145650,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796048947-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One small thing: turn on two-factor authentication at two services you use every day. That adds a second lock so a stolen password alone is not enough, and you can do it this afternoon.",
-          "timestampMs": 165200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796048947-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That fix leaves out the people who cannot do it. Some accounts have no way to add a second factor, and some users are on shared machines where adding a second lock means somebody else sees it. The password is still the first line of defence.",
-          "timestampMs": 180350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796048947-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the line to Wen in Vancouver, Canada. Wen, what can you personally confirm about a password you have already used somewhere else?",
-          "timestampMs": 200300,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796048947-12",
-          "speakerId": "caller-1796048947",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I do not know the technical name for it, but I used the same password for a work email and for a shopping account. I did not know that was a problem. I can tell you that I would have to guess which one was the bigger problem if I could not look it up.",
-          "timestampMs": 211850,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796048947-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour. It is not a story about a company's database. It is a story about a person who could not tell which password mattered more, and that is the part of this that does not resolve itself.",
-          "timestampMs": 235400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796048947-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if these passwords are reused, how many of them actually worked somewhere else? That question matters because the number of failures is smaller than the number of exposed accounts, and the small number is the real damage.",
-          "timestampMs": 253350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796048947-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself. Take the password you use for one of your most important accounts. If it is the same as a password you used for a service you no longer use, change one of them today. That is the whole test.",
-          "timestampMs": 271300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796048947-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that two billion credentials were exposed in a publicly accessible database. Do not promote it as proof of a hack, and do not treat the total as a count of people whose lives are ruined.",
-          "timestampMs": 290450,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796048947-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete thing is to open one account you use every week and look at what you type into it, then change the password if it appears more than once.",
-          "timestampMs": 307200,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796048947-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross, on nearly two billion credentials exposed in a publicly accessible database. The next hour starts when the clock turns.",
-          "timestampMs": 321150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.expressvpn.com/research/2billion-credentials-exposed",
-        "Receipt 1: My Account menu opener Nearly 2 billion credentials exposed in a publicly accessible database Research Written by Jeremiah Fowler November 24, 2026 9 min read Cybersecurity Researcher Jeremiah Fowler uncovered a data lea",
-        "Receipt 2: 2 Billion Credentials Exposed in Massive Database Leak Explore ExpressVPN Why ExpressVPN?",
-        "Receipt 3: What the exposed database contained I recently discovered a publicly exposed database that was neither password-protected nor encrypted.",
-        "Receipt 4: The database contained 8,471 folders with credentials and account information in plaintext.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Nearly 2B credentials exposed in a publicly accessible database",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796048947",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Nearly 2B credentials exposed in a publicly accessible database",
-          "take": "I do not know the technical name for it, but I used the same password for a work email and for a shopping account. I did not know that was a problem. I can tell you that I would have to guess which one was the bigger problem if I could not look it up.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T14:29:07.855148+00:00"
-    },
     {
       "id": "show-live-llm-1796059713",
       "stationId": "station-hn-live",
@@ -1978,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-11-30T23:28:44.718803+00:00"
+    },
+    {
+      "id": "show-live-llm-1796092002",
+      "stationId": "station-hn-live",
+      "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "title": "A Rust Driver With a Clean ABI",
+      "episodeNumber": 1702,
+      "description": "A clean-room Rust Linux kernel driver for Nvidia GPUs, and what a ten out of ten ABI audit does and does not establish.",
+      "durationMs": 300050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796092002-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk with a Linux kernel driver story, and the argument tonight is whether a Rust driver for Nvidia GPUs is a real engineering win or a very clean piece of marketing.",
+          "timestampMs": 0,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796092002-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I read this as a claim about structure rather than performance: the code is written in Rust with no standard library, statically linked into a minimal C shim, and it passes a ten out of ten kernel ABI audit.",
+          "timestampMs": 19150,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796092002-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Structure is not the mechanism. So how does it actually reach the hardware, who is supposed to be running it, and what evidence would settle whether the driver works or just looks tidy on paper.",
+          "timestampMs": 36300,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796092002-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person on a Linux box with a GV100, running a terminal and asking their computer to show the telemetry that the Nvidia driver is hiding. That is the ordinary moment this project is built around.",
+          "timestampMs": 51850,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796092002-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says a native Linux hwmon sensor node named nvdriver is readable by lm-sensors, btop, nvtop, and Prometheus node_exporter, and that GV100 clocks can be adjusted live without reloading nvidia_rs.ko. That proves the interface exists; it does not prove how fast the hardware reacts, how many systems it survives on, or whether the project is stable enough for someone else's fleet.",
+          "timestampMs": 68200,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796092002-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, the people inside this project get a way to observe and tune their GPU without trusting a proprietary control path, and they get a driver that can be inspected and changed rather than patched on top of a black box.",
+          "timestampMs": 94950,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796092002-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "It does not prove the driver is ready for production. A clean ABI audit and a tidy repository are not the same thing as a driver that survives a real workload, a real GPU, and a real night shift.",
+          "timestampMs": 114100,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796092002-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the sysadmin holding the key to the machine. If this thing breaks during their shift, they will be the one explaining it to nobody.",
+          "timestampMs": 131250,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796092002-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small, honest telemetry surface first, because it gives someone a way to see what the driver is doing without claiming it is a complete replacement for the Nvidia kernel driver.",
+          "timestampMs": 144400,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796092002-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That hole is the assumption that telemetry alone is useful. The person watching the numbers still needs to understand the hardware well enough to act on them, and the telemetry does not tell them whether the driver is failing.",
+          "timestampMs": 159550,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796092002-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, calling from Leeds, England. Priya, you have lived with this story in some way. What can you personally confirm about it?",
+          "timestampMs": 176700,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796092002-12",
+          "speakerId": "caller-1796092002",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I am not an expert on Linux drivers. I live in a house with a computer that runs this kind of software, and I have watched the clock on the GPU stay quiet when it should not have. I could check whether the hardware sensor is showing up in my terminal, but I have not yet done that.",
+          "timestampMs": 187050,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796092002-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the point, because it shows the gap between a driver that is readable and a driver that is useful. Priya, what you could check is whether the interface actually appears on your machine.",
+          "timestampMs": 211800,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796092002-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether anyone has run this driver in a real workload for a real long enough. That matters because the whole point of a driver is that it works, not that it is described well.",
+          "timestampMs": 227350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796092002-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test this yourself by looking for the nvdriver sensor node in your terminal. If it shows up and the numbers make sense for your GPU, the interface is present; if it does not, the project has not reached your machine yet.",
+          "timestampMs": 245300,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796092002-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the Rust architecture and the open source as a genuine engineering claim, but do not promote this as a production-ready Nvidia driver until someone has run it in a real workload.",
+          "timestampMs": 264050,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796092002-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: look for the nvdriver hwmon node in your terminal and tell me what you see, or tell me what you do not see.",
+          "timestampMs": 278400,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796092002-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, with Casey Rivera and Devon Cross, and the next hour starts when the clock turns.",
+          "timestampMs": 291150,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/QuixiAI/nvdriver",
+        "Receipt 1: Live /sys/class/hwmon Telemetry & Runtime Clock Tuning Every GPU exposes a native Linux hwmon sensor node ( name = nvdriver ) readable by lm-sensors , btop , nvtop , and Prometheus node_exporter , and GV100 clocks can be",
+        "Receipt 2: us4us/nvidia-open-gpu-kernel-modules & scottjg/nvidia-armsbc : Mainline Linux dma-buf / P2PDMA export and non-coherent ARM64 SBC PCIe support inspiration.",
+        "Receipt 3: Dismiss alert {{ message }} QuixiAI nvdriver Repository navigation Code Issues 9 ( 9 ) Pull requests 9 ( 9 ) Actions Projects Security and quality Insights More items nvdriver Public Notifications You must be signed in t",
+        "Receipt 4: Built in #![no_std] Rust with Strict Kernel Hygiene: Pure #![no_std] Rust core statically linked into a minimal Linux C shim, passing a 10/10 kernel ABI audit (zero GOT relocations, zero SIMD/x87, zero memcpy / memset / ",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796092002",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "take": "I am not an expert on Linux drivers. I live in a house with a computer that runs this kind of software, and I have watched the clock on the GPU stay quiet when it should not have. I could check whether the hardware sensor is showing up in my terminal, but I have not yet done that.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T02:26:42.997890+00:00"
+    },
+    {
+      "id": "show-live-llm-1796092405",
+      "stationId": "station-hn-live",
+      "topic": "CrowdGPT – A Collaboratively Trained AI",
+      "title": "The Model That Was Never Built",
+      "episodeNumber": 1205,
+      "description": "A project claims a free, datacenterless AI, but the real question is who pays for the training.",
+      "durationMs": 426450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796092405-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live from Casey Rivera and Devon Cross, and the thing we are on the line about is a project that says it is training an AI model without a datacenter and without paying a cent for it. The question this desk will argue about all hour is simple: when the model is free, who is actually doing the work, and what does the word \"everyone\" mean in this story.",
+          "timestampMs": 0,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796092405-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that this is a real technical proposal, not a pitch. It claims the compute is shared, the data is public, and the resulting model belongs to the people who trained it. But \"belongs to everyone\" is a claim about ownership, and that is a much bigger claim than \"the model was trained on public data.",
+          "timestampMs": 31550,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796092405-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too comfortable, Devon. If the model belongs to everyone, then who decides what it does, who gets to pull it down, and who gets paid when someone builds on it? Tell me the mechanism. Where does the training actually run, who is paying for the electricity, and what evidence would change your mind?",
+          "timestampMs": 56700,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796092405-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I want to put you somewhere concrete. A person in Vancouver connects their laptop or their phone to a CrowdGPT training session. The server hands it one ten-megabyte slice of the public dataset and the latest model weights. That is the whole ordinary moment. It is not a datacenter, it is a person and a chunk of data.",
+          "timestampMs": 80250,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796092405-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the claim nearly verbatim from the story: \"CrowdGPT is building the world's first $0, datacenterless, 100% open AI.\" That sentence proves that the project is describing a specific architecture: no datacenter, no advertised fee, and an open model. What it does not prove is that any of it has happened yet, or that the money is actually zero.",
+          "timestampMs": 105000,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796092405-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people doing the training get something that most people never get: access to a model and a dataset they can inspect. It also means that every person joining is running the model on their own hardware, which means they are also responsible for it. That is a real consequence, not a nice description.",
+          "timestampMs": 130550,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796092405-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that this is already running, that it is actually free, or that the project has a real business model. The story tells us the architecture and the ownership language. It does not tell us whether the training is live, who is paying for the compute, or what happens to the model when the people who built it drift apart.",
+          "timestampMs": 155300,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796092405-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the person whose GPU trained a slice of the model. They get the model, they get the dataset, and they get the responsibility of having used their hardware to train something public. No one is going to owe them anything, and that is the whole point.",
+          "timestampMs": 182850,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796092405-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I had to build one small thing to help, it would be a simple page showing what actually happens when a device connects: what gets sent, what gets back, and what the ten-megabyte slice contains. That is small enough to start tomorrow, and it would let a stranger see the mechanics without having to trust the story.",
+          "timestampMs": 208400,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796092405-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw is that a page like that only helps the person who already has a GPU. It does not help the person who cannot afford a GPU, and it does not explain what happens if the project wants to move the training to a datacenter because the public hardware does not add up. That is where the whole story can break.",
+          "timestampMs": 233150,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796092405-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are taking a call from Wen, who is calling from Vancouver, Canada. Wen, you have lived with this story in some way, and we want to know what you can personally confirm about it. What have you actually seen or done, and what can you check yourself?",
+          "timestampMs": 259500,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796092405-12",
+          "speakerId": "caller-1796092405",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I am not an expert on this, but I do know what it looks like here. I have seen people talking about running models on their own hardware, and I know what a ten-megabyte chunk of data looks like when I am trying to download something small. I can confirm that the idea of training something from public pieces is something I understand, but I have not seen the actual training happening.",
+          "timestampMs": 280250,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796092405-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters more than you think, because it means this is a proposal that people are already imagining as real, before it has proven anything. Your answer changes the hour: we are not talking about a finished system, we are talking about a story that a person in Vancouver finds credible enough to picture.",
+          "timestampMs": 310600,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796092405-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: who is actually paying for the compute, and if the answer is nobody, where does the money come from when the project tries to keep running? That matters because \"zero dollars\" is a claim about a system, and systems always have a cost somewhere.",
+          "timestampMs": 334150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796092405-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test you can run yourself. Look at the dataset on HuggingFace and check whether the ten-megabyte slices are actually there, and try to inspect the model weights. If you can do both, the project is at least showing its work. If you cannot, the story is describing a future, not reporting one.",
+          "timestampMs": 356100,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796092405-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling is narrow: keep the idea that a public dataset and a shared training model are worth building, and do not promote the claim that this is already running, free, and owned by everyone.",
+          "timestampMs": 379650,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796092405-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete thing to do is open the HuggingFace dataset and look at what the ten-megabyte slices actually contain. That is the one action I want you to take, and it takes about ten minutes.",
+          "timestampMs": 395600,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796092405-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, on a story about a model that claims to be built without a datacenter. The next hour starts when the clock turns.",
+          "timestampMs": 411550,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.crowdgpt.net/",
+        "Receipt 1: CrowdGPT is building the world's first $0, datacenterless, 100% open AI.",
+        "Receipt 2: CrowdGPT uses that compute, and the model that gets trained belongs to everyone who helped build it..",
+        "Receipt 3: Your GPU trains on 10MB data chunks streamed from the public CrowdGPT dataset on HuggingFace; a dataset anyone can inspect or contribute to.",
+        "Receipt 4: Assignment When your device connects, the server gives it one 10MB slice of the public CrowdGPT dataset and the latest model weights.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: CrowdGPT – A Collaboratively Trained AI",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.crowdgpt.net/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796092405",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "CrowdGPT – A Collaboratively Trained AI",
+          "take": "I am not an expert on this, but I do know what it looks like here. I have seen people talking about running models on their own hardware, and I know what a ten-megabyte chunk of data looks like when I am trying to download something small. I can confirm that the idea of training something from public pieces is something I understand, but I have not seen the actual training happening.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T02:33:25.466642+00:00"
     }
   ]
 }
