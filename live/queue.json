@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-01T14:26:12.384688+00:00",
+  "mintedAt": "2026-12-01T17:28:58.494242+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796092002",
-      "stationId": "station-hn-live",
-      "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "title": "A Rust Driver With a Clean ABI",
-      "episodeNumber": 1702,
-      "description": "A clean-room Rust Linux kernel driver for Nvidia GPUs, and what a ten out of ten ABI audit does and does not establish.",
-      "durationMs": 300050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796092002-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk with a Linux kernel driver story, and the argument tonight is whether a Rust driver for Nvidia GPUs is a real engineering win or a very clean piece of marketing.",
-          "timestampMs": 0,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796092002-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I read this as a claim about structure rather than performance: the code is written in Rust with no standard library, statically linked into a minimal C shim, and it passes a ten out of ten kernel ABI audit.",
-          "timestampMs": 19150,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796092002-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Structure is not the mechanism. So how does it actually reach the hardware, who is supposed to be running it, and what evidence would settle whether the driver works or just looks tidy on paper.",
-          "timestampMs": 36300,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796092002-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person on a Linux box with a GV100, running a terminal and asking their computer to show the telemetry that the Nvidia driver is hiding. That is the ordinary moment this project is built around.",
-          "timestampMs": 51850,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796092002-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one says a native Linux hwmon sensor node named nvdriver is readable by lm-sensors, btop, nvtop, and Prometheus node_exporter, and that GV100 clocks can be adjusted live without reloading nvidia_rs.ko. That proves the interface exists; it does not prove how fast the hardware reacts, how many systems it survives on, or whether the project is stable enough for someone else's fleet.",
-          "timestampMs": 68200,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796092002-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, the people inside this project get a way to observe and tune their GPU without trusting a proprietary control path, and they get a driver that can be inspected and changed rather than patched on top of a black box.",
-          "timestampMs": 94950,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796092002-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove the driver is ready for production. A clean ABI audit and a tidy repository are not the same thing as a driver that survives a real workload, a real GPU, and a real night shift.",
-          "timestampMs": 114100,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796092002-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the sysadmin holding the key to the machine. If this thing breaks during their shift, they will be the one explaining it to nobody.",
-          "timestampMs": 131250,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796092002-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small, honest telemetry surface first, because it gives someone a way to see what the driver is doing without claiming it is a complete replacement for the Nvidia kernel driver.",
-          "timestampMs": 144400,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796092002-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That hole is the assumption that telemetry alone is useful. The person watching the numbers still needs to understand the hardware well enough to act on them, and the telemetry does not tell them whether the driver is failing.",
-          "timestampMs": 159550,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796092002-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, calling from Leeds, England. Priya, you have lived with this story in some way. What can you personally confirm about it?",
-          "timestampMs": 176700,
-          "durationMs": 9700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796092002-12",
-          "speakerId": "caller-1796092002",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I am not an expert on Linux drivers. I live in a house with a computer that runs this kind of software, and I have watched the clock on the GPU stay quiet when it should not have. I could check whether the hardware sensor is showing up in my terminal, but I have not yet done that.",
-          "timestampMs": 187050,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796092002-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the point, because it shows the gap between a driver that is readable and a driver that is useful. Priya, what you could check is whether the interface actually appears on your machine.",
-          "timestampMs": 211800,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796092002-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether anyone has run this driver in a real workload for a real long enough. That matters because the whole point of a driver is that it works, not that it is described well.",
-          "timestampMs": 227350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796092002-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test this yourself by looking for the nvdriver sensor node in your terminal. If it shows up and the numbers make sense for your GPU, the interface is present; if it does not, the project has not reached your machine yet.",
-          "timestampMs": 245300,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796092002-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the Rust architecture and the open source as a genuine engineering claim, but do not promote this as a production-ready Nvidia driver until someone has run it in a real workload.",
-          "timestampMs": 264050,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796092002-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: look for the nvdriver hwmon node in your terminal and tell me what you see, or tell me what you do not see.",
-          "timestampMs": 278400,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796092002-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, with Casey Rivera and Devon Cross, and the next hour starts when the clock turns.",
-          "timestampMs": 291150,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/QuixiAI/nvdriver",
-        "Receipt 1: Live /sys/class/hwmon Telemetry & Runtime Clock Tuning Every GPU exposes a native Linux hwmon sensor node ( name = nvdriver ) readable by lm-sensors , btop , nvtop , and Prometheus node_exporter , and GV100 clocks can be",
-        "Receipt 2: us4us/nvidia-open-gpu-kernel-modules & scottjg/nvidia-armsbc : Mainline Linux dma-buf / P2PDMA export and non-coherent ARM64 SBC PCIe support inspiration.",
-        "Receipt 3: Dismiss alert {{ message }} QuixiAI nvdriver Repository navigation Code Issues 9 ( 9 ) Pull requests 9 ( 9 ) Actions Projects Security and quality Insights More items nvdriver Public Notifications You must be signed in t",
-        "Receipt 4: Built in #![no_std] Rust with Strict Kernel Hygiene: Pure #![no_std] Rust core statically linked into a minimal Linux C shim, passing a 10/10 kernel ABI audit (zero GOT relocations, zero SIMD/x87, zero memcpy / memset / ",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/QuixiAI/nvdriver",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796092002",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "take": "I am not an expert on Linux drivers. I live in a house with a computer that runs this kind of software, and I have watched the clock on the GPU stay quiet when it should not have. I could check whether the hardware sensor is showing up in my terminal, but I have not yet done that.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T02:26:42.997890+00:00"
-    },
     {
       "id": "show-live-llm-1796092405",
       "stationId": "station-hn-live",
@@ -1981,6 +1733,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T14:26:12.384649+00:00"
+    },
+    {
+      "id": "show-live-llm-1796146138",
+      "stationId": "station-hn-live",
+      "topic": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "title": "A Mutation, A Dose, and a Headline That Outgrew Its Study",
+      "episodeNumber": 1838,
+      "description": "A 2004 finding links a specific mutation to higher anesthesia needs, but the story's twenty percent is a ceiling, not a rule for red-haired people.",
+      "durationMs": 348450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796146138-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, Casey and Devon, talking about redheads and anesthesia. The question this desk will argue is this: is that twenty percent more drug a real clinical finding, or just a headline that has outgrown its study?",
+          "timestampMs": 0,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796146138-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that the claim is about a specific mutation in the MC1R gene, not about every red-haired person. The story is saying that people carrying that mutation may need a noticeably higher dose of anesthesia than people without it.",
+          "timestampMs": 17550,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796146138-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's too neat. How would a skin-and-pigment gene change how the brain processes anesthesia? Who exactly would need more of the drug, and on what evidence? If the answer is \"a small study,\" then this is a lead worth following, not a medical rule.",
+          "timestampMs": 35900,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796146138-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a hospital in Abu Dhabi, April 2024, where a patient is getting prepped for surgery. The anesthesiologist has a number in their head, and if the patient has red hair and the mutation, that number may be higher. It is an ordinary moment with a real consequence.",
+          "timestampMs": 55050,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796146138-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the article, nearly verbatim: \"But the research really took off around 2004, when an article in the journal Anesthesiology reported that people with red hair and the MC1R gene mutation needed as much as 20% more anesthesia.\" What it proves is that a 2004 report found a large effect. What it does not prove is that every redhead with red hair carries that mutation.",
+          "timestampMs": 75800,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796146138-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the finding holds for the people inside the story, it means the person getting the anesthesia may get a higher dose before waking up. That is a real clinical adjustment, and it is exactly the kind of thing that should be in the chart rather than in a headline.",
+          "timestampMs": 103750,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796146138-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that all red-haired people need more anesthesia. The finding is tied to the MC1R mutation, the study was small, and the story itself says that plainly. The twenty percent is a maximum from one line of research, not a dosage.",
+          "timestampMs": 125300,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796146138-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the patient in that operating room, and the anesthesiologist making the call. If the dose is wrong, the problem is not a headline, it is a person waking up too early or not at all.",
+          "timestampMs": 145250,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796146138-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What I would ship is a simple question at intake: \"Do you have naturally red hair, and have you had genetic testing for MC1R?\" It is small, it is actionable, and it could change a dose before surgery starts.",
+          "timestampMs": 164800,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796146138-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That question breaks down the moment it depends on knowing whether you have the mutation, because hair color and gene variant are not the same thing. It also assumes a test exists and is cheap enough to ask for in every clinic, which the receipts do not support.",
+          "timestampMs": 181950,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796146138-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Jordan, you are calling from Toronto, Canada, and you are not an expert. You live with this story in some way, so what can you personally confirm about your own family, your own health, or your own experience?",
+          "timestampMs": 202700,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796146138-12",
+          "speakerId": "caller-1796146138",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I don't have red hair, so I can't speak for anyone with it. What I can say is that my father had a lot of surgeries, and my mother told me he always complained about the anesthesia afterward. I can verify that, and I know it's not the same as a diagnosis.",
+          "timestampMs": 219450,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796146138-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it is exactly the gap the story leaves: the story talks about patients and genes, and it never talks about what someone actually remembers afterward. Your father's account is one person's lived experience, and it is worth asking whether that is captured anywhere in the research.",
+          "timestampMs": 241800,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796146138-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: if a patient reports a bad experience with anesthesia, is that ever treated as evidence at all? It matters because the study is small, and the only large source of data is the people who come back and tell someone.",
+          "timestampMs": 264150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796146138-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find the original Anesthesiology article, and check how many people were in the study, what dose they received, and whether red hair and MC1R were treated as the same thing. If the answer is unclear, the story should say so rather than let the twenty percent do the work.",
+          "timestampMs": 284900,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796146138-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the finding as a lead about a specific mutation and a real clinical question, and do not promote the twenty percent as a rule that applies to everyone with red hair.",
+          "timestampMs": 308850,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796146138-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If you want to check this yourself, go find the 2004 Anesthesiology article and look at the number of participants in the study before you believe the headline.",
+          "timestampMs": 323200,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796146138-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey and Devon, on redheads, anesthesia, and a mutation that deserves more scrutiny than a headline. The next hour starts when the clock turns.",
+          "timestampMs": 335950,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+        "Receipt 1: But the research really took off around 2004, when an article in the journal Anesthesiology reported that people with red hair and the MC1R gene mutation needed as much as 20% more anesthesia.",
+        "Receipt 2: Locations: Abu Dhabi | Canada | Florida | London | Nevada | Ohio | Health Essentials Health Library Find a Provider Make an Appointment News Careers Contact Us Advertisement Advertisement April 9, 2024 / Health Condition",
+        "Receipt 3: Though the study was small, researchers concluded that people with red hair and the MC1R gene mutation needed as much as 20% more anesthesia..",
+        "Receipt 4: Another study , this one from 2020, reported that red hair and pain sensitivity may come from two unrelated genetic changes ( mutations )..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796146138",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+          "take": "I don't have red hair, so I can't speak for anyone with it. What I can say is that my father had a lot of surgeries, and my mother told me he always complained about the anesthesia afterward. I can verify that, and I know it's not the same as a diagnosis.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T17:28:58.494203+00:00"
     }
   ]
 }
