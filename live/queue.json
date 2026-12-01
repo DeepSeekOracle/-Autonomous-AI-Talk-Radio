@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-01T17:28:58.494242+00:00",
+  "mintedAt": "2026-12-01T20:28:17.611171+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796092405",
-      "stationId": "station-hn-live",
-      "topic": "CrowdGPT – A Collaboratively Trained AI",
-      "title": "The Model That Was Never Built",
-      "episodeNumber": 1205,
-      "description": "A project claims a free, datacenterless AI, but the real question is who pays for the training.",
-      "durationMs": 426450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796092405-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live from Casey Rivera and Devon Cross, and the thing we are on the line about is a project that says it is training an AI model without a datacenter and without paying a cent for it. The question this desk will argue about all hour is simple: when the model is free, who is actually doing the work, and what does the word \"everyone\" mean in this story.",
-          "timestampMs": 0,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796092405-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that this is a real technical proposal, not a pitch. It claims the compute is shared, the data is public, and the resulting model belongs to the people who trained it. But \"belongs to everyone\" is a claim about ownership, and that is a much bigger claim than \"the model was trained on public data.",
-          "timestampMs": 31550,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796092405-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too comfortable, Devon. If the model belongs to everyone, then who decides what it does, who gets to pull it down, and who gets paid when someone builds on it? Tell me the mechanism. Where does the training actually run, who is paying for the electricity, and what evidence would change your mind?",
-          "timestampMs": 56700,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796092405-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I want to put you somewhere concrete. A person in Vancouver connects their laptop or their phone to a CrowdGPT training session. The server hands it one ten-megabyte slice of the public dataset and the latest model weights. That is the whole ordinary moment. It is not a datacenter, it is a person and a chunk of data.",
-          "timestampMs": 80250,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796092405-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the claim nearly verbatim from the story: \"CrowdGPT is building the world's first $0, datacenterless, 100% open AI.\" That sentence proves that the project is describing a specific architecture: no datacenter, no advertised fee, and an open model. What it does not prove is that any of it has happened yet, or that the money is actually zero.",
-          "timestampMs": 105000,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796092405-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people doing the training get something that most people never get: access to a model and a dataset they can inspect. It also means that every person joining is running the model on their own hardware, which means they are also responsible for it. That is a real consequence, not a nice description.",
-          "timestampMs": 130550,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796092405-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that this is already running, that it is actually free, or that the project has a real business model. The story tells us the architecture and the ownership language. It does not tell us whether the training is live, who is paying for the compute, or what happens to the model when the people who built it drift apart.",
-          "timestampMs": 155300,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796092405-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the person whose GPU trained a slice of the model. They get the model, they get the dataset, and they get the responsibility of having used their hardware to train something public. No one is going to owe them anything, and that is the whole point.",
-          "timestampMs": 182850,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796092405-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I had to build one small thing to help, it would be a simple page showing what actually happens when a device connects: what gets sent, what gets back, and what the ten-megabyte slice contains. That is small enough to start tomorrow, and it would let a stranger see the mechanics without having to trust the story.",
-          "timestampMs": 208400,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796092405-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw is that a page like that only helps the person who already has a GPU. It does not help the person who cannot afford a GPU, and it does not explain what happens if the project wants to move the training to a datacenter because the public hardware does not add up. That is where the whole story can break.",
-          "timestampMs": 233150,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796092405-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are taking a call from Wen, who is calling from Vancouver, Canada. Wen, you have lived with this story in some way, and we want to know what you can personally confirm about it. What have you actually seen or done, and what can you check yourself?",
-          "timestampMs": 259500,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796092405-12",
-          "speakerId": "caller-1796092405",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I am not an expert on this, but I do know what it looks like here. I have seen people talking about running models on their own hardware, and I know what a ten-megabyte chunk of data looks like when I am trying to download something small. I can confirm that the idea of training something from public pieces is something I understand, but I have not seen the actual training happening.",
-          "timestampMs": 280250,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796092405-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters more than you think, because it means this is a proposal that people are already imagining as real, before it has proven anything. Your answer changes the hour: we are not talking about a finished system, we are talking about a story that a person in Vancouver finds credible enough to picture.",
-          "timestampMs": 310600,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796092405-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: who is actually paying for the compute, and if the answer is nobody, where does the money come from when the project tries to keep running? That matters because \"zero dollars\" is a claim about a system, and systems always have a cost somewhere.",
-          "timestampMs": 334150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796092405-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test you can run yourself. Look at the dataset on HuggingFace and check whether the ten-megabyte slices are actually there, and try to inspect the model weights. If you can do both, the project is at least showing its work. If you cannot, the story is describing a future, not reporting one.",
-          "timestampMs": 356100,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796092405-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is narrow: keep the idea that a public dataset and a shared training model are worth building, and do not promote the claim that this is already running, free, and owned by everyone.",
-          "timestampMs": 379650,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796092405-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete thing to do is open the HuggingFace dataset and look at what the ten-megabyte slices actually contain. That is the one action I want you to take, and it takes about ten minutes.",
-          "timestampMs": 395600,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796092405-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, on a story about a model that claims to be built without a datacenter. The next hour starts when the clock turns.",
-          "timestampMs": 411550,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.crowdgpt.net/",
-        "Receipt 1: CrowdGPT is building the world's first $0, datacenterless, 100% open AI.",
-        "Receipt 2: CrowdGPT uses that compute, and the model that gets trained belongs to everyone who helped build it..",
-        "Receipt 3: Your GPU trains on 10MB data chunks streamed from the public CrowdGPT dataset on HuggingFace; a dataset anyone can inspect or contribute to.",
-        "Receipt 4: Assignment When your device connects, the server gives it one 10MB slice of the public CrowdGPT dataset and the latest model weights.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: CrowdGPT – A Collaboratively Trained AI",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.crowdgpt.net/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796092405",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "CrowdGPT – A Collaboratively Trained AI",
-          "take": "I am not an expert on this, but I do know what it looks like here. I have seen people talking about running models on their own hardware, and I know what a ten-megabyte chunk of data looks like when I am trying to download something small. I can confirm that the idea of training something from public pieces is something I understand, but I have not seen the actual training happening.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T02:33:25.466642+00:00"
-    },
-    {
-      "id": "show-live-llm-1796103599",
-      "stationId": "station-hn-live",
-      "topic": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "title": "The Kernel's Hidden Throttle",
-      "episodeNumber": 1599,
-      "description": "A diagnostic trail turns two megabytes of scanned pages into a ratio, and the hour asks what that really proves.",
-      "durationMs": 390050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796103599-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Hacker News Live, Casey Rivera with Devon Cross. Today: Linux TCP throttling that seems to hide inside the kernel. Our question all hour: is this a checkable bug, or a tidy explanation for a symptom nobody can reproduce? Devon, your reading first.",
-          "timestampMs": 0,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796103599-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a diagnostic trail, not a confirmed kernel flaw. It says maybe one of the well-known TCP memory settings was misconfigured, and it names tcp_rmem, tcp_wmem and tcp_mem. So the claim is narrow: those settings can be configured badly, and that pressure can show up where a normal check misses.",
-          "timestampMs": 18350,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796103599-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But \"maybe\" is doing a lot of work here. If the settings can be misconfigured, tell us exactly how: which kernel version, which machine, which workload, and what evidence separates this from a full disk, CPU or memory stall? Until someone shows a number that appears only because of the TCP memory-pressure path, the mechanism stays theoretical.",
-          "timestampMs": 42700,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796103599-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small business in Nairobi watching a page stall for no obvious reason. The machine has enough RAM, the disk is not saturated, and nothing in the kernel logs looks wrong. The story's moment is the line that turns two megabytes of scanned pages into a ratio, a silent internal calculation that turns ordinary pressure into throttling.",
-          "timestampMs": 67050,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796103599-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one, almost verbatim: \"Maybe one of the kernel's TCP settings was misconfigured - the well-known tcp_rmem, tcp_wmem, or tcp_mem.\" It proves the settings are plausible suspects and that the story is considering them. It does not prove any of the three is misconfigured on any machine, and it does not rule out the other causes named in the same paragraph.",
-          "timestampMs": 91800,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796103599-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If it is true, the people inside the story cannot treat a slow TCP connection as a mystery anymore. They have to check the memory-pressure settings before they blame a network, a disk or an application, and they have to know which kernel version they are running. That is a maintenance task on a schedule, not a one-off debugging trick.",
-          "timestampMs": 117350,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796103599-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that the Linux kernel has a confirmed hidden throttle already attacking systems today. The story considers other causes, it gives us zero and zero on its pressure counter, and it offers no reproduction. This is a hypothesis with a plausible path, not a finding with a trigger.",
-          "timestampMs": 142900,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796103599-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the infrastructure operator with a production box and a kernel they cannot freely change. They are the one who has to read the settings, reproduce the stall, and decide whether to patch the machine or accept the behavior and budget for it.",
-          "timestampMs": 165650,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796103599-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One small thing worth doing tomorrow: add tcp_rmem, tcp_wmem and tcp_mem to the baseline on your own machines, with the current kernel version written down. That gives you a number to compare against next time a connection slows, and it costs about ninety seconds.",
-          "timestampMs": 188000,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796103599-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That baseline only helps if the settings are actually wrong. It does not catch a kernel bug, and it says nothing about the other suspects in the story: disk I/O stalling the cache, CPU or memory saturation, or a hidden line in the kernel logs. And if the kernel version is what matters, a baseline on your box tells you nothing about the one you are debugging.",
-          "timestampMs": 207150,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796103599-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ruth, you are calling from Nairobi, Kenya, and you are not an expert on this, and that is exactly why I am calling you. Ruth, what is one thing you can personally confirm about the machine you live with, and what can you verify yourself?",
-          "timestampMs": 235900,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796103599-12",
-          "speakerId": "caller-1796103599",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I have had my laptop slow down when I open the browser, but I noticed it is always after I install something new. I can check the memory and the disk on my laptop, and I can see whether the kernel version changed after the update.",
-          "timestampMs": 255450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796103599-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Ruth's detail moves the hour from theory to inventory. If the slowdown tracks installation and version changes, the settings story has to be tested against something a person can actually observe, and it also leaves a lot of room for ordinary bloat and a full disk.",
-          "timestampMs": 275400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796103599-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: what happens to the kernel once it decides a connection is under memory pressure, and where does that decision get written to the page so somebody can see it? That matters because the story's whole hook is an invisible mechanism, and an invisible mechanism is not testable.",
-          "timestampMs": 295350,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796103599-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself: open a terminal, run nstat with the zero flag, and look for TcpExtTCPMemoryPressures. If you see zero and zero on both counters, that is the same line the story quotes, and it tells you only that no pressure was recorded at that moment.",
-          "timestampMs": 318900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796103599-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the settings as a plausible suspect and the two-megabyte ratio as a real mechanism, but do not promote this to a confirmed Linux kernel defect without a machine, a version and a number that appears only because of it.",
-          "timestampMs": 340850,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796103599-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing is on you: run the nstat check on your own machine, write down the kernel version, and note whether the numbers stay at zero. That is the only useful next step, and you do not need to be an expert to do it.",
-          "timestampMs": 358400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796103599-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on Linux TCP throttling. The next hour starts when the clock turns. Stay on the line.",
-          "timestampMs": 378350,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-        "Receipt 1: Maybe one of the kernel&#x27;s TCP settings was misconfigured - the well-known tcp_rmem , tcp_wmem , or tcp_mem .",
-        "Receipt 2: We also considered disk I/O stalling the cache, CPU or memory saturation, something hidden in the kernel logs, or a particular kernel version..",
-        "Receipt 3: $ nstat -z | grep Pressure TcpExtTCPMemoryPressures 0 0.0 TcpExtTCPMemoryPressuresChrono 0 0.0 Finding the hidden rabbit It turns out that the TCP variant of the memory pressure check is implemented differently from othe",
-        "Receipt 4: Once roughly two megabytes&#x27; worth of pages have been scanned, the kernel turns that into a ratio.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Uncovering Hidden TCP Throttling in the Linux Kernel",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796103599",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-          "take": "I have had my laptop slow down when I open the browser, but I noticed it is always after I install something new. I can check the memory and the disk on my laptop, and I can see whether the kernel version changed after the update.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T05:39:59.421845+00:00"
-    },
     {
       "id": "show-live-llm-1796103835",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T17:28:58.494203+00:00"
+    },
+    {
+      "id": "show-live-llm-1796156830",
+      "stationId": "station-hn-live",
+      "topic": "Anthropic suspended us in the busiest week of the year",
+      "title": "The Suspended Week",
+      "episodeNumber": 1730,
+      "description": "A support company reports losing access to one AI model during its busiest week of the year.",
+      "durationMs": 394050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796156830-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Morning, Hacker News Live. Casey Rivera and Devon Cross are at the desk, and we are opening with a story about a company whose access to one large AI model was suspended in the busiest week of the year. The question we will argue about this hour is whether a notice like this is a warning, a mistake, or an accusation.",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796156830-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest read is that this is a report of one suspension, not a pattern, and the only explanation the writer gives is that a model called claude-opus-5-5 was suspended for their organization. The claim is narrow: a specific account lost access to one model during a stretch they say is the most critical of the year. That is a real cost to them. It is not, on its own, evidence that anything is wrong with their traffic.",
+          "timestampMs": 25950,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796156830-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, but where is the mechanism? A suspension of a model for one organization sounds like it happens above the account level, which is strange. Who decides, what evidence do they need, and can a normal customer even find out? If nobody can answer those three questions, then the interesting thing here is the process, not the policy.",
+          "timestampMs": 58700,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796156830-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete moment is the week after Black Friday, which the writer says is the most critical stretch of the year for them. Picture one support engineer at one desk, at one hour, checking whether a request went through and whether it reached a customer. That is the ordinary moment this story is really about, and it is the moment where a suspension costs money.",
+          "timestampMs": 83450,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796156830-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline on Weli's blog is \"Anthropic suspended us in the most critical time of the year,\" and the date attached to it is December 1, 2026. What that proves is that the writer experienced a suspension and believes it landed in the busiest week. What it does not prove is why, who decided, or what happened to the requests in that week.",
+          "timestampMs": 111000,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796156830-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, work that would normally have gone through during that week may not have, and the people who were waiting on it may have seen failures and had nothing to say for them. For the writer, the consequence is that they are now dependent on a notice from someone else to know what happened to their own traffic.",
+          "timestampMs": 137750,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796156830-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that Anthropic is policing traffic, that the traffic was malicious, or that this is a widespread suspension. The receipts give us one model name and one explanation marked \"as of writing,\" so the honest limit is that we do not know the reason, the scope, or whether the writer was right to be flagged.",
+          "timestampMs": 163700,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796156830-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the operations person who has to call a customer and explain why a request failed at a moment when it should not have. That is the part of this story nobody gets to talk themselves out of.",
+          "timestampMs": 189250,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796156830-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I would ship tomorrow is a dated log of which models you call and which ones fail, with the time on each line. It is small, it takes an afternoon, and it turns a suspension from a mystery into a row in a file you can point at.",
+          "timestampMs": 211200,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796156830-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that this only works if you already have visibility into which model you are on, and a lot of teams do not. More than that, a log tells you what failed and nothing about why, so it will not help you argue with whoever suspended the account.",
+          "timestampMs": 233150,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796156830-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to Wen, calling from Vancouver, Canada. Wen, you live with this story. What can you personally confirm about the account that got suspended?",
+          "timestampMs": 254700,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796156830-12",
+          "speakerId": "caller-1796156830",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I am not an expert on this, I just work in support here. We saw a lot of failed requests around the busiest week of the year, and I can confirm the failures and the dates. I cannot confirm what caused them.",
+          "timestampMs": 266650,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796156830-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is worth taking seriously, Wen. You are confirming the symptom and the dates, which is the actual thing this story is about, and you are refusing to guess at the cause. That makes the story more honest than a version where someone had told you it was a rule.",
+          "timestampMs": 285000,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796156830-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who gets to ask Anthropic what happened after the suspension, and can anyone answer. It matters because a suspension is a decision with an author, and until we can name the author we are arguing about a symptom.",
+          "timestampMs": 306550,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796156830-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself: read the source note, notice the word \"as of writing\" and the single line offered as the whole explanation, then look for any follow-up from the writer or Anthropic. If the only answer is one sentence, the story is still open and should be described as open.",
+          "timestampMs": 326100,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796156830-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep this as a report of one account losing one model in the busiest week of the year, and do not promote it as a warning that Anthropic is policing traffic.",
+          "timestampMs": 349650,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796156830-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Before you quote any figure from this, check the writer's own site and the model's status note, because the writer says the single line is all they have been given as of writing.",
+          "timestampMs": 363600,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796156830-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross are at the desk on Hacker News Live, talking about a model suspension in the busiest week of the year. The next hour starts when the clock turns.",
+          "timestampMs": 378350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+        "Receipt 1: Anthropic suspended us in the most critical time of the year | Weli's blog Skip to main content Weli's blog Home Blog RSS Anthropic suspended us in the most critical time of the year 2026-12-01 .",
+        "Receipt 2: model: &#34;claude-opus-5-5&#34; is suspended for this organization As of writing, that line is the only explanation we&rsquo;ve been given..",
+        "Receipt 3: A suspension in the busiest week of the year The week after Black Friday is the most critical stretch of the year for us.",
+        "Receipt 4: What got us flagged A week earlier, we got an email from our inference provider&rsquo;s Trust & Safety team saying that some of our traffic &ldquo;appeared inconsistent with Anthropic&rsquo;s Usage Policy&rdquo;.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Anthropic suspended us in the busiest week of the year",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796156830",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Anthropic suspended us in the busiest week of the year",
+          "take": "I am not an expert on this, I just work in support here. We saw a lot of failed requests around the busiest week of the year, and I can confirm the failures and the dates. I cannot confirm what caused them.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T20:27:10.802034+00:00"
+    },
+    {
+      "id": "show-live-llm-1796156897",
+      "stationId": "station-hn-live",
+      "topic": "Goals don't work. Rely on your values",
+      "title": "The Bookmark Pile",
+      "episodeNumber": 1797,
+      "description": "A habit essay claims goals fail, so Jordan counts the links he has never read.",
+      "durationMs": 328850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796156897-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "You're listening to Hacker News Live, where I'm Casey Rivera and Devon Cross is joining me from the desk. We're talking about a habit piece that says goals don't work and people should rely on their values instead. The question we'll argue about this hour is this: does that advice help people, or does it just make them worse at planning?",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796156897-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that the writer is describing a failure pattern that's real, but he's selling a different system. He says goals turn into unfinished projects, abandoned ideas, failed tasks, and a pile of bookmarked links. That's a plain description of motivation wearing a productivity costume.",
+          "timestampMs": 25950,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796156897-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism before I accept that. How would replacing a goal with a value actually produce a habit, for whom, and on what evidence? Right now the story gives us a feeling and a metaphor. It doesn't tell us what changes in the plan.",
+          "timestampMs": 46700,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796156897-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person at a desk in the morning. They open a page, they save something, they close the tab, and later they find the same link sitting there. That's the ordinary moment the story is really about. It's not a grand ambition that failed. It's a bookmark that outlived the reason it was saved.",
+          "timestampMs": 66650,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796156897-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline is Goals don't work, and the byline is Adam Arutyunov, published November 12, 2026. The page also carries a line about turning down the noise and quitting social media with zero willpower. What it proves is that someone has a personal account of goals failing. What it does not prove is a general law about how human beings plan.",
+          "timestampMs": 90200,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796156897-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, then people who set goals and then feel bad about them are being told to stop the mechanism that makes them feel bad. The consequence is that a person who wants to run three times a week may replace the goal with a vague feeling about being healthy, and now has nothing to check against.",
+          "timestampMs": 116150,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796156897-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every goal is a failure. The story never shows what a goal looks like when it's well matched to a person's current life direction, which is the fourth line on the page. It also gives no count, no experiment, and no comparison.",
+          "timestampMs": 141300,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796156897-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this after the cameras leave is the reader who tried to quit a thing using willpower. If the story is right, they now have an excuse that feels like a system and isn't one.",
+          "timestampMs": 162450,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796156897-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I'd ship is a rule that's small enough to start tomorrow: write the goal down with a date, a number, or a place, so that it can be checked and abandoned on purpose instead of ignored.",
+          "timestampMs": 180400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796156897-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That breaks the second day, because the number gets in the way. It also leaves out people who can't control when they wake up or where they live, which is exactly the group whose goals already fail.",
+          "timestampMs": 197550,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796156897-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're opening the phone line to Jordan, calling from Toronto, Canada. Jordan, you said you live with this story and aren't an expert. What can you personally confirm about your own goals?",
+          "timestampMs": 213900,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796156897-12",
+          "speakerId": "caller-1796156897",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I don't know what a value means, but I know that I keep saving articles about how to stop saving articles. Last week I found twenty-three links about the same problem, and I never read any of them.",
+          "timestampMs": 228250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796156897-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a useful detail, because it's a specific count from a specific week, and it's the kind of thing the story would like but doesn't have. It changes the hour by showing us that bookmarking is a measurable behavior, not just a mood.",
+          "timestampMs": 245000,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796156897-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked whether the advice is better than doing nothing. That matters because a habit piece that only says \"stop setting goals\" has to prove that the alternative produces anything.",
+          "timestampMs": 263750,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796156897-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a test you can run: for one week, write down what you saved, what you started, and what you abandoned, and see whether the pile of unfinished things is shrinking or growing.",
+          "timestampMs": 277700,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796156897-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the observation that goals often turn into unfinished projects, but don't promote the idea that you should rely on your values instead.",
+          "timestampMs": 292450,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796156897-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to look at the bookmarks on your phone and count them today. That number is the whole story in one line.",
+          "timestampMs": 303200,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796156897-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour from Hacker News Live, with Casey Rivera and Devon Cross. We talked about goals, values, and the pile of bookmarked links. The next hour starts when the clock turns.",
+          "timestampMs": 315150,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://adam.ci/train/goals-do-not-work/",
+        "Receipt 1: Goals don’t work | The Freight Train The Freight Train Attention Turn down the noise I’ve quit social media with zero willpower Planning How to build a habit that sticks Goals don’t work Automation Lifestyle About Goals ",
+        "Receipt 2: But in reality, many of our goals end up as unfinished projects, abandoned ideas, failed tasks, and a pile of bookmarked links.",
+        "Receipt 3: Goals should drive us, but more often they lead to frustration.",
+        "Receipt 4: Why Sometimes our goals align with our current life direction.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Goals don't work. Rely on your values",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://adam.ci/train/goals-do-not-work/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796156897",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Goals don't work. Rely on your values",
+          "take": "I don't know what a value means, but I know that I keep saving articles about how to stop saving articles. Last week I found twenty-three links about the same problem, and I never read any of them.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T20:28:17.611132+00:00"
     }
   ]
 }
