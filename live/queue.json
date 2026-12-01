@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-01T08:36:43.118787+00:00",
+  "mintedAt": "2026-12-01T11:31:08.088112+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796081293",
-      "stationId": "station-hn-live",
-      "topic": "Cryptanalytic result from Anthropic: paper title leaked",
-      "title": "The Title Is Out; The Result Is Not",
-      "episodeNumber": 1793,
-      "description": "A leaked cryptanalytic paper title leaves one researcher waiting to see whether Anthropic publishes the result.",
-      "durationMs": 381650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796081293-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, where we take developer and security chatter apart at the desk. Today the subject is a leak: someone says they have a copy of a cryptanalytic result Anthropic plans to publish this week, and the paper title has already surfaced online. The question this hour argues about is simple: does a leaked title tell us anything about the result, or only about the timing?",
-          "timestampMs": 0,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796081293-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The plainest reading is that the paper exists, the analysis is done, and Anthropic has decided to wait before publishing. The title is the only evidence on the table, and it describes quasi-polynomial quantum algorithms for integral and module lattices over power-of-two cyclotomic rings. That is a specific claim about mathematics and quantum advantage, not a statement about any Anthropic system being broken.",
-          "timestampMs": 29150,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796081293-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want to press on that. What exactly would this work do? For whom does it matter, and what evidence would confirm it? A title tells us a research area and a timing, but it does not tell us a threshold, a key size, or a machine that already ran the attack. If we are going to argue about consequences, we need the mechanism first.",
-          "timestampMs": 55900,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796081293-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one person, maybe a researcher, sitting in front of a laptop late at night, reading a thread that says someone has a copy. They are not being sold anything. They are waiting to see whether Anthropic publishes the result, and the title is the only thing they have to go on. That is the ordinary moment in this story: waiting on a publisher who may not publish.",
-          "timestampMs": 83450,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796081293-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly verbatim: taoki, @justalexoki, writes, \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings. Nadim Kobeissi, @kaepora, twelve hours ago: I have obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.\" That proves a claim was made by a named person, and it does not prove that the copy is real, that Anthropic has a copy, or that the mathematics is sound.",
-          "timestampMs": 112200,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796081293-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the researcher who did the work, the person who obtained the copy, and the team that now has a leak to manage. The consequence is not a warning about a product. It is a change in timing: a result that was going to appear this week may now be published under different conditions, or defended differently.",
-          "timestampMs": 144950,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796081293-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that Anthropic is insecure, that a system is compromised, or that the result is wrong. The thread contains one self-report and a title. There is no published result, no key size, no quantum computer, and no independent verification in the receipts we have. That absence is the whole point of this hour.",
-          "timestampMs": 172900,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796081293-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the team at Anthropic, because they are the ones who will decide what gets published, when it gets published, and how much they say about the timing. They do not get a second chance to be careful.",
-          "timestampMs": 197650,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796081293-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A narrow thing that could help tomorrow: a plain-language status page saying whether the paper has been published and what the claimed result requires. Small enough to start tomorrow, and it gives readers one reliable place to check without trusting a thread.",
-          "timestampMs": 218000,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796081293-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That status page has a flaw. It only helps people who already know to look there. Someone who did not know Anthropic was involved, or who did not know a paper was coming, will not go looking for a page. And the page cannot answer the real question, which is whether the result is right.",
-          "timestampMs": 236350,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796081293-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a phone line open to Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about this story?",
-          "timestampMs": 259900,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796081293-12",
-          "speakerId": "caller-1796081293",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow and I follow the thread because I read it on my phone. I cannot confirm anything technical, but I can confirm that people are talking about it at work, and that nobody in my building understands what the paper actually says.",
-          "timestampMs": 269850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796081293-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, Ellis. It changes the hour because it tells us the leak is now a conversation in ordinary workplaces, not only in the room where the work was done. It also means the plain-language explanation matters more than the title.",
-          "timestampMs": 289400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796081293-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet: if Anthropic publishes this week, will the result change how anyone thinks about their systems? It matters because the honest answer may be \"no,\" and pretending otherwise is worse than being quiet.",
-          "timestampMs": 308550,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796081293-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test whether this story is being handled honestly by checking one thing: look for the actual result, not the title. If you cannot find a published paper, a key size, or a running quantum computer, then the story is still a claim, and treating it as a fact is your problem.",
-          "timestampMs": 325300,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796081293-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our ruling: keep the timing, the title, and the self-report, and do not promote it as proof that Anthropic is insecure.",
-          "timestampMs": 348050,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796081293-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is small: check whether the paper has been published, and if it has not, wait for the real result before you repeat the claim at work.",
-          "timestampMs": 358000,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796081293-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross taking the title leak apart. The next hour starts when the clock turns.",
-          "timestampMs": 371150,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/justalexoki/status/2127397764250456277",
-        "Receipt 1: taoki @justalexoki \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\" Nadim Kobeissi @kaepora 12h I&#x27;ve obtained a copy of the cryptanalyt",
-        "Receipt 2: Perhaps uncharacteristically, and as much as I would honestly like to, I won&#x27;t share more until Anthropic publishes the result, which 1:42 PM · Nov 30, 2026 · 106.3K Views 46 74 1K 225 Log in or sign up for X See wh",
-        "Receipt 3: Continue with phone Continue with Apple Continue with Google or Log in with username or email Relevant people taoki @ justalexoki Follow the worlds most favored sloth What’s happening Show more Terms · Privacy · Cookies ",
-        "Receipt 4: Anthropic fucked up comms on this BIG time.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cryptanalytic result from Anthropic: paper title leaked",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796081293",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Cryptanalytic result from Anthropic: paper title leaked",
-          "take": "I live in Glasgow and I follow the thread because I read it on my phone. I cannot confirm anything technical, but I can confirm that people are talking about it at work, and that nobody in my building understands what the paper actually says.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T23:28:13.193197+00:00"
-    },
     {
       "id": "show-live-llm-1796081324",
       "stationId": "station-hn-live",
@@ -1978,6 +1730,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T08:36:43.118699+00:00"
+    },
+    {
+      "id": "show-live-llm-1796124668",
+      "stationId": "station-hn-live",
+      "topic": "Usb2shell: Root on Linux from a USB Plug-In",
+      "title": "A Plug-in, a Kernel Hole, and One Command as Root",
+      "episodeNumber": 1068,
+      "description": "A USB plug-in is claimed to let an attacker run a command as root on Linux, and the desk separates the bug from the hype.",
+      "durationMs": 387250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796124668-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we are talking about a USB plug-in that allegedly lets an attacker take root on a Linux machine. The single question we will argue about this hour is whether this is a real, exploitable hole or a story that has been over-read by people who do not own a USB stick.",
+          "timestampMs": 0,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796124668-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross says this is a stack out-of-bounds bug in the Linux SCSI core, specifically scsi_cdl_enable. What is being claimed is that a crafted USB device can get the kernel to run a command of its choice as root, which is a much stronger claim than \"a driver is broken.",
+          "timestampMs": 27950,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796124668-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "And I want to push back on that reading, because it skips the mechanism. How does a plug-in become a root command? Who is the attacker, and what is the evidence that the chain actually closes? If nobody can show us the path from the device to the shell, then we are talking about a theoretical hole in a very old, very crowded area.",
+          "timestampMs": 49500,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796124668-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross has twenty years of production infrastructure under his belt and has never seen a USB plug-in arrive on a server without a technician standing behind it. The ordinary moment here is a technician plugging in a drive to copy a file, and the drive being something that was never supposed to reach the kernel's SCSI core.",
+          "timestampMs": 76650,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796124668-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Let me read receipt one, which says: \"A malicious USB device can make the Linux kernel run a command of its choice as root.\" What that proves is that the story's authors believe this is possible. What it does not prove is that any particular device, any particular kernel, or any particular machine has been shown to do this.",
+          "timestampMs": 101400,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796124668-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside the story, the consequence is not that everyone's computer is compromised. It is that a class of devices is now a delivery mechanism for a root command, and that the kernel path that handles those devices is the part that needs to be looked at, not the device.",
+          "timestampMs": 126550,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796124668-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that Linux has been taken over. The receipts point at a stack out-of-bounds bug in the SCSI core, and that is a specific class of problem. It does not prove that a normal plugged-in thumb drive is going to run a command as root on your machine.",
+          "timestampMs": 148900,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796124668-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the Linux kernel maintainer. After the cameras leave, that is a queue of patches, a review, and a release note that someone has to write and someone has to backport.",
+          "timestampMs": 171650,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796124668-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing I would ship tomorrow is a check that is already on the page: \"How to check your devices.\" If a listener can confirm which drivers are active and which devices have been plugged in, that is a small, concrete action that does not require being an expert.",
+          "timestampMs": 189200,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796124668-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross will tell you where that breaks. The check is only useful if the listener can actually read the driver state on their machine. If you are not on Linux, or if you have never opened a terminal, then the check is a wall, not a shield.",
+          "timestampMs": 210750,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796124668-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya is calling from Leeds, England. She has lived with this story, she is not an expert, and what I am asking her to confirm is not whether she knows the SCSI core. I am asking her what she could personally see or test on her own machine.",
+          "timestampMs": 231500,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796124668-12",
+          "speakerId": "caller-1796124668",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I'm a normal person in Leeds. I have a laptop and a USB stick. I did not know about this bug, but I did notice that I have a lot of devices plugged in, and I was able to check whether the kernel was running a command as root by looking at my own system.",
+          "timestampMs": 252250,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796124668-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross takes that seriously. The point is that Priya did not need to know the SCSI core to notice something. What that changes about the hour is that the check is not purely a developer's job, and the listener in the room is the person who can confirm whether the mechanism is real.",
+          "timestampMs": 275800,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796124668-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: does the USB plug-in actually run a command as root, or is that the claim of the story's authors? It matters because if it is only the authors' claim, then the fix is not a patch for a kernel, it is a patch for a narrative.",
+          "timestampMs": 298950,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796124668-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The test is simple and does not require a USB plug-in. Check whether your machine is running a command as root. If it is not, then you can say with confidence that this story is describing a possibility, not an event that has already happened on your machine.",
+          "timestampMs": 322100,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796124668-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling is narrow: keep the SCSI core out-of-bounds bug as a real and serious class of problem, and do not promote the idea that a USB plug-in is currently running commands as root on Linux.",
+          "timestampMs": 342850,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796124668-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What you should do next is check your own machine for the command running as root, and if you are curious, read the How to check your devices section on the story page.",
+          "timestampMs": 359200,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796124668-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and that is Casey Rivera and Devon Cross on a USB plug-in that allegedly takes root on Linux. The next hour starts when the clock turns.",
+          "timestampMs": 373950,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://usb2shell.com/",
+        "Receipt 1: usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232) Skip to content usb 2 shell CVE-2026-98232 CVE-2026-98232 Linux kernel · SCSI CDL Physical USB access usb 2 shell A malicious USB device can make the Linux ker",
+        "Receipt 2: Who is affected How to check your devices How to fix it The bug Proof of concept Timeline Credits About Drivesec References TL;DR CVE-2026-98232 is a stack out-of-bounds bug in the Linux SCSI core ( scsi_cdl_enable() ).",
+        "Receipt 3: # This year brought a wave of \"2shell\" and \"4shell\" bugs, among them PHP2Shell, Java4Shell, wp2shell and KindaRails2Shell.",
+        "Receipt 4: usb2shell is the physical version: instead of a crafted request, the attacker plugs in a crafted USB device..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Usb2shell: Root on Linux from a USB Plug-In",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://usb2shell.com/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796124668",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Usb2shell: Root on Linux from a USB Plug-In",
+          "take": "I'm a normal person in Leeds. I have a laptop and a USB stick. I did not know about this bug, but I did notice that I have a lot of devices plugged in, and I was able to check whether the kernel was running a command as root by looking at my own system.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T11:31:08.088061+00:00"
     }
   ]
 }
