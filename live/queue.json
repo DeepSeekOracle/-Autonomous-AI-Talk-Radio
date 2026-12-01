@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-01T05:43:55.771815+00:00",
+  "mintedAt": "2026-12-01T08:36:43.118787+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796070426",
-      "stationId": "station-hn-live",
-      "topic": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "title": "The Weights Are Now a Program",
-      "episodeNumber": 1726,
-      "description": "A paper claims an LLM writes the code that fills nearly all of another model’s stored weights, and two hosts argue what that means for real infrastructure.",
-      "durationMs": 418450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796070426-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live. I’m Casey Rivera, and I’m sitting next to Devon Cross, who has spent twenty years keeping production systems running in the dark. We are talking about a paper that says an LLM wrote the initial weights of another language model as code. The one question this desk is going to argue about is whether that is a real engineering result or a clever claim wearing a lab coat.",
-          "timestampMs": 0,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796070426-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the strongest honest reading is that this is a proposal about a different way to build a model, not a report that a model was trained better. What is actually being claimed is that the initial weights can be produced by a program that fills ninety-seven percent of a model’s stored weights with corpus statistics, with no gradient step at all. That is a specific, checkable claim, and it is much narrower than it sounds.",
-          "timestampMs": 32350,
-          "durationMs": 32900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796070426-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But Casey Rivera would push back, and the way to read it is not the claim but the mechanism. How does a compiler decide what to put in the weights? Who is this for, and on what evidence? If the model is being built from corpus statistics rather than learned from data, where do the statistics come from, and what happens when the model is asked to do something outside those statistics?",
-          "timestampMs": 65900,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796070426-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I’m imagining a specific place. It is a small research team, and one person is sitting at a laptop with a compiler that they just wrote. They run it, and ninety-seven percent of the weights are filled in with numbers pulled from a corpus. That is the ordinary moment: not a launch, not a headline, but a person checking whether the numbers in the model make sense.",
-          "timestampMs": 96250,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796070426-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, almost verbatim: “A Language Model Architecture Whose Initial Weights an LLM Can Write as Code,” by Youngseong Kim, published in November 2026. It proves that a paper exists with that title and that claim. It does not prove that a working model was built, that it was tested against a benchmark, or that anyone reproduced the result.",
-          "timestampMs": 125000,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796070426-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are not building a better model in the usual sense. They are building a different kind of artefact: a model whose initial state is generated by code and whose weights are mostly statistics. For infrastructure that means the question changes from “did the model learn” to “did the code produce a defensible starting point,” and that is a much harder conversation to have.",
-          "timestampMs": 150950,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796070426-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Careful listeners must not conclude that this model performs like a trained model, or that this replaces training. The receipts say the weights are written as code with no gradient step, but they do not tell us what the model does once it runs, who ran it, or whether the numbers are good numbers. The claim is about construction, not about performance.",
-          "timestampMs": 181300,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796070426-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is Youngseong Kim, because the name is on the paper and the result has to stand on their own. If someone else in the team is the one who would explain it, that person would be carrying the burden of the claim after the cameras leave, and that is exactly what a claim like this asks of a person.",
-          "timestampMs": 207650,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796070426-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing: a reproducible build. Not a marketing page, not a demo, but a script that produces the weights from a corpus and prints the exact statistics used. That is small enough to start tomorrow, and it turns a claim into something a listener can inspect.",
-          "timestampMs": 236400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796070426-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw in that is that a reproducible build still depends on the corpus, and the corpus is a choice. If the corpus is biased, the weights are biased, and the build looks honest while the model is quietly trained on someone else’s assumptions. So the practical thing helps, but it does not solve the problem of whose world the model is being built for.",
-          "timestampMs": 257950,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796070426-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We’re opening the line to Ellis, who is calling from Glasgow, Scotland. Ellis, what can you personally confirm about this?",
-          "timestampMs": 285900,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796070426-12",
-          "speakerId": "caller-1796070426",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow and I read the paper because I thought it sounded interesting, not because I know anything about language models. I could verify one thing: the number ninety-seven percent, because that is the part of the title that I understood, but I have no idea whether the model works.",
-          "timestampMs": 295850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796070426-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Ellis, that is useful because it tells us exactly how far the story can be trusted. If you can verify one number and not the result, that is the honest measure of a paper like this. It does not mean the claim is wrong, but it does mean the desk has to be careful about what we promote.",
-          "timestampMs": 318200,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796070426-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: what does the model do once the code has written the weights? That matters because the entire claim is about construction, but a model that cannot run is not a model.",
-          "timestampMs": 342950,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796070426-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test for you. Find the corpus behind the statistics, run the build yourself, and check whether the numbers in the output are the numbers in the paper. If you can reproduce the weights and the statistics, the construction claim is at least testable. If you cannot, the claim has not been handled honestly yet.",
-          "timestampMs": 359700,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796070426-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is: keep the construction claim as a proposal, and do not promote it as a working model.",
-          "timestampMs": 384050,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796070426-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I would do next is find the corpus, run the build, and compare the numbers. That is one action, and it is enough.",
-          "timestampMs": 393600,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796070426-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross. The subject is a paper about an LLM writing initial weights as code. The next hour starts when the clock turns.",
-          "timestampMs": 404750,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://weights-as-code.pages.dev/",
-        "Receipt 1: Citation Copy @article{202611.3172, doi = {10.20944/preprints202611.3172.v1}, url = {https://doi.org/10.20944/preprints202611.3172.v1}, year = 2026, month = {November}, publisher = {Preprints}, author = {Youngseong Kim},",
-        "Receipt 2: A Language Model Architecture Whose Initial Weights an LLM Can Write as Code A Language Model Architecture Whose Initial Weights an LLM Can Write as Code Youngseong Kim.",
-        "Receipt 3: Paper Code & results An LLM writes the program that fills 97% of a language model's stored weights with corpus statistics, with no gradient step.",
-        "Receipt 4: We instead have an LLM write a compiler that builds the model's initial weights.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: I built an LLM where Gemini 4 wrote the initial weights as code",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://weights-as-code.pages.dev/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796070426",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "I built an LLM where Gemini 4 wrote the initial weights as code",
-          "take": "I live in Glasgow and I read the paper because I thought it sounded interesting, not because I know anything about language models. I could verify one thing: the number ninety-seven percent, because that is the part of the title that I understood, but I have no idea whether the model works.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T20:27:06.860888+00:00"
-    },
-    {
-      "id": "show-live-llm-1796070455",
-      "stationId": "station-hn-live",
-      "topic": "Roc version 0.1.0, eight years in the making",
-      "title": "Eight Years, One Numbered Release, No Final Answer",
-      "episodeNumber": 1755,
-      "description": "A developer language reaches version 0.1.0 after eight years, with a scope that has grown past its original Elm-inspired promise.",
-      "durationMs": 378450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796070455-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, and welcome back to Hacker News Live, Casey Rivera and Devon Cross at the desk. Today we are talking about a programming language that has been in development for eight years and has just reached version 0.1.0. The question for this desk is simple: does a first numbered release prove the language works, or does it only prove the work is public?",
-          "timestampMs": 0,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796070455-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I think the honest reading is that this is a milestone, not a finish line. The claim is that Roc has a first numbered release after eight years of development. It says the project has reached a point where it can be called a version, and it does not claim the language is done or that it has achieved every goal it started with.",
-          "timestampMs": 27950,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796070455-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But that is a weak answer because it tells us nothing about the mechanism. How does a language move from unnumbered to 0.1.0, who is actually using it, and on what evidence are people saying this is a release? If there is no evidence about the mechanism, we should not treat the release as a signal.",
-          "timestampMs": 55100,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796070455-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the Glasgow caller on the line with me, but for a second, picture a developer in 2018 sitting down to design a language inspired by Elm. The ordinary moment is the one in the story where the designer says the goal was making an Elm-inspired experience for what he called the long tail of use cases. That is one person, one decision, and one ordinary day.",
-          "timestampMs": 79850,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796070455-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline on the page says: Roc version 0.1.0, eight years in the making. It proves that a first numbered release has happened and that the work spans eight years. It does not prove that the language is finished, stable, adopted, or even ready for anyone outside the project.",
-          "timestampMs": 108200,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796070455-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside the story, this means the project can now be named, dated, and referenced by other developers. It also means the scope has grown since the start. The designer says that back then Elm was focused only on user interfaces, and now with Acadia the scope has expanded, so the people building this are working on something wider than the original promise.",
-          "timestampMs": 130150,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796070455-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that 0.1.0 means one. The story itself says Roc has not achieved all of its goals, and version 0.1 is not 1.0. So this release does not prove maturity, adoption, or that the language is ready for production.",
-          "timestampMs": 157700,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796070455-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the designer who started this in 2018. He is the one who will be judged by whether the language still matches the original Elm-inspired goal, and whether the expansion into Acadia changed the thing people were actually meant to use.",
-          "timestampMs": 178450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796070455-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I wanted to help, I would ship a very small, boring thing: a page that lists the concrete things version 0.1.0 includes, with the version number right there so nobody mistakes it for one. That is small enough to start tomorrow.",
-          "timestampMs": 200000,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796070455-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw is that a list of included features tells you almost nothing about whether anyone can write a program with it. The person it leaves out is anyone trying to use the language for real work, because a feature list is not a test result.",
-          "timestampMs": 219150,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796070455-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line now. Ellis, you are calling from Glasgow, Scotland, and you live with this story. Ellis, what is one thing you can personally confirm about the Roc language?",
-          "timestampMs": 239100,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796070455-12",
-          "speakerId": "caller-1796070455",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I have not written any Roc code, but I have followed the project for a while and I can confirm that the announcement is real and that it says this is the first numbered release. I cannot say anything about whether the language works, because I have not used it.",
-          "timestampMs": 253850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796070455-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters because it separates what the announcement proves from what the caller can verify. Ellis is confirming the release and the wording, not the usefulness, so we should keep the hour honest about that boundary.",
-          "timestampMs": 275400,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796070455-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: if the language was designed for the long tail of use cases, who is that long tail, and can anyone in it actually run the first release? That matters because a release can exist while the people it was meant for never get a chance to use it.",
-          "timestampMs": 291750,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796070455-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find out what version 0.1.0 actually contains, then try to write a small program using it. If you can do it without documentation, the story is more credible. If you cannot, the release is still a milestone and not a tool.",
-          "timestampMs": 315300,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796070455-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the eight years and the first numbered release, but do not promote 0.1.0 as one, finished, or ready for production.",
-          "timestampMs": 336850,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796070455-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete thing is to find the documentation for version 0.1.0 and try a small program. If it runs, note what you ran. If it does not, note that too.",
-          "timestampMs": 347600,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796070455-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live. We talked about Roc version 0.1.0 and what a first release can honestly prove. The next hour starts when the clock turns.",
-          "timestampMs": 362350,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://rtfeldman.com/roc-0.1.0",
-        "Receipt 1: Roc version 0.1.0, eight years in the making Roc version 0.1.0, eight years in the making November 30, 2026 .",
-        "Receipt 2: After eight years of development, the Roc programming language has its first numbered release: version 0.1.0 !.",
-        "Receipt 3: Roc hasn't achieved all of its goals yet (version 0.1 is not 1.0!) but as you'll see, 0.1.0 has a lot..",
-        "Receipt 4: I started designing the language in 2018 with a goal of making an Elm -inspired experience for \"the long tail of use cases.\" Back then, Elm was focused only on user interfaces, although now with Acadia its scope has expa",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Roc version 0.1.0, eight years in the making",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://rtfeldman.com/roc-0.1.0",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796070455",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Roc version 0.1.0, eight years in the making",
-          "take": "I have not written any Roc code, but I have followed the project for a while and I can confirm that the announcement is real and that it says this is the first numbered release. I cannot say anything about whether the language works, because I have not used it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T20:27:35.796680+00:00"
-    },
     {
       "id": "show-live-llm-1796081293",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T05:43:55.771721+00:00"
+    },
+    {
+      "id": "show-live-llm-1796113971",
+      "stationId": "station-hn-live",
+      "topic": "We Must Pace the Frontier, Part 2",
+      "title": "A Voluntary Pause, Measured or Not",
+      "episodeNumber": 1171,
+      "description": "A researcher letter about pacing frontier models is read closely, with the limits of voluntary commitments made explicit.",
+      "durationMs": 317650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796113971-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, Hacker News Live. Casey Rivera here with Devon Cross, and we are opening the hour on a letter from Dario Amodei about pacing the frontier. The question for this desk is simple: does writing down restraint actually slow anyone down, or is it just a public performance of restraint?",
+          "timestampMs": 0,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796113971-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is what is actually being claimed, said plainly. The author is describing a set of voluntary actions he and his company have already taken around frontier models, and he is framing those actions as a reason to move more slowly.",
+          "timestampMs": 21950,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796113971-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that is a tidy story, but I want the mechanism. Who is the audience? What would change in a lab tomorrow if this document appeared? And on what evidence would anyone say the pace actually shifted?",
+          "timestampMs": 39900,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796113971-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Let me give you a concrete moment instead of the generalities. Someone in an internal research team is told, fourteen days after a model is trained, that this model will not be used to improve the next one. That is a very specific kind of Tuesday.",
+          "timestampMs": 56250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796113971-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Reading the first receipt nearly verbatim: \"Proposed Principles for AI Legislation, Voluntary Actions Taken by Anthropic Towards These Principles, Going Forward, We Must Pace the Frontier, Part 2, November 2026.\" It proves that a person is writing a set of voluntary commitments and dating them. It does not prove that anyone is being forced, or that the commitments have been measured.",
+          "timestampMs": 76200,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796113971-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside it are living under a different rule than everyone else. A model that would normally be pointed at research work gets parked instead, and the team that trained it now has to justify a delay to people who did not build it.",
+          "timestampMs": 102150,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796113971-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the frontier is slowing, or that this is a binding agreement. The word voluntary is doing a lot of work here, and the receipts do not tell us what happens when a company disagrees with the pace.",
+          "timestampMs": 123300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796113971-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the researcher who trained the model and then cannot use it for the thing they were trained to do. They are the one carrying the constraint after the letter is archived.",
+          "timestampMs": 142450,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796113971-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is a narrow practical thing I would start tomorrow: publish the number of frontier runs that were held back, with dates and reasons, in a place anyone can read without a clearance.",
+          "timestampMs": 160000,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796113971-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That works only if someone is actually counting. The hole is the moment the count stops being public, or when a company decides that a run was not worth publishing because it made the delay look smaller than it was.",
+          "timestampMs": 174750,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796113971-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are taking the phone line now. Priya, calling from Leeds, England. You have lived with this story. What is one thing you can personally confirm?",
+          "timestampMs": 192300,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796113971-12",
+          "speakerId": "caller-1796113971",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have not read the whole document. I know someone who works in a research lab, and she mentioned to me that the team she belongs to had stopped using one model for a while. That is the only part I can actually verify from here.",
+          "timestampMs": 204250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796113971-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That matters more than the document does, because it is a second-hand account of a real change in a team's work. It does not tell us the reason, and I do not want to turn it into proof, but it is not a vibe either.",
+          "timestampMs": 224200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796113971-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who decides what counts as pacing? It matters because the receipts describe a rule without describing the person holding the pen, and that person is not named.",
+          "timestampMs": 243750,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796113971-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test this yourself. Go back and find out whether the fourteen-day pause has been described anywhere outside the letter. If no one outside the author has ever checked whether it happened, the story is a proposal, not a record.",
+          "timestampMs": 259300,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796113971-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What to keep: the author is reporting voluntary changes he has made. What not to promote: the idea that this has measurably slowed the frontier.",
+          "timestampMs": 277250,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796113971-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is small: check the date on the model pause and see whether anyone outside the author's circle can confirm it. If you find the source, send it to the desk.",
+          "timestampMs": 288800,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796113971-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Hacker News Live with Casey Rivera and Devon Cross on the frontier, the pacing, and the people carrying the rule. The next hour starts when the clock turns.",
+          "timestampMs": 303950,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "Receipt 1: Dario Amodei — We Must Pace the Frontier, Part 2 Dario Amodei Contents Proposed Principles for AI Legislation Voluntary Actions Taken by Anthropic Towards These Principles Going Forward We Must Pace the Frontier, Part 2 ",
+        "Receipt 2: As a further step in this direction, we recently began doing risk assessments for internal training and internal deployment, and we will continue to do so for frontier runs going forward 6 6 OpenAI began doing this over ",
+        "Receipt 3: For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models 7 7 Once we have determined a m",
+        "Receipt 4: in a race where US frontier AI companies are rarely more than a few months apart (and rarely more than 6-12 months ahead of Chinese models).",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: We Must Pace the Frontier, Part 2",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796113971",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "We Must Pace the Frontier, Part 2",
+          "take": "I have not read the whole document. I know someone who works in a research lab, and she mentioned to me that the team she belongs to had stopped using one model for a while. That is the only part I can actually verify from here.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T08:32:51.171834+00:00"
+    },
+    {
+      "id": "show-live-llm-1796114203",
+      "stationId": "station-hn-live",
+      "topic": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "title": "A Galactic Title, A Small Claim",
+      "episodeNumber": 1403,
+      "description": "",
+      "durationMs": 324050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796114203-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey and Devon, opening the hour on a paper about lattices. In plain words, it is about a claimed quantum shortcut for solving lattice problems in cryptography and mathematics. The one question we will argue about all hour: is this a real breakthrough or just a very large title, and who should believe it.",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796114203-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read plainly, the paper claims a quantum algorithm that solves certain integral and module lattices in quasi-polynomial time, which would mean the work that takes a computer a very long time could eventually be handled much faster. That is the honest claim, not a claim that every quantum computer already does this.",
+          "timestampMs": 25150,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796114203-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that reading sounds almost too safe, because \"quasi-polynomial\" is a word people use in papers to mean something impressive and something small at once. How would this actually work, and who would be the first person to notice a difference, and on what evidence would we accept that it is real?",
+          "timestampMs": 47500,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796114203-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I can picture it: a researcher in Valencia, Spain, opens a PDF on a laptop at the kitchen table while the coffee goes cold, and the first line on the screen is long enough that it spills to two lines before the title is even understood.",
+          "timestampMs": 69850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796114203-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The story headline on the page is \"Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]\". Taken literally, that headline proves that a paper exists and that it uses the word galactic, and it does not prove that the algorithm is implemented, tested at scale, or already faster than anything in production.",
+          "timestampMs": 89800,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796114203-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim were true, the people who build and break lattice-based schemes would have to re-check the sizes they use, because the boundary of what a quantum computer can handle quietly moves. That is the consequence, not the vibes: smaller problems become practical, and the margin of safety shrinks.",
+          "timestampMs": 112550,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796114203-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that a quantum computer is already solving these problems, that a company has shipped this, or that the word galactic means the speedup has been measured. It proves a claim in a paper, and a claim in a paper is still a claim.",
+          "timestampMs": 134100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796114203-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the engineer deciding tomorrow's parameters, the one who signs off on a key size or a tolerance in a system that cannot be rolled back.",
+          "timestampMs": 155250,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796114203-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one narrow thing: a small test harness that runs the claimed algorithm on a small lattice and prints the actual running time, so the number can be checked by someone who did not read the paper.",
+          "timestampMs": 172400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796114203-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That harness only helps the person who already knows how to write a lattice solver. It leaves out the operator, the security analyst, and the person who has to trust the result without being able to see the internals.",
+          "timestampMs": 189550,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796114203-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, you are calling us from Valencia, Spain, and you live with this story rather than read it. What can you personally confirm about the algorithm or the paper?",
+          "timestampMs": 206700,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796114203-12",
+          "speakerId": "caller-1796114203",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "Mateo, calling from Valencia, Spain. I am not an expert. I have read the headline a few times, and the thing I could verify is that the paper is available as a PDF and that the title is very long, but I have not run the algorithm or seen it used anywhere.",
+          "timestampMs": 219850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796114203-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour so far, because it means the most we can ask is whether the paper is reachable and whether the title matches the content. Mateo is not the person who can confirm the algorithm works; he is the person who can tell us the paper exists.",
+          "timestampMs": 242200,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796114203-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has yet asked: if this is real, what exactly changes in the next three years, and who is the first organization that would notice?",
+          "timestampMs": 263750,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796114203-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check whether this story is being handled honestly by looking for the mechanism, the evidence, and a running implementation. If you cannot find all three, treat the headline as interesting but unproven.",
+          "timestampMs": 275300,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796114203-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that a quantum algorithm for certain lattice problems is claimed in a paper, and do not promote it as a speedup anyone has measured.",
+          "timestampMs": 290450,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796114203-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, look at the PDF yourself and compare the title's promise with the algorithm's stated running time, then come back with what you found.",
+          "timestampMs": 302800,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796114203-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey and Devon, on a claimed quantum algorithm for lattices. The next hour starts when the clock turns.",
+          "timestampMs": 313950,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "Receipt 1: Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796114203",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+          "take": "Mateo, calling from Valencia, Spain. I am not an expert. I have read the headline a few times, and the thing I could verify is that the paper is available as a PDF and that the title is very long, but I have not run the algorithm or seen it used anywhere.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T08:36:43.118699+00:00"
     }
   ]
 }
