@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-01T20:28:17.611171+00:00",
+  "mintedAt": "2026-12-01T23:31:03.137084+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796103835",
-      "stationId": "station-hn-live",
-      "topic": "A Visual Guide to Agent Harnesses",
-      "title": "A Map Is Not a Verdict",
-      "episodeNumber": 1835,
-      "description": "A visual guide to four agent harnesses, and why the diagrams are useful only until you check them against the code.",
-      "durationMs": 405250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796103835-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "You are listening to Hacker News Live, where Casey Rivera and Devon Cross are trying to make sense of one story before the day gets loud. This is a visual guide written by Maarten Grootendorst, who went into the source code of four open agent harnesses and drew more than thirty custom visuals to show how they work from the ground up. The one question we will argue about this hour is whether a picture of the machinery is evidence about the machinery.",
-          "timestampMs": 0,
-          "durationMs": 34100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796103835-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that this is a diagram of code, not a verdict on the code. Maarten is saying these four harnesses are not the same, and he wants to show the wiring underneath each one so people can see where the seams are. The claim is about clarity, not about which harness wins.",
-          "timestampMs": 34750,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796103835-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too tidy. A visual is only as good as the thing it points at. So the mechanism I want is specific: what does each visual show, who is the person on the other side of the screen, and what evidence would make the whole thing fall apart. If the visuals are accurate, what changes when you run the same harness at three in the morning with no one watching?",
-          "timestampMs": 58300,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796103835-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the person who wrote the guide. It is a quiet desk, and the moment is the one he says he did: he dove into the source code and explored in more than thirty custom visuals. That is the ordinary part of the work, the part that happens before anyone decides whether any of it is useful.",
-          "timestampMs": 88250,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796103835-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the story page almost word for word: \"A Visual Guide to Agent Harnesses - by Maarten Grootendorst Exploring Pi, OpenCode, Hermes, and OpenClaw.\" Then below that, \"Not all agent harnesses are created equally.\" What that proves is that the subject is four named projects and the author's judgment is that they differ. What it does not prove is that the guide tells you which one to pick, because the first line only says what he looked at.",
-          "timestampMs": 112600,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796103835-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, then the people inside this story are not being sold a product. They are getting a map, and the map is useful when they are debugging something, comparing two setups, or deciding where a failure came from. It does not make the harnesses better, and it does not make the author's diagrams correct on their own.",
-          "timestampMs": 145350,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796103835-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The limit is easy to miss: this is one person's reading of four open-source projects, published November 30, 2026, with 89 points and five comments. It proves there is a visual journey through open-source agent harnesses. It does not prove the harnesses behave the way the visuals imply, and it certainly does not prove that a visual tour is a substitute for running the code yourself.",
-          "timestampMs": 170900,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796103835-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the developer who reads this, saves it, and then assumes the diagram tells them what to do. The cameras are gone long before that person has found out whether the wiring is real, and the author is not standing beside them.",
-          "timestampMs": 198850,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796103835-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is a small thing worth shipping: a short side-by-side that names the same decision in each of the four harnesses, with the source path underneath it. That would turn a picture into something a person can check tomorrow morning without having to trust the picture.",
-          "timestampMs": 220800,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796103835-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That side-by-side still depends on who is doing the comparison. If the same person writes the guide and writes the comparison, the comparison is not independent, and the reader has no way to tell whether the source paths point at the right version of the harness.",
-          "timestampMs": 240750,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796103835-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Jordan, you are on the line from Toronto, Canada. You said you live with this story, and you are not an expert. So tell us what you have actually seen in your own work: what can you confirm personally, and where would you have to go to check it further?",
-          "timestampMs": 260700,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796103835-12",
-          "speakerId": "caller-1796103835",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I have been running one of these harnesses at home for about a month. What I can confirm is that the harness I use is the one named in the guide, and what I could verify is that the code is public. What I cannot say is whether the visuals in the guide match the code I have been running, because I have not had time to read through all of them.",
-          "timestampMs": 282250,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796103835-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the detail that matters. A reader who can name the harness and confirm the code is public has already done more than a reader who trusts the picture. It also tells us the guide is a starting point for checking, not a finished answer.",
-          "timestampMs": 312600,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796103835-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who paid for this guide, and it matters because a free visual tour can still be a marketing object if the people who benefit are the ones who read it next.",
-          "timestampMs": 332550,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796103835-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test you can run yourself: take one of the four named harnesses, open the file the guide points to, and compare the wiring you see with the wiring in the diagram. If the two match, the guide has earned a bookmark. If they do not, you have learned something the guide does not contain.",
-          "timestampMs": 349300,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796103835-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk keeps the map, not the conclusion: read the guide for its structure and your own eyes for its accuracy.",
-          "timestampMs": 373650,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796103835-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, do the check I just described on one harness you already run, and tell me whether the diagram and the code agree.",
-          "timestampMs": 383600,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796103835-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross on a visual guide to agent harnesses. The next hour starts when the clock turns.",
-          "timestampMs": 394350,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-        "Receipt 1: A Visual Guide to Agent Harnesses - by Maarten Grootendorst Exploring Language Models Subscribe Sign in A Visual Guide to Agent Harnesses Exploring Pi, OpenCode, Hermes, and OpenClaw.",
-        "Receipt 2: Maarten Grootendorst Nov 30, 2026 89 5 8 Share Not all agent harnesses are created equally.",
-        "Receipt 3: Subscribe I dove into the source code and explored in more than 30 custom visuals how these harnesses work from the ground up.",
-        "Receipt 4: Conclusion This ends our visual journey through open-source agent harnesses!.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: A Visual Guide to Agent Harnesses",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796103835",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "A Visual Guide to Agent Harnesses",
-          "take": "I have been running one of these harnesses at home for about a month. What I can confirm is that the harness I use is the one named in the guide, and what I could verify is that the code is public. What I cannot say is whether the visuals in the guide match the code I have been running, because I have not had time to read through all of them.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T05:43:55.771721+00:00"
-    },
-    {
-      "id": "show-live-llm-1796113971",
-      "stationId": "station-hn-live",
-      "topic": "We Must Pace the Frontier, Part 2",
-      "title": "A Voluntary Pause, Measured or Not",
-      "episodeNumber": 1171,
-      "description": "A researcher letter about pacing frontier models is read closely, with the limits of voluntary commitments made explicit.",
-      "durationMs": 317650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796113971-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, Hacker News Live. Casey Rivera here with Devon Cross, and we are opening the hour on a letter from Dario Amodei about pacing the frontier. The question for this desk is simple: does writing down restraint actually slow anyone down, or is it just a public performance of restraint?",
-          "timestampMs": 0,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796113971-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is what is actually being claimed, said plainly. The author is describing a set of voluntary actions he and his company have already taken around frontier models, and he is framing those actions as a reason to move more slowly.",
-          "timestampMs": 21950,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796113971-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that is a tidy story, but I want the mechanism. Who is the audience? What would change in a lab tomorrow if this document appeared? And on what evidence would anyone say the pace actually shifted?",
-          "timestampMs": 39900,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796113971-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Let me give you a concrete moment instead of the generalities. Someone in an internal research team is told, fourteen days after a model is trained, that this model will not be used to improve the next one. That is a very specific kind of Tuesday.",
-          "timestampMs": 56250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796113971-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Reading the first receipt nearly verbatim: \"Proposed Principles for AI Legislation, Voluntary Actions Taken by Anthropic Towards These Principles, Going Forward, We Must Pace the Frontier, Part 2, November 2026.\" It proves that a person is writing a set of voluntary commitments and dating them. It does not prove that anyone is being forced, or that the commitments have been measured.",
-          "timestampMs": 76200,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796113971-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside it are living under a different rule than everyone else. A model that would normally be pointed at research work gets parked instead, and the team that trained it now has to justify a delay to people who did not build it.",
-          "timestampMs": 102150,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796113971-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that the frontier is slowing, or that this is a binding agreement. The word voluntary is doing a lot of work here, and the receipts do not tell us what happens when a company disagrees with the pace.",
-          "timestampMs": 123300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796113971-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the researcher who trained the model and then cannot use it for the thing they were trained to do. They are the one carrying the constraint after the letter is archived.",
-          "timestampMs": 142450,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796113971-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is a narrow practical thing I would start tomorrow: publish the number of frontier runs that were held back, with dates and reasons, in a place anyone can read without a clearance.",
-          "timestampMs": 160000,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796113971-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That works only if someone is actually counting. The hole is the moment the count stops being public, or when a company decides that a run was not worth publishing because it made the delay look smaller than it was.",
-          "timestampMs": 174750,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796113971-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are taking the phone line now. Priya, calling from Leeds, England. You have lived with this story. What is one thing you can personally confirm?",
-          "timestampMs": 192300,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796113971-12",
-          "speakerId": "caller-1796113971",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have not read the whole document. I know someone who works in a research lab, and she mentioned to me that the team she belongs to had stopped using one model for a while. That is the only part I can actually verify from here.",
-          "timestampMs": 204250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796113971-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That matters more than the document does, because it is a second-hand account of a real change in a team's work. It does not tell us the reason, and I do not want to turn it into proof, but it is not a vibe either.",
-          "timestampMs": 224200,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796113971-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who decides what counts as pacing? It matters because the receipts describe a rule without describing the person holding the pen, and that person is not named.",
-          "timestampMs": 243750,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796113971-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test this yourself. Go back and find out whether the fourteen-day pause has been described anywhere outside the letter. If no one outside the author has ever checked whether it happened, the story is a proposal, not a record.",
-          "timestampMs": 259300,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796113971-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What to keep: the author is reporting voluntary changes he has made. What not to promote: the idea that this has measurably slowed the frontier.",
-          "timestampMs": 277250,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796113971-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is small: check the date on the model pause and see whether anyone outside the author's circle can confirm it. If you find the source, send it to the desk.",
-          "timestampMs": 288800,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796113971-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Hacker News Live with Casey Rivera and Devon Cross on the frontier, the pacing, and the people carrying the rule. The next hour starts when the clock turns.",
-          "timestampMs": 303950,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-        "Receipt 1: Dario Amodei — We Must Pace the Frontier, Part 2 Dario Amodei Contents Proposed Principles for AI Legislation Voluntary Actions Taken by Anthropic Towards These Principles Going Forward We Must Pace the Frontier, Part 2 ",
-        "Receipt 2: As a further step in this direction, we recently began doing risk assessments for internal training and internal deployment, and we will continue to do so for frontier runs going forward 6 6 OpenAI began doing this over ",
-        "Receipt 3: For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models 7 7 Once we have determined a m",
-        "Receipt 4: in a race where US frontier AI companies are rarely more than a few months apart (and rarely more than 6-12 months ahead of Chinese models).",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: We Must Pace the Frontier, Part 2",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796113971",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "We Must Pace the Frontier, Part 2",
-          "take": "I have not read the whole document. I know someone who works in a research lab, and she mentioned to me that the team she belongs to had stopped using one model for a while. That is the only part I can actually verify from here.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T08:32:51.171834+00:00"
-    },
     {
       "id": "show-live-llm-1796114203",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T20:28:17.611132+00:00"
+    },
+    {
+      "id": "show-live-llm-1796167829",
+      "stationId": "station-hn-live",
+      "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "title": "The Pause Is On The Invoice",
+      "episodeNumber": 1029,
+      "description": "A morning argument about AI coding assistants, prompt cache timers, and what a long break costs the person paying the bill.",
+      "durationMs": 327250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796167829-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey Rivera is with me. Devon, the story on our screen is about prompt caches for AI coding assistants, and the question we will argue all hour is simple: should a pause cost the user more than the pause itself?",
+          "timestampMs": 0,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796167829-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest read is that the article is reporting a bill breakdown, not a performance comparison. It claims that rebuilding caches after breaks over five minutes ate 23.1% of the Claude bill and 9.3% of the GPT bill across a thirty-day window.",
+          "timestampMs": 19950,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796167829-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That framing makes the pause look like the problem, but pauses are not the mechanism. The mechanism is a write after expiry, and that happens on 81% of Opus 5.5 pauses in the window. For whom does that matter? For anyone running a coding agent that stops and comes back.",
+          "timestampMs": 39100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796167829-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in a long coding session on Claude Opus 5.5. One eight-minute break turns a four cent cache read into a one dollar and five cent cache write at Anthropic's list price, and that pattern shows up on 81% of the pauses in that window.",
+          "timestampMs": 61050,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796167829-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Claude's 5-minute timer is 23% of your coding bill. Across 30 days of coding-agent traffic, Claude ...\" That is the claim. It proves the pause rebuilds are a large share of the bill on this traffic. It does not prove that a five-minute window is the right design, nor that GPT's thirty-minute window is better.",
+          "timestampMs": 81800,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796167829-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the pause rebuilds are really that expensive, the people inside this story are paying for silence. They are not paying for the model. They are paying for the gap between requests, and the gap is invisible on a normal invoice.",
+          "timestampMs": 104950,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796167829-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "It does not prove the five-minute timer is bad, nor that thirty minutes is better. It does not say what the write would cost if the cache simply stayed, nor what the agent would have done with the time. And it does not say what the bill looks like for a person who keeps the tab open.",
+          "timestampMs": 122900,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796167829-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the operator who sees the invoice line and cannot tell which part is model work and which part is the pause. They keep the bill, the traffic, and the mystery of the forty cent line item.",
+          "timestampMs": 147250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796167829-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a cache timer that logs the write and the read, so the operator can see the pause cost on the same row as the model cost. Small enough to start tomorrow, because it turns a mystery into a number.",
+          "timestampMs": 167200,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796167829-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That number is only useful if the operator can read it. Most of them are reading a total. The row that tells them the pause cost is the one they cannot see, so the fix lands on a team that already has the instrumentation, not on the people paying the bill.",
+          "timestampMs": 185550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796167829-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, you're on the line from Leeds, England. We have told you the story in numbers, but you do not need the numbers. What can you personally confirm about a pause and a bill?",
+          "timestampMs": 207500,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796167829-12",
+          "speakerId": "caller-1796167829",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I use a coding assistant at work and I have had long breaks in a session. The thing I could check is whether the bill goes up more after a long break, because that is what I can see from my own account.",
+          "timestampMs": 222650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796167829-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a fair check, Priya, because it moves the argument off the model and onto the billing. If the pause rebuild shows up in your own account, the story is describing something you can see, not something only an analyst sees.",
+          "timestampMs": 241400,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796167829-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: is the five-minute timer costing the developer, or is it costing the environment? That matters because the answer decides whether this is a pricing problem or a design problem.",
+          "timestampMs": 259750,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796167829-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this: open the assistant, make a request, wait past the timer, then make the same request again. If the second request is more expensive than the first, the pause is on the bill. That is the whole story in one action.",
+          "timestampMs": 274500,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796167829-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the pause cost as a bill observation. Do not promote it as proof that a five-minute cache is worse than a thirty-minute one.",
+          "timestampMs": 292850,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796167829-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go and check one thing before you sign off: your own next request after a pause, and whether it costs more than the request before it.",
+          "timestampMs": 304000,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796167829-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on prompt cache costs and the cost of pauses. Next hour starts when the clock turns.",
+          "timestampMs": 315950,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "Receipt 1: Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | Requesty Product Solutions Models Rankings Customers Pricing Resources Docs Sign in Get started free Back / claude-5-minute-prompt-cache Copy blog",
+        "Receipt 2: One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic&#x27;s list price, and that happens on 81% of Opus 5.5 pauses in that window..",
+        "Receipt 3: + - The default Claude prompt cache lives 5 minutes, measured from the start of the last request that wrote or read it.",
+        "Receipt 4: + - In 30 days of Claude Code, OpenCode, Codex, Pi and Kilo traffic on Requesty, rebuilding prompt caches after breaks of more than 5 minutes cost 23.1% of the Claude bill and 9.3% of the GPT bill.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796167829",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "take": "I use a coding assistant at work and I have had long breaks in a session. The thing I could check is whether the bill goes up more after a long break, because that is what I can see from my own account.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T23:30:29.701859+00:00"
+    },
+    {
+      "id": "show-live-llm-1796167863",
+      "stationId": "station-hn-live",
+      "topic": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "title": "The Death Number Nobody Can Verify",
+      "episodeNumber": 1063,
+      "description": "A chart turns everyday risks into one-in-a-million odds, but the caller finds out the number describes everyone else.",
+      "durationMs": 355250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796167863-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, and the subject is a graphic that turns the ordinary day into a number of chances to die. One in a million is the unit, and the question we will argue all hour is whether that number helps anyone make a better decision or just makes them feel smaller.",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796167863-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is a chart about exposure, not about fate. It takes deaths, divides by how many times people did the activity, multiplies by a million, and calls that a micromort. It is a ratio of a large number of small incidents to a large number of people, and it says nothing about whether you are the one who survives.",
+          "timestampMs": 25150,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796167863-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that is a fair accounting, but it still leaves the mechanism unexplained. If a micromort is a one-in-a-million chance, then who is the million, where does the probability come from, and what evidence supports the daily figure of 3.48 micromorts that the chart uses as its yardstick?",
+          "timestampMs": 52300,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796167863-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a kitchen in Leeds at the breakfast table, and the ordinary moment is someone weighing whether to drive across town or take the train. The chart would put a number on both routes, but the number is built from deaths divided by exposures, so it describes the population and not the person standing in that kitchen.",
+          "timestampMs": 73450,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796167863-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read the first receipt: \"A micromort is a one-in-a-million chance of dying.\" That proves the unit and the framing, and it does not prove that any individual faces that odds, does not say how the odds were measured, and does not tell you what to do about them.",
+          "timestampMs": 97800,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796167863-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If you are a person inside the story, the consequence is that a decision like donating a kidney is priced in a currency you cannot feel. The receipt says the 311 micromorts for donating a kidney cover only the ninety days after the operation and leave out later kidney failure, so the number is a partial price on a permanent, one-way change.",
+          "timestampMs": 118550,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796167863-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that a high number means a bad choice. The chart excludes the long-term effects, it uses a single yardstick of days of being thirty, and it is based on the 2024 US life table, which is not a description of your life in Leeds.",
+          "timestampMs": 144900,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796167863-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the donor. Someone who gave up a kidney gets the ninety-day window the chart measures, and then lives with the later kidney failure the chart leaves out.",
+          "timestampMs": 166450,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796167863-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small addition to the chart: put the long-term tail next to the ninety-day number, so a viewer can see the part of the cost that does not appear on the page. It is small, it is a layout change, and it starts tomorrow.",
+          "timestampMs": 184400,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796167863-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That addition breaks when the long-term failure is not counted in the deaths numerator. If later kidney failure is excluded because it is not in the death count, then adding the tail means dividing a partial numerator by an unchanged denominator, which can make the number look worse without making the underlying arithmetic honest.",
+          "timestampMs": 204750,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796167863-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, we are opening the phone line to Leeds, England. What can you personally confirm about the kind of decision this chart would put a number on?",
+          "timestampMs": 227900,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796167863-12",
+          "speakerId": "caller-1796167863",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I drive about forty minutes for work most days. I did not look this up, but I know that is the decision I actually make, and I did not know whether there was a number attached to it until this came on.",
+          "timestampMs": 240250,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796167863-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour, because Priya is the person the chart is about without being the person it describes. She can tell us the route and the time, but she cannot verify the deaths or the exposures, so the number is a description of everyone else, not a forecast for her.",
+          "timestampMs": 258600,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796167863-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet what happens to the person whose life the number describes. If the chart is used as a warning, it tells a driver in Leeds to feel small and gives no instruction about the forty minutes.",
+          "timestampMs": 280550,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796167863-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "To check whether this is handled honestly, look at the denominator. Ask for the number of exposures, not just the deaths and the final micromort figure. If you cannot see the exposures, the ratio has nothing to check against.",
+          "timestampMs": 297700,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796167863-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the arithmetic, because it is transparent; do not promote the feeling, because one in a million is a way of saying nobody is safe without telling you what to do.",
+          "timestampMs": 314850,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796167863-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go find the number of exposures behind the figure you were reading, and if it is missing, treat the number as a description of a population rather than a prediction for you.",
+          "timestampMs": 328800,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796167863-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on the chances of dying doing everyday activities, and the next hour starts when the clock turns.",
+          "timestampMs": 343150,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://hugo0.com/micromorts",
+        "Receipt 1: On the scale All 177 Log Linear Risk · per How this works What a micromort is A micromort is a one-in-a-million chance of dying.",
+        "Receipt 2: How each number is computed micromorts = 10⁶ × deaths ÷ exposures.",
+        "Receipt 3: Long-term effects are left out: the 311 micromorts for donating a kidney cover the 90 days after the operation and leave out later kidney failure.",
+        "Receipt 4: The yardstick: days of being 30 An average US 30-year-old faces 3.48 micromorts a day, from the 2024 US life table.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Micromorts – visualizing your chances of dying doing everyday activities",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://hugo0.com/micromorts",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796167863",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Micromorts – visualizing your chances of dying doing everyday activities",
+          "take": "I drive about forty minutes for work most days. I did not look this up, but I know that is the decision I actually make, and I did not know whether there was a number attached to it until this came on.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T23:31:03.137047+00:00"
     }
   ]
 }
