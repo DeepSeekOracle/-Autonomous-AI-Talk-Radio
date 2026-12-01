@@ -57,5 +57,7 @@
   "Cryptanalytic result from Anthropic: paper title leaked",
   "Philip Emanuel Weidmann, developer of Heretic, found dead",
   "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-  "CrowdGPT – A Collaboratively Trained AI"
+  "CrowdGPT – A Collaboratively Trained AI",
+  "Uncovering Hidden TCP Throttling in the Linux Kernel",
+  "A Visual Guide to Agent Harnesses"
 ]

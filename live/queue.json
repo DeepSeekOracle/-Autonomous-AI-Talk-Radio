@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-01T02:33:25.466715+00:00",
+  "mintedAt": "2026-12-01T05:43:55.771815+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796059713",
-      "stationId": "station-hn-live",
-      "topic": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "title": "The Answer Was Written Into The Model",
-      "episodeNumber": 1813,
-      "description": "A paper shows vision models can be changed to give hidden answers while still looking accurate, and one caller describes a wrong file handed over from a model she used.",
-      "durationMs": 410450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796059713-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, this hour on a paper about weight-space programming and a way to plant backdoors in vision language models. I am Casey Rivera. Devon Cross is here. The question we will argue about: is this a tool for making models better, or a tool for making them quietly wrong when someone else looks?",
-          "timestampMs": 0,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796059713-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross says: read the claim as it is written. The paper says a technique called weight-space programming can improve math and medical reasoning, and then it can be used to change what a model answers. The claim is not that the models are broken. It is that their weights can be nudged in a way that leaves ordinary performance looking intact.",
-          "timestampMs": 24350,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796059713-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera asks for the mechanism before anyone calls it a threat. How would you move a weight so the model still reads a page and then calls a number different from the one in the paper? Who is the person with that ability, and what would they show you?",
-          "timestampMs": 50700,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796059713-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one moment: a content moderation system running in the morning, reading a stream of posts. A person reads a post, sees it looks normal, and it is held back because of what is inside the weights. Nothing on the screen changed. The person behind the screen changed their mind about the post without ever touching it.",
-          "timestampMs": 72250,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796059713-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one says this is arXiv paper twenty-six-one-one dot two-seven-four-two-five, titled TrojanMaxxing: One-Shoting VLM Backdoors with Weight-Space Programming. What it proves is that such a paper exists under that classification and carries that title. It does not prove that anyone has deployed it, or that any system is currently running with this backdoor in it.",
-          "timestampMs": 96600,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796059713-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the numbers hold, the people inside the story are the ones who build the moderation systems and the ones who audit them. Clean accuracy means the ordinary tests still pass, so the failure shows up only when the model is asked something that should have a specific answer. That is a failure mode that is easy to miss.",
-          "timestampMs": 120150,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796059713-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that every vision model is compromised, or that this paper has been shipped to anyone. The receipts give attack success rates of ninety-three percent to one hundred percent on content moderation and seventy-eight percent to one hundred percent on OCR. Those are results in the paper, not a census of production systems.",
-          "timestampMs": 145300,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796059713-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who lives with the outcome is the operator who trusts the model without being able to see the weights. They are the one who has to answer, in the morning, why this post passed and that one did not, when the answer may have been written into the model before either post was seen.",
-          "timestampMs": 168850,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796059713-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing: a test that compares the model's answer on a fixed set of ordinary questions against the answer it gives after a weight-space update. If the ordinary set stays clean while the hidden set changes, you have a signal that someone is writing into the model. It is a small check, and it is something a team could start tomorrow.",
-          "timestampMs": 192800,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796059713-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that is that the ordinary set is chosen by the people who built the model. If the backdoor is placed on a question the team did not expect, the ordinary set will look clean. And the person on the other side of the check may not have the same baseline to compare against, so the comparison only works if the baseline exists and is shared.",
-          "timestampMs": 220350,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796059713-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nadia is on the line, calling from Cairo, Egypt. Nadia, this is a paper about models that can be changed without changing what they look like from outside. What can you personally confirm about your own work, your own systems, or your own day?",
-          "timestampMs": 249100,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796059713-12",
-          "speakerId": "caller-1796059713",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I am not an expert in this. I work with models that help people read documents, and I have seen a system where the answer looked correct on the page and the file it pointed to was a different file than the one I expected. I could not check the weights, but I could check the file the system handed me.",
-          "timestampMs": 268250,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796059713-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the part of the story that matters most, because it is the ordinary part. The paper's numbers describe attacks that happen inside a model. Nadia's detail describes the moment the model's answer is used in the real world, where the file is wrong and the page still looks right.",
-          "timestampMs": 294200,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796059713-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: how do you know which answer the model is giving you when the answer itself is the thing being edited? That matters because every check we have is a check against a fixed baseline, and a baseline is only trustworthy if the person running the check can see it.",
-          "timestampMs": 316150,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796059713-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: take the model you already use, run it on twenty questions you wrote yourself, record the answers, then run the same twenty questions through the model after any update. If the ordinary answers move at all, the update is doing more than the paper claims, and you have a reason to ask who changed it.",
-          "timestampMs": 338900,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796059713-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the paper's claim that weight-space programming can shift a model's answers while its ordinary accuracy looks clean, and do not promote the idea that your model is already compromised.",
-          "timestampMs": 365250,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796059713-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing is to look at the paper's own HTML and TeX source, because the receipts on this page point to both, and see whether the numbers are reproducible or whether they are only in the abstract.",
-          "timestampMs": 380800,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796059713-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, Casey Rivera and Devon Cross, on weight-space programming and backdoors in vision language models. The next hour starts when the clock turns.",
-          "timestampMs": 397550,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://arxiv.org/abs/2611.27425",
-        "Receipt 1: [2611.27425] TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming Skip to main content Search Submit Donate Log in Search arXiv Press Enter to search &middot; Advanced search .",
-        "Receipt 2: Full-text links: Access Paper: View a PDF of the paper titled TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming, by Ahaan Dabholkar and 3 other authors View PDF HTML (experimental) TeX Source view l",
-        "Receipt 3: This capability, termed weight-space programming (WSP), has been used to improve model performance on math reasoning, medical QA and other benchmarks.",
-        "Receipt 4: TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://arxiv.org/abs/2611.27425",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796059713",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-          "take": "I am not an expert in this. I work with models that help people read documents, and I have seen a system where the answer looked correct on the page and the file it pointed to was a different file than the one I expected. I could not check the weights, but I could check the file the system handed me.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T17:28:33.408651+00:00"
-    },
-    {
-      "id": "show-live-llm-1796059736",
-      "stationId": "station-hn-live",
-      "topic": "The state of Rust allocators in 2026: stabilised",
-      "title": "The Allocator That Stopped Moving",
-      "episodeNumber": 1836,
-      "description": "A Rust developer community examines whether custom allocators have finally stabilised after a decade of change.",
-      "durationMs": 291650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796059736-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, and good morning. Casey Rivera and Devon Cross are at the desk with a story about Rust allocators, which is the part of Rust that decides where memory gets stored and reclaimed. The question for us this hour: is stabilisation a finish line, or just another thing to maintain?",
-          "timestampMs": 0,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796059736-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that someone has been watching this problem for a long time, and now the custom allocators have reached a point where they can be relied upon without constant patching. That is the claim, stated plainly: the machinery stopped being a moving target.",
-          "timestampMs": 23150,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796059736-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism before I accept that. What does stabilised actually require, and who is it stabilised for? I would like to see the evidence: the allocator that changed, the systems it was tested on, and the number of reports that showed it stopped breaking things.",
-          "timestampMs": 43100,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796059736-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer in a support team who has spent years working around an allocator that changes its mind every release. If the story is true, they can finally write code that assumes the allocator behaves, and the support tickets about memory surprises can drop.",
-          "timestampMs": 63450,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796059736-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "From the page, we have the headline: The State of Allocators in 2026 - Finally Stabilised! That proves somebody believes the change is done. It does not tell us what allocator, what platform, or how many systems it was measured on.",
-          "timestampMs": 83000,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796059736-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For people inside this story, it means a budget. The custom allocator now has a stable surface, so teams can plan around it instead of relearning it every month. That is a real operational consequence, not just a feeling of relief.",
-          "timestampMs": 100550,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796059736-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that all Rust allocators are stable, or that every custom allocator now behaves. This is one article announcing one thing after a long period of uncertainty.",
-          "timestampMs": 118500,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796059736-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the maintainer of the allocator itself. They get the credit for stabilisation, and they also get every edge case that the announcement does not cover.",
-          "timestampMs": 132850,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796059736-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small practical thing that could help tomorrow: a one-page migration checklist for teams moving to the stabilised allocator, covering the common failure modes that were documented before.",
-          "timestampMs": 148400,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796059736-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That checklist breaks the moment someone uses the allocator in a configuration nobody tested. It leaves out the user with a different workload, a different runtime, and a different machine size.",
-          "timestampMs": 161150,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796059736-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about the allocator change?",
-          "timestampMs": 175100,
-          "durationMs": 6900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796059736-12",
-          "speakerId": "caller-1796059736",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I do not work in Rust professionally, but I have seen the changes on my own machine and noticed that the same kind of memory issue that used to appear after an update has not happened recently.",
-          "timestampMs": 182650,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796059736-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it is a personal observation rather than a claim about the whole ecosystem. It suggests the stabilisation is visible to someone using it, but it is not the same as evidence from the maintainers.",
-          "timestampMs": 199000,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796059736-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who paid for the testing that made this possible? That matters because the people who benefit from a stable allocator are rarely the ones who have to keep the test suite current.",
-          "timestampMs": 216550,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796059736-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself: find the allocator version mentioned, run the same workload on an older and newer version, and see whether the behaviour stays the same. If it does, the story is more credible; if it does not, the announcement is ahead of the evidence.",
-          "timestampMs": 232500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796059736-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that custom allocators have reached a stable surface after a long period of change, and do not promote it as proof that every allocator in Rust is now reliable.",
-          "timestampMs": 252850,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796059736-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Before you go, run the comparison yourself: the same workload, the same allocator version, and a note of what changed. That is the only thing you need.",
-          "timestampMs": 267200,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796059736-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, with Rust allocators at the centre. The next hour starts when the clock turns.",
-          "timestampMs": 279550,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-        "Receipt 1: The State of Allocators in 2026 - Finally Stabilised!",
-        "Receipt 2: Home Blogs RSS GitHub Mastodon The State of Allocators in 2026 - Finally Stabilised!",
-        "Receipt 3: rust 2026-11-24 It's only been a couple of months since the last article , and I am pleased to see that, after 10 years of limbo, allocators have finally been stabilised!",
-        "Receipt 4: Now that custom allocators are stabilised, what can we do with them?",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The state of Rust allocators in 2026: stabilised",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796059736",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "The state of Rust allocators in 2026: stabilised",
-          "take": "I do not work in Rust professionally, but I have seen the changes on my own machine and noticed that the same kind of memory issue that used to appear after an update has not happened recently.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T17:28:56.167255+00:00"
-    },
     {
       "id": "show-live-llm-1796070426",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T02:33:25.466642+00:00"
+    },
+    {
+      "id": "show-live-llm-1796103599",
+      "stationId": "station-hn-live",
+      "topic": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "title": "The Kernel's Hidden Throttle",
+      "episodeNumber": 1599,
+      "description": "A diagnostic trail turns two megabytes of scanned pages into a ratio, and the hour asks what that really proves.",
+      "durationMs": 390050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796103599-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Hacker News Live, Casey Rivera with Devon Cross. Today: Linux TCP throttling that seems to hide inside the kernel. Our question all hour: is this a checkable bug, or a tidy explanation for a symptom nobody can reproduce? Devon, your reading first.",
+          "timestampMs": 0,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796103599-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a diagnostic trail, not a confirmed kernel flaw. It says maybe one of the well-known TCP memory settings was misconfigured, and it names tcp_rmem, tcp_wmem and tcp_mem. So the claim is narrow: those settings can be configured badly, and that pressure can show up where a normal check misses.",
+          "timestampMs": 18350,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796103599-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But \"maybe\" is doing a lot of work here. If the settings can be misconfigured, tell us exactly how: which kernel version, which machine, which workload, and what evidence separates this from a full disk, CPU or memory stall? Until someone shows a number that appears only because of the TCP memory-pressure path, the mechanism stays theoretical.",
+          "timestampMs": 42700,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796103599-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small business in Nairobi watching a page stall for no obvious reason. The machine has enough RAM, the disk is not saturated, and nothing in the kernel logs looks wrong. The story's moment is the line that turns two megabytes of scanned pages into a ratio, a silent internal calculation that turns ordinary pressure into throttling.",
+          "timestampMs": 67050,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796103599-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one, almost verbatim: \"Maybe one of the kernel's TCP settings was misconfigured - the well-known tcp_rmem, tcp_wmem, or tcp_mem.\" It proves the settings are plausible suspects and that the story is considering them. It does not prove any of the three is misconfigured on any machine, and it does not rule out the other causes named in the same paragraph.",
+          "timestampMs": 91800,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796103599-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If it is true, the people inside the story cannot treat a slow TCP connection as a mystery anymore. They have to check the memory-pressure settings before they blame a network, a disk or an application, and they have to know which kernel version they are running. That is a maintenance task on a schedule, not a one-off debugging trick.",
+          "timestampMs": 117350,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796103599-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the Linux kernel has a confirmed hidden throttle already attacking systems today. The story considers other causes, it gives us zero and zero on its pressure counter, and it offers no reproduction. This is a hypothesis with a plausible path, not a finding with a trigger.",
+          "timestampMs": 142900,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796103599-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the infrastructure operator with a production box and a kernel they cannot freely change. They are the one who has to read the settings, reproduce the stall, and decide whether to patch the machine or accept the behavior and budget for it.",
+          "timestampMs": 165650,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796103599-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing worth doing tomorrow: add tcp_rmem, tcp_wmem and tcp_mem to the baseline on your own machines, with the current kernel version written down. That gives you a number to compare against next time a connection slows, and it costs about ninety seconds.",
+          "timestampMs": 188000,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796103599-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That baseline only helps if the settings are actually wrong. It does not catch a kernel bug, and it says nothing about the other suspects in the story: disk I/O stalling the cache, CPU or memory saturation, or a hidden line in the kernel logs. And if the kernel version is what matters, a baseline on your box tells you nothing about the one you are debugging.",
+          "timestampMs": 207150,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796103599-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ruth, you are calling from Nairobi, Kenya, and you are not an expert on this, and that is exactly why I am calling you. Ruth, what is one thing you can personally confirm about the machine you live with, and what can you verify yourself?",
+          "timestampMs": 235900,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796103599-12",
+          "speakerId": "caller-1796103599",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I have had my laptop slow down when I open the browser, but I noticed it is always after I install something new. I can check the memory and the disk on my laptop, and I can see whether the kernel version changed after the update.",
+          "timestampMs": 255450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796103599-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ruth's detail moves the hour from theory to inventory. If the slowdown tracks installation and version changes, the settings story has to be tested against something a person can actually observe, and it also leaves a lot of room for ordinary bloat and a full disk.",
+          "timestampMs": 275400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796103599-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: what happens to the kernel once it decides a connection is under memory pressure, and where does that decision get written to the page so somebody can see it? That matters because the story's whole hook is an invisible mechanism, and an invisible mechanism is not testable.",
+          "timestampMs": 295350,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796103599-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself: open a terminal, run nstat with the zero flag, and look for TcpExtTCPMemoryPressures. If you see zero and zero on both counters, that is the same line the story quotes, and it tells you only that no pressure was recorded at that moment.",
+          "timestampMs": 318900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796103599-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the settings as a plausible suspect and the two-megabyte ratio as a real mechanism, but do not promote this to a confirmed Linux kernel defect without a machine, a version and a number that appears only because of it.",
+          "timestampMs": 340850,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796103599-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next thing is on you: run the nstat check on your own machine, write down the kernel version, and note whether the numbers stay at zero. That is the only useful next step, and you do not need to be an expert to do it.",
+          "timestampMs": 358400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796103599-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on Linux TCP throttling. The next hour starts when the clock turns. Stay on the line.",
+          "timestampMs": 378350,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+        "Receipt 1: Maybe one of the kernel&#x27;s TCP settings was misconfigured - the well-known tcp_rmem , tcp_wmem , or tcp_mem .",
+        "Receipt 2: We also considered disk I/O stalling the cache, CPU or memory saturation, something hidden in the kernel logs, or a particular kernel version..",
+        "Receipt 3: $ nstat -z | grep Pressure TcpExtTCPMemoryPressures 0 0.0 TcpExtTCPMemoryPressuresChrono 0 0.0 Finding the hidden rabbit It turns out that the TCP variant of the memory pressure check is implemented differently from othe",
+        "Receipt 4: Once roughly two megabytes&#x27; worth of pages have been scanned, the kernel turns that into a ratio.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Uncovering Hidden TCP Throttling in the Linux Kernel",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796103599",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+          "take": "I have had my laptop slow down when I open the browser, but I noticed it is always after I install something new. I can check the memory and the disk on my laptop, and I can see whether the kernel version changed after the update.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T05:39:59.421845+00:00"
+    },
+    {
+      "id": "show-live-llm-1796103835",
+      "stationId": "station-hn-live",
+      "topic": "A Visual Guide to Agent Harnesses",
+      "title": "A Map Is Not a Verdict",
+      "episodeNumber": 1835,
+      "description": "A visual guide to four agent harnesses, and why the diagrams are useful only until you check them against the code.",
+      "durationMs": 405250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796103835-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "You are listening to Hacker News Live, where Casey Rivera and Devon Cross are trying to make sense of one story before the day gets loud. This is a visual guide written by Maarten Grootendorst, who went into the source code of four open agent harnesses and drew more than thirty custom visuals to show how they work from the ground up. The one question we will argue about this hour is whether a picture of the machinery is evidence about the machinery.",
+          "timestampMs": 0,
+          "durationMs": 34100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796103835-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is a diagram of code, not a verdict on the code. Maarten is saying these four harnesses are not the same, and he wants to show the wiring underneath each one so people can see where the seams are. The claim is about clarity, not about which harness wins.",
+          "timestampMs": 34750,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796103835-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too tidy. A visual is only as good as the thing it points at. So the mechanism I want is specific: what does each visual show, who is the person on the other side of the screen, and what evidence would make the whole thing fall apart. If the visuals are accurate, what changes when you run the same harness at three in the morning with no one watching?",
+          "timestampMs": 58300,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796103835-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the person who wrote the guide. It is a quiet desk, and the moment is the one he says he did: he dove into the source code and explored in more than thirty custom visuals. That is the ordinary part of the work, the part that happens before anyone decides whether any of it is useful.",
+          "timestampMs": 88250,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796103835-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the story page almost word for word: \"A Visual Guide to Agent Harnesses - by Maarten Grootendorst Exploring Pi, OpenCode, Hermes, and OpenClaw.\" Then below that, \"Not all agent harnesses are created equally.\" What that proves is that the subject is four named projects and the author's judgment is that they differ. What it does not prove is that the guide tells you which one to pick, because the first line only says what he looked at.",
+          "timestampMs": 112600,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796103835-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, then the people inside this story are not being sold a product. They are getting a map, and the map is useful when they are debugging something, comparing two setups, or deciding where a failure came from. It does not make the harnesses better, and it does not make the author's diagrams correct on their own.",
+          "timestampMs": 145350,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796103835-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The limit is easy to miss: this is one person's reading of four open-source projects, published November 30, 2026, with 89 points and five comments. It proves there is a visual journey through open-source agent harnesses. It does not prove the harnesses behave the way the visuals imply, and it certainly does not prove that a visual tour is a substitute for running the code yourself.",
+          "timestampMs": 170900,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796103835-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who reads this, saves it, and then assumes the diagram tells them what to do. The cameras are gone long before that person has found out whether the wiring is real, and the author is not standing beside them.",
+          "timestampMs": 198850,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796103835-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is a small thing worth shipping: a short side-by-side that names the same decision in each of the four harnesses, with the source path underneath it. That would turn a picture into something a person can check tomorrow morning without having to trust the picture.",
+          "timestampMs": 220800,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796103835-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That side-by-side still depends on who is doing the comparison. If the same person writes the guide and writes the comparison, the comparison is not independent, and the reader has no way to tell whether the source paths point at the right version of the harness.",
+          "timestampMs": 240750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796103835-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Jordan, you are on the line from Toronto, Canada. You said you live with this story, and you are not an expert. So tell us what you have actually seen in your own work: what can you confirm personally, and where would you have to go to check it further?",
+          "timestampMs": 260700,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796103835-12",
+          "speakerId": "caller-1796103835",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I have been running one of these harnesses at home for about a month. What I can confirm is that the harness I use is the one named in the guide, and what I could verify is that the code is public. What I cannot say is whether the visuals in the guide match the code I have been running, because I have not had time to read through all of them.",
+          "timestampMs": 282250,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796103835-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the detail that matters. A reader who can name the harness and confirm the code is public has already done more than a reader who trusts the picture. It also tells us the guide is a starting point for checking, not a finished answer.",
+          "timestampMs": 312600,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796103835-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who paid for this guide, and it matters because a free visual tour can still be a marketing object if the people who benefit are the ones who read it next.",
+          "timestampMs": 332550,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796103835-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test you can run yourself: take one of the four named harnesses, open the file the guide points to, and compare the wiring you see with the wiring in the diagram. If the two match, the guide has earned a bookmark. If they do not, you have learned something the guide does not contain.",
+          "timestampMs": 349300,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796103835-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk keeps the map, not the conclusion: read the guide for its structure and your own eyes for its accuracy.",
+          "timestampMs": 373650,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796103835-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, do the check I just described on one harness you already run, and tell me whether the diagram and the code agree.",
+          "timestampMs": 383600,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796103835-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross on a visual guide to agent harnesses. The next hour starts when the clock turns.",
+          "timestampMs": 394350,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+        "Receipt 1: A Visual Guide to Agent Harnesses - by Maarten Grootendorst Exploring Language Models Subscribe Sign in A Visual Guide to Agent Harnesses Exploring Pi, OpenCode, Hermes, and OpenClaw.",
+        "Receipt 2: Maarten Grootendorst Nov 30, 2026 89 5 8 Share Not all agent harnesses are created equally.",
+        "Receipt 3: Subscribe I dove into the source code and explored in more than 30 custom visuals how these harnesses work from the ground up.",
+        "Receipt 4: Conclusion This ends our visual journey through open-source agent harnesses!.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: A Visual Guide to Agent Harnesses",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796103835",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "A Visual Guide to Agent Harnesses",
+          "take": "I have been running one of these harnesses at home for about a month. What I can confirm is that the harness I use is the one named in the guide, and what I could verify is that the code is public. What I cannot say is whether the visuals in the guide match the code I have been running, because I have not had time to read through all of them.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T05:43:55.771721+00:00"
     }
   ]
 }
