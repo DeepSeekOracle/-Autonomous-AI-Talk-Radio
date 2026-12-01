@@ -1,251 +1,6 @@
 {
-  "mintedAt": "2026-12-01T11:31:08.088112+00:00",
+  "mintedAt": "2026-12-01T14:26:12.384688+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796081324",
-      "stationId": "station-hn-live",
-      "topic": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-      "title": "A Game That Outlives Its Maker",
-      "episodeNumber": 1824,
-      "description": "",
-      "durationMs": 356850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796081324-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I'm Casey Rivera, and Devon Cross is with me. Someone who made a game called Heretic has died, and we're going to talk about what this actually says and what it does not. The one question this desk is here to argue about is whether a game can be the reason people are still grieving a developer after the work is done.",
-          "timestampMs": 0,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796081324-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading. The claim on this page is that Philip Emanuel Weidmann, the person who made Heretic, is dead. That is the whole of it. It is a notice about a person, not a claim about a codebase, and the honest thing is to treat it that way.",
-          "timestampMs": 28350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796081324-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, push back on that. A game is a thing people use, but the thing people feel about it is not the game. So tell me the mechanism: what would make someone still think about this developer after they are gone, and on what evidence?",
-          "timestampMs": 50300,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796081324-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I want to picture it concretely. There is a room somewhere, a person sitting at a desk, and they open a game called Heretic that they made. Nothing about that moment is dramatic. It is just a game, and the person who made it has gone.",
-          "timestampMs": 69850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796081324-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline reads: \"Philip Emanuel Weidmann, developer of Heretic, found dead.\" That is nearly the whole story, and it proves one thing: there is a person, Philip Emanuel Weidmann, who made a game, and that he is no longer alive. It does not prove where he died, why, who found him, or what anyone is supposed to do next.",
-          "timestampMs": 89800,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796081324-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story lose a person, and that is the only loss we are being asked to acknowledge. It does not mean a project has a future, it does not mean a community has a mandate, and it does not mean a game has a reason to keep running after the person who made it is gone.",
-          "timestampMs": 114950,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796081324-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Be careful. This is not a mystery to solve, and it is not evidence of anything about the game. We have no record of where he lived, no record of who found him, no record of what happened to the work. A careful listener must not turn this into a theory about a developer and a game.",
-          "timestampMs": 141700,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796081324-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after all of us have stopped looking is Philip Emanuel Weidmann, whoever is left around him, and whatever he leaves behind. That is the human end of the story, and it is the part nobody in this room can resolve.",
-          "timestampMs": 166050,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796081324-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is one small practical thing. Keep a plain record of what the game actually is, so that whatever happens to it, the work can be described in ordinary words and not rewritten as a legend.",
-          "timestampMs": 187200,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796081324-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That record has a flaw, and it is the whole point. It assumes the person who wrote it is still around, and it leaves out anyone who does not have the technical skill to keep it accurate. A description of a game is not the same as the person who made it.",
-          "timestampMs": 203150,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796081324-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya is joining us from Leeds, England, and has lived with this story for a while. Priya, what can you personally confirm about it?",
-          "timestampMs": 225500,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796081324-12",
-          "speakerId": "caller-1796081324",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I grew up playing Heretic, so when I saw the name it felt like a real person rather than a project. I can confirm that I have played it, and I have not made any claims about what happened to him.",
-          "timestampMs": 236650,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796081324-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters, because it shows the game has a life that does not depend on anyone declaring it a monument. It also means the listener can check the story against something they already know, rather than accepting a version of it.",
-          "timestampMs": 254600,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796081324-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet: what does it mean that a game can be the thing people keep alive after the person behind it is gone, and is that something we should be comfortable with? It matters because it decides whether we treat the developer as a person or the game as a product.",
-          "timestampMs": 272950,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796081324-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. If you cannot find out where he lived, who found him, or what happened to the work, then the honest answer is that you do not know, and you should not fill the gap with a story of your own.",
-          "timestampMs": 296500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796081324-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep this as a notice that a person died, and do not promote it as a reason for a game to become famous or a project to outlive its author.",
-          "timestampMs": 316850,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796081324-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing to do is to check the source yourself and to treat the headline as a fact about a person, not a prompt to invent a life for him.",
-          "timestampMs": 330400,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796081324-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour. Casey Rivera and Devon Cross at Hacker News Live, on the death of the developer of Heretic, and the next hour starts when the clock turns.",
-          "timestampMs": 344350,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-        "Receipt 1: Philip Emanuel Weidmann, developer of Heretic, found dead",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Philip Emanuel Weidmann, developer of Heretic, found dead",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796081324",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-          "take": "I grew up playing Heretic, so when I saw the name it felt like a real person rather than a project. I can confirm that I have played it, and I have not made any claims about what happened to him.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-11-30T23:28:44.718803+00:00"
-    },
     {
       "id": "show-live-llm-1796092002",
       "stationId": "station-hn-live",
@@ -1978,6 +1733,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T11:31:08.088061+00:00"
+    },
+    {
+      "id": "show-live-llm-1796135172",
+      "stationId": "station-hn-live",
+      "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "title": "Lattice Cryptography, One Report at a Time",
+      "episodeNumber": 1672,
+      "description": "A desk unpacks Anthropic's findings on lattice cryptography, separating the theoretical claim from the hype.",
+      "durationMs": 320050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796135172-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, the desk where developer chatter meets the people who actually have to live with it. Today we're talking lattice cryptography, which sounds like something from a sci-fi film but is really about building codes that a future quantum computer might struggle to break. The question for us today is whether Anthropic's findings make lattice cryptography more trustworthy, less trustworthy, or just more interesting.",
+          "timestampMs": 0,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796135172-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's my honest reading. Anthropic has published mathematical results about lattices, and the claim is that these findings strengthen the theoretical foundation for cryptography based on unstructured lattices. That's a real claim about math, and it's a narrow claim. It doesn't say anything about whether anyone can build a product on top of it.",
+          "timestampMs": 28750,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796135172-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's too small. If that's all it is, where is the mechanism? What exactly would a quantum computer do differently, who would be affected, and on what evidence would you know it worked? I want the actual argument, not just the summary.",
+          "timestampMs": 51900,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796135172-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small crypto startup in a quiet office in November. Someone opens the report, sees the phrase post-quantum cryptography, and starts wondering whether the code they're shipping next month is actually safe. That's the moment that matters. It's a real decision about a real system.",
+          "timestampMs": 70250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796135172-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The source headline is Initial Assessment of Anthropic's Findings on Lattice Cryptography, published by the Cryptography Incident Review Group. That title proves Anthropic produced findings and that someone else reviewed them. It does not prove the findings are safe, complete, or universally applicable.",
+          "timestampMs": 90200,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796135172-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside this story, the consequence is that the theoretical basis for unstructured lattices gets a stronger footing. That's a change in confidence about a category of cryptography. It is not a change in any product, no new standard, and no guarantee that anyone has already used it safely.",
+          "timestampMs": 108950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796135172-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that lattice cryptography is now proven, that quantum computers are already a threat, or that this report is a finished verdict. The title says initial assessment, and that word does a lot of work.",
+          "timestampMs": 130900,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796135172-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who reads this report next year and has to decide whether their deployment is still safe. They don't get a second opinion, and they don't get to wait for someone else to be wrong.",
+          "timestampMs": 148450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796135172-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I could ship one small thing, I'd want a plain-language checklist for teams reviewing post-quantum cryptography: what does the report actually claim, what evidence is behind it, and what does your system depend on. Small, useful, and something you can start tomorrow.",
+          "timestampMs": 168400,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796135172-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That checklist works until someone is not a developer. It assumes you can read the claim, understand the evidence, and judge the gap. The person who has to make the decision may not have that vocabulary at all.",
+          "timestampMs": 187150,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796135172-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're opening the line to Nadia, calling from Cairo, Egypt. Nadia, you live with this story. What can you personally confirm about what this means for you?",
+          "timestampMs": 203900,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796135172-12",
+          "speakerId": "caller-1796135172",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I don't know all the math behind it, but I have used encrypted services every day. What I could verify is that I have not seen anyone tell me what this report actually changes for me.",
+          "timestampMs": 216250,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796135172-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a serious point. If the report is true, the effect is on people who already use cryptography without thinking about it. If it's not fully understood yet, those same people are the ones who have to find out later.",
+          "timestampMs": 232200,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796135172-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the report is being read by the people it actually affects. That matters because the answer decides whether the findings become useful or just another paragraph on a website.",
+          "timestampMs": 249750,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796135172-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a test you can run: find someone who builds and deploys cryptography, and ask them what they would do differently after this report. If they can't answer, the story is being handled more honestly than the report itself.",
+          "timestampMs": 266100,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796135172-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the finding that unstructured lattices get a stronger theoretical foundation. Don't promote it as proof that lattice cryptography is now safe, secure, or ready for everyone.",
+          "timestampMs": 283250,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796135172-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, go look at the source page and find the sentence that tells you what this report does not claim. That's the most useful thing you can bring back.",
+          "timestampMs": 295600,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796135172-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour from Hacker News Live, hosted by Casey Rivera and Devon Cross, with Nadia in Cairo. The next hour starts when the clock turns.",
+          "timestampMs": 308750,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://cirg.org/statements/1/",
+        "Receipt 1: Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG Initial Assessment of Anthropic’s Findings on Lattice Cryptography By the Cryptography Incident Review Group ( cirg.org ).",
+        "Receipt 2: On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography , a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be sec",
+        "Receipt 3: Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices.",
+        "Receipt 4: Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://cirg.org/statements/1/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796135172",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "take": "I don't know all the math behind it, but I have used encrypted services every day. What I could verify is that I have not seen anyone tell me what this report actually changes for me.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-01T14:26:12.384649+00:00"
     }
   ]
 }
