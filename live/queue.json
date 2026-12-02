@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-02T17:28:25.353710+00:00",
+  "mintedAt": "2026-12-02T20:29:26.639003+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796178368",
-      "stationId": "station-hn-live",
-      "topic": "Ty 1.0: Fast Python type checker and language server",
-      "title": "Ty 1.0, and the Benchmark It Beat",
-      "episodeNumber": 1668,
-      "description": "A Rust-written Python type checker reaches version one, and the desk asks what the benchmark speed actually proves.",
-      "durationMs": 320850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796178368-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is at my elbow, and we are talking about a Python type checker and language server called Ty that has reached version one. The question we are going to argue about: does being the fastest tool in the benchmark mean anything to someone who actually has to maintain a Python project?",
-          "timestampMs": 0,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796178368-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What is actually being claimed is that Ty, written in Rust, is a complete replacement for the sort of tool you already have open beside your editor. The claim is speed, and the claim is speed measured against named competitors.",
-          "timestampMs": 26750,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796178368-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a thin reading and I want to push. Speed is a property of a benchmark, and a benchmark is a thing someone chose to build. How does this work, for whom, and on what evidence?",
-          "timestampMs": 44300,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796178368-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer in Leeds, twenty years into production infrastructure, sitting down at about eight in the morning with a Python file that has quietly stopped behaving. That is the ordinary moment this story is asking us to imagine.",
-          "timestampMs": 60650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796178368-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline reads: \"Ty 1.0: Fast Python type checker and language server,\" dated December 1, 2026, with the announcement that it is an extremely fast Python type checker and language server written in Rust. It proves a release happened and a benchmark was made. It does not prove that a particular team's code will be easier to maintain.",
-          "timestampMs": 77800,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796178368-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, the person inside the story gets a faster answer and a faster language server. The consequence is that more of the typing work happens before you have to read the code, and less of it happens while you stare at a red squiggle.",
-          "timestampMs": 102950,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796178368-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every existing tool is now obsolete. Ty is one entry in a field that includes mypy, Pyright, and Pyrefly, and the announcement does not tell you how a project's existing errors, fixtures, or odd code shapes will move.",
-          "timestampMs": 123300,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796178368-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the developer on the Leeds call, because they are the one who has to decide whether the new tool fits their existing Python stack or becomes another thing to keep up with.",
-          "timestampMs": 142850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796178368-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrowest useful thing is a side-by-side run on one project you already own. Start tomorrow by running Ty on the file you touch most, capture the errors it reports, and then run your current tool on that same file.",
-          "timestampMs": 162800,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796178368-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That comparison breaks the moment the project has legacy code, unusual typing habits, or a team that has already learned the shape of the old errors. The tool that reports differently is the one you will have to relearn, and the relearning is not in the benchmark.",
-          "timestampMs": 180350,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796178368-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, you are on the line from Leeds, England, and we want to hear from you. What can you personally confirm?",
-          "timestampMs": 200700,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796178368-12",
-          "speakerId": "caller-1796178368",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I use mypy on my own projects and I have never had to change the way I write Python to make it pass. Ty is new to me, so I have not tried it yet, but I can check it against a project I have already run mypy on and compare the errors.",
-          "timestampMs": 210650,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796178368-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it tells us the test is not \"is this faster\" but \"does this change what I already have to deal with.",
-          "timestampMs": 233400,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796178368-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: when a tool gets faster at telling you where the problem is, does that make the problem itself smaller or just the wait shorter?",
-          "timestampMs": 245750,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796178368-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Take one file, run both tools on it, and write down the errors each one reports in the same order. If the new tool reports the same errors in the same places, the interesting question is speed. If it reports different errors, the interesting question is whether you trust the new answer.",
-          "timestampMs": 258500,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796178368-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the release and the benchmark as a claim about speed, and do not promote it as a verdict on the other tools until someone runs it on a project with real legacy code.",
-          "timestampMs": 284050,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796178368-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: run both tools on one file you already have, and keep the output of each in a file you can read back tomorrow.",
-          "timestampMs": 299200,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796178368-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, and the next hour starts when the clock turns.",
-          "timestampMs": 311950,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://astral.sh/blog/ty-1.0",
-        "Receipt 1: ty 1.0: an extremely fast Python type checker and language server Tools Docs Blog Company Get Started G Back to blog December 1, 2026.",
-        "Receipt 2: ty 1.0 Charlie Marsh @ charliermarsh TL;DR: ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and Pyrefly..",
-        "Receipt 3: Today, we&#x27;re announcing the 1.0 release of ty , an extremely fast Python type checker and language server, written in Rust..",
-        "Receipt 4: Show 13 more projects In our editor benchmarks, ty was the fastest language server on 14 out of 17 ecosystem projects (7.73x faster than Pyrefly, and 3.22x faster than Zuban)..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Ty 1.0: Fast Python type checker and language server",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://astral.sh/blog/ty-1.0",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796178368",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Ty 1.0: Fast Python type checker and language server",
-          "take": "I use mypy on my own projects and I have never had to change the way I write Python to make it pass. Ty is new to me, so I have not tried it yet, but I can check it against a project I have already run mypy on and compare the errors.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T02:26:08.360501+00:00"
-    },
     {
       "id": "show-live-llm-1796189663",
       "stationId": "station-hn-live",
@@ -1981,6 +1733,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-02T17:28:25.353676+00:00"
+    },
+    {
+      "id": "show-live-llm-1796243366",
+      "stationId": "station-hn-live",
+      "topic": "The end of freelance web development",
+      "title": "A Seventeen-Year Freelancer Says Goodbye",
+      "episodeNumber": 1866,
+      "description": "A freelance web developer explains why he believes the work is over, and what his clients are left with.",
+      "durationMs": 372050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796243366-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera, sitting with Devon Cross. We are talking about a freelance web developer who says the work is about to be over, and the question for this desk is whether that is a warning about a real market or just one person announcing the end of his own business.",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796243366-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the honest reading is that this is a person with seventeen years of invoices saying he can no longer sell the service, not a measurement of the industry. The claim is narrow and blunt: for someone building ordinary websites, the customer can get a better result with a couple of tokens at a fraction of the price.",
+          "timestampMs": 24750,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796243366-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the reading I want to challenge. It assumes every freelance web project is a website the machine can generate, but how would that work for the people who hire developers to maintain things, wire up integrations, or fix something that went wrong last month? What evidence would you need to see before you believed the service was really gone?",
+          "timestampMs": 50700,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796243366-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene is the blog post itself, dated April 11, 2026, where the writer in English adds a French accent to the title just to make it sound better. That small joke is the whole scene: a person writing about the end of his trade is spending a sentence being playful about the language he writes in.",
+          "timestampMs": 76650,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796243366-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly verbatim: \"I've been freelancing for 17 years, but I think I'm about to shut down my web development business.\" It proves that the author has done this work for a long time and is now saying he intends to stop, but it does not prove that customers are choosing not to hire him, or that AI is beating him on the work.",
+          "timestampMs": 101000,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796243366-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person inside the story stops selling a service and starts selling whatever else he can, and the clients who need that service get fewer options. It is a real consequence for both sides: the freelancer loses the steady income, and the customer loses someone who knows their system.",
+          "timestampMs": 129350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796243366-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that web development is finished, that AI has taken the jobs, or that this writer is a statistic. The post is a personal statement about one business, and the receipts do not contain a market study, a customer survey, or any comparison of prices.",
+          "timestampMs": 152100,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796243366-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the freelancer, because when the cameras leave, the clients do not have to make a decision, but he does. If the service really is gone, he is the one who has to retrain, find a new income, and explain to the people he served why he is not answering their calls.",
+          "timestampMs": 173650,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796243366-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I want to help, I would ship a small checklist of the parts of a freelance web project that AI cannot do today: reading an old codebase, connecting a payment processor, and walking a client through a deployment when it breaks. It is small enough to start tomorrow and specific enough that a machine has something to work around.",
+          "timestampMs": 199600,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796243366-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that the checklist is a way to survive, not a way to prove the market is still there. It leaves out the clients who only want a clean one-page site, and it assumes the freelancer has the time and energy to rebuild the service instead of just stopping.",
+          "timestampMs": 225150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796243366-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you live with this story, so what can you personally confirm?",
+          "timestampMs": 247100,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796243366-12",
+          "speakerId": "caller-1796243366",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I am not a developer, and I do not think I can judge this story, but I have hired someone to build a website for my shop, and I can confirm that I was quoted a price, sent a message back, and asked whether they had any questions before they started.",
+          "timestampMs": 258250,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796243366-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it is the ordinary moment the story does not describe: a customer asking a question before work begins. It does not prove that developers are still useful, but it shows that the service involves something more than a machine generating pages.",
+          "timestampMs": 280200,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796243366-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked whether the freelancer is being paid fairly for the work he has already done, and that question matters because the post announces an end without saying what the seventeen years of clients are owed.",
+          "timestampMs": 300550,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796243366-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test you can run: find another freelance web developer who has not announced retirement, and ask them what they do today. If the answer is the same service, with the same integrations, you have a reason to doubt the claim.",
+          "timestampMs": 316900,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796243366-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that one person is stopping, and do not promote the idea that the industry is finished.",
+          "timestampMs": 335650,
+          "durationMs": 8500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796243366-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If you want to check this yourself, look for the date on the post, April 11, 2026, and see whether the writer has posted anything since.",
+          "timestampMs": 344800,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796243366-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live. The story is a freelancer saying his web development business may be done, and the next hour starts when the clock turns.",
+          "timestampMs": 356750,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "Receipt 1: The end of freelance web development I've been freelancing for 17 years, but I think I'm about to shut down my web development business..",
+        "Receipt 2: Freelance web development has become a thing of the past in just a couple of months.",
+        "Receipt 3: AI and me - MarcArea Aller au contenu Blog Notes Tweets CV Accueil Blog AI and me AI and me 04/11/2026 In English Trust me, this title sounds better with a French accent..",
+        "Receipt 4: There's no point in selling web development services anymore when a customer can get better results with just a couple of tokens at a fraction of the price..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The end of freelance web development",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796243366",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "The end of freelance web development",
+          "take": "I am not a developer, and I do not think I can judge this story, but I have hired someone to build a website for my shop, and I can confirm that I was quoted a price, sent a message back, and asked whether they had any questions before they started.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T20:29:26.638972+00:00"
     }
   ]
 }
