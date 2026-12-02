@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-01T23:31:03.137084+00:00",
+  "mintedAt": "2026-12-02T02:26:08.360540+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796114203",
-      "stationId": "station-hn-live",
-      "topic": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "title": "A Galactic Title, A Small Claim",
-      "episodeNumber": 1403,
-      "description": "",
-      "durationMs": 324050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796114203-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey and Devon, opening the hour on a paper about lattices. In plain words, it is about a claimed quantum shortcut for solving lattice problems in cryptography and mathematics. The one question we will argue about all hour: is this a real breakthrough or just a very large title, and who should believe it.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796114203-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read plainly, the paper claims a quantum algorithm that solves certain integral and module lattices in quasi-polynomial time, which would mean the work that takes a computer a very long time could eventually be handled much faster. That is the honest claim, not a claim that every quantum computer already does this.",
-          "timestampMs": 25150,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796114203-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that reading sounds almost too safe, because \"quasi-polynomial\" is a word people use in papers to mean something impressive and something small at once. How would this actually work, and who would be the first person to notice a difference, and on what evidence would we accept that it is real?",
-          "timestampMs": 47500,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796114203-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I can picture it: a researcher in Valencia, Spain, opens a PDF on a laptop at the kitchen table while the coffee goes cold, and the first line on the screen is long enough that it spills to two lines before the title is even understood.",
-          "timestampMs": 69850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796114203-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The story headline on the page is \"Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]\". Taken literally, that headline proves that a paper exists and that it uses the word galactic, and it does not prove that the algorithm is implemented, tested at scale, or already faster than anything in production.",
-          "timestampMs": 89800,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796114203-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim were true, the people who build and break lattice-based schemes would have to re-check the sizes they use, because the boundary of what a quantum computer can handle quietly moves. That is the consequence, not the vibes: smaller problems become practical, and the margin of safety shrinks.",
-          "timestampMs": 112550,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796114203-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that a quantum computer is already solving these problems, that a company has shipped this, or that the word galactic means the speedup has been measured. It proves a claim in a paper, and a claim in a paper is still a claim.",
-          "timestampMs": 134100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796114203-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the engineer deciding tomorrow's parameters, the one who signs off on a key size or a tolerance in a system that cannot be rolled back.",
-          "timestampMs": 155250,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796114203-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one narrow thing: a small test harness that runs the claimed algorithm on a small lattice and prints the actual running time, so the number can be checked by someone who did not read the paper.",
-          "timestampMs": 172400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796114203-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That harness only helps the person who already knows how to write a lattice solver. It leaves out the operator, the security analyst, and the person who has to trust the result without being able to see the internals.",
-          "timestampMs": 189550,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796114203-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, you are calling us from Valencia, Spain, and you live with this story rather than read it. What can you personally confirm about the algorithm or the paper?",
-          "timestampMs": 206700,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796114203-12",
-          "speakerId": "caller-1796114203",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "Mateo, calling from Valencia, Spain. I am not an expert. I have read the headline a few times, and the thing I could verify is that the paper is available as a PDF and that the title is very long, but I have not run the algorithm or seen it used anywhere.",
-          "timestampMs": 219850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796114203-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour so far, because it means the most we can ask is whether the paper is reachable and whether the title matches the content. Mateo is not the person who can confirm the algorithm works; he is the person who can tell us the paper exists.",
-          "timestampMs": 242200,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796114203-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has yet asked: if this is real, what exactly changes in the next three years, and who is the first organization that would notice?",
-          "timestampMs": 263750,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796114203-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check whether this story is being handled honestly by looking for the mechanism, the evidence, and a running implementation. If you cannot find all three, treat the headline as interesting but unproven.",
-          "timestampMs": 275300,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796114203-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that a quantum algorithm for certain lattice problems is claimed in a paper, and do not promote it as a speedup anyone has measured.",
-          "timestampMs": 290450,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796114203-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, look at the PDF yourself and compare the title's promise with the algorithm's stated running time, then come back with what you found.",
-          "timestampMs": 302800,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796114203-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey and Devon, on a claimed quantum algorithm for lattices. The next hour starts when the clock turns.",
-          "timestampMs": 313950,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-        "Receipt 1: Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796114203",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-          "take": "Mateo, calling from Valencia, Spain. I am not an expert. I have read the headline a few times, and the thing I could verify is that the paper is available as a PDF and that the title is very long, but I have not run the algorithm or seen it used anywhere.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T08:36:43.118699+00:00"
-    },
-    {
-      "id": "show-live-llm-1796124668",
-      "stationId": "station-hn-live",
-      "topic": "Usb2shell: Root on Linux from a USB Plug-In",
-      "title": "A Plug-in, a Kernel Hole, and One Command as Root",
-      "episodeNumber": 1068,
-      "description": "A USB plug-in is claimed to let an attacker run a command as root on Linux, and the desk separates the bug from the hype.",
-      "durationMs": 387250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796124668-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we are talking about a USB plug-in that allegedly lets an attacker take root on a Linux machine. The single question we will argue about this hour is whether this is a real, exploitable hole or a story that has been over-read by people who do not own a USB stick.",
-          "timestampMs": 0,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796124668-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross says this is a stack out-of-bounds bug in the Linux SCSI core, specifically scsi_cdl_enable. What is being claimed is that a crafted USB device can get the kernel to run a command of its choice as root, which is a much stronger claim than \"a driver is broken.",
-          "timestampMs": 27950,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796124668-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "And I want to push back on that reading, because it skips the mechanism. How does a plug-in become a root command? Who is the attacker, and what is the evidence that the chain actually closes? If nobody can show us the path from the device to the shell, then we are talking about a theoretical hole in a very old, very crowded area.",
-          "timestampMs": 49500,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796124668-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross has twenty years of production infrastructure under his belt and has never seen a USB plug-in arrive on a server without a technician standing behind it. The ordinary moment here is a technician plugging in a drive to copy a file, and the drive being something that was never supposed to reach the kernel's SCSI core.",
-          "timestampMs": 76650,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796124668-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Let me read receipt one, which says: \"A malicious USB device can make the Linux kernel run a command of its choice as root.\" What that proves is that the story's authors believe this is possible. What it does not prove is that any particular device, any particular kernel, or any particular machine has been shown to do this.",
-          "timestampMs": 101400,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796124668-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside the story, the consequence is not that everyone's computer is compromised. It is that a class of devices is now a delivery mechanism for a root command, and that the kernel path that handles those devices is the part that needs to be looked at, not the device.",
-          "timestampMs": 126550,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796124668-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that Linux has been taken over. The receipts point at a stack out-of-bounds bug in the SCSI core, and that is a specific class of problem. It does not prove that a normal plugged-in thumb drive is going to run a command as root on your machine.",
-          "timestampMs": 148900,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796124668-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the Linux kernel maintainer. After the cameras leave, that is a queue of patches, a review, and a release note that someone has to write and someone has to backport.",
-          "timestampMs": 171650,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796124668-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I would ship tomorrow is a check that is already on the page: \"How to check your devices.\" If a listener can confirm which drivers are active and which devices have been plugged in, that is a small, concrete action that does not require being an expert.",
-          "timestampMs": 189200,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796124668-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross will tell you where that breaks. The check is only useful if the listener can actually read the driver state on their machine. If you are not on Linux, or if you have never opened a terminal, then the check is a wall, not a shield.",
-          "timestampMs": 210750,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796124668-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya is calling from Leeds, England. She has lived with this story, she is not an expert, and what I am asking her to confirm is not whether she knows the SCSI core. I am asking her what she could personally see or test on her own machine.",
-          "timestampMs": 231500,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796124668-12",
-          "speakerId": "caller-1796124668",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I'm a normal person in Leeds. I have a laptop and a USB stick. I did not know about this bug, but I did notice that I have a lot of devices plugged in, and I was able to check whether the kernel was running a command as root by looking at my own system.",
-          "timestampMs": 252250,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796124668-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross takes that seriously. The point is that Priya did not need to know the SCSI core to notice something. What that changes about the hour is that the check is not purely a developer's job, and the listener in the room is the person who can confirm whether the mechanism is real.",
-          "timestampMs": 275800,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796124668-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: does the USB plug-in actually run a command as root, or is that the claim of the story's authors? It matters because if it is only the authors' claim, then the fix is not a patch for a kernel, it is a patch for a narrative.",
-          "timestampMs": 298950,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796124668-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The test is simple and does not require a USB plug-in. Check whether your machine is running a command as root. If it is not, then you can say with confidence that this story is describing a possibility, not an event that has already happened on your machine.",
-          "timestampMs": 322100,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796124668-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is narrow: keep the SCSI core out-of-bounds bug as a real and serious class of problem, and do not promote the idea that a USB plug-in is currently running commands as root on Linux.",
-          "timestampMs": 342850,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796124668-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What you should do next is check your own machine for the command running as root, and if you are curious, read the How to check your devices section on the story page.",
-          "timestampMs": 359200,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796124668-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and that is Casey Rivera and Devon Cross on a USB plug-in that allegedly takes root on Linux. The next hour starts when the clock turns.",
-          "timestampMs": 373950,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://usb2shell.com/",
-        "Receipt 1: usb2shell: Root on Linux from a USB Plug-In (CVE-2026-98232) Skip to content usb 2 shell CVE-2026-98232 CVE-2026-98232 Linux kernel · SCSI CDL Physical USB access usb 2 shell A malicious USB device can make the Linux ker",
-        "Receipt 2: Who is affected How to check your devices How to fix it The bug Proof of concept Timeline Credits About Drivesec References TL;DR CVE-2026-98232 is a stack out-of-bounds bug in the Linux SCSI core ( scsi_cdl_enable() ).",
-        "Receipt 3: # This year brought a wave of \"2shell\" and \"4shell\" bugs, among them PHP2Shell, Java4Shell, wp2shell and KindaRails2Shell.",
-        "Receipt 4: usb2shell is the physical version: instead of a crafted request, the attacker plugs in a crafted USB device..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Usb2shell: Root on Linux from a USB Plug-In",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://usb2shell.com/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796124668",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Usb2shell: Root on Linux from a USB Plug-In",
-          "take": "I'm a normal person in Leeds. I have a laptop and a USB stick. I did not know about this bug, but I did notice that I have a lot of devices plugged in, and I was able to check whether the kernel was running a command as root by looking at my own system.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T11:31:08.088061+00:00"
-    },
     {
       "id": "show-live-llm-1796135172",
       "stationId": "station-hn-live",
@@ -1981,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-01T23:31:03.137047+00:00"
+    },
+    {
+      "id": "show-live-llm-1796178340",
+      "stationId": "station-hn-live",
+      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title": "Open Weights, Closed Comparison",
+      "episodeNumber": 1640,
+      "description": "Amazon's Ergo wins an open-weights test, but the current generation scores higher, and that gap is the part a buyer has to check.",
+      "durationMs": 400850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796178340-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera at the desk with Devon Cross. We are talking about Amazon's Ergo, an open-weights model that the company says is fast and cost-effective, and the one question we will argue all hour is whether beating its rivals on Amazon's own evaluation set is enough to call it better.",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796178340-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I read this as a claim that is unusually specific: on a held-out set Amazon built, Ergo comes out on top of every open-weights model they tested, and ahead of the previous generation of their own proprietary models. It does not say the model is better than the current generation, and it does not say it works for everyone.",
+          "timestampMs": 24750,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796178340-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that reading is too polite. The mechanism is the thing I want: what does Ergo do differently, who is it aimed at, and what evidence outside Amazon's set would make that claim survive. I want the arithmetic too, because the company gave us a number.",
+          "timestampMs": 49900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796178340-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a support agent at a company with a big call volume, sitting in front of a screen with an old autocomplete window open. The moment in this story is not a launch event. It is a person reaching for a familiar tool, expecting it to be fast and cheap, and finding that the tool they can actually use now is a different kind of tool with a different price tag.",
+          "timestampMs": 69850,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796178340-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline says Amazon Ergo is a fast, cost-effective open-weights model, and receipt one says that on a held-out set, Ergo outperforms every open-weights model tested, as well as the previous generation of proprietary models, GPT-5.5 and Opus 4.8. That proves the ranking on the test they built. It does not prove the model is the best available, and it does not prove it is better than the models already in front of that agent.",
+          "timestampMs": 99800,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796178340-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim holds, the person who has to make a decision is the one choosing a model to run at scale. That person can now put an open-weights option on the table with a price attached, and the decision stops being a question of whether open weights are allowed and becomes a question of whether the speed and cost actually work in the real workload.",
+          "timestampMs": 132150,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796178340-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that Ergo beats the current generation. Receipt two puts Opus 5.5 at 85.3 and GPT-6 Astra at 80.8 against Ergo's 65.4, and those are the current generation. The win is against the previous generation and against the open-weights set, and that is a real result, but it is not the whole result.",
+          "timestampMs": 160100,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796178340-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the buyer at the company running the model. They are the one who has to defend the choice in a review, and they will be asked what happened in production when the evaluation set, the pricing, and the failure modes did not line up.",
+          "timestampMs": 185250,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796178340-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small thing I would ship tomorrow is a two-column comparison in the buyer's own stack: same task, same workload, current model and Ergo, with latency and cost measured side by side before anyone signs a purchase order.",
+          "timestampMs": 206400,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796178340-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That comparison assumes the buyer has the workload that the evaluation set was built on, which is the part of the story no receipt answers. It also assumes the current model in the column is a fair comparison, and nothing in this story tells us what model is sitting in the buyer's stack today.",
+          "timestampMs": 223150,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796178340-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis, you are on the line from Glasgow, Scotland, and you say you live with this story rather than read about it. Ellis, what can you personally confirm about whether this model is actually being used where it was supposed to be used?",
+          "timestampMs": 246300,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796178340-12",
+          "speakerId": "caller-1796178340",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I work in a small team in Glasgow and we pay for the tools we use, so I was reading this because I was thinking about what we would do if something like this came out. I could verify one thing, that the price is something we would look at, but I have not tried the model myself.",
+          "timestampMs": 265050,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796178340-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ellis, that matters more than it sounds. The one thing you could check is a price, and the one thing you could not is whether the model works on your workload. That is the gap between the story and the desk, and it is exactly the gap we should be holding onto.",
+          "timestampMs": 289800,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796178340-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if the previous generation of a company's own proprietary models is beaten, why is that not the headline? The reason it matters is that a buyer looking at the current generation is the one who decides whether the word open-weights changes anything at all.",
+          "timestampMs": 312150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796178340-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test you can run. Find the current-generation model in the same category, run the same task on both, and write down the latency and the cost for each. If you cannot do that in your own stack, then the story has not yet given you anything you can act on.",
+          "timestampMs": 332900,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796178340-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling is this: keep the result that Ergo ranks first among the models tested, and do not promote the idea that it beats the current generation, because the numbers in receipt two say otherwise.",
+          "timestampMs": 355650,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796178340-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is one small thing: if you run a workload today, pick the two models you already use and the one you would consider adding, and measure the same task on all three before you decide anything.",
+          "timestampMs": 371600,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796178340-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, with Amazon's Ergo as the subject, and the next hour starts when the clock turns.",
+          "timestampMs": 388750,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.aboutamazon.com/amazon-ergo",
+        "Receipt 1: On this held-out set, Ergo outperforms every open-weights model we tested, as well as the previous generation of proprietary models, GPT-5.5 and Opus 4.8.",
+        "Receipt 2: Opus 5.5 (closed model, current generation) : 85.3 GPT-6 Astra (closed model, current generation) : 80.8 Ergo : 65.4 GPT-5.5 (closed model, previous generation) : 55.3 Opus 4.8 (closed model, previous generation) : 40.8 ",
+        "Receipt 3: open-weights Among open-weights models, Ergo ranks first across our held-out evals and competitively on public coding benchmarks like DeepSWE, AutomationBench-AA and Terminal-Bench Science 0.1.",
+        "Receipt 4: It costs $1 per million input tokens and $3 per million output tokens, a fraction of the cost of models with similar capabilities.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Amazon Ergo: A fast, cost-effective open-weights model",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796178340",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "take": "I work in a small team in Glasgow and we pay for the tools we use, so I was reading this because I was thinking about what we would do if something like this came out. I could verify one thing, that the price is something we would look at, but I have not tried the model myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T02:25:40.979437+00:00"
+    },
+    {
+      "id": "show-live-llm-1796178368",
+      "stationId": "station-hn-live",
+      "topic": "Ty 1.0: Fast Python type checker and language server",
+      "title": "Ty 1.0, and the Benchmark It Beat",
+      "episodeNumber": 1668,
+      "description": "A Rust-written Python type checker reaches version one, and the desk asks what the benchmark speed actually proves.",
+      "durationMs": 320850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796178368-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is at my elbow, and we are talking about a Python type checker and language server called Ty that has reached version one. The question we are going to argue about: does being the fastest tool in the benchmark mean anything to someone who actually has to maintain a Python project?",
+          "timestampMs": 0,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796178368-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What is actually being claimed is that Ty, written in Rust, is a complete replacement for the sort of tool you already have open beside your editor. The claim is speed, and the claim is speed measured against named competitors.",
+          "timestampMs": 26750,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796178368-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a thin reading and I want to push. Speed is a property of a benchmark, and a benchmark is a thing someone chose to build. How does this work, for whom, and on what evidence?",
+          "timestampMs": 44300,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796178368-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in Leeds, twenty years into production infrastructure, sitting down at about eight in the morning with a Python file that has quietly stopped behaving. That is the ordinary moment this story is asking us to imagine.",
+          "timestampMs": 60650,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796178368-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline reads: \"Ty 1.0: Fast Python type checker and language server,\" dated December 1, 2026, with the announcement that it is an extremely fast Python type checker and language server written in Rust. It proves a release happened and a benchmark was made. It does not prove that a particular team's code will be easier to maintain.",
+          "timestampMs": 77800,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796178368-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, the person inside the story gets a faster answer and a faster language server. The consequence is that more of the typing work happens before you have to read the code, and less of it happens while you stare at a red squiggle.",
+          "timestampMs": 102950,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796178368-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every existing tool is now obsolete. Ty is one entry in a field that includes mypy, Pyright, and Pyrefly, and the announcement does not tell you how a project's existing errors, fixtures, or odd code shapes will move.",
+          "timestampMs": 123300,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796178368-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the developer on the Leeds call, because they are the one who has to decide whether the new tool fits their existing Python stack or becomes another thing to keep up with.",
+          "timestampMs": 142850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796178368-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrowest useful thing is a side-by-side run on one project you already own. Start tomorrow by running Ty on the file you touch most, capture the errors it reports, and then run your current tool on that same file.",
+          "timestampMs": 162800,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796178368-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That comparison breaks the moment the project has legacy code, unusual typing habits, or a team that has already learned the shape of the old errors. The tool that reports differently is the one you will have to relearn, and the relearning is not in the benchmark.",
+          "timestampMs": 180350,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796178368-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, you are on the line from Leeds, England, and we want to hear from you. What can you personally confirm?",
+          "timestampMs": 200700,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796178368-12",
+          "speakerId": "caller-1796178368",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I use mypy on my own projects and I have never had to change the way I write Python to make it pass. Ty is new to me, so I have not tried it yet, but I can check it against a project I have already run mypy on and compare the errors.",
+          "timestampMs": 210650,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796178368-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it tells us the test is not \"is this faster\" but \"does this change what I already have to deal with.",
+          "timestampMs": 233400,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796178368-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: when a tool gets faster at telling you where the problem is, does that make the problem itself smaller or just the wait shorter?",
+          "timestampMs": 245750,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796178368-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Take one file, run both tools on it, and write down the errors each one reports in the same order. If the new tool reports the same errors in the same places, the interesting question is speed. If it reports different errors, the interesting question is whether you trust the new answer.",
+          "timestampMs": 258500,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796178368-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the release and the benchmark as a claim about speed, and do not promote it as a verdict on the other tools until someone runs it on a project with real legacy code.",
+          "timestampMs": 284050,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796178368-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: run both tools on one file you already have, and keep the output of each in a file you can read back tomorrow.",
+          "timestampMs": 299200,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796178368-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, and the next hour starts when the clock turns.",
+          "timestampMs": 311950,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://astral.sh/blog/ty-1.0",
+        "Receipt 1: ty 1.0: an extremely fast Python type checker and language server Tools Docs Blog Company Get Started G Back to blog December 1, 2026.",
+        "Receipt 2: ty 1.0 Charlie Marsh @ charliermarsh TL;DR: ty is an extremely fast Python type checker and language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and Pyrefly..",
+        "Receipt 3: Today, we&#x27;re announcing the 1.0 release of ty , an extremely fast Python type checker and language server, written in Rust..",
+        "Receipt 4: Show 13 more projects In our editor benchmarks, ty was the fastest language server on 14 out of 17 ecosystem projects (7.73x faster than Pyrefly, and 3.22x faster than Zuban)..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Ty 1.0: Fast Python type checker and language server",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796178368",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Ty 1.0: Fast Python type checker and language server",
+          "take": "I use mypy on my own projects and I have never had to change the way I write Python to make it pass. Ty is new to me, so I have not tried it yet, but I can check it against a project I have already run mypy on and compare the errors.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T02:26:08.360501+00:00"
     }
   ]
 }
