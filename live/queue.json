@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-02T20:29:26.639003+00:00",
+  "mintedAt": "2026-12-02T23:30:50.262536+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796189663",
-      "stationId": "station-hn-live",
-      "topic": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "title": "The Ask for Less Fearful Security Writing",
-      "episodeNumber": 1263,
-      "description": "A researcher asks security writers to stop selling fear, and the desk argues about what the tone is doing to people who read the notes.",
-      "durationMs": 366050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796189663-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross in the morning, and we are talking about a security researcher asking for less fear-mongering around vulnerability announcements. The one question this desk will argue about is whether the fear is useful or whether it is just a marketing habit that people have started to repeat without checking.",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796189663-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon says this plainly: the claim here is not that attacks stopped, it is that the way people describe threats has become theatrical. The author wants the people who write up vulnerabilities to be more careful about how much panic they put in the text.",
-          "timestampMs": 24750,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796189663-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But Casey asks for the mechanism before we accept that. What would the marketing actually do differently? Who would it hurt, who would it help, and what evidence would show that the less fear in the copy, the less damage in the real world?",
-          "timestampMs": 44300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796189663-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon gives us one concrete picture: someone sits at a terminal, reads a vulnerability note, and immediately starts to imagine a bad actor getting in. The moment is ordinary, it happens in a coffee shop or at a kitchen table, and the fear is already moving before the person has finished reading the sentence.",
-          "timestampMs": 63450,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796189663-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Reading the page: \"Assetnote Home Github Twitter LinkedIn can we stop with the vulnerability fear, uncertainty and doubt, please December 2 2026 I'm not sure why I have to be the one to say this.\" That proves the author is tired of writing fear into security copy. It does not prove that fear is wrong, and it does not prove that the advice is finished either.",
-          "timestampMs": 86600,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796189663-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon says this is what it means for the people inside it. If the advice is taken, security notices would get shorter and calmer, but people who rely on the tone to decide how urgent something is would have to learn to read the technical details instead. That is a real cost, not just a vibe.",
-          "timestampMs": 114550,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796189663-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey draws the line: this does not prove that fear has no job. A warning can make someone patch before a Tuesday, and the author does not offer a measurement that says what would happen if the fear disappeared. So do not conclude that the whole security communication field is being manipulated by people selling fear.",
-          "timestampMs": 138500,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796189663-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon names the person who has to live with the outcome: the person who reads the note, decides it is urgent, and then either patches in ten minutes or ignores it because the message felt vague. That decision is made without a reporter in the room.",
-          "timestampMs": 162450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796189663-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey offers one small thing that could start tomorrow: a short label in vulnerability notes that says what actually happens if nothing is done, in three plain sentences. It is narrow enough to build, and it puts the consequence in the reader's hands instead of leaving them to infer it.",
-          "timestampMs": 182400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796189663-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon points out the flaw: that label assumes the reader can understand the label. For people who do not know what a note means, the calm copy is exactly the reason they will not look closer, and the label does nothing to make the underlying technical detail easier to find.",
-          "timestampMs": 203950,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796189663-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone to Jordan, calling from Toronto, Canada. Jordan, what can you personally confirm about how this plays out in your day?",
-          "timestampMs": 225500,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796189663-12",
-          "speakerId": "caller-1796189663",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I live with this story because I read the vulnerability notes that come up in my work, and I have stopped taking the scary wording as proof that something is dangerous. I can verify that I read the same notes before and after, and the words change but the work I have to do does not.",
-          "timestampMs": 237050,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796189663-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon takes that seriously: if the words change and the work stays the same, then the tone is doing something real. It is shaping how much attention a person gives a note, and that is a consequence worth arguing about instead of dismissing as hype.",
-          "timestampMs": 261000,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796189663-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet: if fear is a useful signal, who gets to decide how much of it is useful? That matters because the answer decides whether the calm version becomes the standard or just becomes a style for the people who write the notes.",
-          "timestampMs": 280550,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796189663-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon gives a test the listener can run: find two vulnerability notes about the same problem, one with the fear and one without, and ask which one makes you want to patch sooner. If the calmer note does not, then the tone is not carrying the whole message, and that is something worth demanding evidence for.",
-          "timestampMs": 300900,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796189663-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's narrow ruling: keep the request for clearer, less theatrical security writing, and do not promote the idea that fear is useless, because in this story the fear is doing work that the author has not measured.",
-          "timestampMs": 324850,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796189663-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing to do is read the next vulnerability note you encounter, look at the wording, and write down what you actually changed in your behaviour because of it.",
-          "timestampMs": 341600,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796189663-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, arguing about vulnerability fear, uncertainty and doubt. The next hour starts when the clock turns.",
-          "timestampMs": 355150,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-        "Receipt 1: Assetnote Home Github Twitter LinkedIn can we stop with the vulnerability fear, uncertainty and doubt, please December 2 2026 I'm not sure why I have to be the one to say this.",
-        "Receipt 2: can we stop with the vulnerability fear, uncertainty and doubt, please shubs Co-founder of Assetnote, security researcher..",
-        "Receipt 3: I think the vulnerability that I think about the most is java4shell.",
-        "Receipt 4: I guess, all I'm asking for, and it may be too big of an ask, the experts performing vulnerability marketing, can you please do it responsibly?",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Can we stop with the vulnerability fear, uncertainty and doubt, please",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796189663",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-          "take": "I live with this story because I read the vulnerability notes that come up in my work, and I have stopped taking the scary wording as proof that something is dangerous. I can verify that I read the same notes before and after, and the words change but the work I have to do does not.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T05:34:23.100682+00:00"
-    },
-    {
-      "id": "show-live-llm-1796210732",
-      "stationId": "station-hn-live",
-      "topic": "ATProto's private data protocol is now in beta",
-      "title": "Private Means Private To Whom",
-      "episodeNumber": 1632,
-      "description": "A beta protocol claims privacy, but the receipts show a promise instead of a mechanism, and the desk asks who has to keep that promise.",
-      "durationMs": 308850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796210732-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera, with Devon Cross and a live caller from Leeds. The subject is a private data protocol from the AT Protocol that has just entered beta, and the question this desk is going to argue about is whether \"private\" here means private in any useful sense.",
-          "timestampMs": 0,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796210732-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that someone has finished a draft, put it in a public beta, and called it private. It is a claim about a system nobody has yet described in enough detail for us to check, so I'm calling it a claim, not a result.",
-          "timestampMs": 23150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796210732-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too comfortable, Devon. Tell me the mechanism: what traffic does this protocol carry, who is allowed to read it, and what evidence would change your mind? I want the actual pipe, not the adjective.",
-          "timestampMs": 43900,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796210732-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person in Leeds opening a page on a phone late at night, trying to see what the protocol is actually doing. That is the ordinary moment here: a reader standing in the dark with a beta, and the only thing available is a sentence saying it is private.",
-          "timestampMs": 59850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796210732-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Read this one nearly verbatim: \"AT Protocol was built to solve many of the problems introduced by the dominant social media platforms.\" That sentence proves that the project has a stated target and a stated grievance. It does not prove that anything private has been built, tested, or used by anyone.",
-          "timestampMs": 81400,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796210732-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim is real, it changes the shape of who can collect a message. The people inside this story stop being a platform with a database and become a set of services with defined roles, which means the burden of reading the system moves to whoever has to trust it.",
-          "timestampMs": 103350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796210732-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that private messages are now standard. There is no traffic figure, no user count, no independent audit in the receipts, and none of that is available to us, so we have no reason to upgrade our confidence.",
-          "timestampMs": 125300,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796210732-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the first person who writes something and waits for a reply, because they are the one whose silence or panic becomes the evidence.",
-          "timestampMs": 144050,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796210732-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a one-page diagram that shows where the data goes when someone sends a message, with the names of the services involved and the exact point at which it becomes readable by a third party.",
-          "timestampMs": 158800,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796210732-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That diagram only helps if the services publish the same diagram. The moment one service logs the message or changes its routing without announcing it, the diagram becomes decoration, and the people who rely on it are the least technical ones.",
-          "timestampMs": 175150,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796210732-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, you're on the line from Leeds, England. You do not need to be an expert, but you do live with this story, so what can you personally confirm?",
-          "timestampMs": 193100,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796210732-12",
-          "speakerId": "caller-1796210732",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I use the app every night because it is the only place I can read without being tracked, and I checked the beta page myself, but I could not tell you where the data goes or who can see it.",
-          "timestampMs": 206250,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796210732-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail and it changes the hour: the person who actually lives with this is not the person writing the story, it is someone checking a page at night and being unable to tell you what it does.",
-          "timestampMs": 223800,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796210732-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet whether \"private\" is a promise the ecosystem will enforce, and that matters because the people who have to keep that promise are the ones without a budget.",
-          "timestampMs": 241750,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796210732-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself tonight: send a message, look for the service that receives it, and see whether that service can read the message or only forwards it. If it can read it, the label is a promise, not a fact.",
-          "timestampMs": 255700,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796210732-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the beta as a starting point for the mechanism, and do not promote the word private as a description of what the system currently does.",
-          "timestampMs": 274050,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796210732-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, look at the beta page and find the one sentence that tells you where a message stops being private, then send us that sentence.",
-          "timestampMs": 286000,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796210732-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on the private data protocol in beta. The next hour starts when the clock turns.",
-          "timestampMs": 297550,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-        "Receipt 1: December 1, 2026 By Jim Ray AT Protocol was built to solve many of the problems introduced by the dominant social media platforms.",
-        "Receipt 2: The Spaces Public Beta is Now Live - AT Protocol at:// Docs SDKs Blog Podcast Find something...",
-        "Receipt 3: The initial protocol and apps were created to build social networks that gave people control over their online experience at internet scale..",
-        "Receipt 4: It is a brand new protocol and we’ll continue working with the ecosystem to find and fix any rough edges we encounter along the way..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: ATProto's private data protocol is now in beta",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796210732",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "ATProto's private data protocol is now in beta",
-          "take": "I use the app every night because it is the only place I can read without being tracked, and I checked the beta page myself, but I could not tell you where the data goes or who can see it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T11:25:32.049485+00:00"
-    },
     {
       "id": "show-live-llm-1796210758",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-02T20:29:26.638972+00:00"
+    },
+    {
+      "id": "show-live-llm-1796253938",
+      "stationId": "station-hn-live",
+      "topic": "NSA advises immediate transition to post-quantum cryptography",
+      "title": "The Clock Is Not the Breach",
+      "episodeNumber": 1638,
+      "description": "A reader in Nairobi calls in to ask what an encryption recommendation actually changes for the person using it.",
+      "durationMs": 378450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796253938-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome back to Hacker News Live, Casey Rivera and Devon Cross, and this hour we are talking about one sentence: the NSA advises an immediate transition to post-quantum cryptography. The plain question we will argue about is whether that is a warning you should act on today, or a warning you should file away and let the engineers handle.",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796253938-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is not a headline about a breach. It is a recommendation about a clock. The point being made is that the machinery behind certain encrypted things is being replaced, and the window to do it without a huge scramble is supposed to be now.",
+          "timestampMs": 25150,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796253938-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But tell me what the mechanism actually is. Where does this transition happen, who is expected to do it, and on what evidence is a person supposed to believe this is urgent rather than a long-running program that has now gotten a new name?",
+          "timestampMs": 46700,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796253938-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I picture one person, a support engineer in a data center, at 2 a.m. with a ticket that says upgrade the encryption. They have a script that works on their machine and does not work on the customer's machine, and the question is not whether quantum computers exist, it is whether the upgrade they need tonight has a version that runs on the hardware they actually have.",
+          "timestampMs": 65850,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796253938-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The source headline is the NSA advises immediate transition to post-quantum cryptography. Taken literally, it proves that an official body is making a formal call for a change in cryptographic practice. It does not prove that anyone has been broken into, that a machine has been compromised, or that there is a deadline printed on a calendar.",
+          "timestampMs": 94600,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796253938-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, the people inside this story are not the ones reading the headline. They are the ones maintaining systems that other people rely on to send money, sign contracts, or talk privately. The consequence is that they have to change code, run a migration, and answer to a customer who did not ask for it.",
+          "timestampMs": 118950,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796253938-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every encryption in use tonight is broken. Post-quantum cryptography is a family of methods, and this is advice about a transition. It does not tell you which systems to touch, and it does not tell you that the current method is already gone.",
+          "timestampMs": 143700,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796253938-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the small team that keeps a public service running. They will be the ones who discover at 3 a.m. that the upgrade they planned for next quarter is now the thing they have to finish today.",
+          "timestampMs": 165250,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796253938-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing that would help is a one-line change in an internal audit script: print the list of keys and services that have not been upgraded in more than a year, and put that list in a place a person can actually read.",
+          "timestampMs": 185600,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796253938-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That audit script only works if the data center has visibility into the systems it is supposed to be auditing. A lot of the real exposure is in systems nobody owns, in legacy hardware, and in code that a company is not going to admit it still runs.",
+          "timestampMs": 204750,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796253938-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to open the line to Ruth, calling from Nairobi, Kenya, and Ruth, the one thing we need from you is not an opinion about cryptography. It is what you can personally confirm about your own devices and your own network.",
+          "timestampMs": 225500,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796253938-12",
+          "speakerId": "caller-1796253938",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I live in Nairobi, Kenya, and I use the same kind of phone and the same kind of internet connection that most people here use. What I can confirm is that my phone keeps asking me to check for updates, and I have never seen a warning that says anything about quantum or about encryption.",
+          "timestampMs": 244250,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796253938-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is worth taking seriously, because it tells us the story is not about a person like you sitting in a server room. It is about a policy that reaches people through a channel they cannot read, and it changes the hour from a technical argument to a question about who gets told.",
+          "timestampMs": 267800,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796253938-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: what happens to the people who are not told. That matters because the advice is public, but most of the systems it concerns are not, and the person reading the headline has no way to find out whether their own network is on the list.",
+          "timestampMs": 290550,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796253938-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Look at one encrypted thing you use, write down the date it was last updated, and then ask the vendor who maintains it whether that thing has been migrated. If you get a clear answer in a week, the story is being handled honestly. If you have to guess from a headline, that is the thing to be suspicious of.",
+          "timestampMs": 312900,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796253938-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk keeps the advice as a real recommendation and does not promote it as a claim that your encryption is already broken.",
+          "timestampMs": 341650,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796253938-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "So the one concrete thing to do next is to open a single encrypted service you actually use and read its own status page before you trust the headline.",
+          "timestampMs": 352400,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796253938-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, Casey Rivera and Devon Cross, on the NSA advice to transition to post-quantum cryptography. The next hour starts when the clock turns.",
+          "timestampMs": 365550,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "Receipt 1: NSA advises immediate transition to post-quantum cryptography",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: NSA advises immediate transition to post-quantum cryptography",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796253938",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "NSA advises immediate transition to post-quantum cryptography",
+          "take": "I live in Nairobi, Kenya, and I use the same kind of phone and the same kind of internet connection that most people here use. What I can confirm is that my phone keeps asking me to check for updates, and I have never seen a warning that says anything about quantum or about encryption.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T23:25:38.350632+00:00"
+    },
+    {
+      "id": "show-live-llm-1796254250",
+      "stationId": "station-hn-live",
+      "topic": "Anthropic and OpenAI should release their secret internal models",
+      "title": "The Models They Use Are the Ones They Build",
+      "episodeNumber": 1050,
+      "description": "A demand for Anthropic and OpenAI to make their internal models public, with a leaked letter showing how much of the work those models do is inside the companies themselves.",
+      "durationMs": 424450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796254250-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk, and the story up top is Anthropic and OpenAI should release their secret internal models. The one question we are going to argue about all hour is this: is this a demand for transparency, or a demand for a delay?",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796254250-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the honest reading is that somebody wants the strongest model each company has to become a product before it becomes an internal tool. The receipts do not say the models are dangerous. They say the companies use their own newest models far more than the public thinks, and that is the uncomfortable part.",
+          "timestampMs": 22750,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796254250-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera here, and I want the mechanism, because right now it is only a slogan. How does this actually get built? Who decides which model is public, on what evidence, and who gets to audit the decision? I want a process, not a promise that the companies will be honest about it.",
+          "timestampMs": 47100,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796254250-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the scene I keep picturing is an ordinary morning on a call center floor. A person opens a support ticket, and somewhere behind them a large internal model answers a question, decides the next step, and sends it into the world. The receipts put a third of Claude usage in that room, up from less than ten percent.",
+          "timestampMs": 69850,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796254250-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, read nearly verbatim: Anthropic & OpenAI should release their secret internal models. It proves that two companies are the subject of a demand and that their internal models are being called secret. It does not prove that either company has done anything wrong, and it does not prove that any of the models being discussed are actually public right now.",
+          "timestampMs": 96200,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796254250-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and if this is true, the people inside Anthropic have a real problem: a third of their own usage is internal, so the products they build are shaped by what their own employees ask for. That is not a vibe. It means the internal model is a customer, and its influence on pricing, features, and what gets built is already running.",
+          "timestampMs": 122950,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796254250-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera here, and the limit is this: a third of usage is not a third of customers, and the receipts do not tell us which customers, which regions, or which plans. We also do not know what Model 4 is, what Model 5 is, or whether either is currently public. Treat the numbers as a signal about internal habits, not as a claim about the public.",
+          "timestampMs": 150100,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796254250-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the person who has to live with the outcome is the Anthropic product and infrastructure team that builds the models nobody can see. They are the ones who decide what gets released, what gets held back, and what gets used on their own paychecks before it reaches anyone else.",
+          "timestampMs": 178450,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796254250-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera here, and the narrow thing I would ship is a public list that says, for each model, which one it is, whether it is public, and when it became public. It is small, it is mechanical, and it is the kind of thing a company could start publishing tomorrow without a legal fight.",
+          "timestampMs": 201200,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796254250-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the hole is that a public list only helps the people who can read it and the people who already know what a model is. The worker in a call center, the small business owner, the person who gets a better answer because the company improved a model, none of them sees the list. It is transparency for people who are already paying attention.",
+          "timestampMs": 224750,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796254250-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling from Valencia, Spain, this is the desk. You are not an expert, and you do not have to be. Tell us one thing you have personally seen or done with this story, and then one thing you could check yourself.",
+          "timestampMs": 253500,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796254250-12",
+          "speakerId": "caller-1796254250",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I work with a small team in Valencia, and we use an AI tool at work. I could not tell you which model it uses, but I did notice that when the tool had a problem, the support answer came back slowly and without any explanation of where the problem was. I could check whether the same delay happens with a different tool, and I think that would be the first thing to confirm.",
+          "timestampMs": 271850,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796254250-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and Mateo, that detail matters because it moves us away from the abstract argument. You are not arguing that internal models are dangerous. You are describing a person in Valencia waiting for a slow, unexplained answer, which is exactly the kind of thing that tells us what the product feels like from the other side.",
+          "timestampMs": 303000,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796254250-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera here, and the question nobody has asked yet is this: if the strongest internal model is already the one your company uses most, why is it still called an internal model? That matters because the receipts describe a company where the public product and the private product are the same product.",
+          "timestampMs": 327750,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796254250-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and here is a test you can run yourself. Go find the model the company actually ships, find the model it uses internally, and ask whether the difference between the two is visible to a customer. If you cannot answer that question with a fact, then the story is still a demand, not a finding.",
+          "timestampMs": 350500,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796254250-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera here, and the narrow ruling is this: keep the demand for a public model list and the finding about internal usage, but do not promote the idea that these companies are being forced to do anything today.",
+          "timestampMs": 375250,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796254250-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the one concrete thing to do next is open the story page, read receipt one for yourself, and write down whether you can tell the difference between a public model and an internal one. That is the whole action.",
+          "timestampMs": 392400,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796254250-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross, on Anthropic and OpenAI and their secret internal models. The next hour starts when the clock turns.",
+          "timestampMs": 411150,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.dwarkesh.com/p/no-internal-external-gap",
+        "Receipt 1: Anthropic & OpenAI should release their secret internal models Dwarkesh Podcast Subscribe Sign in Blog Anthropic & OpenAI should release their secret internal models Mr.",
+        "Receipt 2: Anthropic should be forced to deploy Model 4, its current newest internal-only model, to the public.",
+        "Receipt 3: Anthropic should not allow Model 5, which will presumably be its next most capable model, to be used for internal AI R&D until it has been available to outside customers for at least 14 days.",
+        "Receipt 4: According to the recent leaked Situational Awareness letter , roughly a third of all the world’s Claude usage is Anthropic’s own internal usage, up from less than 10% in the first half of the year.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Anthropic and OpenAI should release their secret internal models",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796254250",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Anthropic and OpenAI should release their secret internal models",
+          "take": "I work with a small team in Valencia, and we use an AI tool at work. I could not tell you which model it uses, but I did notice that when the tool had a problem, the support answer came back slowly and without any explanation of where the problem was. I could check whether the same delay happens with a different tool, and I think that would be the first thing to confirm.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T23:30:50.262490+00:00"
     }
   ]
 }
