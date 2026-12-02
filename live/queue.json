@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-02T11:25:58.297938+00:00",
+  "mintedAt": "2026-12-02T14:30:28.292797+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796156897",
-      "stationId": "station-hn-live",
-      "topic": "Goals don't work. Rely on your values",
-      "title": "The Bookmark Pile",
-      "episodeNumber": 1797,
-      "description": "A habit essay claims goals fail, so Jordan counts the links he has never read.",
-      "durationMs": 328850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796156897-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "You're listening to Hacker News Live, where I'm Casey Rivera and Devon Cross is joining me from the desk. We're talking about a habit piece that says goals don't work and people should rely on their values instead. The question we'll argue about this hour is this: does that advice help people, or does it just make them worse at planning?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796156897-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that the writer is describing a failure pattern that's real, but he's selling a different system. He says goals turn into unfinished projects, abandoned ideas, failed tasks, and a pile of bookmarked links. That's a plain description of motivation wearing a productivity costume.",
-          "timestampMs": 25950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796156897-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism before I accept that. How would replacing a goal with a value actually produce a habit, for whom, and on what evidence? Right now the story gives us a feeling and a metaphor. It doesn't tell us what changes in the plan.",
-          "timestampMs": 46700,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796156897-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person at a desk in the morning. They open a page, they save something, they close the tab, and later they find the same link sitting there. That's the ordinary moment the story is really about. It's not a grand ambition that failed. It's a bookmark that outlived the reason it was saved.",
-          "timestampMs": 66650,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796156897-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline is Goals don't work, and the byline is Adam Arutyunov, published November 12, 2026. The page also carries a line about turning down the noise and quitting social media with zero willpower. What it proves is that someone has a personal account of goals failing. What it does not prove is a general law about how human beings plan.",
-          "timestampMs": 90200,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796156897-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, then people who set goals and then feel bad about them are being told to stop the mechanism that makes them feel bad. The consequence is that a person who wants to run three times a week may replace the goal with a vague feeling about being healthy, and now has nothing to check against.",
-          "timestampMs": 116150,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796156897-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every goal is a failure. The story never shows what a goal looks like when it's well matched to a person's current life direction, which is the fourth line on the page. It also gives no count, no experiment, and no comparison.",
-          "timestampMs": 141300,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796156897-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this after the cameras leave is the reader who tried to quit a thing using willpower. If the story is right, they now have an excuse that feels like a system and isn't one.",
-          "timestampMs": 162450,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796156897-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing I'd ship is a rule that's small enough to start tomorrow: write the goal down with a date, a number, or a place, so that it can be checked and abandoned on purpose instead of ignored.",
-          "timestampMs": 180400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796156897-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That breaks the second day, because the number gets in the way. It also leaves out people who can't control when they wake up or where they live, which is exactly the group whose goals already fail.",
-          "timestampMs": 197550,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796156897-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're opening the phone line to Jordan, calling from Toronto, Canada. Jordan, you said you live with this story and aren't an expert. What can you personally confirm about your own goals?",
-          "timestampMs": 213900,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796156897-12",
-          "speakerId": "caller-1796156897",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I don't know what a value means, but I know that I keep saving articles about how to stop saving articles. Last week I found twenty-three links about the same problem, and I never read any of them.",
-          "timestampMs": 228250,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796156897-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a useful detail, because it's a specific count from a specific week, and it's the kind of thing the story would like but doesn't have. It changes the hour by showing us that bookmarking is a measurable behavior, not just a mood.",
-          "timestampMs": 245000,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796156897-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked whether the advice is better than doing nothing. That matters because a habit piece that only says \"stop setting goals\" has to prove that the alternative produces anything.",
-          "timestampMs": 263750,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796156897-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run: for one week, write down what you saved, what you started, and what you abandoned, and see whether the pile of unfinished things is shrinking or growing.",
-          "timestampMs": 277700,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796156897-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the observation that goals often turn into unfinished projects, but don't promote the idea that you should rely on your values instead.",
-          "timestampMs": 292450,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796156897-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is to look at the bookmarks on your phone and count them today. That number is the whole story in one line.",
-          "timestampMs": 303200,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796156897-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour from Hacker News Live, with Casey Rivera and Devon Cross. We talked about goals, values, and the pile of bookmarked links. The next hour starts when the clock turns.",
-          "timestampMs": 315150,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://adam.ci/train/goals-do-not-work/",
-        "Receipt 1: Goals don’t work | The Freight Train The Freight Train Attention Turn down the noise I’ve quit social media with zero willpower Planning How to build a habit that sticks Goals don’t work Automation Lifestyle About Goals ",
-        "Receipt 2: But in reality, many of our goals end up as unfinished projects, abandoned ideas, failed tasks, and a pile of bookmarked links.",
-        "Receipt 3: Goals should drive us, but more often they lead to frustration.",
-        "Receipt 4: Why Sometimes our goals align with our current life direction.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Goals don't work. Rely on your values",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://adam.ci/train/goals-do-not-work/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796156897",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Goals don't work. Rely on your values",
-          "take": "I don't know what a value means, but I know that I keep saving articles about how to stop saving articles. Last week I found twenty-three links about the same problem, and I never read any of them.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T20:28:17.611132+00:00"
-    },
-    {
-      "id": "show-live-llm-1796167829",
-      "stationId": "station-hn-live",
-      "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "title": "The Pause Is On The Invoice",
-      "episodeNumber": 1029,
-      "description": "A morning argument about AI coding assistants, prompt cache timers, and what a long break costs the person paying the bill.",
-      "durationMs": 327250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796167829-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and Casey Rivera is with me. Devon, the story on our screen is about prompt caches for AI coding assistants, and the question we will argue all hour is simple: should a pause cost the user more than the pause itself?",
-          "timestampMs": 0,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796167829-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest read is that the article is reporting a bill breakdown, not a performance comparison. It claims that rebuilding caches after breaks over five minutes ate 23.1% of the Claude bill and 9.3% of the GPT bill across a thirty-day window.",
-          "timestampMs": 19950,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796167829-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That framing makes the pause look like the problem, but pauses are not the mechanism. The mechanism is a write after expiry, and that happens on 81% of Opus 5.5 pauses in the window. For whom does that matter? For anyone running a coding agent that stops and comes back.",
-          "timestampMs": 39100,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796167829-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer in a long coding session on Claude Opus 5.5. One eight-minute break turns a four cent cache read into a one dollar and five cent cache write at Anthropic's list price, and that pattern shows up on 81% of the pauses in that window.",
-          "timestampMs": 61050,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796167829-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Claude's 5-minute timer is 23% of your coding bill. Across 30 days of coding-agent traffic, Claude ...\" That is the claim. It proves the pause rebuilds are a large share of the bill on this traffic. It does not prove that a five-minute window is the right design, nor that GPT's thirty-minute window is better.",
-          "timestampMs": 81800,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796167829-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the pause rebuilds are really that expensive, the people inside this story are paying for silence. They are not paying for the model. They are paying for the gap between requests, and the gap is invisible on a normal invoice.",
-          "timestampMs": 104950,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796167829-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove the five-minute timer is bad, nor that thirty minutes is better. It does not say what the write would cost if the cache simply stayed, nor what the agent would have done with the time. And it does not say what the bill looks like for a person who keeps the tab open.",
-          "timestampMs": 122900,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796167829-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the operator who sees the invoice line and cannot tell which part is model work and which part is the pause. They keep the bill, the traffic, and the mystery of the forty cent line item.",
-          "timestampMs": 147250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796167829-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a cache timer that logs the write and the read, so the operator can see the pause cost on the same row as the model cost. Small enough to start tomorrow, because it turns a mystery into a number.",
-          "timestampMs": 167200,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796167829-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That number is only useful if the operator can read it. Most of them are reading a total. The row that tells them the pause cost is the one they cannot see, so the fix lands on a team that already has the instrumentation, not on the people paying the bill.",
-          "timestampMs": 185550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796167829-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, you're on the line from Leeds, England. We have told you the story in numbers, but you do not need the numbers. What can you personally confirm about a pause and a bill?",
-          "timestampMs": 207500,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796167829-12",
-          "speakerId": "caller-1796167829",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I use a coding assistant at work and I have had long breaks in a session. The thing I could check is whether the bill goes up more after a long break, because that is what I can see from my own account.",
-          "timestampMs": 222650,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796167829-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a fair check, Priya, because it moves the argument off the model and onto the billing. If the pause rebuild shows up in your own account, the story is describing something you can see, not something only an analyst sees.",
-          "timestampMs": 241400,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796167829-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: is the five-minute timer costing the developer, or is it costing the environment? That matters because the answer decides whether this is a pricing problem or a design problem.",
-          "timestampMs": 259750,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796167829-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this: open the assistant, make a request, wait past the timer, then make the same request again. If the second request is more expensive than the first, the pause is on the bill. That is the whole story in one action.",
-          "timestampMs": 274500,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796167829-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the pause cost as a bill observation. Do not promote it as proof that a five-minute cache is worse than a thirty-minute one.",
-          "timestampMs": 292850,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796167829-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go and check one thing before you sign off: your own next request after a pause, and whether it costs more than the request before it.",
-          "timestampMs": 304000,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796167829-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on prompt cache costs and the cost of pauses. Next hour starts when the clock turns.",
-          "timestampMs": 315950,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-        "Receipt 1: Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | Requesty Product Solutions Models Rankings Customers Pricing Resources Docs Sign in Get started free Back / claude-5-minute-prompt-cache Copy blog",
-        "Receipt 2: One 8-minute break on a 210,000-token Claude Opus 5.5 session turns a $0.04 cache read into a $1.05 cache write at Anthropic&#x27;s list price, and that happens on 81% of Opus 5.5 pauses in that window..",
-        "Receipt 3: + - The default Claude prompt cache lives 5 minutes, measured from the start of the last request that wrote or read it.",
-        "Receipt 4: + - In 30 days of Claude Code, OpenCode, Codex, Pi and Kilo traffic on Requesty, rebuilding prompt caches after breaks of more than 5 minutes cost 23.1% of the Claude bill and 9.3% of the GPT bill.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796167829",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-          "take": "I use a coding assistant at work and I have had long breaks in a session. The thing I could check is whether the bill goes up more after a long break, because that is what I can see from my own account.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T23:30:29.701859+00:00"
-    },
     {
       "id": "show-live-llm-1796167863",
       "stationId": "station-hn-live",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-02T11:25:58.297898+00:00"
+    },
+    {
+      "id": "show-live-llm-1796221642",
+      "stationId": "station-hn-live",
+      "topic": "Code-driven AI illustrations are more useful than images from image models",
+      "title": "Useful Is a Workflow, Not a Picture",
+      "episodeNumber": 1742,
+      "description": "A dated blog post argues that code-driven illustrations beat image-model images, and this hour asks what that actually means for the person running the pipeline.",
+      "durationMs": 411650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796221642-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I’m Casey Rivera at the desk with Devon Cross, who has spent twenty years in production infrastructure and still trusts raw sockets more than product pages. The subject today is code-driven AI illustrations versus images from dedicated image models, and the one question this desk will argue about is whether that comparison tells anyone what to build or only what to be suspicious of.",
+          "timestampMs": 0,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796221642-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon says plainly that the claim is about usefulness, not about beauty, and he means useful in the sense of getting a usable artifact out of a text-output model rather than a pretty picture nobody can edit. He thinks the honest reading is that the headline is narrower than it sounds, because it is a claim about a specific workflow, not a verdict on image models.",
+          "timestampMs": 29950,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796221642-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But Casey wants the mechanism, and he asks Devon to name how this actually works for whom: is the code driving a render, a prompt, or a post-processing pass, and what would convince a skeptical developer that the result is better than asking an image model for the same thing again.",
+          "timestampMs": 57900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796221642-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon paints the concrete scene as a person in a browser, opening a page that runs a Python app server-side with service workers and Pyodide, and watching the whole thing run in the browser rather than trusting a server they do not control. He frames that as the ordinary moment this desk cares about, because the same machinery that makes the illustration work is the machinery that makes the workflow visible.",
+          "timestampMs": 79850,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796221642-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The page opens with the line Try it for free, then Code-driven AI illustrations are more useful than images from dedicated image models, dated 28th November 2026, and the surrounding stream of stories from the 24th through the 29th. What it proves is that someone is running this as a dated blog post with a sponsor and a free trial attached. What it does not prove is that the comparison was measured, that the sample was controlled, or that the word useful was defined anywhere on the page.",
+          "timestampMs": 109800,
+          "durationMs": 36100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796221642-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person inside the story gets a workflow they can inspect and rerun, and the cost is that the workflow may still be slower, harder to explain to a colleague, or more work to maintain than a plain image model. The consequence is not a better picture, it is a different trade between control and speed that only becomes clear when you can open the thing.",
+          "timestampMs": 146550,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796221642-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that text-output models have become image models, because the receipts say the opposite: asking a text-output model for a two-dimensional image may give a useful result, and sometimes an aesthetically impressive one. The headline is about a code-driven pipeline being more useful in a workflow, not about replacing dedicated image models.",
+          "timestampMs": 176100,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796221642-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the person who wrote the code and now owns the render, because when the novelty wears off they are responsible for the failure, the cost, and the support call when the pipeline breaks in production.",
+          "timestampMs": 200450,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796221642-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing I would ship tomorrow is a one-page comparison that takes the same prompt and produces two artifacts side by side, with the same seed and the same dimensions, so nobody has to guess which one is better. It is small, it is honest, and it can be done without a marketing department.",
+          "timestampMs": 221600,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796221642-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon points out that this comparison only works if the two sides are genuinely comparable, and it breaks down the moment the code-driven pipeline gets tuned by hand or the image model gets a better prompt, because then the result is no longer a test of the pipeline, it is a test of whoever had the time to tune it.",
+          "timestampMs": 245150,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796221642-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis, calling from Glasgow, Scotland, you have lived with this story, so tell us what you can personally confirm, and we will take it seriously.",
+          "timestampMs": 270700,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796221642-12",
+          "speakerId": "caller-1796221642",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I do not know anything about the technical side of it, but I use the thing I was told about for work, and what I can say is that the images I get are not always the ones I want, and I have never been told what the code does before it makes them.",
+          "timestampMs": 282250,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796221642-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it moves the conversation from who wins a comparison to what the person using it needs to know before they trust the output, and that is a question the story page does not answer.",
+          "timestampMs": 305400,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796221642-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The unasked question is whether the code makes the illustration better or simply makes the person responsible for it more anxious, and it matters because a tool that is easier to inspect may still be a tool you cannot afford to be wrong about.",
+          "timestampMs": 322950,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796221642-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon gives listeners one test: ask for the same image from both sides with the same prompt, and check whether the code-driven version can be inspected, rerun, and changed without asking the image model for another turn, because if it cannot, the usefulness claim has not survived the first honest question.",
+          "timestampMs": 342100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796221642-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk’s narrow ruling is that this is a workflow claim worth trying, not a claim that code-driven illustration has beaten image models, and the sentence a person could repeat is that usefulness here means something you can inspect and change.",
+          "timestampMs": 364050,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796221642-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What the listener should do next is open the page, find the free trial, and note whether the thing they make can be edited and rerun, because that is the only evidence in the receipts that matters.",
+          "timestampMs": 382400,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796221642-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross, on code-driven AI illustrations versus images from dedicated image models, and the next hour starts when the clock turns.",
+          "timestampMs": 398750,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "Receipt 1: Try it for free Code-driven AI illustrations are more useful than images from dedicated image models 28th November 2026.",
+        "Receipt 2: - 29th November 2026 Three LLM inflection points in twelve months - 24th November 2026 Ladybird&#x27;s first alpha release - 23rd November 2026 Running the full server-side Datasette Python app in the browser with servic",
+        "Receipt 3: Code-driven AI illustrations are more useful than images from dedicated image models Simon Willison’s Weblog Newsletter Sponsored by: Greptile — Review code faster with Greptile’s new PR inbox.",
+        "Receipt 4: If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you’re very likely to get a useful result, and you may even get one that’s aesthetically impressive.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Code-driven AI illustrations are more useful than images from image models",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796221642",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Code-driven AI illustrations are more useful than images from image models",
+          "take": "I do not know anything about the technical side of it, but I use the thing I was told about for work, and what I can say is that the images I get are not always the ones I want, and I have never been told what the code does before it makes them.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T14:27:22.709245+00:00"
+    },
+    {
+      "id": "show-live-llm-1796221828",
+      "stationId": "station-hn-live",
+      "topic": "OpenMono: The open-source mono font",
+      "title": "A Font, A Folder, A Terminal",
+      "episodeNumber": 1028,
+      "description": "A developer in Valencia checks whether a downloadable font is a useful dependency or just a folder someone had to find.",
+      "durationMs": 384450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796221828-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera with you on Hacker News Live, joined by Devon Cross for the twenty-year production infrastructure read. Today we are talking about OpenMono, an open-source mono font, and the single question this desk will argue: is a font a piece of software, a piece of charity, or something in between?",
+          "timestampMs": 0,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796221828-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. Someone made a monospace typeface, put the files on the internet, and said it is free for anyone. The claim is not that the font is fast, secure, or better than anything else. The claim is that the file is downloadable and usable without a licence or a fee.",
+          "timestampMs": 21950,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796221828-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But tell me the mechanism, because that is where I disagree with the plain reading. How would this work? Who is it for, and on what evidence do we know that the download actually works? A font is not a server, so let me hear the mechanics instead of the marketing.",
+          "timestampMs": 45100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796221828-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in Valencia at eleven in the morning. They open a terminal and find a folder of monospace files. The page tells them to make a local fonts folder, copy the files into it, then run fc-cache with a dash f. That is the ordinary moment. It is a filesystem action, not a launch experience.",
+          "timestampMs": 67050,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796221828-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says: OpenMono is the open source mono font, 100% free for anyone. It proves that the project states its terms plainly and that the typeface is meant to be used without payment. It does not prove that it is the best mono font, the fastest one, or the one you should choose this morning.",
+          "timestampMs": 91400,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796221828-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the consequence for a developer is that a specific typeface becomes a dependency they can add in seconds instead of negotiating a licence with someone. It means the files can sit in a local folder, and it means the project has a clear distribution path: download, copy, cache, done.",
+          "timestampMs": 115350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796221828-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Careful listener, do not conclude that OpenMono is a coding agent, a font family, or a substitute for a system typeface. The page mentions OpenCode, which is an open-source coding agent for terminal, desktop, phone and web, but that is a separate thing. This story tells us about a font and nothing about how it performs.",
+          "timestampMs": 138100,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796221828-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who copied the files into a local fonts folder and expects the terminal to show them correctly tomorrow. If the cache command works, the outcome is a quiet win. If it does not, the outcome is a developer with a broken monospace setup and no one to blame but the install instructions.",
+          "timestampMs": 162050,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796221828-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is a small thing worth shipping tomorrow: a one-line note next to the download that shows the exact folder and command a person should run on their machine. That would turn a vague instruction into something a person can check without guessing.",
+          "timestampMs": 189200,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796221828-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw is that the command assumes a specific machine setup. A person on macOS can install from a ttf folder, and a person on Linux may need a different path, a different font cache, or a different package manager entirely. The one-line note helps the first person and quietly leaves the second person holding the manual.",
+          "timestampMs": 207950,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796221828-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going live to Mateo, calling from Valencia, Spain. Mateo, what can you personally confirm about a font you have lived with?",
+          "timestampMs": 232300,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796221828-12",
+          "speakerId": "caller-1796221828",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "Mateo here from Valencia. I use a terminal every day for work, and I noticed that my monospace font was not the one I expected when I opened a project. I could verify what is on the page: it says the font is free, and it gives a folder path and a command.",
+          "timestampMs": 243050,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796221828-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters because it is the actual experience: you open a terminal, you expect a font, and the machine may not give you what you asked for. It changes the hour because the font is not the problem. The install path is where the friction sits, and that is the part a description has to be honest about.",
+          "timestampMs": 265800,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796221828-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: does a monospace font have a version number, and can a person check which OpenMono they actually have? That matters because a font that looks right in one project can look wrong in another, and without a version you cannot tell whether you are running the same OpenMono that the page describes.",
+          "timestampMs": 290950,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796221828-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test this yourself tonight. Download the ttf folder, copy the files to the folder the page names, run fc-cache with a dash f, and then open a terminal and look at the glyphs. If the characters render and the cache command is what your system understands, the install is working. If it is not, the page has not told you enough.",
+          "timestampMs": 314900,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796221828-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's narrow ruling: keep the fact that OpenMono is downloadable and free to use, and do not promote the idea that a single download makes your terminal, desktop, phone or web setup correct.",
+          "timestampMs": 341650,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796221828-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next move is simple: open the terminal, run the command shown on the page, and look at whether the monospace font actually appears. If it does not, note the exact error and report it back.",
+          "timestampMs": 356800,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796221828-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, talking about OpenMono and the open-source mono font. The next hour starts when the clock turns.",
+          "timestampMs": 372750,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://openmono.com/",
+        "Receipt 1: OpenMono · The open source mono font Skip to content Download cap height 690 x-height 520 baseline 0 descender −220 OpenMono is the open source mono font, 100% free for anyone.",
+        "Receipt 2: Anomaly made OpenMono for OpenCode , the open source coding agent for the terminal, desktop, phone and web.",
+        "Receipt 3: 0 0 Q Q a a f f g g i i l l k k q q x x y y Try it Weight 400 Regular Width 100% Normal Download OpenMono Use it for free Download OpenMono Use it for free Install macOS Open the ttf folder..",
+        "Receipt 4: mkdir -p ~/.local/share/fonts/OpenMono cp ttf/*.ttf ~/.local/share/fonts/OpenMono/ fc-cache -f Copy Web Copy the files in woff2 that you need to your site..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: OpenMono: The open-source mono font",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://openmono.com/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796221828",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "OpenMono: The open-source mono font",
+          "take": "Mateo here from Valencia. I use a terminal every day for work, and I noticed that my monospace font was not the one I expected when I opened a project. I could verify what is on the page: it says the font is free, and it gives a folder path and a command.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T14:30:28.292761+00:00"
     }
   ]
 }
