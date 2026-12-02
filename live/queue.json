@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-02T02:26:08.360540+00:00",
+  "mintedAt": "2026-12-02T05:34:23.101124+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796135172",
-      "stationId": "station-hn-live",
-      "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "title": "Lattice Cryptography, One Report at a Time",
-      "episodeNumber": 1672,
-      "description": "A desk unpacks Anthropic's findings on lattice cryptography, separating the theoretical claim from the hype.",
-      "durationMs": 320050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796135172-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, the desk where developer chatter meets the people who actually have to live with it. Today we're talking lattice cryptography, which sounds like something from a sci-fi film but is really about building codes that a future quantum computer might struggle to break. The question for us today is whether Anthropic's findings make lattice cryptography more trustworthy, less trustworthy, or just more interesting.",
-          "timestampMs": 0,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796135172-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's my honest reading. Anthropic has published mathematical results about lattices, and the claim is that these findings strengthen the theoretical foundation for cryptography based on unstructured lattices. That's a real claim about math, and it's a narrow claim. It doesn't say anything about whether anyone can build a product on top of it.",
-          "timestampMs": 28750,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796135172-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's too small. If that's all it is, where is the mechanism? What exactly would a quantum computer do differently, who would be affected, and on what evidence would you know it worked? I want the actual argument, not just the summary.",
-          "timestampMs": 51900,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796135172-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small crypto startup in a quiet office in November. Someone opens the report, sees the phrase post-quantum cryptography, and starts wondering whether the code they're shipping next month is actually safe. That's the moment that matters. It's a real decision about a real system.",
-          "timestampMs": 70250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796135172-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The source headline is Initial Assessment of Anthropic's Findings on Lattice Cryptography, published by the Cryptography Incident Review Group. That title proves Anthropic produced findings and that someone else reviewed them. It does not prove the findings are safe, complete, or universally applicable.",
-          "timestampMs": 90200,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796135172-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside this story, the consequence is that the theoretical basis for unstructured lattices gets a stronger footing. That's a change in confidence about a category of cryptography. It is not a change in any product, no new standard, and no guarantee that anyone has already used it safely.",
-          "timestampMs": 108950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796135172-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that lattice cryptography is now proven, that quantum computers are already a threat, or that this report is a finished verdict. The title says initial assessment, and that word does a lot of work.",
-          "timestampMs": 130900,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796135172-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the developer who reads this report next year and has to decide whether their deployment is still safe. They don't get a second opinion, and they don't get to wait for someone else to be wrong.",
-          "timestampMs": 148450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796135172-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could ship one small thing, I'd want a plain-language checklist for teams reviewing post-quantum cryptography: what does the report actually claim, what evidence is behind it, and what does your system depend on. Small, useful, and something you can start tomorrow.",
-          "timestampMs": 168400,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796135172-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That checklist works until someone is not a developer. It assumes you can read the claim, understand the evidence, and judge the gap. The person who has to make the decision may not have that vocabulary at all.",
-          "timestampMs": 187150,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796135172-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're opening the line to Nadia, calling from Cairo, Egypt. Nadia, you live with this story. What can you personally confirm about what this means for you?",
-          "timestampMs": 203900,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796135172-12",
-          "speakerId": "caller-1796135172",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I don't know all the math behind it, but I have used encrypted services every day. What I could verify is that I have not seen anyone tell me what this report actually changes for me.",
-          "timestampMs": 216250,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796135172-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a serious point. If the report is true, the effect is on people who already use cryptography without thinking about it. If it's not fully understood yet, those same people are the ones who have to find out later.",
-          "timestampMs": 232200,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796135172-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the report is being read by the people it actually affects. That matters because the answer decides whether the findings become useful or just another paragraph on a website.",
-          "timestampMs": 249750,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796135172-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run: find someone who builds and deploys cryptography, and ask them what they would do differently after this report. If they can't answer, the story is being handled more honestly than the report itself.",
-          "timestampMs": 266100,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796135172-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the finding that unstructured lattices get a stronger theoretical foundation. Don't promote it as proof that lattice cryptography is now safe, secure, or ready for everyone.",
-          "timestampMs": 283250,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796135172-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, go look at the source page and find the sentence that tells you what this report does not claim. That's the most useful thing you can bring back.",
-          "timestampMs": 295600,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796135172-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour from Hacker News Live, hosted by Casey Rivera and Devon Cross, with Nadia in Cairo. The next hour starts when the clock turns.",
-          "timestampMs": 308750,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://cirg.org/statements/1/",
-        "Receipt 1: Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG Initial Assessment of Anthropic’s Findings on Lattice Cryptography By the Cryptography Incident Review Group ( cirg.org ).",
-        "Receipt 2: On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography , a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be sec",
-        "Receipt 3: Moreover, other findings in its report strengthen the theoretical foundation for cryptography based on unstructured lattices.",
-        "Receipt 4: Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://cirg.org/statements/1/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796135172",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-          "take": "I don't know all the math behind it, but I have used encrypted services every day. What I could verify is that I have not seen anyone tell me what this report actually changes for me.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T14:26:12.384649+00:00"
-    },
     {
       "id": "show-live-llm-1796146138",
       "stationId": "station-hn-live",
@@ -1984,6 +1736,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-02T02:26:08.360501+00:00"
+    },
+    {
+      "id": "show-live-llm-1796189663",
+      "stationId": "station-hn-live",
+      "topic": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "title": "The Ask for Less Fearful Security Writing",
+      "episodeNumber": 1263,
+      "description": "A researcher asks security writers to stop selling fear, and the desk argues about what the tone is doing to people who read the notes.",
+      "durationMs": 366050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796189663-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross in the morning, and we are talking about a security researcher asking for less fear-mongering around vulnerability announcements. The one question this desk will argue about is whether the fear is useful or whether it is just a marketing habit that people have started to repeat without checking.",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796189663-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon says this plainly: the claim here is not that attacks stopped, it is that the way people describe threats has become theatrical. The author wants the people who write up vulnerabilities to be more careful about how much panic they put in the text.",
+          "timestampMs": 24750,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796189663-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But Casey asks for the mechanism before we accept that. What would the marketing actually do differently? Who would it hurt, who would it help, and what evidence would show that the less fear in the copy, the less damage in the real world?",
+          "timestampMs": 44300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796189663-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon gives us one concrete picture: someone sits at a terminal, reads a vulnerability note, and immediately starts to imagine a bad actor getting in. The moment is ordinary, it happens in a coffee shop or at a kitchen table, and the fear is already moving before the person has finished reading the sentence.",
+          "timestampMs": 63450,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796189663-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Reading the page: \"Assetnote Home Github Twitter LinkedIn can we stop with the vulnerability fear, uncertainty and doubt, please December 2 2026 I'm not sure why I have to be the one to say this.\" That proves the author is tired of writing fear into security copy. It does not prove that fear is wrong, and it does not prove that the advice is finished either.",
+          "timestampMs": 86600,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796189663-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon says this is what it means for the people inside it. If the advice is taken, security notices would get shorter and calmer, but people who rely on the tone to decide how urgent something is would have to learn to read the technical details instead. That is a real cost, not just a vibe.",
+          "timestampMs": 114550,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796189663-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey draws the line: this does not prove that fear has no job. A warning can make someone patch before a Tuesday, and the author does not offer a measurement that says what would happen if the fear disappeared. So do not conclude that the whole security communication field is being manipulated by people selling fear.",
+          "timestampMs": 138500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796189663-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon names the person who has to live with the outcome: the person who reads the note, decides it is urgent, and then either patches in ten minutes or ignores it because the message felt vague. That decision is made without a reporter in the room.",
+          "timestampMs": 162450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796189663-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey offers one small thing that could start tomorrow: a short label in vulnerability notes that says what actually happens if nothing is done, in three plain sentences. It is narrow enough to build, and it puts the consequence in the reader's hands instead of leaving them to infer it.",
+          "timestampMs": 182400,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796189663-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon points out the flaw: that label assumes the reader can understand the label. For people who do not know what a note means, the calm copy is exactly the reason they will not look closer, and the label does nothing to make the underlying technical detail easier to find.",
+          "timestampMs": 203950,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796189663-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone to Jordan, calling from Toronto, Canada. Jordan, what can you personally confirm about how this plays out in your day?",
+          "timestampMs": 225500,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796189663-12",
+          "speakerId": "caller-1796189663",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I live with this story because I read the vulnerability notes that come up in my work, and I have stopped taking the scary wording as proof that something is dangerous. I can verify that I read the same notes before and after, and the words change but the work I have to do does not.",
+          "timestampMs": 237050,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796189663-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon takes that seriously: if the words change and the work stays the same, then the tone is doing something real. It is shaping how much attention a person gives a note, and that is a consequence worth arguing about instead of dismissing as hype.",
+          "timestampMs": 261000,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796189663-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet: if fear is a useful signal, who gets to decide how much of it is useful? That matters because the answer decides whether the calm version becomes the standard or just becomes a style for the people who write the notes.",
+          "timestampMs": 280550,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796189663-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon gives a test the listener can run: find two vulnerability notes about the same problem, one with the fear and one without, and ask which one makes you want to patch sooner. If the calmer note does not, then the tone is not carrying the whole message, and that is something worth demanding evidence for.",
+          "timestampMs": 300900,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796189663-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's narrow ruling: keep the request for clearer, less theatrical security writing, and do not promote the idea that fear is useless, because in this story the fear is doing work that the author has not measured.",
+          "timestampMs": 324850,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796189663-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next thing to do is read the next vulnerability note you encounter, look at the wording, and write down what you actually changed in your behaviour because of it.",
+          "timestampMs": 341600,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796189663-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, arguing about vulnerability fear, uncertainty and doubt. The next hour starts when the clock turns.",
+          "timestampMs": 355150,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+        "Receipt 1: Assetnote Home Github Twitter LinkedIn can we stop with the vulnerability fear, uncertainty and doubt, please December 2 2026 I'm not sure why I have to be the one to say this.",
+        "Receipt 2: can we stop with the vulnerability fear, uncertainty and doubt, please shubs Co-founder of Assetnote, security researcher..",
+        "Receipt 3: I think the vulnerability that I think about the most is java4shell.",
+        "Receipt 4: I guess, all I'm asking for, and it may be too big of an ask, the experts performing vulnerability marketing, can you please do it responsibly?",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Can we stop with the vulnerability fear, uncertainty and doubt, please",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796189663",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+          "take": "I live with this story because I read the vulnerability notes that come up in my work, and I have stopped taking the scary wording as proof that something is dangerous. I can verify that I read the same notes before and after, and the words change but the work I have to do does not.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T05:34:23.100682+00:00"
     }
   ]
 }
