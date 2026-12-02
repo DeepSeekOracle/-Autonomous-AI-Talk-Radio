@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-02T14:30:28.292797+00:00",
+  "mintedAt": "2026-12-02T17:28:25.353710+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796167863",
-      "stationId": "station-hn-live",
-      "topic": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "title": "The Death Number Nobody Can Verify",
-      "episodeNumber": 1063,
-      "description": "A chart turns everyday risks into one-in-a-million odds, but the caller finds out the number describes everyone else.",
-      "durationMs": 355250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796167863-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, and the subject is a graphic that turns the ordinary day into a number of chances to die. One in a million is the unit, and the question we will argue all hour is whether that number helps anyone make a better decision or just makes them feel smaller.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796167863-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that this is a chart about exposure, not about fate. It takes deaths, divides by how many times people did the activity, multiplies by a million, and calls that a micromort. It is a ratio of a large number of small incidents to a large number of people, and it says nothing about whether you are the one who survives.",
-          "timestampMs": 25150,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796167863-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that is a fair accounting, but it still leaves the mechanism unexplained. If a micromort is a one-in-a-million chance, then who is the million, where does the probability come from, and what evidence supports the daily figure of 3.48 micromorts that the chart uses as its yardstick?",
-          "timestampMs": 52300,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796167863-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a kitchen in Leeds at the breakfast table, and the ordinary moment is someone weighing whether to drive across town or take the train. The chart would put a number on both routes, but the number is built from deaths divided by exposures, so it describes the population and not the person standing in that kitchen.",
-          "timestampMs": 73450,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796167863-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Read the first receipt: \"A micromort is a one-in-a-million chance of dying.\" That proves the unit and the framing, and it does not prove that any individual faces that odds, does not say how the odds were measured, and does not tell you what to do about them.",
-          "timestampMs": 97800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796167863-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If you are a person inside the story, the consequence is that a decision like donating a kidney is priced in a currency you cannot feel. The receipt says the 311 micromorts for donating a kidney cover only the ninety days after the operation and leave out later kidney failure, so the number is a partial price on a permanent, one-way change.",
-          "timestampMs": 118550,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796167863-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that a high number means a bad choice. The chart excludes the long-term effects, it uses a single yardstick of days of being thirty, and it is based on the 2024 US life table, which is not a description of your life in Leeds.",
-          "timestampMs": 144900,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796167863-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the donor. Someone who gave up a kidney gets the ninety-day window the chart measures, and then lives with the later kidney failure the chart leaves out.",
-          "timestampMs": 166450,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796167863-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small addition to the chart: put the long-term tail next to the ninety-day number, so a viewer can see the part of the cost that does not appear on the page. It is small, it is a layout change, and it starts tomorrow.",
-          "timestampMs": 184400,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796167863-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That addition breaks when the long-term failure is not counted in the deaths numerator. If later kidney failure is excluded because it is not in the death count, then adding the tail means dividing a partial numerator by an unchanged denominator, which can make the number look worse without making the underlying arithmetic honest.",
-          "timestampMs": 204750,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796167863-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, we are opening the phone line to Leeds, England. What can you personally confirm about the kind of decision this chart would put a number on?",
-          "timestampMs": 227900,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796167863-12",
-          "speakerId": "caller-1796167863",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I drive about forty minutes for work most days. I did not look this up, but I know that is the decision I actually make, and I did not know whether there was a number attached to it until this came on.",
-          "timestampMs": 240250,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796167863-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour, because Priya is the person the chart is about without being the person it describes. She can tell us the route and the time, but she cannot verify the deaths or the exposures, so the number is a description of everyone else, not a forecast for her.",
-          "timestampMs": 258600,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796167863-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet what happens to the person whose life the number describes. If the chart is used as a warning, it tells a driver in Leeds to feel small and gives no instruction about the forty minutes.",
-          "timestampMs": 280550,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796167863-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "To check whether this is handled honestly, look at the denominator. Ask for the number of exposures, not just the deaths and the final micromort figure. If you cannot see the exposures, the ratio has nothing to check against.",
-          "timestampMs": 297700,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796167863-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the arithmetic, because it is transparent; do not promote the feeling, because one in a million is a way of saying nobody is safe without telling you what to do.",
-          "timestampMs": 314850,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796167863-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go find the number of exposures behind the figure you were reading, and if it is missing, treat the number as a description of a population rather than a prediction for you.",
-          "timestampMs": 328800,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796167863-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on the chances of dying doing everyday activities, and the next hour starts when the clock turns.",
-          "timestampMs": 343150,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://hugo0.com/micromorts",
-        "Receipt 1: On the scale All 177 Log Linear Risk · per How this works What a micromort is A micromort is a one-in-a-million chance of dying.",
-        "Receipt 2: How each number is computed micromorts = 10⁶ × deaths ÷ exposures.",
-        "Receipt 3: Long-term effects are left out: the 311 micromorts for donating a kidney cover the 90 days after the operation and leave out later kidney failure.",
-        "Receipt 4: The yardstick: days of being 30 An average US 30-year-old faces 3.48 micromorts a day, from the 2024 US life table.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Micromorts – visualizing your chances of dying doing everyday activities",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://hugo0.com/micromorts",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796167863",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Micromorts – visualizing your chances of dying doing everyday activities",
-          "take": "I drive about forty minutes for work most days. I did not look this up, but I know that is the decision I actually make, and I did not know whether there was a number attached to it until this came on.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T23:31:03.137047+00:00"
-    },
-    {
-      "id": "show-live-llm-1796178340",
-      "stationId": "station-hn-live",
-      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "title": "Open Weights, Closed Comparison",
-      "episodeNumber": 1640,
-      "description": "Amazon's Ergo wins an open-weights test, but the current generation scores higher, and that gap is the part a buyer has to check.",
-      "durationMs": 400850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796178340-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera at the desk with Devon Cross. We are talking about Amazon's Ergo, an open-weights model that the company says is fast and cost-effective, and the one question we will argue all hour is whether beating its rivals on Amazon's own evaluation set is enough to call it better.",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796178340-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I read this as a claim that is unusually specific: on a held-out set Amazon built, Ergo comes out on top of every open-weights model they tested, and ahead of the previous generation of their own proprietary models. It does not say the model is better than the current generation, and it does not say it works for everyone.",
-          "timestampMs": 24750,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796178340-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that reading is too polite. The mechanism is the thing I want: what does Ergo do differently, who is it aimed at, and what evidence outside Amazon's set would make that claim survive. I want the arithmetic too, because the company gave us a number.",
-          "timestampMs": 49900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796178340-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a support agent at a company with a big call volume, sitting in front of a screen with an old autocomplete window open. The moment in this story is not a launch event. It is a person reaching for a familiar tool, expecting it to be fast and cheap, and finding that the tool they can actually use now is a different kind of tool with a different price tag.",
-          "timestampMs": 69850,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796178340-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline says Amazon Ergo is a fast, cost-effective open-weights model, and receipt one says that on a held-out set, Ergo outperforms every open-weights model tested, as well as the previous generation of proprietary models, GPT-5.5 and Opus 4.8. That proves the ranking on the test they built. It does not prove the model is the best available, and it does not prove it is better than the models already in front of that agent.",
-          "timestampMs": 99800,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796178340-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim holds, the person who has to make a decision is the one choosing a model to run at scale. That person can now put an open-weights option on the table with a price attached, and the decision stops being a question of whether open weights are allowed and becomes a question of whether the speed and cost actually work in the real workload.",
-          "timestampMs": 132150,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796178340-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that Ergo beats the current generation. Receipt two puts Opus 5.5 at 85.3 and GPT-6 Astra at 80.8 against Ergo's 65.4, and those are the current generation. The win is against the previous generation and against the open-weights set, and that is a real result, but it is not the whole result.",
-          "timestampMs": 160100,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796178340-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the buyer at the company running the model. They are the one who has to defend the choice in a review, and they will be asked what happened in production when the evaluation set, the pricing, and the failure modes did not line up.",
-          "timestampMs": 185250,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796178340-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small thing I would ship tomorrow is a two-column comparison in the buyer's own stack: same task, same workload, current model and Ergo, with latency and cost measured side by side before anyone signs a purchase order.",
-          "timestampMs": 206400,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796178340-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That comparison assumes the buyer has the workload that the evaluation set was built on, which is the part of the story no receipt answers. It also assumes the current model in the column is a fair comparison, and nothing in this story tells us what model is sitting in the buyer's stack today.",
-          "timestampMs": 223150,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796178340-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ellis, you are on the line from Glasgow, Scotland, and you say you live with this story rather than read about it. Ellis, what can you personally confirm about whether this model is actually being used where it was supposed to be used?",
-          "timestampMs": 246300,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796178340-12",
-          "speakerId": "caller-1796178340",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I work in a small team in Glasgow and we pay for the tools we use, so I was reading this because I was thinking about what we would do if something like this came out. I could verify one thing, that the price is something we would look at, but I have not tried the model myself.",
-          "timestampMs": 265050,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796178340-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Ellis, that matters more than it sounds. The one thing you could check is a price, and the one thing you could not is whether the model works on your workload. That is the gap between the story and the desk, and it is exactly the gap we should be holding onto.",
-          "timestampMs": 289800,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796178340-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if the previous generation of a company's own proprietary models is beaten, why is that not the headline? The reason it matters is that a buyer looking at the current generation is the one who decides whether the word open-weights changes anything at all.",
-          "timestampMs": 312150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796178340-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test you can run. Find the current-generation model in the same category, run the same task on both, and write down the latency and the cost for each. If you cannot do that in your own stack, then the story has not yet given you anything you can act on.",
-          "timestampMs": 332900,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796178340-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is this: keep the result that Ergo ranks first among the models tested, and do not promote the idea that it beats the current generation, because the numbers in receipt two say otherwise.",
-          "timestampMs": 355650,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796178340-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is one small thing: if you run a workload today, pick the two models you already use and the one you would consider adding, and measure the same task on all three before you decide anything.",
-          "timestampMs": 371600,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796178340-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, with Amazon's Ergo as the subject, and the next hour starts when the clock turns.",
-          "timestampMs": 388750,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.aboutamazon.com/amazon-ergo",
-        "Receipt 1: On this held-out set, Ergo outperforms every open-weights model we tested, as well as the previous generation of proprietary models, GPT-5.5 and Opus 4.8.",
-        "Receipt 2: Opus 5.5 (closed model, current generation) : 85.3 GPT-6 Astra (closed model, current generation) : 80.8 Ergo : 65.4 GPT-5.5 (closed model, previous generation) : 55.3 Opus 4.8 (closed model, previous generation) : 40.8 ",
-        "Receipt 3: open-weights Among open-weights models, Ergo ranks first across our held-out evals and competitively on public coding benchmarks like DeepSWE, AutomationBench-AA and Terminal-Bench Science 0.1.",
-        "Receipt 4: It costs $1 per million input tokens and $3 per million output tokens, a fraction of the cost of models with similar capabilities.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Amazon Ergo: A fast, cost-effective open-weights model",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796178340",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "take": "I work in a small team in Glasgow and we pay for the tools we use, so I was reading this because I was thinking about what we would do if something like this came out. I could verify one thing, that the price is something we would look at, but I have not tried the model myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T02:25:40.979437+00:00"
-    },
     {
       "id": "show-live-llm-1796178368",
       "stationId": "station-hn-live",
@@ -1984,6 +1488,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-02T14:30:28.292761+00:00"
+    },
+    {
+      "id": "show-live-llm-1796232336",
+      "stationId": "station-hn-live",
+      "topic": "Don't Trust People Who Talk Like This",
+      "title": "The Voice Is Not the Verdict",
+      "episodeNumber": 1636,
+      "description": "A writer's warning about confident talk gets tested by a listener in Glasgow, and the desk argues about who the story really lands on.",
+      "durationMs": 398850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796232336-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera, sitting next to Devon Cross. We are talking about a column by Ted Gioia, and the plain version is: the author does not like the way some people speak about money and power, and he says you should not believe them. The question we will argue about all hour is simple. Does noticing the tone of a sentence make the sentence better, or does it just make you stop listening to the rest of it?",
+          "timestampMs": 0,
+          "durationMs": 34500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796232336-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I read this as a person who has spent too long in meetings. The claim is narrow: when a speaker uses certain words about deals and control, their claim is less trustworthy. That is not a conspiracy theory. It is a preference. And preferences are cheap.",
+          "timestampMs": 35150,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796232336-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism. How does this actually work? If someone says a deal happened, what stops the reader from reading on and finding out whether it happened? For whom would this work, and on what evidence? I'm asking because the honest answer seems to be: it works for the reader, not for the person making the claim.",
+          "timestampMs": 55100,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796232336-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a man in a glass tower, signing a cheque the size of a country. He tells everyone, in plain words, that he helped invent the shape of Western poetry more than two thousand five hundred years ago. Nobody can check that. That is the ordinary moment in this story: a large, confident claim about a person whose only visible action is buying something.",
+          "timestampMs": 80250,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796232336-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the headline: Don't Trust People Who Talk Like This. Ted Gioia, October 14, 2026. The first line says David Ellison took control of Warner Bros for 111 billion dollars and is now merging it into Paramount, which he acquired back in 2024. That proves the headline was written by someone annoyed by the language. It does not prove the deal is a bad one, and it does not prove the reader has been fooled.",
+          "timestampMs": 107400,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796232336-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story have to spend their days in rooms where the loudest voice is the least accurate. A 40 billion dollar personal guarantee from Larry Ellison becomes the headline, and nobody asks whether the guarantee is worth anything. That is the consequence: confidence is mistaken for competence.",
+          "timestampMs": 139350,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796232336-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that Ellison's deal is a scam. The column does not make that claim. It does not say the money is gone or the companies are broken. What it proves is that the writer dislikes the vocabulary. Do not let that turn into a verdict on the deal.",
+          "timestampMs": 162500,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796232336-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "After the cameras leave, the people who stay are the ones who have to run the company. If the reader stops trusting the person because of how he speaks, the reader has thrown away the ability to ask the person a useful question. The person is still in the building.",
+          "timestampMs": 185250,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796232336-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing: a two-sentence note. When you read a big claim, write down what you would need to see to believe it. If you cannot name that evidence, the column has done its job. It is a small habit, and it starts tomorrow.",
+          "timestampMs": 206800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796232336-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That habit breaks the moment you apply it to people you cannot audit. You can check a company's filings. You cannot check whether a man in a column is being honest about why he bought a film studio. The note tells you to distrust the tone. It does not tell you who is right, and it leaves out anyone who is being accused without a record.",
+          "timestampMs": 227150,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796232336-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis, calling from Glasgow, Scotland. Ellis, you said you live with this story. What can you personally confirm? Not what you think about it, but one thing you can put your hands on.",
+          "timestampMs": 255100,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796232336-12",
+          "speakerId": "caller-1796232336",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I have a brother who works in the same industry. He told me he had read the story twice, and then he stopped reading the stories like that. He did not tell me the deal is a problem. He told me he stopped believing people who talk like that, and he said that felt good for about a week.",
+          "timestampMs": 269850,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796232336-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour. The story is not about Ellison. It is about the week. Ellis is describing a habit that made him feel better and then made him quieter. That is the part of this column that survives the headline.",
+          "timestampMs": 295000,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796232336-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: when does refusing to trust a voice become refusing to trust the information? That matters because the moment a reader stops asking what evidence would change his mind, he has already lost the ability to check the thing he is refusing to trust.",
+          "timestampMs": 312950,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796232336-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Find one claim in the column. Ask: if the writer were wrong, what would I see? If you cannot name it, the piece has not earned your attention. That is the whole test, and it takes ninety seconds.",
+          "timestampMs": 333300,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796232336-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The ruling is this: keep the feeling that some language is doing work, but do not promote the idea that the person talking is lying. One sentence a person could repeat: notice the tone, then ask for the evidence.",
+          "timestampMs": 352850,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796232336-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next move is one concrete thing. Find the next piece of writing that makes you feel like you should distrust someone, and write down the evidence you would want. That is it.",
+          "timestampMs": 370000,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796232336-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, on Ted Gioia's column about not trusting people who talk like this. The next hour starts when the clock turns.",
+          "timestampMs": 384750,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+        "Receipt 1: Don’t Trust People Who Talk Like This - by Ted Gioia The Honest Broker Subscribe Sign in Don’t Trust People Who Talk Like This Ted Gioia Oct 14, 2026 1,695 73 342 Share A few days ago, David Ellison took control of Warne",
+        "Receipt 2: I just can’t trust people who talk like this.",
+        "Receipt 3: More than 2,500 years ago, Hesiod helped invent Western poetry, and he happily told people how it happened.",
+        "Receipt 4: Tech titan Larry Ellison gave personal guarantees to the tune of $40 billion in order to seal the deal.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Don't Trust People Who Talk Like This",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796232336",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Don't Trust People Who Talk Like This",
+          "take": "I have a brother who works in the same industry. He told me he had read the story twice, and then he stopped reading the stories like that. He did not tell me the deal is a problem. He told me he stopped believing people who talk like that, and he said that felt good for about a week.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T17:25:36.825835+00:00"
+    },
+    {
+      "id": "show-live-llm-1796232505",
+      "stationId": "station-hn-live",
+      "topic": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "title": "The Quiet Deadline Nobody Can See",
+      "episodeNumber": 1805,
+      "description": "A National Security Agency advisory asks for post-quantum cryptography, and the desk asks what it actually proves and who has to live with the answer.",
+      "durationMs": 372050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796232505-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk, and we are talking about a document from the National Security Agency that tells people to move to post-quantum cryptography right away. The question this desk will argue about today is simple: is this an urgent instruction, or is it a warning dressed up as an order?",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796232505-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. The agency is saying that quantum computing could break some of the encryption we rely on, and that the window to prepare is narrow. That is the claim. It is not a claim that every system is already broken. It is a claim that the preparation should start now, which is a different and much more boring sentence.",
+          "timestampMs": 25950,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796232505-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Hold on, because that reading skips the mechanism entirely. How exactly would a quantum computer break the encryption in question? Which systems are being included, and who is expected to switch? And what evidence are we being asked to act on? I want the mechanism, the audience, and the proof, in that order.",
+          "timestampMs": 52700,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796232505-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small operations room at two in the morning, with an engineer on a shift who does not know that post-quantum cryptography means anything to them. The document arrives, they have to decide whether to change something tonight, and the only thing they have in front of them is a sentence. That is the ordinary moment this story actually lands in.",
+          "timestampMs": 75450,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796232505-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline says: NSA Advises Immediate Transition to Post-Quantum Cryptography. What it proves is that the agency is recommending a transition, and that it is calling the timing immediate. What it does not prove is that every system is compromised, that a quantum computer has been built, or that a specific deadline has been issued.",
+          "timestampMs": 101800,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796232505-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the document is accurate, the people inside it face a real scheduling problem. They have to decide whether their current encryption is still safe, which systems they need to replace, and whether they have enough time to do it before the threat becomes practical. The consequence is work and deadlines, not fear.",
+          "timestampMs": 125350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796232505-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that their bank or their phone is already broken. Nothing in this story says that. It also does not prove that a quantum computer exists, that it can break anything in the near term, or that switching tomorrow is the only correct response.",
+          "timestampMs": 148100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796232505-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the organization that cannot easily replace its cryptographic infrastructure. That might be a hospital, a utility, or a company with old systems and no budget, and they are the ones who will still be deciding in five years whether they were ready.",
+          "timestampMs": 169250,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796232505-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing I would ship is a plain inventory of which encryption systems an organization uses, with the owner of each one named. It is small enough to start tomorrow, it costs no money, and it turns a vague warning into a list of problems someone can actually fix.",
+          "timestampMs": 191600,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796232505-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That inventory has a hole in it, because it assumes the people doing the inventory understand the systems they are listing. An organization with old servers and no security team will end up with a clean list and still be vulnerable, and the warning does not tell them how to fix the gap.",
+          "timestampMs": 213150,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796232505-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Wen, calling from Vancouver, Canada. Wen, what can you personally confirm about this document from your own side?",
+          "timestampMs": 235900,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796232505-12",
+          "speakerId": "caller-1796232505",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live near Vancouver and I have heard about this story a few times. I cannot verify anything technical, but I can say that my family uses the same encrypted services every day and I have no idea whether any of them need to change because of a quantum computer.",
+          "timestampMs": 247450,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796232505-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it tells us where the risk actually lands. The document is aimed at people who build systems, but the person affected is a family who simply uses them. That is the gap between the warning and the person living with it.",
+          "timestampMs": 269000,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796232505-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who is paying for the transition, and who decides when it is late? That matters because the cost of moving now is real, and the cost of waiting is not shared by everyone.",
+          "timestampMs": 289350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796232505-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Ask the source of the warning what happens if you do nothing, and if you do it tomorrow. If you cannot get a clear answer, treat this as a recommendation to prepare, not a notice that everything is already broken.",
+          "timestampMs": 305700,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796232505-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the warning that the threat may be coming and that preparation is sensible. Do not promote the idea that every system is already compromised or that switching tomorrow is the only correct answer.",
+          "timestampMs": 326450,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796232505-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one thing to do next is to check whether the organizations you use publish what encryption they run, and if they do not, ask them to. That is a concrete action, and it is all this hour is asking you to do.",
+          "timestampMs": 341600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796232505-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live. Casey Rivera and Devon Cross are done with the NSA advisory. The next hour starts when the clock turns.",
+          "timestampMs": 360350,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "Receipt 1: NSA Advises Immediate Transition to Post-Quantum Cryptography",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: NSA Advises Immediate Transition to Post-Quantum Cryptography",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796232505",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+          "take": "I live near Vancouver and I have heard about this story a few times. I cannot verify anything technical, but I can say that my family uses the same encrypted services every day and I have no idea whether any of them need to change because of a quantum computer.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T17:28:25.353676+00:00"
     }
   ]
 }
