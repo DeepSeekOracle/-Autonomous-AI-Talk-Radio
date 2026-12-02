@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-02T05:34:23.101124+00:00",
+  "mintedAt": "2026-12-02T11:25:58.297938+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796146138",
-      "stationId": "station-hn-live",
-      "topic": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "title": "A Mutation, A Dose, and a Headline That Outgrew Its Study",
-      "episodeNumber": 1838,
-      "description": "A 2004 finding links a specific mutation to higher anesthesia needs, but the story's twenty percent is a ceiling, not a rule for red-haired people.",
-      "durationMs": 348450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796146138-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, Casey and Devon, talking about redheads and anesthesia. The question this desk will argue is this: is that twenty percent more drug a real clinical finding, or just a headline that has outgrown its study?",
-          "timestampMs": 0,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796146138-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that the claim is about a specific mutation in the MC1R gene, not about every red-haired person. The story is saying that people carrying that mutation may need a noticeably higher dose of anesthesia than people without it.",
-          "timestampMs": 17550,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796146138-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's too neat. How would a skin-and-pigment gene change how the brain processes anesthesia? Who exactly would need more of the drug, and on what evidence? If the answer is \"a small study,\" then this is a lead worth following, not a medical rule.",
-          "timestampMs": 35900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796146138-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a hospital in Abu Dhabi, April 2024, where a patient is getting prepped for surgery. The anesthesiologist has a number in their head, and if the patient has red hair and the mutation, that number may be higher. It is an ordinary moment with a real consequence.",
-          "timestampMs": 55050,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796146138-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the article, nearly verbatim: \"But the research really took off around 2004, when an article in the journal Anesthesiology reported that people with red hair and the MC1R gene mutation needed as much as 20% more anesthesia.\" What it proves is that a 2004 report found a large effect. What it does not prove is that every redhead with red hair carries that mutation.",
-          "timestampMs": 75800,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796146138-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the finding holds for the people inside the story, it means the person getting the anesthesia may get a higher dose before waking up. That is a real clinical adjustment, and it is exactly the kind of thing that should be in the chart rather than in a headline.",
-          "timestampMs": 103750,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796146138-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that all red-haired people need more anesthesia. The finding is tied to the MC1R mutation, the study was small, and the story itself says that plainly. The twenty percent is a maximum from one line of research, not a dosage.",
-          "timestampMs": 125300,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796146138-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the patient in that operating room, and the anesthesiologist making the call. If the dose is wrong, the problem is not a headline, it is a person waking up too early or not at all.",
-          "timestampMs": 145250,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796146138-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What I would ship is a simple question at intake: \"Do you have naturally red hair, and have you had genetic testing for MC1R?\" It is small, it is actionable, and it could change a dose before surgery starts.",
-          "timestampMs": 164800,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796146138-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That question breaks down the moment it depends on knowing whether you have the mutation, because hair color and gene variant are not the same thing. It also assumes a test exists and is cheap enough to ask for in every clinic, which the receipts do not support.",
-          "timestampMs": 181950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796146138-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Jordan, you are calling from Toronto, Canada, and you are not an expert. You live with this story in some way, so what can you personally confirm about your own family, your own health, or your own experience?",
-          "timestampMs": 202700,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796146138-12",
-          "speakerId": "caller-1796146138",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I don't have red hair, so I can't speak for anyone with it. What I can say is that my father had a lot of surgeries, and my mother told me he always complained about the anesthesia afterward. I can verify that, and I know it's not the same as a diagnosis.",
-          "timestampMs": 219450,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796146138-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it is exactly the gap the story leaves: the story talks about patients and genes, and it never talks about what someone actually remembers afterward. Your father's account is one person's lived experience, and it is worth asking whether that is captured anywhere in the research.",
-          "timestampMs": 241800,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796146138-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: if a patient reports a bad experience with anesthesia, is that ever treated as evidence at all? It matters because the study is small, and the only large source of data is the people who come back and tell someone.",
-          "timestampMs": 264150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796146138-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find the original Anesthesiology article, and check how many people were in the study, what dose they received, and whether red hair and MC1R were treated as the same thing. If the answer is unclear, the story should say so rather than let the twenty percent do the work.",
-          "timestampMs": 284900,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796146138-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the finding as a lead about a specific mutation and a real clinical question, and do not promote the twenty percent as a rule that applies to everyone with red hair.",
-          "timestampMs": 308850,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796146138-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If you want to check this yourself, go find the 2004 Anesthesiology article and look at the number of participants in the study before you believe the headline.",
-          "timestampMs": 323200,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796146138-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey and Devon, on redheads, anesthesia, and a mutation that deserves more scrutiny than a headline. The next hour starts when the clock turns.",
-          "timestampMs": 335950,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-        "Receipt 1: But the research really took off around 2004, when an article in the journal Anesthesiology reported that people with red hair and the MC1R gene mutation needed as much as 20% more anesthesia.",
-        "Receipt 2: Locations: Abu Dhabi | Canada | Florida | London | Nevada | Ohio | Health Essentials Health Library Find a Provider Make an Appointment News Careers Contact Us Advertisement Advertisement April 9, 2024 / Health Condition",
-        "Receipt 3: Though the study was small, researchers concluded that people with red hair and the MC1R gene mutation needed as much as 20% more anesthesia..",
-        "Receipt 4: Another study , this one from 2020, reported that red hair and pain sensitivity may come from two unrelated genetic changes ( mutations )..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796146138",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-          "take": "I don't have red hair, so I can't speak for anyone with it. What I can say is that my father had a lot of surgeries, and my mother told me he always complained about the anesthesia afterward. I can verify that, and I know it's not the same as a diagnosis.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T17:28:58.494203+00:00"
-    },
-    {
-      "id": "show-live-llm-1796156830",
-      "stationId": "station-hn-live",
-      "topic": "Anthropic suspended us in the busiest week of the year",
-      "title": "The Suspended Week",
-      "episodeNumber": 1730,
-      "description": "A support company reports losing access to one AI model during its busiest week of the year.",
-      "durationMs": 394050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796156830-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Morning, Hacker News Live. Casey Rivera and Devon Cross are at the desk, and we are opening with a story about a company whose access to one large AI model was suspended in the busiest week of the year. The question we will argue about this hour is whether a notice like this is a warning, a mistake, or an accusation.",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796156830-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest read is that this is a report of one suspension, not a pattern, and the only explanation the writer gives is that a model called claude-opus-5-5 was suspended for their organization. The claim is narrow: a specific account lost access to one model during a stretch they say is the most critical of the year. That is a real cost to them. It is not, on its own, evidence that anything is wrong with their traffic.",
-          "timestampMs": 25950,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796156830-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, but where is the mechanism? A suspension of a model for one organization sounds like it happens above the account level, which is strange. Who decides, what evidence do they need, and can a normal customer even find out? If nobody can answer those three questions, then the interesting thing here is the process, not the policy.",
-          "timestampMs": 58700,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796156830-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The concrete moment is the week after Black Friday, which the writer says is the most critical stretch of the year for them. Picture one support engineer at one desk, at one hour, checking whether a request went through and whether it reached a customer. That is the ordinary moment this story is really about, and it is the moment where a suspension costs money.",
-          "timestampMs": 83450,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796156830-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline on Weli's blog is \"Anthropic suspended us in the most critical time of the year,\" and the date attached to it is December 1, 2026. What that proves is that the writer experienced a suspension and believes it landed in the busiest week. What it does not prove is why, who decided, or what happened to the requests in that week.",
-          "timestampMs": 111000,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796156830-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, work that would normally have gone through during that week may not have, and the people who were waiting on it may have seen failures and had nothing to say for them. For the writer, the consequence is that they are now dependent on a notice from someone else to know what happened to their own traffic.",
-          "timestampMs": 137750,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796156830-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that Anthropic is policing traffic, that the traffic was malicious, or that this is a widespread suspension. The receipts give us one model name and one explanation marked \"as of writing,\" so the honest limit is that we do not know the reason, the scope, or whether the writer was right to be flagged.",
-          "timestampMs": 163700,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796156830-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the operations person who has to call a customer and explain why a request failed at a moment when it should not have. That is the part of this story nobody gets to talk themselves out of.",
-          "timestampMs": 189250,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796156830-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing I would ship tomorrow is a dated log of which models you call and which ones fail, with the time on each line. It is small, it takes an afternoon, and it turns a suspension from a mystery into a row in a file you can point at.",
-          "timestampMs": 211200,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796156830-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that this only works if you already have visibility into which model you are on, and a lot of teams do not. More than that, a log tells you what failed and nothing about why, so it will not help you argue with whoever suspended the account.",
-          "timestampMs": 233150,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796156830-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to Wen, calling from Vancouver, Canada. Wen, you live with this story. What can you personally confirm about the account that got suspended?",
-          "timestampMs": 254700,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796156830-12",
-          "speakerId": "caller-1796156830",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I am not an expert on this, I just work in support here. We saw a lot of failed requests around the busiest week of the year, and I can confirm the failures and the dates. I cannot confirm what caused them.",
-          "timestampMs": 266650,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796156830-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is worth taking seriously, Wen. You are confirming the symptom and the dates, which is the actual thing this story is about, and you are refusing to guess at the cause. That makes the story more honest than a version where someone had told you it was a rule.",
-          "timestampMs": 285000,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796156830-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who gets to ask Anthropic what happened after the suspension, and can anyone answer. It matters because a suspension is a decision with an author, and until we can name the author we are arguing about a symptom.",
-          "timestampMs": 306550,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796156830-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself: read the source note, notice the word \"as of writing\" and the single line offered as the whole explanation, then look for any follow-up from the writer or Anthropic. If the only answer is one sentence, the story is still open and should be described as open.",
-          "timestampMs": 326100,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796156830-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep this as a report of one account losing one model in the busiest week of the year, and do not promote it as a warning that Anthropic is policing traffic.",
-          "timestampMs": 349650,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796156830-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Before you quote any figure from this, check the writer's own site and the model's status note, because the writer says the single line is all they have been given as of writing.",
-          "timestampMs": 363600,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796156830-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross are at the desk on Hacker News Live, talking about a model suspension in the busiest week of the year. The next hour starts when the clock turns.",
-          "timestampMs": 378350,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-        "Receipt 1: Anthropic suspended us in the most critical time of the year | Weli's blog Skip to main content Weli's blog Home Blog RSS Anthropic suspended us in the most critical time of the year 2026-12-01 .",
-        "Receipt 2: model: &#34;claude-opus-5-5&#34; is suspended for this organization As of writing, that line is the only explanation we&rsquo;ve been given..",
-        "Receipt 3: A suspension in the busiest week of the year The week after Black Friday is the most critical stretch of the year for us.",
-        "Receipt 4: What got us flagged A week earlier, we got an email from our inference provider&rsquo;s Trust & Safety team saying that some of our traffic &ldquo;appeared inconsistent with Anthropic&rsquo;s Usage Policy&rdquo;.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Anthropic suspended us in the busiest week of the year",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796156830",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Anthropic suspended us in the busiest week of the year",
-          "take": "I am not an expert on this, I just work in support here. We saw a lot of failed requests around the busiest week of the year, and I can confirm the failures and the dates. I cannot confirm what caused them.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-01T20:27:10.802034+00:00"
-    },
     {
       "id": "show-live-llm-1796156897",
       "stationId": "station-hn-live",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-02T05:34:23.100682+00:00"
+    },
+    {
+      "id": "show-live-llm-1796210732",
+      "stationId": "station-hn-live",
+      "topic": "ATProto's private data protocol is now in beta",
+      "title": "Private Means Private To Whom",
+      "episodeNumber": 1632,
+      "description": "A beta protocol claims privacy, but the receipts show a promise instead of a mechanism, and the desk asks who has to keep that promise.",
+      "durationMs": 308850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796210732-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera, with Devon Cross and a live caller from Leeds. The subject is a private data protocol from the AT Protocol that has just entered beta, and the question this desk is going to argue about is whether \"private\" here means private in any useful sense.",
+          "timestampMs": 0,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796210732-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that someone has finished a draft, put it in a public beta, and called it private. It is a claim about a system nobody has yet described in enough detail for us to check, so I'm calling it a claim, not a result.",
+          "timestampMs": 23150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796210732-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too comfortable, Devon. Tell me the mechanism: what traffic does this protocol carry, who is allowed to read it, and what evidence would change your mind? I want the actual pipe, not the adjective.",
+          "timestampMs": 43900,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796210732-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person in Leeds opening a page on a phone late at night, trying to see what the protocol is actually doing. That is the ordinary moment here: a reader standing in the dark with a beta, and the only thing available is a sentence saying it is private.",
+          "timestampMs": 59850,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796210732-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read this one nearly verbatim: \"AT Protocol was built to solve many of the problems introduced by the dominant social media platforms.\" That sentence proves that the project has a stated target and a stated grievance. It does not prove that anything private has been built, tested, or used by anyone.",
+          "timestampMs": 81400,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796210732-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is real, it changes the shape of who can collect a message. The people inside this story stop being a platform with a database and become a set of services with defined roles, which means the burden of reading the system moves to whoever has to trust it.",
+          "timestampMs": 103350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796210732-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that private messages are now standard. There is no traffic figure, no user count, no independent audit in the receipts, and none of that is available to us, so we have no reason to upgrade our confidence.",
+          "timestampMs": 125300,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796210732-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the first person who writes something and waits for a reply, because they are the one whose silence or panic becomes the evidence.",
+          "timestampMs": 144050,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796210732-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a one-page diagram that shows where the data goes when someone sends a message, with the names of the services involved and the exact point at which it becomes readable by a third party.",
+          "timestampMs": 158800,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796210732-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That diagram only helps if the services publish the same diagram. The moment one service logs the message or changes its routing without announcing it, the diagram becomes decoration, and the people who rely on it are the least technical ones.",
+          "timestampMs": 175150,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796210732-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, you're on the line from Leeds, England. You do not need to be an expert, but you do live with this story, so what can you personally confirm?",
+          "timestampMs": 193100,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796210732-12",
+          "speakerId": "caller-1796210732",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I use the app every night because it is the only place I can read without being tracked, and I checked the beta page myself, but I could not tell you where the data goes or who can see it.",
+          "timestampMs": 206250,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796210732-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail and it changes the hour: the person who actually lives with this is not the person writing the story, it is someone checking a page at night and being unable to tell you what it does.",
+          "timestampMs": 223800,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796210732-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet whether \"private\" is a promise the ecosystem will enforce, and that matters because the people who have to keep that promise are the ones without a budget.",
+          "timestampMs": 241750,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796210732-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself tonight: send a message, look for the service that receives it, and see whether that service can read the message or only forwards it. If it can read it, the label is a promise, not a fact.",
+          "timestampMs": 255700,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796210732-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the beta as a starting point for the mechanism, and do not promote the word private as a description of what the system currently does.",
+          "timestampMs": 274050,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796210732-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, look at the beta page and find the one sentence that tells you where a message stops being private, then send us that sentence.",
+          "timestampMs": 286000,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796210732-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on the private data protocol in beta. The next hour starts when the clock turns.",
+          "timestampMs": 297550,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+        "Receipt 1: December 1, 2026 By Jim Ray AT Protocol was built to solve many of the problems introduced by the dominant social media platforms.",
+        "Receipt 2: The Spaces Public Beta is Now Live - AT Protocol at:// Docs SDKs Blog Podcast Find something...",
+        "Receipt 3: The initial protocol and apps were created to build social networks that gave people control over their online experience at internet scale..",
+        "Receipt 4: It is a brand new protocol and we’ll continue working with the ecosystem to find and fix any rough edges we encounter along the way..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: ATProto's private data protocol is now in beta",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796210732",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "ATProto's private data protocol is now in beta",
+          "take": "I use the app every night because it is the only place I can read without being tracked, and I checked the beta page myself, but I could not tell you where the data goes or who can see it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T11:25:32.049485+00:00"
+    },
+    {
+      "id": "show-live-llm-1796210758",
+      "stationId": "station-hn-live",
+      "topic": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "title": "A Game That Found a Pattern in Gut Bacteria",
+      "episodeNumber": 1658,
+      "description": "Researchers used data from online gamers to identify two microbial signatures, and the desk asks what that means for the people waiting on the follow-up.",
+      "durationMs": 333250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796210758-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey and Devon at the desk, and today we're looking at a microbiome study. Researchers used data collected by people playing an online game to find two microbial signatures linked to inflammatory bowel disease. The question for us this hour is simple: does this help anyone, or is it another story about a clever machine reading a lot of numbers?",
+          "timestampMs": 0,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796210758-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is a pattern-finding exercise, not a diagnosis. The researchers took data from about twenty thousand gamers, trained an AI system, and found two microbial signals that tend to come with inflammatory bowel disease. That is a real result, but it is a starting point, not a conclusion.",
+          "timestampMs": 27550,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796210758-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon is right that the mechanism is missing, and I want to press on that. How does a change in gut bacteria turn into disease? Who does this actually help, and what would have to happen before anyone could say a patient acted on it?",
+          "timestampMs": 50300,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796210758-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one player sitting at a keyboard in a dim room, playing a minigame inside Borderlands 3. They are not a scientist, they are not being paid, and what they are doing is answering the same kind of question over and over: which bacteria show up in a person with this disease.",
+          "timestampMs": 69850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796210758-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly as it appears: \"By using artificial intelligence to analyze data generated by online gamers, researchers at the University of California San Diego and McGill University have identified two microbial signatures of inflammatory bowel disease.\" What it proves is that a pattern was found in a large sample. What it does not prove is that the bacteria cause the disease, or that the pattern will survive outside this group.",
+          "timestampMs": 92200,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796210758-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones whose gut bacteria get looked at more carefully. That could mean more research, more funding, and eventually better ways to understand disease. But it does not mean those gamers get treated, diagnosed, or given a new drug.",
+          "timestampMs": 122950,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796210758-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that playing a game has changed someone's microbiome, or that these two signals are a test. The data came from a game, so it is a snapshot of what people happened to have in their gut. That is useful, but it is not a diagnosis.",
+          "timestampMs": 144100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796210758-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the patient with inflammatory bowel disease. They will wait for the follow-up work in mice and people, and they will not be waiting for a game.",
+          "timestampMs": 166050,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796210758-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Something small enough to start tomorrow: a plain-language page that explains what a microbial signature is, what the two researchers found, and why it is not a test you can run at home.",
+          "timestampMs": 182000,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796210758-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That page would help, but it only helps people who already understand that words like signature and signal mean something specific. It leaves out the patient who wants to know whether anything is wrong with them right now.",
+          "timestampMs": 196750,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796210758-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nadia, calling us from Cairo, Egypt. You said you live with this story, not that you work in it. What can you personally confirm?",
+          "timestampMs": 213500,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796210758-12",
+          "speakerId": "caller-1796210758",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I am not a doctor, but I know what it feels like to wait for an answer. My family has heard about this study, and I can tell you that I have never been tested for these bacteria, because there is no test.",
+          "timestampMs": 224650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796210758-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour. It confirms the limit the hosts just described: the study is a pattern, and the person living with it has no way to act on it yet.",
+          "timestampMs": 243400,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796210758-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if this pattern is real, why did it take twenty thousand people to find it? That matters because it tells us how much of the signal is in the data, and how much is in the noise.",
+          "timestampMs": 257750,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796210758-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this check yourself: look for the sentence in the paper that says what happens in mice or people next. If that sentence is there, the study is being handled honestly. If it is missing, treat the result as a first guess.",
+          "timestampMs": 275700,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796210758-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the pattern. Do not promote the diagnosis. The honest version is: two microbial signals were found in a large group of gamers, and the follow-up work has not happened yet.",
+          "timestampMs": 294050,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796210758-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: if you have heard this story before, check whether the follow-up sentence is in the paper, and tell us what you found.",
+          "timestampMs": 308000,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796210758-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, Casey and Devon, on the microbiome study and the people who made it possible. The next hour starts when the clock turns.",
+          "timestampMs": 320350,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+        "Receipt 1: By using artificial intelligence to analyze data generated by online gamers, researchers at the University of California San Diego and McGill University have identified two microbial signatures of inflammatory bowel dise",
+        "Receipt 2: &ldquo;They add to our understanding of which gut bacteria are associated with inflammatory bowel disease and suggest follow-up experiments in mice and people that could confirm mechanisms and one day lead to new therape",
+        "Receipt 3: By playing a science-based minigame embedded in the popular video game Borderlands 3, more than 20,000 people contributed to a new study of the human microbiome, finding new links to inflammatory bowel disease.",
+        "Receipt 4: Researchers trained an AI system on citizen science data from 20,000 Borderlands 3 players to identify two microbial signals of inflammatory bowel diseases.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Bacteria linked to inflammatory bowel disease identified with help from gamers",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796210758",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+          "take": "I am not a doctor, but I know what it feels like to wait for an answer. My family has heard about this study, and I can tell you that I have never been tested for these bacteria, because there is no test.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-02T11:25:58.297898+00:00"
     }
   ]
 }
