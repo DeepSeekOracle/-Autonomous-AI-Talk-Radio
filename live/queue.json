@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-03T20:51:43.286836+00:00",
+  "mintedAt": "2026-12-03T23:45:22.648796+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796253938",
-      "stationId": "station-hn-live",
-      "topic": "NSA advises immediate transition to post-quantum cryptography",
-      "title": "The Clock Is Not the Breach",
-      "episodeNumber": 1638,
-      "description": "A reader in Nairobi calls in to ask what an encryption recommendation actually changes for the person using it.",
-      "durationMs": 378450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796253938-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome back to Hacker News Live, Casey Rivera and Devon Cross, and this hour we are talking about one sentence: the NSA advises an immediate transition to post-quantum cryptography. The plain question we will argue about is whether that is a warning you should act on today, or a warning you should file away and let the engineers handle.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796253938-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that this is not a headline about a breach. It is a recommendation about a clock. The point being made is that the machinery behind certain encrypted things is being replaced, and the window to do it without a huge scramble is supposed to be now.",
-          "timestampMs": 25150,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796253938-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But tell me what the mechanism actually is. Where does this transition happen, who is expected to do it, and on what evidence is a person supposed to believe this is urgent rather than a long-running program that has now gotten a new name?",
-          "timestampMs": 46700,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796253938-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I picture one person, a support engineer in a data center, at 2 a.m. with a ticket that says upgrade the encryption. They have a script that works on their machine and does not work on the customer's machine, and the question is not whether quantum computers exist, it is whether the upgrade they need tonight has a version that runs on the hardware they actually have.",
-          "timestampMs": 65850,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796253938-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The source headline is the NSA advises immediate transition to post-quantum cryptography. Taken literally, it proves that an official body is making a formal call for a change in cryptographic practice. It does not prove that anyone has been broken into, that a machine has been compromised, or that there is a deadline printed on a calendar.",
-          "timestampMs": 94600,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796253938-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, the people inside this story are not the ones reading the headline. They are the ones maintaining systems that other people rely on to send money, sign contracts, or talk privately. The consequence is that they have to change code, run a migration, and answer to a customer who did not ask for it.",
-          "timestampMs": 118950,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796253938-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every encryption in use tonight is broken. Post-quantum cryptography is a family of methods, and this is advice about a transition. It does not tell you which systems to touch, and it does not tell you that the current method is already gone.",
-          "timestampMs": 143700,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796253938-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the small team that keeps a public service running. They will be the ones who discover at 3 a.m. that the upgrade they planned for next quarter is now the thing they have to finish today.",
-          "timestampMs": 165250,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796253938-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing that would help is a one-line change in an internal audit script: print the list of keys and services that have not been upgraded in more than a year, and put that list in a place a person can actually read.",
-          "timestampMs": 185600,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796253938-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That audit script only works if the data center has visibility into the systems it is supposed to be auditing. A lot of the real exposure is in systems nobody owns, in legacy hardware, and in code that a company is not going to admit it still runs.",
-          "timestampMs": 204750,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796253938-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to open the line to Ruth, calling from Nairobi, Kenya, and Ruth, the one thing we need from you is not an opinion about cryptography. It is what you can personally confirm about your own devices and your own network.",
-          "timestampMs": 225500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796253938-12",
-          "speakerId": "caller-1796253938",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I live in Nairobi, Kenya, and I use the same kind of phone and the same kind of internet connection that most people here use. What I can confirm is that my phone keeps asking me to check for updates, and I have never seen a warning that says anything about quantum or about encryption.",
-          "timestampMs": 244250,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796253938-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is worth taking seriously, because it tells us the story is not about a person like you sitting in a server room. It is about a policy that reaches people through a channel they cannot read, and it changes the hour from a technical argument to a question about who gets told.",
-          "timestampMs": 267800,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796253938-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: what happens to the people who are not told. That matters because the advice is public, but most of the systems it concerns are not, and the person reading the headline has no way to find out whether their own network is on the list.",
-          "timestampMs": 290550,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796253938-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Look at one encrypted thing you use, write down the date it was last updated, and then ask the vendor who maintains it whether that thing has been migrated. If you get a clear answer in a week, the story is being handled honestly. If you have to guess from a headline, that is the thing to be suspicious of.",
-          "timestampMs": 312900,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796253938-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk keeps the advice as a real recommendation and does not promote it as a claim that your encryption is already broken.",
-          "timestampMs": 341650,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796253938-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "So the one concrete thing to do next is to open a single encrypted service you actually use and read its own status page before you trust the headline.",
-          "timestampMs": 352400,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796253938-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, Casey Rivera and Devon Cross, on the NSA advice to transition to post-quantum cryptography. The next hour starts when the clock turns.",
-          "timestampMs": 365550,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "Receipt 1: NSA advises immediate transition to post-quantum cryptography",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: NSA advises immediate transition to post-quantum cryptography",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796253938",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "NSA advises immediate transition to post-quantum cryptography",
-          "take": "I live in Nairobi, Kenya, and I use the same kind of phone and the same kind of internet connection that most people here use. What I can confirm is that my phone keeps asking me to check for updates, and I have never seen a warning that says anything about quantum or about encryption.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T23:25:38.350632+00:00"
-    },
-    {
-      "id": "show-live-llm-1796254250",
-      "stationId": "station-hn-live",
-      "topic": "Anthropic and OpenAI should release their secret internal models",
-      "title": "The Models They Use Are the Ones They Build",
-      "episodeNumber": 1050,
-      "description": "A demand for Anthropic and OpenAI to make their internal models public, with a leaked letter showing how much of the work those models do is inside the companies themselves.",
-      "durationMs": 424450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796254250-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk, and the story up top is Anthropic and OpenAI should release their secret internal models. The one question we are going to argue about all hour is this: is this a demand for transparency, or a demand for a delay?",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796254250-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the honest reading is that somebody wants the strongest model each company has to become a product before it becomes an internal tool. The receipts do not say the models are dangerous. They say the companies use their own newest models far more than the public thinks, and that is the uncomfortable part.",
-          "timestampMs": 22750,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796254250-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera here, and I want the mechanism, because right now it is only a slogan. How does this actually get built? Who decides which model is public, on what evidence, and who gets to audit the decision? I want a process, not a promise that the companies will be honest about it.",
-          "timestampMs": 47100,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796254250-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the scene I keep picturing is an ordinary morning on a call center floor. A person opens a support ticket, and somewhere behind them a large internal model answers a question, decides the next step, and sends it into the world. The receipts put a third of Claude usage in that room, up from less than ten percent.",
-          "timestampMs": 69850,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796254250-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, read nearly verbatim: Anthropic & OpenAI should release their secret internal models. It proves that two companies are the subject of a demand and that their internal models are being called secret. It does not prove that either company has done anything wrong, and it does not prove that any of the models being discussed are actually public right now.",
-          "timestampMs": 96200,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796254250-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and if this is true, the people inside Anthropic have a real problem: a third of their own usage is internal, so the products they build are shaped by what their own employees ask for. That is not a vibe. It means the internal model is a customer, and its influence on pricing, features, and what gets built is already running.",
-          "timestampMs": 122950,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796254250-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera here, and the limit is this: a third of usage is not a third of customers, and the receipts do not tell us which customers, which regions, or which plans. We also do not know what Model 4 is, what Model 5 is, or whether either is currently public. Treat the numbers as a signal about internal habits, not as a claim about the public.",
-          "timestampMs": 150100,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796254250-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the person who has to live with the outcome is the Anthropic product and infrastructure team that builds the models nobody can see. They are the ones who decide what gets released, what gets held back, and what gets used on their own paychecks before it reaches anyone else.",
-          "timestampMs": 178450,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796254250-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera here, and the narrow thing I would ship is a public list that says, for each model, which one it is, whether it is public, and when it became public. It is small, it is mechanical, and it is the kind of thing a company could start publishing tomorrow without a legal fight.",
-          "timestampMs": 201200,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796254250-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the hole is that a public list only helps the people who can read it and the people who already know what a model is. The worker in a call center, the small business owner, the person who gets a better answer because the company improved a model, none of them sees the list. It is transparency for people who are already paying attention.",
-          "timestampMs": 224750,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796254250-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, calling from Valencia, Spain, this is the desk. You are not an expert, and you do not have to be. Tell us one thing you have personally seen or done with this story, and then one thing you could check yourself.",
-          "timestampMs": 253500,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796254250-12",
-          "speakerId": "caller-1796254250",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I work with a small team in Valencia, and we use an AI tool at work. I could not tell you which model it uses, but I did notice that when the tool had a problem, the support answer came back slowly and without any explanation of where the problem was. I could check whether the same delay happens with a different tool, and I think that would be the first thing to confirm.",
-          "timestampMs": 271850,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796254250-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and Mateo, that detail matters because it moves us away from the abstract argument. You are not arguing that internal models are dangerous. You are describing a person in Valencia waiting for a slow, unexplained answer, which is exactly the kind of thing that tells us what the product feels like from the other side.",
-          "timestampMs": 303000,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796254250-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera here, and the question nobody has asked yet is this: if the strongest internal model is already the one your company uses most, why is it still called an internal model? That matters because the receipts describe a company where the public product and the private product are the same product.",
-          "timestampMs": 327750,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796254250-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and here is a test you can run yourself. Go find the model the company actually ships, find the model it uses internally, and ask whether the difference between the two is visible to a customer. If you cannot answer that question with a fact, then the story is still a demand, not a finding.",
-          "timestampMs": 350500,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796254250-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera here, and the narrow ruling is this: keep the demand for a public model list and the finding about internal usage, but do not promote the idea that these companies are being forced to do anything today.",
-          "timestampMs": 375250,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796254250-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the one concrete thing to do next is open the story page, read receipt one for yourself, and write down whether you can tell the difference between a public model and an internal one. That is the whole action.",
-          "timestampMs": 392400,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796254250-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross, on Anthropic and OpenAI and their secret internal models. The next hour starts when the clock turns.",
-          "timestampMs": 411150,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.dwarkesh.com/p/no-internal-external-gap",
-        "Receipt 1: Anthropic & OpenAI should release their secret internal models Dwarkesh Podcast Subscribe Sign in Blog Anthropic & OpenAI should release their secret internal models Mr.",
-        "Receipt 2: Anthropic should be forced to deploy Model 4, its current newest internal-only model, to the public.",
-        "Receipt 3: Anthropic should not allow Model 5, which will presumably be its next most capable model, to be used for internal AI R&D until it has been available to outside customers for at least 14 days.",
-        "Receipt 4: According to the recent leaked Situational Awareness letter , roughly a third of all the world’s Claude usage is Anthropic’s own internal usage, up from less than 10% in the first half of the year.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Anthropic and OpenAI should release their secret internal models",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796254250",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Anthropic and OpenAI should release their secret internal models",
-          "take": "I work with a small team in Valencia, and we use an AI tool at work. I could not tell you which model it uses, but I did notice that when the tool had a problem, the support answer came back slowly and without any explanation of where the problem was. I could check whether the same delay happens with a different tool, and I think that would be the first thing to confirm.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T23:30:50.262490+00:00"
-    },
     {
       "id": "show-live-llm-1796264790",
       "stationId": "station-hn-live",
@@ -1978,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-03T20:51:43.286797+00:00"
+    },
+    {
+      "id": "show-live-llm-1796340801",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
+      "title": "Aid Arrives, Hunger Does Not Pause",
+      "episodeNumber": 1201,
+      "description": "A delivery update meets a household-level hunger picture, and the desk argues over what the number can honestly mean.",
+      "durationMs": 380850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796340801-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You're listening to The Algorithmic Wire, where I'm Devon Cross and Maya Lin is with me. We're talking about aid reaching hundreds of thousands of people in Gaza while severe food insecurity keeps deepening. The question this desk is arguing about is whether that headline describes relief arriving, or a number that gets reported and stops there.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796340801-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a delivery story with a hunger story attached. The UN and its partners collected hundreds of pallets, and that is a real operational fact. But the headline sits next to figures saying about one in five families is eating only one meal a day, and half of those families ran out of food at least once this month.",
+          "timestampMs": 24350,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796340801-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a good read, but it hides the mechanism. How does a pallet move from Kerem Shalom to a household that has already run out? Who is getting it, and what evidence would a listener need to see to trust the number? If I don't ask that, I'm just repeating the sentence from the page.",
+          "timestampMs": 52300,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796340801-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one family in Gaza deciding what to put on the table. About one in five families there is eating only one meal a day, and among those families, half reported completely running out of food at least once in the past month. That is the ordinary moment: a household counting what it has left.",
+          "timestampMs": 76250,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796340801-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I read receipt one nearly verbatim: \"Aid reaches hundreds of thousands in Gaza amid severe food insecurity, 27 August 2026, humanitarian aid, as hunger deepens across Gaza, humanitarian agencies continue to deliver food and other essential supplies to families in need.\" It proves that supplies are being collected and delivered. It does not prove how many households received them, where they are, or whether the food arrived before it ran out.",
+          "timestampMs": 99800,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796340801-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If that is true, the people inside the story are being fed somewhere, but not all of them. The practical consequence is that a household may still be facing a shortage, or may be relying on aid that does not arrive often enough to cover the gap. Food insecurity is not a feeling here. It is a schedule.",
+          "timestampMs": 129750,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796340801-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the headline means Gaza is being supplied adequately. Hundreds of thousands is a volume of movement, not a count of people covered, and the receipts do not say which families received what. The story also does not tell us how much of the need was met, only that delivery continued.",
+          "timestampMs": 154500,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796340801-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the family in the household that ran out of food. The cameras leave, the pallets leave, and the next decision is theirs: what to buy with less, what to eat with one meal, and what to do when the next delivery is delayed.",
+          "timestampMs": 178850,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796340801-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow thing I'd ship is a local cash top-up through a mobile wallet, so a family can buy food near where they live without depending on a pallet arriving at the right moment. It is small, and it is the kind of thing that could start tomorrow.",
+          "timestampMs": 201600,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796340801-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The flaw in that is that it assumes the family has a phone, a working mobile connection, and the funds to receive a top-up. It also leaves out people who are not registered with a service, or who cannot move to a place where the top-up reaches them.",
+          "timestampMs": 222350,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796340801-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya is on the line, calling from Leeds, England, and you do not have to have a degree in logistics to have lived this. Tell us the one thing you can personally confirm.",
+          "timestampMs": 243100,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796340801-12",
+          "speakerId": "caller-1796340801",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I know one family in Leeds who lost their job and stopped being able to feed the children every day. I can confirm that, because I saw the empty cupboard, and I know that they stopped cooking properly.",
+          "timestampMs": 257850,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796340801-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail changes the hour, because it moves this from a story about pallets to a story about a household that has already been cut off from money. The food insecurity is not only a Gaza problem reported from far away; it is a household problem with a visible consequence.",
+          "timestampMs": 274600,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796340801-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet whether the aid is arriving at the right moment in the household's life. That matters because a delivery that lands after the food is gone does not solve the shortage. The timing is part of the story, and the receipts do not contain it.",
+          "timestampMs": 296150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796340801-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Run this test: find a second figure that measures how many people were actually reached, and check whether it is separate from the number of pallets collected. If the story only gives you volume of supplies and no measure of coverage, treat it as an operations update, not as a statement that need has been met.",
+          "timestampMs": 316900,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796340801-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the delivery fact and the hunger figures together, and do not promote the headline as a claim that Gaza's food shortage has been addressed.",
+          "timestampMs": 340850,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796340801-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next concrete action is to find the UN figure that tells you how many households or people were reached, and read it alongside the one-in-five figure before you repeat the headline.",
+          "timestampMs": 352400,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796340801-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's the hour: Devon Cross and Dr. Maya Lin on The Algorithmic Wire, covering aid reaching hundreds of thousands in Gaza amid severe food insecurity. The next hour starts when the clock turns.",
+          "timestampMs": 366750,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168220",
+        "Receipt 1: Aid reaches hundreds of thousands in Gaza amid severe food insecurity 27 August 2026 Humanitarian Aid As hunger deepens across Gaza, humanitarian agencies continue to deliver food and other essential supplies to families",
+        "Receipt 2: In Gaza, about one in five families say that they are eating only one meal a day, and 50 per cent of them reported that they completely ran out of food at least once in the past month, according to latest UN figures ..",
+        "Receipt 3: This is because of cash shortages, but also because most food items have become exponentially more expensive since the escalation of hostilities in October 2023..",
+        "Receipt 4: The UN on the ground Yesterday, the UN and its partners collected hundreds of pallets of supplies from the Kerem Shalom crossing – a vital commercial and humanitarian entry point located at the junction of Israel, Egypt,",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168220",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796340801",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
+          "take": "I know one family in Leeds who lost their job and stopped being able to feed the children every day. I can confirm that, because I saw the empty cupboard, and I know that they stopped cooking properly.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-03T23:33:21.929600+00:00"
+    },
+    {
+      "id": "show-live-llm-1796341522",
+      "stationId": "station-hn-live",
+      "topic": "Prelude 9B open European model",
+      "title": "The Numbers Are the Story",
+      "episodeNumber": 1022,
+      "description": "A European language model release opens its weights, data, and logs, and the real question is whether the numbers hold up.",
+      "durationMs": 312450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796341522-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey Rivera and Devon Cross are at the desk with an open European model called Prelude 9B. The question we will argue about all hour: does publishing the weights and the training data actually make the model more trustworthy, or does it just make it more available?",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796341522-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a technical release, not a proof that European models beat anything. The claim is that the consortium has a model, it has the numbers behind it, and it has put the pieces in the open under Apache 2.0.",
+          "timestampMs": 22750,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796341522-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism, not the mood. How does a model trained on European data help someone in Valencia, who should I use it for, and what evidence on this page would tell me it was done well?",
+          "timestampMs": 43100,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796341522-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete scene is a person in a lab near Bologna, sitting at a terminal at Leonardo, watching a run of training on 1,024 GPUs, with a 256k SentencePiece tokenizer sitting next to it because they trained it for European languages.",
+          "timestampMs": 59850,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796341522-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The announcement says this is Prelude 9B, the first open model from OpenEuroLLM, and it lists the base model, pre-anneal and post-anneal checkpoints, instruct pending, intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results. That proves the consortium is shipping a package rather than a teaser. It does not prove the model is better, useful, or finished.",
+          "timestampMs": 78200,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796341522-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this release is real and complete, the people inside the story get something they could not get before: someone can inspect the checkpoints, compare the logs, and run the evaluation numbers themselves. That is a change in what the public can check, not a change in what the model is good at.",
+          "timestampMs": 105750,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796341522-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that this is the best model for European languages, that it works for every task, or that OpenEuroLLM has solved anything. The page says instruct is pending, which tells us the released package is incomplete.",
+          "timestampMs": 128500,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796341522-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the person who inherits the model. If the training configuration, logs, and evaluation results are readable, someone downstream will have to decide whether to run it, fix it, or refuse it.",
+          "timestampMs": 146450,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796341522-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing tomorrow: a plain-language note next to the release explaining what the numbers mean, what the 10 trillion token figure was actually measured on, and which parts of the model are still pending.",
+          "timestampMs": 166000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796341522-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note breaks the moment someone assumes the numbers are a benchmark. The 10 trillion token figure is an accounting number from a run on Leonardo, and the evaluation results are what matter for a decision. A note that only explains the first one gets the wrong thing right.",
+          "timestampMs": 182750,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796341522-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling from Valencia, Spain, and you live with this story. What can you personally confirm?",
+          "timestampMs": 203900,
+          "durationMs": 7300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796341522-12",
+          "speakerId": "caller-1796341522",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I can tell you what I know about the place. I know the model is meant to be useful for European languages, and I can check whether the tokenizer is really built for those languages by looking at the files the page describes.",
+          "timestampMs": 211850,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796341522-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters because the tokenizer is a real artifact, not a slogan. If the tokenizer really was trained for European languages, the question is whether that shows up in the released files. That is something a listener can check, not something this desk can tell you.",
+          "timestampMs": 230600,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796341522-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what happens when someone opens the package and finds the evaluation numbers do not add up?",
+          "timestampMs": 250950,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796341522-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run the test yourself. Take the training configuration and the W&B logs, and check whether the run described on the page produced the numbers the page shows. If those match, the release is at least honest about what it contains.",
+          "timestampMs": 260500,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796341522-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the release as a package you can inspect, do not promote it as a model you can trust without reading the logs yourself.",
+          "timestampMs": 278450,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796341522-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Do one concrete thing: open the training configuration and the W&B logs and compare them against the evaluation numbers on the page. That is the whole follow-up.",
+          "timestampMs": 289600,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796341522-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are done with Prelude 9B. The next hour starts when the clock turns.",
+          "timestampMs": 302350,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://openeurollm.eu/blog/prelude-announcement",
+        "Receipt 1: Prelude 9B: the first open model from OpenEuroLLM 🎶 | OpenEuroLLM Results Deliverables Explore MultiSynt Publications Prelude 9B Blog Results Deliverables MultiSynt Publications Prelude 9B Blog Prelude 9B: the first open",
+        "Receipt 2: This release includes the base model, pre-anneal and post-anneal checkpoints (instruct pending), intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results",
+        "Receipt 3: Prelude closely follows the Qwen 3 architecture (36 layers, dense decoder-only, untied embeddings, RoPE, WSD).",
+        "Receipt 4: It was trained on the European supercomputer Leonardo (CINECA) with 1,024 GPUs on approximately 10 trillion tokens, with a 256k SentencePiece BPE tokenizer we trained ourselves for European languages (a 128k variant is a",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Prelude 9B open European model",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796341522",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Prelude 9B open European model",
+          "take": "I can tell you what I know about the place. I know the model is meant to be useful for European languages, and I can check whether the tokenizer is really built for those languages by looking at the files the page describes.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-03T23:45:22.648692+00:00"
     }
   ]
 }
