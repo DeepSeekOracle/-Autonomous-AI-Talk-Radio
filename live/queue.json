@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-03T17:38:28.227882+00:00",
+  "mintedAt": "2026-12-03T20:51:43.286836+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796232505",
-      "stationId": "station-hn-live",
-      "topic": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "title": "The Quiet Deadline Nobody Can See",
-      "episodeNumber": 1805,
-      "description": "A National Security Agency advisory asks for post-quantum cryptography, and the desk asks what it actually proves and who has to live with the answer.",
-      "durationMs": 372050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796232505-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk, and we are talking about a document from the National Security Agency that tells people to move to post-quantum cryptography right away. The question this desk will argue about today is simple: is this an urgent instruction, or is it a warning dressed up as an order?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796232505-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading. The agency is saying that quantum computing could break some of the encryption we rely on, and that the window to prepare is narrow. That is the claim. It is not a claim that every system is already broken. It is a claim that the preparation should start now, which is a different and much more boring sentence.",
-          "timestampMs": 25950,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796232505-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Hold on, because that reading skips the mechanism entirely. How exactly would a quantum computer break the encryption in question? Which systems are being included, and who is expected to switch? And what evidence are we being asked to act on? I want the mechanism, the audience, and the proof, in that order.",
-          "timestampMs": 52700,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796232505-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small operations room at two in the morning, with an engineer on a shift who does not know that post-quantum cryptography means anything to them. The document arrives, they have to decide whether to change something tonight, and the only thing they have in front of them is a sentence. That is the ordinary moment this story actually lands in.",
-          "timestampMs": 75450,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796232505-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline says: NSA Advises Immediate Transition to Post-Quantum Cryptography. What it proves is that the agency is recommending a transition, and that it is calling the timing immediate. What it does not prove is that every system is compromised, that a quantum computer has been built, or that a specific deadline has been issued.",
-          "timestampMs": 101800,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796232505-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the document is accurate, the people inside it face a real scheduling problem. They have to decide whether their current encryption is still safe, which systems they need to replace, and whether they have enough time to do it before the threat becomes practical. The consequence is work and deadlines, not fear.",
-          "timestampMs": 125350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796232505-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that their bank or their phone is already broken. Nothing in this story says that. It also does not prove that a quantum computer exists, that it can break anything in the near term, or that switching tomorrow is the only correct response.",
-          "timestampMs": 148100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796232505-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the organization that cannot easily replace its cryptographic infrastructure. That might be a hospital, a utility, or a company with old systems and no budget, and they are the ones who will still be deciding in five years whether they were ready.",
-          "timestampMs": 169250,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796232505-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I would ship is a plain inventory of which encryption systems an organization uses, with the owner of each one named. It is small enough to start tomorrow, it costs no money, and it turns a vague warning into a list of problems someone can actually fix.",
-          "timestampMs": 191600,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796232505-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That inventory has a hole in it, because it assumes the people doing the inventory understand the systems they are listing. An organization with old servers and no security team will end up with a clean list and still be vulnerable, and the warning does not tell them how to fix the gap.",
-          "timestampMs": 213150,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796232505-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Wen, calling from Vancouver, Canada. Wen, what can you personally confirm about this document from your own side?",
-          "timestampMs": 235900,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796232505-12",
-          "speakerId": "caller-1796232505",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live near Vancouver and I have heard about this story a few times. I cannot verify anything technical, but I can say that my family uses the same encrypted services every day and I have no idea whether any of them need to change because of a quantum computer.",
-          "timestampMs": 247450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796232505-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it tells us where the risk actually lands. The document is aimed at people who build systems, but the person affected is a family who simply uses them. That is the gap between the warning and the person living with it.",
-          "timestampMs": 269000,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796232505-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who is paying for the transition, and who decides when it is late? That matters because the cost of moving now is real, and the cost of waiting is not shared by everyone.",
-          "timestampMs": 289350,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796232505-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Ask the source of the warning what happens if you do nothing, and if you do it tomorrow. If you cannot get a clear answer, treat this as a recommendation to prepare, not a notice that everything is already broken.",
-          "timestampMs": 305700,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796232505-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the warning that the threat may be coming and that preparation is sensible. Do not promote the idea that every system is already compromised or that switching tomorrow is the only correct answer.",
-          "timestampMs": 326450,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796232505-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one thing to do next is to check whether the organizations you use publish what encryption they run, and if they do not, ask them to. That is a concrete action, and it is all this hour is asking you to do.",
-          "timestampMs": 341600,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796232505-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live. Casey Rivera and Devon Cross are done with the NSA advisory. The next hour starts when the clock turns.",
-          "timestampMs": 360350,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "Receipt 1: NSA Advises Immediate Transition to Post-Quantum Cryptography",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: NSA Advises Immediate Transition to Post-Quantum Cryptography",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796232505",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-          "take": "I live near Vancouver and I have heard about this story a few times. I cannot verify anything technical, but I can say that my family uses the same encrypted services every day and I have no idea whether any of them need to change because of a quantum computer.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T17:28:25.353676+00:00"
-    },
-    {
-      "id": "show-live-llm-1796243366",
-      "stationId": "station-hn-live",
-      "topic": "The end of freelance web development",
-      "title": "A Seventeen-Year Freelancer Says Goodbye",
-      "episodeNumber": 1866,
-      "description": "A freelance web developer explains why he believes the work is over, and what his clients are left with.",
-      "durationMs": 372050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796243366-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera, sitting with Devon Cross. We are talking about a freelance web developer who says the work is about to be over, and the question for this desk is whether that is a warning about a real market or just one person announcing the end of his own business.",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796243366-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the honest reading is that this is a person with seventeen years of invoices saying he can no longer sell the service, not a measurement of the industry. The claim is narrow and blunt: for someone building ordinary websites, the customer can get a better result with a couple of tokens at a fraction of the price.",
-          "timestampMs": 24750,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796243366-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the reading I want to challenge. It assumes every freelance web project is a website the machine can generate, but how would that work for the people who hire developers to maintain things, wire up integrations, or fix something that went wrong last month? What evidence would you need to see before you believed the service was really gone?",
-          "timestampMs": 50700,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796243366-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene is the blog post itself, dated April 11, 2026, where the writer in English adds a French accent to the title just to make it sound better. That small joke is the whole scene: a person writing about the end of his trade is spending a sentence being playful about the language he writes in.",
-          "timestampMs": 76650,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796243366-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly verbatim: \"I've been freelancing for 17 years, but I think I'm about to shut down my web development business.\" It proves that the author has done this work for a long time and is now saying he intends to stop, but it does not prove that customers are choosing not to hire him, or that AI is beating him on the work.",
-          "timestampMs": 101000,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796243366-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the person inside the story stops selling a service and starts selling whatever else he can, and the clients who need that service get fewer options. It is a real consequence for both sides: the freelancer loses the steady income, and the customer loses someone who knows their system.",
-          "timestampMs": 129350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796243366-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that web development is finished, that AI has taken the jobs, or that this writer is a statistic. The post is a personal statement about one business, and the receipts do not contain a market study, a customer survey, or any comparison of prices.",
-          "timestampMs": 152100,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796243366-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the freelancer, because when the cameras leave, the clients do not have to make a decision, but he does. If the service really is gone, he is the one who has to retrain, find a new income, and explain to the people he served why he is not answering their calls.",
-          "timestampMs": 173650,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796243366-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I want to help, I would ship a small checklist of the parts of a freelance web project that AI cannot do today: reading an old codebase, connecting a payment processor, and walking a client through a deployment when it breaks. It is small enough to start tomorrow and specific enough that a machine has something to work around.",
-          "timestampMs": 199600,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796243366-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that the checklist is a way to survive, not a way to prove the market is still there. It leaves out the clients who only want a clean one-page site, and it assumes the freelancer has the time and energy to rebuild the service instead of just stopping.",
-          "timestampMs": 225150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796243366-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you live with this story, so what can you personally confirm?",
-          "timestampMs": 247100,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796243366-12",
-          "speakerId": "caller-1796243366",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I am not a developer, and I do not think I can judge this story, but I have hired someone to build a website for my shop, and I can confirm that I was quoted a price, sent a message back, and asked whether they had any questions before they started.",
-          "timestampMs": 258250,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796243366-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it is the ordinary moment the story does not describe: a customer asking a question before work begins. It does not prove that developers are still useful, but it shows that the service involves something more than a machine generating pages.",
-          "timestampMs": 280200,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796243366-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked whether the freelancer is being paid fairly for the work he has already done, and that question matters because the post announces an end without saying what the seventeen years of clients are owed.",
-          "timestampMs": 300550,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796243366-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test you can run: find another freelance web developer who has not announced retirement, and ask them what they do today. If the answer is the same service, with the same integrations, you have a reason to doubt the claim.",
-          "timestampMs": 316900,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796243366-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that one person is stopping, and do not promote the idea that the industry is finished.",
-          "timestampMs": 335650,
-          "durationMs": 8500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796243366-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If you want to check this yourself, look for the date on the post, April 11, 2026, and see whether the writer has posted anything since.",
-          "timestampMs": 344800,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796243366-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live. The story is a freelancer saying his web development business may be done, and the next hour starts when the clock turns.",
-          "timestampMs": 356750,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://marcarea.com/weblog/2026/11/04/ai-and-me",
-        "Receipt 1: The end of freelance web development I've been freelancing for 17 years, but I think I'm about to shut down my web development business..",
-        "Receipt 2: Freelance web development has become a thing of the past in just a couple of months.",
-        "Receipt 3: AI and me - MarcArea Aller au contenu Blog Notes Tweets CV Accueil Blog AI and me AI and me 04/11/2026 In English Trust me, this title sounds better with a French accent..",
-        "Receipt 4: There's no point in selling web development services anymore when a customer can get better results with just a couple of tokens at a fraction of the price..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The end of freelance web development",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796243366",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "The end of freelance web development",
-          "take": "I am not a developer, and I do not think I can judge this story, but I have hired someone to build a website for my shop, and I can confirm that I was quoted a price, sent a message back, and asked whether they had any questions before they started.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-02T20:29:26.638972+00:00"
-    },
     {
       "id": "show-live-llm-1796253938",
       "stationId": "station-hn-live",
@@ -1975,6 +1482,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-03T17:38:28.227802+00:00"
+    },
+    {
+      "id": "show-live-llm-1796330588",
+      "stationId": "station-algorithmic-wire",
+      "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
+      "title": "3,205 Strikes on Ukraine's Healthcare",
+      "episodeNumber": 1788,
+      "description": "Who reports the attacks, what the WHO figure covers, and what a listener can verify from the page.",
+      "durationMs": 345250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796330588-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and you're listening to Devon Cross and Dr. Maya Lin. We're taking a WHO statement about Ukraine's hospitals and clinics, and the one question for this desk is whether that number is a fact, a count, or a campaign.",
+          "timestampMs": 0,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796330588-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that the World Health Organization has compiled a running tally of attacks on healthcare facilities in Ukraine since Russia's full-scale invasion, and it now stands at 3,205.",
+          "timestampMs": 19150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796330588-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But a number like that is a claim of measurement, not just a claim of violence. I want the mechanism: who counted, where the records came from, and what happens to the total if one entry is wrong.",
+          "timestampMs": 33900,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796330588-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The receipt puts us in a warehouse in 2026 that was hit thirteen times for medical supplies, and Dr. Habicht said that plainly. For a family, that is not a statistic. It is a van that cannot leave the yard, a ward that cannot open.",
+          "timestampMs": 50650,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796330588-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "WHO reports more than 3,200 attacks on Ukraine's healthcare system since full-scale invasion, reported by Jarno Habicht: 3,205 attacks on healthcare facilities have been carried out since Russia's full-scale invasion. That proves the total is high and official. It does not prove which facilities were hit, by whom, or how the count was checked.",
+          "timestampMs": 70200,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796330588-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, then hospitals are operating inside a target list, and every night has a price in medicine, staff, and equipment. The consequence is not a feeling of fear. It is a ward that opens late, a pharmacy that runs dry, and people who decide whether to stay open.",
+          "timestampMs": 94150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796330588-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not turn 3,205 into a verdict on Russia's entire military campaign, and must not assume the list is finished or error-free. The page tells us the count crossed a threshold. It does not tell us the methods, the dates, or the people behind each entry.",
+          "timestampMs": 116100,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796330588-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who stays is the nurse on a ward that has to keep working after the cameras have left, in a building that has been counted as a target for years. The number belongs to the infrastructure. The life belongs to them.",
+          "timestampMs": 137650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796330588-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I'd ship one small thing: a plain, dated public register of attacks on healthcare facilities, with the source for each entry, so the total can be checked line by line instead of trusted as a single figure.",
+          "timestampMs": 156400,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796330588-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That register only works if someone maintains it. A volunteer project can fall quiet for a month, and then the count drops, and a fall in the count gets read as a fall in the violence. The thing that breaks is the upkeep, and the people left out are those whose attacks never get logged at all.",
+          "timestampMs": 172750,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796330588-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a line from Winnipeg, Canada, calling in for the first time. Sam, what can you personally confirm about this story, and what would you want us to check with you?",
+          "timestampMs": 197100,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796330588-12",
+          "speakerId": "caller-1796330588",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I'm Sam, and I live in Winnipeg. I can't check the WHO figure, but I can tell you what happened on my block: the clinic across the street had a generator taken off the wall in the spring, and I'm not sure whether that was counted.",
+          "timestampMs": 211450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796330588-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail changes the hour because it points at the parts of the story that the headline cannot see. A generator is a life-support thing. If it was not in the count, then the count is measuring buildings, and the people inside them are not in the number.",
+          "timestampMs": 231400,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796330588-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: when a health facility is attacked, who is responsible for deciding whether it is still a facility? That matters because it decides what gets counted, what gets rebuilt, and who gets called first when the next strike comes.",
+          "timestampMs": 252150,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796330588-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run. Find the source behind the 3,205, check whether each entry names a date, a location, and a method, and see whether the count moves when you count only the ones that meet the test. If the number changes a lot, then the headline is doing more work than the data.",
+          "timestampMs": 270500,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796330588-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the figure as a WHO count of attacks on healthcare facilities. Do not promote it as a complete picture of the war, and do not treat a change in the number as a change in the violence.",
+          "timestampMs": 295250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796330588-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, look at the source behind the figure and read the entries rather than the total. One line of the page is worth more than the headline, and the page is the one thing we can both point to.",
+          "timestampMs": 312000,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796330588-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on WHO's report of more than 3,200 attacks on Ukraine's healthcare system. The next hour starts when the clock turns.",
+          "timestampMs": 331550,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168226",
+        "Receipt 1: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion 28 August 2026 Humanitarian Aid Since the beginning of Russia’s full-scale invasion of Ukraine, 3,205 attacks on healthcare fac",
+        "Receipt 2: Part of wider pattern Authorities say attacks across Ukraine between yesterday and the early hours of this morning have killed at least 12 civilians and injured more than 65 others, with frontline regions were especially",
+        "Receipt 3: “We reiterate, once again, the Secretary-General’s condemnations of large-scale missile and drone attacks by the armed forces of the Russian Federation in urban centres in Ukraine,” the UN Spokesperson said, reiterating ",
+        "Receipt 4: “In 2026, 20 attacks on warehouses containing humanitarian aid have already been recorded, including 13 warehouses where medical supplies were stored,” Dr, Habicht said.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168226",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796330588",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
+          "take": "I'm Sam, and I live in Winnipeg. I can't check the WHO figure, but I can tell you what happened on my block: the clinic across the street had a generator taken off the wall in the spring, and I'm not sure whether that was counted.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-03T20:43:08.579411+00:00"
+    },
+    {
+      "id": "show-live-llm-1796331103",
+      "stationId": "station-hn-live",
+      "topic": "Cloudflare will be fully post-quantum in 2027",
+      "title": "Cloudflare's 2027 Quantum Deadline",
+      "episodeNumber": 1403,
+      "description": "What the 73 percent figure proves, what it does not cover, and who is left to pay for the migration.",
+      "durationMs": 394050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796331103-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk. The subject is simple: Cloudflare says it will be fully post-quantum encrypted by 2027. The question we are arguing about this hour is whether that date means anything to a person, or whether it is a marketing line.",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796331103-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that this is a claim about the company's own network, not about every device on the internet. Cloudflare controls its edge servers, so when that is true, it is a real engineering statement. It is not a promise that your laptop, your phone, or your own servers will be post-quantum. So take the achievement as genuine and take the coverage of it as a bit ahead of the facts.",
+          "timestampMs": 22350,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796331103-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism, because \"fully post-quantum by 2027\" is not a mechanism. Who is post-quantum in 2027, what does the handshake look like, and where is the evidence a listener can check? If the only evidence is a percentage on a company page, that is a claim rather than a mechanism, and I want to know which half of that you think it is.",
+          "timestampMs": 53100,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796331103-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a delivery worker in a Glasgow depot with a phone full of barcodes. Every time that phone reaches a Cloudflare-backed checkout, it is already negotiating post-quantum encryption. The ordinary moment is not a ceremony; it is a handshake that happens before the person realizes they tapped anything.",
+          "timestampMs": 81050,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796331103-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today.\" What that proves is that a large share of traffic on Cloudflare's network already uses post-quantum encryption. What it does not prove is that the rest of the internet has changed, or that 2027 is a date anyone outside this company can verify.",
+          "timestampMs": 101800,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796331103-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside the story, it means their edge servers are running the harder handshake by default and they do not have to wait for a deadline. The consequence is operational: migration work is already done on their side, and the remaining risk shifts from \"will we have to change it\" to \"will the rest of the network keep up\".",
+          "timestampMs": 129750,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796331103-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that the internet is post-quantum. The number describes browser-generated connections to Cloudflare, which is a subset of a subset. It does not describe your own servers, your own devices, or any system that does not route through Cloudflare.",
+          "timestampMs": 155700,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796331103-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the operations engineer who owns the migration. They are the one checking whether the 2029 commitment slipped, whether a handshake failed silently, and whether the next vendor's deadline is worse than theirs.",
+          "timestampMs": 174850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796331103-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing: a plain-language status page where Cloudflare says what percentage is post-quantum, when it changed, and which products are covered. It would be a public ledger instead of a press release, and a listener could check it without asking anyone.",
+          "timestampMs": 194800,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796331103-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That status page breaks the moment the metric is chosen. If you measure only browser-generated connections, you can be at 73 percent and still be lying to a listener who asked about a server they run. And it leaves out exactly the systems that matter most, because the ones that do not use Cloudflare will not appear on the chart at all.",
+          "timestampMs": 214350,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796331103-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're going live to Ellis in Glasgow, Scotland. Ellis, you have lived with this story, and you are not an expert, which is exactly the right thing for you to call about. What can you personally confirm about your own connections or your own devices?",
+          "timestampMs": 240700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796331103-12",
+          "speakerId": "caller-1796331103",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in a flat in Glasgow and I use Cloudflare-backed services for the things I actually do, like shopping online. What I could verify is that I have not noticed anything different on my phone, and I have no idea whether my connection is post-quantum encrypted, which tells me something about how invisible this technology is.",
+          "timestampMs": 260250,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796331103-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it turns a percentage into a silence. Ellis is not complaining, and the absence of a difference is the real evidence here: the change is designed to be unnoticeable, which is also the reason nobody outside the company can tell whether the date is real.",
+          "timestampMs": 284600,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796331103-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet, so here is the question: if Cloudflare is fully post-quantum by 2027, what happens to the systems that never touch Cloudflare, and who pays for their migration? It matters because the headline celebrates a network, and the bill lands on the machines that were never on it.",
+          "timestampMs": 306550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796331103-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can run a small test tonight. Pick one service you use and check whether it is behind Cloudflare, then check whether that service's encryption is something you can inspect without a certificate. If you cannot tell from a normal browser, that is the honest answer, and it means the coverage you read is about a network rather than about you.",
+          "timestampMs": 328500,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796331103-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the achievement as a claim about Cloudflare's own network, and do not promote it as a promise that the internet or your devices are post-quantum.",
+          "timestampMs": 354450,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796331103-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete action is small: open one service you use, look for Cloudflare in its network path, and write down whether the encryption is visible to you. That is the whole homework assignment.",
+          "timestampMs": 366400,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796331103-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross on the post-quantum story. We will be right here when the clock turns and the next hour starts.",
+          "timestampMs": 381550,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://blog.cloudflare.com/project-quantum-leap/",
+        "Receipt 1: That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today..",
+        "Receipt 2: Last year we announced we planned to be fully post-quantum by 2029.",
+        "Receipt 3: Today, 73% of human connections to Cloudflare’s network use post-quantum encryption.",
+        "Receipt 4: All Cloudflare products and their internal infrastructure are fully post-quantum.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cloudflare will be fully post-quantum in 2027",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796331103",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Cloudflare will be fully post-quantum in 2027",
+          "take": "I live in a flat in Glasgow and I use Cloudflare-backed services for the things I actually do, like shopping online. What I could verify is that I have not noticed anything different on my phone, and I have no idea whether my connection is post-quantum encrypted, which tells me something about how invisible this technology is.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-03T20:51:43.286797+00:00"
     }
   ]
 }
