@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-04T20:46:40.346070+00:00",
+  "mintedAt": "2026-12-04T23:28:34.237224+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796372731",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
-      "title": "The Sea Is Arriving; The Question Is Who Pays",
-      "episodeNumber": 1631,
-      "description": "A UN report frames rising seas as a threat to rights, economies and dignity, and this desk asks who actually bears the cost.",
-      "durationMs": 327250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796372731-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, with me, Devon Cross, and Dr. Maya Lin. We are talking about the ocean getting higher, faster than at any point in recorded history, and the plain question for this hour is whether that is a story about the planet or a story about who gets to stay in their country.",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796372731-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a report about consequences, not just a report about the water. It looks at what happens to rights, money, health, culture and dignity when the sea comes in, and it says that this is one of the most profound threats to populations around the world.",
-          "timestampMs": 23950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796372731-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a lot of language for a story that has to be checked. So the mechanism: which sea, which place, which population, and on what evidence did they come to that word profound? If nobody says that, then we have a headline and a feeling, not a forecast.",
-          "timestampMs": 46300,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796372731-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a family on an island in the Pacific, standing on the same shore they have always known, watching the water come up to the wall of the house, and thinking about whether the next generation gets to live here at all.",
-          "timestampMs": 67450,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796372731-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The report says the ocean is rising faster now than at any point in recorded history. What it proves is that the measurement has gone up. What it does not prove by itself is why, how fast, or who gets hit first.",
-          "timestampMs": 85800,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796372731-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the sea is rising, the people on the lowest ground have to make a decision that no one else is being asked to make. That is not a mood, it is a consequence: moving, rebuilding, or leaving, and it is happening now.",
-          "timestampMs": 104150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796372731-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that every coastal town is doomed, that every island is gone, or that the numbers behind this claim are more reliable than the ones for a forecast. The report gives us stakes and language, not a map of who is already gone.",
-          "timestampMs": 122900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796372731-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the person who cannot move. It is the parent, the farmer, the nurse, the teacher, the elder, who stays behind after the decisions are made by people who will not be standing in the water.",
-          "timestampMs": 142850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796372731-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Something small enough to start tomorrow would be a map of who is actually at risk in the places this report mentions, with the names and the addresses, so the response can go to people instead of to a nation-state.",
-          "timestampMs": 162400,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796372731-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "A map like that will still fail the people who are not counted in the map, because it assumes the people are already there to be counted. It also assumes they can leave, which is exactly the assumption that fails on islands.",
-          "timestampMs": 179950,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796372731-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you have lived with this story, so what can you personally confirm?",
-          "timestampMs": 198300,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796372731-12",
-          "speakerId": "caller-1796372731",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I live in a city that floods for a day or two every year, and the people in the neighbourhood I grew up in have already moved because the basement floods and the water gets into the house. I can confirm that because I have seen the water in the street, and I have seen the people who had to move.",
-          "timestampMs": 209850,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796372731-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Sam, that detail changes the hour because it tells us the flooding is already happening in places people call safe, and that the report is talking about a world where the same thing has already occurred.",
-          "timestampMs": 235800,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796372731-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: what is the water doing to the people who cannot afford to leave, and why does the answer always come back to money? That matters because it turns a climate story into a class story.",
-          "timestampMs": 251750,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796372731-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "You can check whether this is being handled honestly by asking one question of any report: show me the number, the place, and the date, and tell me who the number is about.",
-          "timestampMs": 268900,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796372731-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the plain fact that the sea is rising faster than at any point in recorded history, and do not promote the idea that the world is ending, because the report is about consequences and choices, not an apocalypse.",
-          "timestampMs": 283650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796372731-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, look at who is being asked to move in your own neighbourhood and write down one name and one address that the current response plans do not include.",
-          "timestampMs": 300800,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796372731-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the hour from The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on rising seas and the stakes for people. The next hour starts when the clock turns.",
-          "timestampMs": 313950,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168206",
-        "Receipt 1: Rising seas, rising stakes: What increasing sea levels mean to humanity By Daniel Dickinson 29 August 2026 Climate and Environment The ocean is rising faster now than at any point in recorded history.",
-        "Receipt 2: The report, which examines the social, economic and legal consequences of rising sea levels as well as ways to respond to them, was commissioned ahead of the 24 September UN high-level meeting on the topic..",
-        "Receipt 3: Rising faster than ever, UN report warns Sea levels are rising faster than ever and represent “one of the most profound threats to populations around the world”, according to a UN report presented at the UN Pacific Islan",
-        "Receipt 4: It is not just the environment that is being affected, rising sea levels also have a significant impact on human rights, economic development, health, culture, the future of many countries and basic human dignity..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Rising seas, rising stakes: What increasing sea-levels mean to humanity",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168206",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796372731",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
-          "take": "I live in a city that floods for a day or two every year, and the people in the neighbourhood I grew up in have already moved because the basement floods and the water gets into the house. I can confirm that because I have seen the water in the street, and I have seen the people who had to move.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T08:25:31.974935+00:00"
-    },
-    {
-      "id": "show-live-llm-1796373808",
-      "stationId": "station-hn-live",
-      "topic": "Post-quantum key exchange in Tailscale v1.106",
-      "title": "The Handshake Is Only Half There",
-      "episodeNumber": 1808,
-      "description": "Tailscale's new hybrid handshake is a real step, but the story leaves open who it covers and what still uses the old key.",
-      "durationMs": 369250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796373808-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, where I'm Casey Rivera and Devon Cross is at the desk. Today, Tailscale is adding a new way of exchanging encryption keys to its networking app. My question to both of you: is this a real improvement for everyday users, or a headline for a threat that hasn't arrived yet?",
-          "timestampMs": 0,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796373808-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's the honest reading. Tailscale is shipping a hybrid handshake in a client release, and it says that protects traffic against harvest now, decrypt later attacks. That's a real change, but the word first tells you where we are: this is the beginning of a transition, not proof that anyone was already able to read our traffic.",
-          "timestampMs": 23550,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796373808-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, be honest with me. What does a handshake change, exactly, and who has to believe it? A handshake is the part where two sides agree on the key before anything gets sent. So what's the evidence a hybrid handshake is better, and for which traffic?",
-          "timestampMs": 47900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796373808-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small business in Manchester that runs its own network. On a normal morning, a laptop on that network connects to the office through Tailscale. Today's release says that connection now starts with a handshake that uses a classical key and a post-quantum key together. That's the ordinary moment the change lands in.",
-          "timestampMs": 67850,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796373808-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Read from the story page: \"Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent How to find us → Blog Docs Download Contact Sales Platform Meet Tailscale.\" That proves a version number, a release name, and a marketing link. It does not prove a date, a test, or a number of users affected.",
-          "timestampMs": 91000,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796373808-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If true, the people inside the story are Tailscale's users. The change sits at the protocol layer, so it applies to traffic between Tailscale nodes and, on today's version, to the handshake itself. It doesn't say how long the old handshake stays alongside it, or whether the new key has to be installed on every device.",
-          "timestampMs": 114150,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796373808-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is not proof of a breach, not proof that a future computer can already break today's encryption, and not proof the new key is stronger in every respect. It proves a release number and a description of a handshake. The word first is doing a lot of work in that headline.",
-          "timestampMs": 138100,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796373808-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who lives with this after the cameras leave is the operator running the service. If the transition is half-finished, they need to know what version is on the wire, when the old handshake stops being supported, and what happens to traffic in the gap.",
-          "timestampMs": 160450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796373808-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One small thing: add a plain-language line to the release notes saying what changed in the handshake, what traffic it covers, and what still uses the old method. A one-sentence changelog entry would settle more questions than another diagram.",
-          "timestampMs": 180400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796373808-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That entry breaks the moment the answer is not everywhere yet. Devices that can't install the new key are still on the old handshake, and users who can't read a changelog still have to ask. Shipping the wording without a scope list hands the ambiguity to the least prepared people.",
-          "timestampMs": 197550,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796373808-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya is on the line from Leeds, England. You said you're not an expert, and that's fine. What can you personally confirm about your own Tailscale setup or your own morning's connection?",
-          "timestampMs": 219100,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796373808-12",
-          "speakerId": "caller-1796373808",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live with it because my office uses Tailscale and I just saw the new release in the update list. I can't read the protocol, but I can check whether my machine offered the new handshake when I connected, and I can tell you what the update screen actually said.",
-          "timestampMs": 233450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796373808-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a specific thing worth testing on air. If Priya can see the new handshake in her client, that's evidence about what's actually shipped, not what's described in a headline. It doesn't prove the handshake is strong, but it moves us from marketing language to a version she can name.",
-          "timestampMs": 255000,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796373808-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: what happens to traffic that was captured before this transition, and for how long can the old key still be read? That matters because a hybrid handshake only helps if the second part of it is real and the first part is no longer the weak link.",
-          "timestampMs": 276550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796373808-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a check you can do. Look at your own client, find the version number, and compare it against the release that introduced the hybrid handshake. Then check whether the release says the old handshake is still there. If it doesn't say, that's the gap to ask about.",
-          "timestampMs": 298500,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796373808-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the handshake change as a real engineering step, but don't promote a headline that implies today's traffic is already protected from a quantum computer. The honest version is: a newer handshake is on the way, and the old one may still be in the picture.",
-          "timestampMs": 319250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796373808-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing to do is check your own client version against the release that introduced the hybrid handshake, and report back whether the old handshake is still supported on your network.",
-          "timestampMs": 339200,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796373808-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, where Casey Rivera and Devon Cross took the Tailscale key exchange story apart and asked what it actually proves. Thanks for calling from Leeds. The next hour begins when the clock turns.",
-          "timestampMs": 353550,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://tailscale.com/blog/pqc-key-exchange",
-        "Receipt 1: Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent How to find us → Blog Docs Download Contact Sales Platform Meet Tailscale.",
-        "Receipt 2: Blog | product December 03, 2026 Post-quantum key exchange in Tailscale v1.106 Author.",
-        "Receipt 3: 2, 2026, the National Security Agency (NSA) advised operators and vendors of US national security systems to accelerate their transition to post-quantum cryptography (PQC).",
-        "Receipt 4: Hybrid handshakes, starting with v1.106 This week’s Tailscale client release ( v1.106 ) introduces the first step of that transition: a protocol change that protects our users’ traffic against “ harvest now, decrypt late",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Post-quantum key exchange in Tailscale v1.106",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://tailscale.com/blog/pqc-key-exchange",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796373808",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Post-quantum key exchange in Tailscale v1.106",
-          "take": "I live with it because my office uses Tailscale and I just saw the new release in the update list. I can't read the protocol, but I can check whether my machine offered the new handshake when I connected, and I can tell you what the update screen actually said.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T08:43:28.182715+00:00"
-    },
     {
       "id": "show-live-llm-1796383654",
       "stationId": "station-algorithmic-wire",
@@ -1982,6 +1486,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-04T20:46:40.345980+00:00"
+    },
+    {
+      "id": "show-live-llm-1796426854",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
+      "title": "The Hills Are Not Safe Anymore",
+      "episodeNumber": 1754,
+      "description": "A report on how gang violence in Haiti is moving from the capital to new communities, and why the cost falls on the people who stay.",
+      "durationMs": 350050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796426854-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me, and we are talking about Haiti and the fight over gang violence in the capital. The question for this desk is simple and sharp: when pressure concentrates in one place, who really pays for the result, and on what evidence can anyone say that.",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796426854-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is not a story of progress in one area and retreat in another. It is a story about a population being moved, because the violence is being redistributed rather than resolved, and the source says plainly that gangs are seeking new territory and revenue.",
+          "timestampMs": 25550,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796426854-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Maya, I want the mechanism. If the operations are working, where would you expect the pressure to show up, and who is supposed to be watching for it? The receipts do not tell us whether anyone is monitoring the movement of these people, and I would rather hear that than accept a clean map.",
+          "timestampMs": 47100,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796426854-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The concrete image is Kenscoff, a farming community in the hills above the capital. The source says the killings began late Sunday, when armed men descended and set homes ablaze and attacked residents. That is one ordinary moment, and it is the moment the whole argument should be measured against.",
+          "timestampMs": 70250,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796426854-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the first receipt, read almost word for word. Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere. It says nothing about how many operations were run, who ordered them, or whether anyone is counting the people who moved. It proves a shift, and it does not prove a strategy.",
+          "timestampMs": 91800,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796426854-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, then the people inside the story are not choosing where the danger is. They are being pushed from one hillside to another, and the people who live there are the ones who have to learn the new geography of the threat.",
+          "timestampMs": 115750,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796426854-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the government is winning, or that the gangs have been defeated in the capital. The receipts describe killings, not outcomes, and about forty per cent of the casualties occurred during security operations against gangs. That is a cost, not a verdict.",
+          "timestampMs": 135300,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796426854-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the resident of a farming community in the hills, who now has to figure out whether the road is still safe, whether the market is still there, and whether the people they knew are still nearby.",
+          "timestampMs": 156050,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796426854-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One small thing I would ship is a public map of where the reported casualties and the reported security operations have occurred, so that a listener can see the shift rather than infer it from a sentence on a page.",
+          "timestampMs": 177600,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796426854-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That map breaks the moment the movement becomes hidden. It also leaves out the people who are not counted in the casualty figures, and it cannot show whether a community was evacuated, attacked again, or simply abandoned in the gap between two operations.",
+          "timestampMs": 195150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796426854-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Mateo is calling from Valencia, Spain, and he lives with this story. Mateo, what can you personally confirm, and what cannot you verify from where you are?",
+          "timestampMs": 213900,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796426854-12",
+          "speakerId": "caller-1796426854",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I live in Valencia, and I cannot stand on the hillside in Haiti, but I follow the reports there every day. What I can say is that the violence is not a single event in the capital, and that the people in the hills are being pushed somewhere else.",
+          "timestampMs": 226250,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796426854-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a serious detail, Mateo. It means the story is not about a place that is finished with the problem, but about a problem that is being carried into new places, which is exactly what the receipts describe.",
+          "timestampMs": 247400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796426854-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is whether anyone is counting the people who moved, and if so, where they went. That matters because if the answer is no, then the pressure is being measured in the wrong unit, and the people disappearing from one hillside are invisible in the other.",
+          "timestampMs": 264550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796426854-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself: if the story were true, would the same source also tell you who was in the hills before, who went where, and what happened after the attacks? If it does not, the story is describing movement, not a strategy.",
+          "timestampMs": 286500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796426854-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the report that describes the shift and the casualties, and do not promote any claim that the capital has been secured, because the receipts support neither the first nor the second.",
+          "timestampMs": 306850,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796426854-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, look for the casualty breakdown and the dates of the attacks, and ask whether the source has named the places where people went after the violence moved.",
+          "timestampMs": 321200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796426854-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on the fight against gangs in Haiti and the violence spreading elsewhere. The next hour starts when the clock turns.",
+          "timestampMs": 336350,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168203",
+        "Receipt 1: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere 25 August 2026 Peace and Security The killings in Kenscoff began late Sunday, when armed men descended on the farming community in the",
+        "Receipt 2: More than half of the casualties were attributed to gangs, while about 40 per cent occurred during security operations against them and 5 per cent were linked to self-defense groups and vigilantes..",
+        "Receipt 3: Haiti’s gangs are adapting to pressure, seeking new territory and revenue, while the methods used against them are themselves creating risks for civilians..",
+        "Receipt 4: ‘Wanton, intentional infliction of incredible pain’ by gangs in Haiti 6 August 2026 Peace and Security Gangs in Haiti continue to terrorise communities with the “wanton, intentional infliction of incredible pain” on peop",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168203",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796426854",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
+          "take": "I live in Valencia, and I cannot stand on the hillside in Haiti, but I follow the reports there every day. What I can say is that the violence is not a single event in the capital, and that the people in the hills are being pushed somewhere else.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T23:27:34.573458+00:00"
+    },
+    {
+      "id": "show-live-llm-1796426914",
+      "stationId": "station-algorithmic-wire",
+      "topic": "As wars spread, the global food system unravels",
+      "title": "The Farm They Had to Leave",
+      "episodeNumber": 1814,
+      "description": "A family in Somalia leaves its land when armed groups demand payment, and the story asks what that means for the global food system.",
+      "durationMs": 490450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796426914-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I'm Devon Cross. Dr. Maya Lin is at the desk with me, and we're talking about a story about how wars are pushing the world's food system apart. The question we're going to argue about is this: when the story says the food system is unraveling, how much of that is real, and how much of that is a picture of the problem that only shows us the parts we can see?",
+          "timestampMs": 0,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796426914-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading of this story is that it is a report on a specific set of disruptions. It says that as conflicts spread, the routes through which food gets to people are getting harder to keep open, and that food is getting more expensive and less available for a large number of people. That's the claim, and it is worth taking seriously.",
+          "timestampMs": 32750,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796426914-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But let me ask for the mechanism. How does a war make food expensive? For whom does it become expensive? And on what evidence would you know that the system is actually falling apart rather than just getting crowded? I want the mechanism, not the mood.",
+          "timestampMs": 59900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796426914-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The scene I keep coming back to is the one in the story about a family with four children who left a farm in Somalia. They abandoned it after armed groups arrived and said that they would have to pay in order to keep growing things on that land. That is not an abstract statistic; it is a family making a decision about where they will live.",
+          "timestampMs": 79850,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796426914-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The first thing on the page is a family with four children who abandoned its farm in Somalia after armed groups arrived and demanded payments for the right to continue cultivating the land. What it proves is that the conditions for farming, which are supposed to be the most basic thing a country has, can be taken away by force. What it does not prove is anything about the whole food system. It is one family's experience, and it is being used as a doorway into a much larger picture.",
+          "timestampMs": 108200,
+          "durationMs": 36900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796426914-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, then for people inside the story, the cost of food rises, the ability to get food to them falls, and the decisions people make about where to live and what to grow are no longer decisions they can make freely. The consequence is that a family that could have stayed on the land had to leave, and a country that could have fed its people is now facing a much harder problem.",
+          "timestampMs": 145750,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796426914-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The careful listener must not conclude that the food system has collapsed. The story gives us a specific figure of at least 266 million people who faced acute food insecurity last year, and it gives us a figure about grain shipments through the Bosporus being down by 40 per cent from a year earlier. Those are real, and they are small in the sense that they are not the whole world. A listener should not take one family and one strait and treat them as a picture of global collapse.",
+          "timestampMs": 177700,
+          "durationMs": 36900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796426914-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the person who was on that farm. It is the family that had to decide whether to stay and pay a payment to armed groups or leave the land they had worked on for years. That decision is not going to be reported in a follow-up, and that person is going to carry it.",
+          "timestampMs": 215250,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796426914-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow practical thing I would ship is a way to check the food price figure that the story reports. It says that basic food costs have risen almost 40 per cent since February, and that is a number that a listener can check by looking at the prices of a few staples in one place and comparing them to what they were in February. That is small, it is doable, and it is a real check.",
+          "timestampMs": 244000,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796426914-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The hole in that is that a single place's prices are not a global price. The story is about a global food system, but the number in the story is about one country's food costs. If you only check one place, you are checking a fragment of the story and not the story. And the families who cannot check prices at all, because they do not have the money or the connection, are the ones left out of the check.",
+          "timestampMs": 276350,
+          "durationMs": 32900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796426914-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a caller on the line, Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm? I want you to tell me something you have actually seen or measured, not something you have read.",
+          "timestampMs": 309900,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796426914-12",
+          "speakerId": "caller-1796426914",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in Glasgow and I have been watching the price of things at the shop where I go. I have kept a note of the prices of a few basic things over a couple of months, and what I can verify is that the prices have gone up. I am not an expert, but I can say that the food I buy costs more than it did a while ago.",
+          "timestampMs": 325850,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796426914-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That matters because it is the one piece of the story that is coming from someone who lives with it rather than someone who reads about it. It does not tell us the size of the problem or what has caused it, but it is a lived detail that a statistic cannot give us, and it is a detail that I want the hour to take seriously rather than dismiss as anecdote.",
+          "timestampMs": 355800,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796426914-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is this: when food gets more expensive, who is the one person who cannot afford it? That question matters because the story is about a global system, and the global system is made up of a lot of ordinary people who are not the people in the story and not the people being counted.",
+          "timestampMs": 386150,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796426914-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself. If the story is being handled honestly, then when you read it, you should be able to point to the specific thing that is being claimed and the specific thing that is being left out. If you can't do that, then the story is doing something to you that it has not earned.",
+          "timestampMs": 411700,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796426914-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow ruling is this: keep the specific numbers and the specific family, and do not promote the idea that the food system is falling apart, because the story gives us a picture of the problem rather than a full account of it.",
+          "timestampMs": 437650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796426914-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The next thing you should do is find out where the grain ships through the Bosporus and what the actual numbers are, because that is one of the few things in the story that can be checked by anyone.",
+          "timestampMs": 456400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796426914-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's the hour. I'm Devon Cross and Dr. Maya Lin is with me, and we've been looking at how wars are pushing the global food system apart. The next hour starts when the clock turns, and we will be here.",
+          "timestampMs": 473550,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168201",
+        "Receipt 1: As wars spread, the global food system unravels By Fabrice Robinet 25 August 2026 Peace and Security A family with four children abandoned its farm in Somalia after armed groups arrived and demanded payments for the righ",
+        "Receipt 2: At least 266 million people faced acute food insecurity last year , Mr.",
+        "Receipt 3: Grain shipments through the Bosporus are down 40 per cent from a year earlier, according to WFP ..",
+        "Receipt 4: Skau said, basic food costs have risen almost 40 per cent since February.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: As wars spread, the global food system unravels",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168201",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796426914",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "As wars spread, the global food system unravels",
+          "take": "I live in Glasgow and I have been watching the price of things at the shop where I go. I have kept a note of the prices of a few basic things over a couple of months, and what I can verify is that the prices have gone up. I am not an expert, but I can say that the food I buy costs more than it did a while ago.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T23:28:34.237188+00:00"
     }
   ]
 }
