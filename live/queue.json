@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-04T11:31:28.964692+00:00",
+  "mintedAt": "2026-12-04T17:36:28.584732+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796340801",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
-      "title": "Aid Arrives, Hunger Does Not Pause",
-      "episodeNumber": 1201,
-      "description": "A delivery update meets a household-level hunger picture, and the desk argues over what the number can honestly mean.",
-      "durationMs": 380850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796340801-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You're listening to The Algorithmic Wire, where I'm Devon Cross and Maya Lin is with me. We're talking about aid reaching hundreds of thousands of people in Gaza while severe food insecurity keeps deepening. The question this desk is arguing about is whether that headline describes relief arriving, or a number that gets reported and stops there.",
-          "timestampMs": 0,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796340801-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a delivery story with a hunger story attached. The UN and its partners collected hundreds of pallets, and that is a real operational fact. But the headline sits next to figures saying about one in five families is eating only one meal a day, and half of those families ran out of food at least once this month.",
-          "timestampMs": 24350,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796340801-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a good read, but it hides the mechanism. How does a pallet move from Kerem Shalom to a household that has already run out? Who is getting it, and what evidence would a listener need to see to trust the number? If I don't ask that, I'm just repeating the sentence from the page.",
-          "timestampMs": 52300,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796340801-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture one family in Gaza deciding what to put on the table. About one in five families there is eating only one meal a day, and among those families, half reported completely running out of food at least once in the past month. That is the ordinary moment: a household counting what it has left.",
-          "timestampMs": 76250,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796340801-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I read receipt one nearly verbatim: \"Aid reaches hundreds of thousands in Gaza amid severe food insecurity, 27 August 2026, humanitarian aid, as hunger deepens across Gaza, humanitarian agencies continue to deliver food and other essential supplies to families in need.\" It proves that supplies are being collected and delivered. It does not prove how many households received them, where they are, or whether the food arrived before it ran out.",
-          "timestampMs": 99800,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796340801-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If that is true, the people inside the story are being fed somewhere, but not all of them. The practical consequence is that a household may still be facing a shortage, or may be relying on aid that does not arrive often enough to cover the gap. Food insecurity is not a feeling here. It is a schedule.",
-          "timestampMs": 129750,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796340801-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that the headline means Gaza is being supplied adequately. Hundreds of thousands is a volume of movement, not a count of people covered, and the receipts do not say which families received what. The story also does not tell us how much of the need was met, only that delivery continued.",
-          "timestampMs": 154500,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796340801-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the family in the household that ran out of food. The cameras leave, the pallets leave, and the next decision is theirs: what to buy with less, what to eat with one meal, and what to do when the next delivery is delayed.",
-          "timestampMs": 178850,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796340801-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow thing I'd ship is a local cash top-up through a mobile wallet, so a family can buy food near where they live without depending on a pallet arriving at the right moment. It is small, and it is the kind of thing that could start tomorrow.",
-          "timestampMs": 201600,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796340801-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The flaw in that is that it assumes the family has a phone, a working mobile connection, and the funds to receive a top-up. It also leaves out people who are not registered with a service, or who cannot move to a place where the top-up reaches them.",
-          "timestampMs": 222350,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796340801-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya is on the line, calling from Leeds, England, and you do not have to have a degree in logistics to have lived this. Tell us the one thing you can personally confirm.",
-          "timestampMs": 243100,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796340801-12",
-          "speakerId": "caller-1796340801",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I know one family in Leeds who lost their job and stopped being able to feed the children every day. I can confirm that, because I saw the empty cupboard, and I know that they stopped cooking properly.",
-          "timestampMs": 257850,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796340801-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour, because it moves this from a story about pallets to a story about a household that has already been cut off from money. The food insecurity is not only a Gaza problem reported from far away; it is a household problem with a visible consequence.",
-          "timestampMs": 274600,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796340801-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet whether the aid is arriving at the right moment in the household's life. That matters because a delivery that lands after the food is gone does not solve the shortage. The timing is part of the story, and the receipts do not contain it.",
-          "timestampMs": 296150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796340801-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Run this test: find a second figure that measures how many people were actually reached, and check whether it is separate from the number of pallets collected. If the story only gives you volume of supplies and no measure of coverage, treat it as an operations update, not as a statement that need has been met.",
-          "timestampMs": 316900,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796340801-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the delivery fact and the hunger figures together, and do not promote the headline as a claim that Gaza's food shortage has been addressed.",
-          "timestampMs": 340850,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796340801-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next concrete action is to find the UN figure that tells you how many households or people were reached, and read it alongside the one-in-five figure before you repeat the headline.",
-          "timestampMs": 352400,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796340801-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's the hour: Devon Cross and Dr. Maya Lin on The Algorithmic Wire, covering aid reaching hundreds of thousands in Gaza amid severe food insecurity. The next hour starts when the clock turns.",
-          "timestampMs": 366750,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168220",
-        "Receipt 1: Aid reaches hundreds of thousands in Gaza amid severe food insecurity 27 August 2026 Humanitarian Aid As hunger deepens across Gaza, humanitarian agencies continue to deliver food and other essential supplies to families",
-        "Receipt 2: In Gaza, about one in five families say that they are eating only one meal a day, and 50 per cent of them reported that they completely ran out of food at least once in the past month, according to latest UN figures ..",
-        "Receipt 3: This is because of cash shortages, but also because most food items have become exponentially more expensive since the escalation of hostilities in October 2023..",
-        "Receipt 4: The UN on the ground Yesterday, the UN and its partners collected hundreds of pallets of supplies from the Kerem Shalom crossing – a vital commercial and humanitarian entry point located at the junction of Israel, Egypt,",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168220",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796340801",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
-          "take": "I know one family in Leeds who lost their job and stopped being able to feed the children every day. I can confirm that, because I saw the empty cupboard, and I know that they stopped cooking properly.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T23:33:21.929600+00:00"
-    },
-    {
-      "id": "show-live-llm-1796341522",
-      "stationId": "station-hn-live",
-      "topic": "Prelude 9B open European model",
-      "title": "The Numbers Are the Story",
-      "episodeNumber": 1022,
-      "description": "A European language model release opens its weights, data, and logs, and the real question is whether the numbers hold up.",
-      "durationMs": 312450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796341522-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and Casey Rivera and Devon Cross are at the desk with an open European model called Prelude 9B. The question we will argue about all hour: does publishing the weights and the training data actually make the model more trustworthy, or does it just make it more available?",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796341522-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a technical release, not a proof that European models beat anything. The claim is that the consortium has a model, it has the numbers behind it, and it has put the pieces in the open under Apache 2.0.",
-          "timestampMs": 22750,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796341522-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism, not the mood. How does a model trained on European data help someone in Valencia, who should I use it for, and what evidence on this page would tell me it was done well?",
-          "timestampMs": 43100,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796341522-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The concrete scene is a person in a lab near Bologna, sitting at a terminal at Leonardo, watching a run of training on 1,024 GPUs, with a 256k SentencePiece tokenizer sitting next to it because they trained it for European languages.",
-          "timestampMs": 59850,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796341522-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The announcement says this is Prelude 9B, the first open model from OpenEuroLLM, and it lists the base model, pre-anneal and post-anneal checkpoints, instruct pending, intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results. That proves the consortium is shipping a package rather than a teaser. It does not prove the model is better, useful, or finished.",
-          "timestampMs": 78200,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796341522-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this release is real and complete, the people inside the story get something they could not get before: someone can inspect the checkpoints, compare the logs, and run the evaluation numbers themselves. That is a change in what the public can check, not a change in what the model is good at.",
-          "timestampMs": 105750,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796341522-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that this is the best model for European languages, that it works for every task, or that OpenEuroLLM has solved anything. The page says instruct is pending, which tells us the released package is incomplete.",
-          "timestampMs": 128500,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796341522-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the person who inherits the model. If the training configuration, logs, and evaluation results are readable, someone downstream will have to decide whether to run it, fix it, or refuse it.",
-          "timestampMs": 146450,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796341522-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing tomorrow: a plain-language note next to the release explaining what the numbers mean, what the 10 trillion token figure was actually measured on, and which parts of the model are still pending.",
-          "timestampMs": 166000,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796341522-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note breaks the moment someone assumes the numbers are a benchmark. The 10 trillion token figure is an accounting number from a run on Leonardo, and the evaluation results are what matter for a decision. A note that only explains the first one gets the wrong thing right.",
-          "timestampMs": 182750,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796341522-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, calling from Valencia, Spain, and you live with this story. What can you personally confirm?",
-          "timestampMs": 203900,
-          "durationMs": 7300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796341522-12",
-          "speakerId": "caller-1796341522",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I can tell you what I know about the place. I know the model is meant to be useful for European languages, and I can check whether the tokenizer is really built for those languages by looking at the files the page describes.",
-          "timestampMs": 211850,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796341522-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters because the tokenizer is a real artifact, not a slogan. If the tokenizer really was trained for European languages, the question is whether that shows up in the released files. That is something a listener can check, not something this desk can tell you.",
-          "timestampMs": 230600,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796341522-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: what happens when someone opens the package and finds the evaluation numbers do not add up?",
-          "timestampMs": 250950,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796341522-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run the test yourself. Take the training configuration and the W&B logs, and check whether the run described on the page produced the numbers the page shows. If those match, the release is at least honest about what it contains.",
-          "timestampMs": 260500,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796341522-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the release as a package you can inspect, do not promote it as a model you can trust without reading the logs yourself.",
-          "timestampMs": 278450,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796341522-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Do one concrete thing: open the training configuration and the W&B logs and compare them against the evaluation numbers on the page. That is the whole follow-up.",
-          "timestampMs": 289600,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796341522-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are done with Prelude 9B. The next hour starts when the clock turns.",
-          "timestampMs": 302350,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://openeurollm.eu/blog/prelude-announcement",
-        "Receipt 1: Prelude 9B: the first open model from OpenEuroLLM 🎶 | OpenEuroLLM Results Deliverables Explore MultiSynt Publications Prelude 9B Blog Results Deliverables MultiSynt Publications Prelude 9B Blog Prelude 9B: the first open",
-        "Receipt 2: This release includes the base model, pre-anneal and post-anneal checkpoints (instruct pending), intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results",
-        "Receipt 3: Prelude closely follows the Qwen 3 architecture (36 layers, dense decoder-only, untied embeddings, RoPE, WSD).",
-        "Receipt 4: It was trained on the European supercomputer Leonardo (CINECA) with 1,024 GPUs on approximately 10 trillion tokens, with a 256k SentencePiece BPE tokenizer we trained ourselves for European languages (a 128k variant is a",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Prelude 9B open European model",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://openeurollm.eu/blog/prelude-announcement",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796341522",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Prelude 9B open European model",
-          "take": "I can tell you what I know about the place. I know the model is meant to be useful for European languages, and I can check whether the tokenizer is really built for those languages by looking at the files the page describes.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T23:45:22.648692+00:00"
-    },
     {
       "id": "show-live-llm-1796352139",
       "stationId": "station-algorithmic-wire",
@@ -1981,6 +1485,500 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-04T11:31:28.964622+00:00"
+    },
+    {
+      "id": "show-live-llm-1796405471",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Explainer: UN peace operations work to create, preserve peace",
+      "title": "Keeping the Peace When Peace Was Never There",
+      "episodeNumber": 1071,
+      "description": "A listener from Toronto joins two hosts on the UN's stated work of creating and preserving peace, with receipts, limits, and a small practical test.",
+      "durationMs": 376050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796405471-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. I am Devon Cross, and I have spent twenty years in production infrastructure. The person on the other side of this desk is Dr. Maya Lin. We are talking about the UN's stated work of creating and preserving peace. The question we will argue about tonight is simple: does a peace operation make peace, or does it mostly hold a line so something else can happen next?",
+          "timestampMs": 0,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796405471-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that the story is about a shift in job description. The headline says UN peace operations work to create, preserve peace. The story's own account says the world is facing the highest number of conflicts since 1945, and it describes missions being deployed increasingly to contain violence rather than implement agreements.",
+          "timestampMs": 30350,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796405471-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a clean sentence, but it is also a description of a budget and a mandate, not an explanation of a mechanism. How does a mission actually make peace? Who does it make peace for, and what evidence would convince us that a mandate renewed for another year in Lebanon is doing the work rather than just marking the day?",
+          "timestampMs": 54300,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796405471-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The concrete scene is a mission operating along the Blue Line, which has separated Lebanon and Israel since the 1970s. The receipt says the mandate was renewed for another year by the Security Council in October 2024. So the ordinary moment is not an abstract vote; it is a line on the ground and a document that keeps saying yes.",
+          "timestampMs": 80250,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796405471-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the first line almost word for word: \"Explainer: UN peace operations work to create, preserve peace. By Isaiah Steinberg, 26 August 2026, Peace and Security. Supporting the first democratic elections after brutal civil wars in Mozambique and Cambodia.\" That proves the station is reporting on a stated purpose, and it does not prove that every mission achieves it.",
+          "timestampMs": 105800,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796405471-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If that is true, the people inside the story are not being asked to evaluate an abstract idea. In Mozambique and Cambodia, the work is connected to getting to the first democratic elections after brutal civil wars. That means the measure of success is a day on a ballot, not a photograph of a soldier holding a crowd.",
+          "timestampMs": 131350,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796405471-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that peace operations are a machine that turns conflict into elections. The receipts mention support for elections, a renewed mandate in Lebanon, and a count of missions. None of those is evidence that the missions themselves create peace.",
+          "timestampMs": 156100,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796405471-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is a voter who is told the mission is there to help make their country reachable. If the mandate is renewed and the mission moves on, the ordinary consequence is that the election they were promised may not arrive on the timetable the story implies.",
+          "timestampMs": 175250,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796405471-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow thing I would ship tomorrow is a published date. If a mission says it will support an election, say when. Then a listener can check whether the date moved, slipped, or was kept. That is small enough to start without a committee.",
+          "timestampMs": 200000,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796405471-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The flaw is that a published date is only as useful as the people who can see it. In a country with an active conflict, the person most affected may not have a working phone, a working radio, or a reason to believe the date in the first place.",
+          "timestampMs": 219150,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796405471-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a caller on the line from Toronto, Canada. Jordan, what can you personally confirm about peace operations in your own life?",
+          "timestampMs": 240300,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796405471-12",
+          "speakerId": "caller-1796405471",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I have lived in Toronto my whole life, and I have never seen a UN peacekeeper on a street corner here. I can confirm the thing I can actually verify: the news about missions in Lebanon and Mozambique reaches me, but I cannot check whether it is true because I do not live there.",
+          "timestampMs": 251050,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796405471-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Jordan, that is a serious detail and it changes the hour. If a listener cannot verify a story from their own city, then the practical test we were building is not enough. The check has to start somewhere the listener already has a reason to care.",
+          "timestampMs": 274200,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796405471-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is this: who is responsible when a peace operation is renewed for another year and the peace it was meant to hold does not arrive?",
+          "timestampMs": 294150,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796405471-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is the test you can run yourself. Find the date on which a mission says it will act, then find the same date on a later report. If the date has moved without an explanation, that is a real finding about how the mission is being handled.",
+          "timestampMs": 308100,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796405471-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the claim that UN peace operations are deployed to contain violence as well as to implement agreements, and do not promote the idea that they are a proven machine for making peace.",
+          "timestampMs": 328850,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796405471-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next step is one concrete action: open the next report on a mission you already care about and compare its date with the previous one. If the date changed, write down what changed and who said so.",
+          "timestampMs": 343600,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796405471-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the hour. I am Devon Cross, Dr. Maya Lin is with me, and we are talking about whether UN peace operations create, preserve, or only contain peace. The next hour starts when the clock turns.",
+          "timestampMs": 360350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168210",
+        "Receipt 1: Explainer: UN peace operations work to create, preserve peace By Isaiah Steinberg 26 August 2026 Peace and Security Supporting the first democratic elections after brutal civil wars in Mozambique and Cambodia.",
+        "Receipt 2: As the world faces the highest number of conflicts since 1945 and a rising death toll from war alongside peace operations increasingly deployed to contain violence rather than implement agreements, the UN and its Member ",
+        "Receipt 3: Explainer: How UN peacekeepers meet the challenge of escalating conflict in Lebanon 8 October 2024 Peace and Security The UN peacekeeping mission UNIFIL has been operating along the “Blue Line” which separates Lebanon an",
+        "Receipt 4: The UN has deployed 167 such missions since 1948, with about 40 active in 2024, according to a review by the UN’s Department of Political and Peacebuilding Affairs ..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Explainer: UN peace operations work to create, preserve peace",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168210",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796405471",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Explainer: UN peace operations work to create, preserve peace",
+          "take": "I have lived in Toronto my whole life, and I have never seen a UN peacekeeper on a street corner here. I can confirm the thing I can actually verify: the news about missions in Lebanon and Mozambique reaches me, but I cannot check whether it is true because I do not live there.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T17:31:11.601906+00:00"
+    },
+    {
+      "id": "show-live-llm-1796405788",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Security Council LIVE: Rising tensions in Gaza, West Bank",
+      "title": "A Meal Is Not a Measure of Safety",
+      "episodeNumber": 1388,
+      "description": "A new UNICEF study finds children in Gaza may be eating enough while still living under severe risk, and the desk separates that finding from the wider war.",
+      "durationMs": 400850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796405788-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, where I’m Devon Cross and this desk has Dr. Maya Lin. We’re talking about the Security Council’s live coverage of rising tensions in Gaza and the West Bank, and the one question we’ll argue is whether the newest report tells us more about children’s hunger or less about the war itself.",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796405788-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this report makes a narrow claim: by one measure, children in Gaza are finally getting enough to eat, while by another measure a new UNICEF study warns they may never fully recover. That is a claim about food intake, not a claim about safety or the wider conflict.",
+          "timestampMs": 25950,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796405788-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Say it again and I want the mechanism. If children are finally eating, who is doing the measuring, what are they weighing, and who is not being counted? For whom would a drop in acute hunger actually be good news, and what happens to the families who remain in shelter and under threat?",
+          "timestampMs": 48700,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796405788-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture the tent cities pitched on the rubble of destroyed homes in Gaza. One child sits in a tent, eats a meal that a new study says, by one measure, is finally enough, and then goes back to a place where full recovery is no longer assumed. That is the whole scene, and it is the whole story.",
+          "timestampMs": 71450,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796405788-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The page says: “Gaza: Children still at risk despite drop in acute hunger 24 August 2026. Humanitarian Aid. Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.” That proves that a measured drop in acute hunger exists and that children remain at risk. It does not prove that the war is improving, that the tents are safe, or that every child is fed.",
+          "timestampMs": 96200,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796405788-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the practical consequence is that a child can eat while still living in a destroyed home and under the threat of violence. Hunger relief is not protection, and a household can be fed and still displaced, still sheltering in a tent on rubble. The meal changes one variable and leaves the rest of the risk in place.",
+          "timestampMs": 128150,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796405788-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the food situation is now fixed, that children are safe, or that the Security Council report is a verdict on the war. “Finally getting enough to eat” is one measure from one study, and it says nothing about what happens at night, in the next shelter, or in the months after this report.",
+          "timestampMs": 154100,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796405788-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the child and family already in those tent cities. After the cameras leave, after the study is filed, they are still there, still sheltering on rubble, still deciding whether tomorrow’s meal is enough or whether it is the last thing they will eat.",
+          "timestampMs": 179650,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796405788-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One small thing worth shipping: a local health worker in Gaza records, for a week, how many households in the tent cities actually receive a full meal, including the ones that skip one. It is small, it can start tomorrow, and it would tell us whether the measured drop in acute hunger reaches the tents or only the clinics.",
+          "timestampMs": 202800,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796405788-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That record would leave out the families who cannot reach a health worker, the households that are separated from their children, and the children who are counted in a clinic but never actually eat. A measurement of meals delivered is a measurement of delivery, not of hunger, and that gap is exactly where the story gets thin.",
+          "timestampMs": 227950,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796405788-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a caller on the line from Glasgow, Scotland: Ellis. You have lived with this story, you are not an expert, and I want to know what you can personally confirm rather than what you think the reporting means.",
+          "timestampMs": 252300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796405788-12",
+          "speakerId": "caller-1796405788",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I was in Glasgow on the news the day this came out, and what I could actually confirm is that people here are following it closely because it is happening close to where we are. I have not been able to confirm anything about the food situation on the ground myself.",
+          "timestampMs": 269850,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796405788-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a fair confirmation, Ellis, and it changes the hour by reminding us that the distance between a reader in Glasgow and a child in a tent city is not just a map, it is a difference in what can actually be verified. The desk should keep that gap visible rather than fill it with certainty.",
+          "timestampMs": 291800,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796405788-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: whose hunger is being measured, and whose is not. That matters because a report can say children are finally eating while a family sits in a tent on rubble and never appears in the number.",
+          "timestampMs": 316150,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796405788-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "To check whether this story is being handled honestly, ask what happens if the study’s authors change one word from “enough” to “sometimes enough,” and ask whether the reporting would still sound reassuring. If the answer is no, the story is doing more than the evidence does.",
+          "timestampMs": 334500,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796405788-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the finding that children may be eating better by one measure and that they remain at risk, and do not promote the idea that this report means the war in Gaza and the West Bank is easing.",
+          "timestampMs": 355250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796405788-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Before you go, do one concrete thing: check the UNICEF study’s own wording for its limitations, and share that single sentence with someone who has not read it.",
+          "timestampMs": 372000,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796405788-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, on the Security Council’s live coverage of rising tensions in Gaza and the West Bank. The next hour starts when the clock turns.",
+          "timestampMs": 385150,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168204",
+        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
+        "Receipt 2: By another, however, many of them may never fully recover, according to a new study by the UN Children’s Fund (UNICEF) released on Monday.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Security Council LIVE: Rising tensions in Gaza, West Bank",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168204",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796405788",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Security Council LIVE: Rising tensions in Gaza, West Bank",
+          "take": "I was in Glasgow on the news the day this came out, and what I could actually confirm is that people here are following it closely because it is happening close to where we are. I have not been able to confirm anything about the food situation on the ground myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T17:36:28.584708+00:00"
     }
   ]
 }
