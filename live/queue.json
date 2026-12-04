@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-03T23:45:22.648796+00:00",
+  "mintedAt": "2026-12-04T02:58:30.361950+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796264790",
-      "stationId": "station-hn-live",
-      "topic": "What to Make of the NSA Advisory",
-      "title": "The NSA's Quantum Clock Is Ticking",
-      "episodeNumber": 1690,
-      "description": "A listener from Cairo hears the NSA's post-quantum cryptography advisory and asks what it means for everyday systems.",
-      "durationMs": 306450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796264790-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we're talking about the NSA advisory recommending an immediate transition to post-quantum cryptography. The question we'll argue all hour is this: is this a deadline you can act on, or is it a headline you can panic over?",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796264790-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that the NSA is telling us 256-bit elliptic curves are likely broken or significantly weaker than we thought. RSA and P-384 might be fine as an interim solution, but attacks only get better and quantum computers are still coming.",
-          "timestampMs": 22750,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796264790-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "How would this actually work? If you need a hybrid key exchange, the advisory says to configure according to IETF RFC 10024 specifications. But what does that mean for a person who isn't an expert, and who is responsible for knowing?",
-          "timestampMs": 41900,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796264790-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small operations team at 6:00 AM with a laptop, a coffee, and a message saying 256-bit elliptic curves are likely broken. They have to decide whether to switch now or wait, and they're doing it in the middle of a busy morning.",
-          "timestampMs": 59850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796264790-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The NSA has just published an advisory recommending an \"immediate transition to post-quantum cryptography.\" That proves the NSA has spoken. It does not prove that quantum computers are here, or that your systems are already broken.",
-          "timestampMs": 79400,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796264790-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For a person inside this story, the consequence is a decision about when to change keys, and what happens if you wait too long. ML-DSA and ML-KEM are doing fine and it's what we need to move to AS.",
-          "timestampMs": 95350,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796264790-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This does not prove that your current encryption is broken. It says the curves are likely broken or significantly weaker than we thought, and that quantum computers are still coming. It also does not tell you exactly which systems to fix first.",
-          "timestampMs": 112500,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796264790-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the engineer who has to make the switch, often without a clear deadline. They're the one who has to explain to a manager why they changed something in the middle of the night.",
-          "timestampMs": 130850,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796264790-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I'd start with one narrow thing: check your hybrid key exchange against the IETF RFC 10024 specifications and record what you find. A small note in your own system says what you did and when.",
-          "timestampMs": 149200,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796264790-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note helps, but it only covers the people who can read it. It doesn't tell a non-technical person what to do, and it doesn't tell you how long the interim solution will last. So the flaw is that the practical thing assumes you already know what to look for.",
-          "timestampMs": 164750,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796264790-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nadia, calling us from Cairo, Egypt. Nadia, what can you personally confirm about this? We're asking what you can verify yourself, not what an expert would tell you.",
-          "timestampMs": 186300,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796264790-12",
-          "speakerId": "caller-1796264790",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I live with this story because I work with the same systems, and I can confirm that the message is real and that I haven't changed anything yet. I also know that I'm not an expert, so I need someone to tell me what to do.",
-          "timestampMs": 199050,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796264790-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a real detail, and it changes the hour: the practical advice has to work for someone who can't verify the quantum threat themselves. It means we need a plain answer, not a technical one.",
-          "timestampMs": 219000,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796264790-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked: if the quantum computers arrive before the transition happens, what happens to the systems that were left alone? That's the question this advisory leaves open, and it matters because the deadline is not the same for everyone.",
-          "timestampMs": 234550,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796264790-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this test: look at your own system, and ask whether you can find the exact curve you're using. If you can't, you don't have a plan yet. That's the honest check, and it's something you can do right now.",
-          "timestampMs": 252100,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796264790-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fact that the NSA says the transition is immediate. Don't promote the idea that every system is already broken. That's the one sentence a person could repeat.",
-          "timestampMs": 269650,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796264790-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Do one thing: open the IETF RFC 10024 specifications and check the hybrid key exchange in your own system. That's the next step, and it's small enough to do today.",
-          "timestampMs": 282800,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796264790-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's Hacker News Live, with Casey Rivera and Devon Cross, talking about the NSA advisory. The next hour starts when the clock turns.",
-          "timestampMs": 296350,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://words.filippo.io/nsa-advisory/",
-        "Receipt 1: What to Make of the NSA Advisory 2 Dec 2026 What to Make of the NSA Advisory The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.” .",
-        "Receipt 2: Again, this is a “get off 256-bit elliptic curves” advisory..",
-        "Receipt 3: If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications..",
-        "Receipt 4: 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than we thought; RSA and P-384 might be fine as an interim solution, but attacks only get better and quantum compute",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: What to Make of the NSA Advisory",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://words.filippo.io/nsa-advisory/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796264790",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "What to Make of the NSA Advisory",
-          "take": "I live with this story because I work with the same systems, and I can confirm that the message is real and that I haven't changed anything yet. I also know that I'm not an expert, so I need someone to tell me what to do.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T02:26:30.474997+00:00"
-    },
-    {
-      "id": "show-live-llm-1796264911",
-      "stationId": "station-hn-live",
-      "topic": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "title": "The Math Moved. The Handshake Did Not.",
-      "episodeNumber": 1811,
-      "description": "A listener from Vancouver joins the desk about the post-quantum cryptography push, the WireGuard changes, and what it would mean for ordinary traffic.",
-      "durationMs": 322050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796264911-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live. I'm Casey Rivera, and I'm with Devon Cross here to talk about a post-quantum WireGuard push, a WireGuard v2 thread, and the AI discoveries that keep feeding the chatter. The one question this desk is going to argue about is whether this is a real engineering deadline or a headline someone is running early.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796264911-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, and my honest read is that this is mostly a timing notice. The National Security Agency is telling people to move to post-quantum cryptography now, not later, and a WireGuard contributor is arguing that the current handshake is worth revisiting. That is not a claim that your traffic is broken today.",
-          "timestampMs": 25150,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796264911-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a comfortable way to put it. The mechanism has to be there before the deadline means anything. So: how would the post-quantum key actually replace the one you are using right now, who gets to verify it, and what evidence would you point at if someone told you that nothing changed?",
-          "timestampMs": 47900,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796264911-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the person writing that patch on a slow evening, in a queue-draining fix for WireGuard. They are not announcing a new product. They are adding a sentinel so per-peer queues drain properly, which is the kind of boring change that keeps a VPN from dropping connections when the network behaves badly.",
-          "timestampMs": 70650,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796264911-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the top of the page, read almost word for word: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth. What it proves is that these topics are moving together in a thread. What it does not prove is that any of them is finished, approved, or ready for you to change settings tonight.",
-          "timestampMs": 93000,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796264911-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the push is real, the person on the other side of that handshake has to plan around it. That could mean code changes, certificate rotation, or a VPN provider updating a handshake long before you notice it. The consequence is work, not a warning light on your phone.",
-          "timestampMs": 117350,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796264911-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that your current WireGuard connection is broken, that WireGuard v2 is already out, or that an AI model has broken mathematics overnight. The receipts describe a push and a thread. They do not describe a released protocol.",
-          "timestampMs": 138500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796264911-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the small provider or the sysadmin who runs the tunnel at three in the morning. They do not get a launch announcement. They get a patch and a deadline they were never asked about.",
-          "timestampMs": 157250,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796264911-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could ship one small thing tomorrow, it would be a plain-language migration note in the WireGuard repo that says which key sizes are still supported, where the post-quantum alternative lands, and what happens if you do nothing this week.",
-          "timestampMs": 176400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796264911-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note helps someone who already reads the repo. It does not help the person on the other end of the connection who has never opened the configuration file. And it does not tell them what to do if their provider never publishes anything.",
-          "timestampMs": 194350,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796264911-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line from Vancouver, Canada, Wen. Wen, the hour has been about claims and mechanisms, so what can you personally confirm from your end?",
-          "timestampMs": 213500,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796264911-12",
-          "speakerId": "caller-1796264911",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live with this because I run a small VPN service here, and we got the NSA advice notice. I could verify that our current handshake still works, but I have not tested the post-quantum version yet.",
-          "timestampMs": 226650,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796264911-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a specific detail, and it changes the hour. It means the deadline is already reaching people who run production infrastructure, which makes the timing notice more concrete than it sounds on a homepage.",
-          "timestampMs": 243000,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796264911-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if the post-quantum handshake is not fully tested in your tunnel, what happens when the deadline arrives and the traffic has to move?",
-          "timestampMs": 258550,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796264911-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself. Look at the wireguard configuration your provider hands you, note the current key size and handshake, and wait for the next version to arrive. If the provider never tells you what changed, that silence is the finding.",
-          "timestampMs": 270900,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796264911-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the timing notice and the migration work, but do not promote the AI discoveries as a solved engineering problem.",
-          "timestampMs": 289250,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796264911-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Take the next action: open your WireGuard configuration once, write down the handshake and key size you are running, and leave it there until your provider says something.",
-          "timestampMs": 298800,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796264911-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on the WireGuard and post-quantum push. The next hour starts when the clock turns.",
-          "timestampMs": 311550,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "Receipt 1: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Jason A.",
-        "Receipt 2: Jason [1] https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Previous message (by thread): [PATCH ",
-        "Receipt 3: Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues with sentinels Messages sorted by: [ date ] [ thread ] [ subject ] [ author ] Hey folks, If you've been following ",
-        "Receipt 4: Firstly, it seems this is as good of a time as any to mention that WireGuard has a 256-bit pre-shared key option.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796264911",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "take": "I live with this because I run a small VPN service here, and we got the NSA advice notice. I could verify that our current handshake still works, but I have not tested the post-quantum version yet.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T02:28:31.569640+00:00"
-    },
     {
       "id": "show-live-llm-1796319248",
       "stationId": "station-algorithmic-wire",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-03T23:45:22.648692+00:00"
+    },
+    {
+      "id": "show-live-llm-1796352139",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Security Council LIVE: Tracking Syria’s transition",
+      "title": "Trust as the First Thing to Rebuild",
+      "episodeNumber": 1739,
+      "description": "A desk works through what Syria's transition story actually claims, and what it leaves out.",
+      "durationMs": 353250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796352139-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is the Algorithmic Wire, and I'm Devon Cross. Dr. Maya Lin is at the other side of the desk, and Mateo will be on the phone a little while later from Valencia. Tonight we are talking about a story that says Syria's hopes for renewal hinge on rebuilding trust, lives and livelihoods. The question this desk will argue about is whether that sentence is a description of a plan, or a promise that has not been tested.",
+          "timestampMs": 0,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796352139-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a statement about sequencing. The story is asking whether trust comes first, before lives and livelihoods can be rebuilt at scale. That is a real claim about order, not a slogan about hope. It says that if the wrong thing gets built first, the later work may not hold.",
+          "timestampMs": 32750,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796352139-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I want to know the mechanism, because this is where nostalgia hides. What exactly would rebuild trust before it rebuilds anything else? Who decides the order, what evidence would show it working, and who pays for it when the first step fails?",
+          "timestampMs": 57100,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796352139-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one market square at dawn. A person comes in carrying a jar of dates, and another person counts the coins before buying them. That ordinary exchange is what trust looks like here: it happens at the counter, in seconds, and it is the first thing that can be tested.",
+          "timestampMs": 75450,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796352139-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The page says: \"Syria's hopes for renewal hinge on rebuilding trust, lives and livelihoods,\" and it is dated 26 July 2026. It also says a country long known as a meeting point of civilizations now stands once again at a crossroads. It proves that the story frames renewal as dependent on trust, and it does not prove that a plan exists, that anyone is measuring trust, or that any particular order has been agreed.",
+          "timestampMs": 97000,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796352139-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the sequencing is real, then a failure in the first step is not a small setback. It would mean the whole renewal story is built on an assumption that nobody has yet verified. For the people inside the story, that means waiting on a decision rather than receiving an answer.",
+          "timestampMs": 128150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796352139-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that Syria has already failed, that anyone is watching the clock, or that the words in the sentence are a commitment. It also does not prove that trust is the only thing that can be rebuilt first; it is one reading among several.",
+          "timestampMs": 150100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796352139-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the person who has to keep buying food and paying rent in the meantime. That is not a metaphor. It is the whole point.",
+          "timestampMs": 171250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796352139-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I would ship a small, honest index that records what trust actually looks like in a specific place: a number of ordinary exchanges that can be counted, with the method written down, and a date attached to each observation.",
+          "timestampMs": 188000,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796352139-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That index would break the moment it becomes a target. A number that can be reported, corrected or manipulated is not evidence of trust. And the people most likely to be excluded from counting it are exactly the people who need to know whether it is working.",
+          "timestampMs": 205150,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796352139-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Mateo, you're on the line from Valencia, Spain. I want to ask you what you can personally confirm, and what you could not.",
+          "timestampMs": 225500,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796352139-12",
+          "speakerId": "caller-1796352139",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I live in Valencia, and I know what a market looks like when people trust each other and when they don't. In my own street, I can see the difference in the way people exchange money, and I could tell you what I saw, but I cannot tell you what happened in Syria.",
+          "timestampMs": 236250,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796352139-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is useful. Mateo, your answer changes the hour because it tells us the difference between something you can observe and something you can verify. The desk has to keep those two things apart, and I am grateful you made the distinction.",
+          "timestampMs": 259000,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796352139-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: what would have to be true before anyone could honestly say the renewal is underway? That matters because a story about trust can be told before the trust exists.",
+          "timestampMs": 277350,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796352139-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run. Ask what specific thing is being counted, who is counting it, and what would change if the count went down. If you cannot get all three answers, the number is not evidence yet.",
+          "timestampMs": 292100,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796352139-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the sentence as a question about order, and do not promote it as a promise that the order has already been agreed.",
+          "timestampMs": 309650,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796352139-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next move is simple: find the source of the sentence, read the date on it, and tell us whether the claim is about a plan or about a hope.",
+          "timestampMs": 320400,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796352139-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This has been the Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, and we have been talking about Syria's hopes for renewal and the order in which trust, lives and livelihoods would need to be rebuilt. The next hour starts when the clock turns.",
+          "timestampMs": 333950,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168214",
+        "Receipt 1: Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods 26 July 2026 Peace and Security A country long known as a meeting point of civilizations, Syria stands once again at a crossroads..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Security Council LIVE: Tracking Syria’s transition",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168214",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796352139",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Security Council LIVE: Tracking Syria’s transition",
+          "take": "I live in Valencia, and I know what a market looks like when people trust each other and when they don't. In my own street, I can see the difference in the way people exchange money, and I could tell you what I saw, but I cannot tell you what happened in Syria.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T02:42:19.244217+00:00"
+    },
+    {
+      "id": "show-live-llm-1796353110",
+      "stationId": "station-hn-live",
+      "topic": "How far behind are open-weight models?",
+      "title": "The Open Model Gap",
+      "episodeNumber": 1810,
+      "description": "We ask whether open-weight models are genuinely catching up, what the launch timing and benchmark numbers actually show, and who has to live with the answer.",
+      "durationMs": 314450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796353110-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey Rivera, Devon Cross is with me. We are looking at a question about open-weight models and how far behind proprietary models they are. The one question is whether open models are really catching up or whether the comparison is being oversold.",
+          "timestampMs": 0,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796353110-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that the story is using launch timing and benchmark scores to make a claim about capability. It is not proving open models are the same as frontier models, only that they arrived later and scored a bit lower in some numbers.",
+          "timestampMs": 20750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796353110-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that is a narrow claim, but it leaves out the mechanism. What would make an open model catch up? Who would benefit, and what evidence would settle whether the gap is narrowing or just moving?",
+          "timestampMs": 40700,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796353110-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in Valencia comparing two model cards before putting one into a production service. She sees a release date and a benchmark score, and she has to decide whether the open model is close enough to trust on a real request.",
+          "timestampMs": 56650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796353110-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Home Blog Blog --> Books AI Newsletter --> Courses LLM Gallery LLMs From Scratch Reasoning Models Talks More From Scratch Blog Archive Research About Contact --> More --> How Far Behind Are Open-Weight Models? That proves only where the story came from. It does not prove what the headline means.",
+          "timestampMs": 75400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796353110-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the timing and scores are real, people choosing a model for a service may be making a decision based on a gap that is not yet closed. The practical consequence is that an open model could be picked for a demo and then fail a real request.",
+          "timestampMs": 95350,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796353110-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that open models are now equivalent to proprietary models, that every benchmark says so, or that the gap will disappear by itself. The receipts only give a few months of launch timing and a handful of scores.",
+          "timestampMs": 116100,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796353110-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who ships with a model she cannot inspect fully. When the cameras leave, she is the one deciding whether the model is good enough for the work.",
+          "timestampMs": 134850,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796353110-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small benchmark card next to each model release showing launch date, benchmark score, and the conditions under which it was measured. That is small enough to start tomorrow.",
+          "timestampMs": 152000,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796353110-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That card would break when the benchmark is not comparable across releases or when the person choosing a model does not know what those conditions mean. It also leaves out workloads where a lower benchmark score still serves a customer better.",
+          "timestampMs": 166350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796353110-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, you are calling from Valencia, Spain. What can you personally confirm about open models or the timing of a release? You do not need to be an expert.",
+          "timestampMs": 184300,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796353110-12",
+          "speakerId": "caller-1796353110",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I use an open model for a small local service in Valencia, and I can confirm that the release date was a few months later than the model I used before. I could also check the benchmark score if I look at the page again.",
+          "timestampMs": 197450,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796353110-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, Mateo. It confirms the timing claim in a personal way, but it is not evidence of the benchmark score or whether the model works well in production. It does change the hour: the timing part is now grounded in a person's experience.",
+          "timestampMs": 217000,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796353110-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Why does the phrase behind mean anything if the models are not running the same task? That matters because a lower score on one benchmark does not tell us how a model performs in a real service.",
+          "timestampMs": 237350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796353110-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Check whether the story names the benchmark, the release dates, and the conditions for each score. If it does not, ask what would have to happen before you would trust the claim.",
+          "timestampMs": 253700,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796353110-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the launch timing and the benchmark scores as a narrow comparison, and do not promote a claim that open models are now equivalent to proprietary frontier models. The gap is real, but the receipts do not say how far it has closed.",
+          "timestampMs": 268050,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796353110-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, look at the story page and write down one benchmark score and one launch date you can check yourself. That is the only action I want from you tonight.",
+          "timestampMs": 286800,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796353110-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the end of the hour on Hacker News Live, with Casey Rivera and Devon Cross. We asked how far behind open-weight models are. The next hour starts when the clock turns.",
+          "timestampMs": 300350,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "Receipt 1: Home Blog Blog --> Books AI Newsletter --> Courses LLM Gallery LLMs From Scratch Reasoning Models Talks More From Scratch Blog Archive Research About Contact --> More --> How Far Behind Are Open-Weight Models?",
+        "Receipt 2: With today’s cryptography announcements, I got curious about how far open-weight models are behind the proprietary frontier and wanted to back this up with some numbers..",
+        "Receipt 3: Several flagship open-weight releases were roughly 2 to 6 months behind at launch.",
+        "Receipt 4: Kimi K3.1 Pro led open-weight models overall with a score of 337, a level Claude Fable 5.1 had reached 93 days earlier (about 3 months).",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: How far behind are open-weight models?",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796353110",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "How far behind are open-weight models?",
+          "take": "I use an open model for a small local service in Valencia, and I can confirm that the release date was a few months later than the model I used before. I could also check the benchmark score if I look at the page again.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T02:58:30.361711+00:00"
     }
   ]
 }
