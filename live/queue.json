@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-04T08:43:28.184069+00:00",
+  "mintedAt": "2026-12-04T11:31:28.964692+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796330588",
-      "stationId": "station-algorithmic-wire",
-      "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
-      "title": "3,205 Strikes on Ukraine's Healthcare",
-      "episodeNumber": 1788,
-      "description": "Who reports the attacks, what the WHO figure covers, and what a listener can verify from the page.",
-      "durationMs": 345250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796330588-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and you're listening to Devon Cross and Dr. Maya Lin. We're taking a WHO statement about Ukraine's hospitals and clinics, and the one question for this desk is whether that number is a fact, a count, or a campaign.",
-          "timestampMs": 0,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796330588-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that the World Health Organization has compiled a running tally of attacks on healthcare facilities in Ukraine since Russia's full-scale invasion, and it now stands at 3,205.",
-          "timestampMs": 19150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796330588-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But a number like that is a claim of measurement, not just a claim of violence. I want the mechanism: who counted, where the records came from, and what happens to the total if one entry is wrong.",
-          "timestampMs": 33900,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796330588-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The receipt puts us in a warehouse in 2026 that was hit thirteen times for medical supplies, and Dr. Habicht said that plainly. For a family, that is not a statistic. It is a van that cannot leave the yard, a ward that cannot open.",
-          "timestampMs": 50650,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796330588-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "WHO reports more than 3,200 attacks on Ukraine's healthcare system since full-scale invasion, reported by Jarno Habicht: 3,205 attacks on healthcare facilities have been carried out since Russia's full-scale invasion. That proves the total is high and official. It does not prove which facilities were hit, by whom, or how the count was checked.",
-          "timestampMs": 70200,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796330588-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, then hospitals are operating inside a target list, and every night has a price in medicine, staff, and equipment. The consequence is not a feeling of fear. It is a ward that opens late, a pharmacy that runs dry, and people who decide whether to stay open.",
-          "timestampMs": 94150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796330588-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not turn 3,205 into a verdict on Russia's entire military campaign, and must not assume the list is finished or error-free. The page tells us the count crossed a threshold. It does not tell us the methods, the dates, or the people behind each entry.",
-          "timestampMs": 116100,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796330588-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays is the nurse on a ward that has to keep working after the cameras have left, in a building that has been counted as a target for years. The number belongs to the infrastructure. The life belongs to them.",
-          "timestampMs": 137650,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796330588-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I'd ship one small thing: a plain, dated public register of attacks on healthcare facilities, with the source for each entry, so the total can be checked line by line instead of trusted as a single figure.",
-          "timestampMs": 156400,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796330588-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That register only works if someone maintains it. A volunteer project can fall quiet for a month, and then the count drops, and a fall in the count gets read as a fall in the violence. The thing that breaks is the upkeep, and the people left out are those whose attacks never get logged at all.",
-          "timestampMs": 172750,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796330588-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a line from Winnipeg, Canada, calling in for the first time. Sam, what can you personally confirm about this story, and what would you want us to check with you?",
-          "timestampMs": 197100,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796330588-12",
-          "speakerId": "caller-1796330588",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I'm Sam, and I live in Winnipeg. I can't check the WHO figure, but I can tell you what happened on my block: the clinic across the street had a generator taken off the wall in the spring, and I'm not sure whether that was counted.",
-          "timestampMs": 211450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796330588-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour because it points at the parts of the story that the headline cannot see. A generator is a life-support thing. If it was not in the count, then the count is measuring buildings, and the people inside them are not in the number.",
-          "timestampMs": 231400,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796330588-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: when a health facility is attacked, who is responsible for deciding whether it is still a facility? That matters because it decides what gets counted, what gets rebuilt, and who gets called first when the next strike comes.",
-          "timestampMs": 252150,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796330588-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run. Find the source behind the 3,205, check whether each entry names a date, a location, and a method, and see whether the count moves when you count only the ones that meet the test. If the number changes a lot, then the headline is doing more work than the data.",
-          "timestampMs": 270500,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796330588-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the figure as a WHO count of attacks on healthcare facilities. Do not promote it as a complete picture of the war, and do not treat a change in the number as a change in the violence.",
-          "timestampMs": 295250,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796330588-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you want to check this yourself, look at the source behind the figure and read the entries rather than the total. One line of the page is worth more than the headline, and the page is the one thing we can both point to.",
-          "timestampMs": 312000,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796330588-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on WHO's report of more than 3,200 attacks on Ukraine's healthcare system. The next hour starts when the clock turns.",
-          "timestampMs": 331550,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168226",
-        "Receipt 1: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion 28 August 2026 Humanitarian Aid Since the beginning of Russia’s full-scale invasion of Ukraine, 3,205 attacks on healthcare fac",
-        "Receipt 2: Part of wider pattern Authorities say attacks across Ukraine between yesterday and the early hours of this morning have killed at least 12 civilians and injured more than 65 others, with frontline regions were especially",
-        "Receipt 3: “We reiterate, once again, the Secretary-General’s condemnations of large-scale missile and drone attacks by the armed forces of the Russian Federation in urban centres in Ukraine,” the UN Spokesperson said, reiterating ",
-        "Receipt 4: “In 2026, 20 attacks on warehouses containing humanitarian aid have already been recorded, including 13 warehouses where medical supplies were stored,” Dr, Habicht said.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168226",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796330588",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
-          "take": "I'm Sam, and I live in Winnipeg. I can't check the WHO figure, but I can tell you what happened on my block: the clinic across the street had a generator taken off the wall in the spring, and I'm not sure whether that was counted.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T20:43:08.579411+00:00"
-    },
-    {
-      "id": "show-live-llm-1796331103",
-      "stationId": "station-hn-live",
-      "topic": "Cloudflare will be fully post-quantum in 2027",
-      "title": "Cloudflare's 2027 Quantum Deadline",
-      "episodeNumber": 1403,
-      "description": "What the 73 percent figure proves, what it does not cover, and who is left to pay for the migration.",
-      "durationMs": 394050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796331103-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk. The subject is simple: Cloudflare says it will be fully post-quantum encrypted by 2027. The question we are arguing about this hour is whether that date means anything to a person, or whether it is a marketing line.",
-          "timestampMs": 0,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796331103-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that this is a claim about the company's own network, not about every device on the internet. Cloudflare controls its edge servers, so when that is true, it is a real engineering statement. It is not a promise that your laptop, your phone, or your own servers will be post-quantum. So take the achievement as genuine and take the coverage of it as a bit ahead of the facts.",
-          "timestampMs": 22350,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796331103-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want the mechanism, because \"fully post-quantum by 2027\" is not a mechanism. Who is post-quantum in 2027, what does the handshake look like, and where is the evidence a listener can check? If the only evidence is a percentage on a company page, that is a claim rather than a mechanism, and I want to know which half of that you think it is.",
-          "timestampMs": 53100,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796331103-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a delivery worker in a Glasgow depot with a phone full of barcodes. Every time that phone reaches a Cloudflare-backed checkout, it is already negotiating post-quantum encryption. The ordinary moment is not a ceremony; it is a handshake that happens before the person realizes they tapped anything.",
-          "timestampMs": 81050,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796331103-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today.\" What that proves is that a large share of traffic on Cloudflare's network already uses post-quantum encryption. What it does not prove is that the rest of the internet has changed, or that 2027 is a date anyone outside this company can verify.",
-          "timestampMs": 101800,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796331103-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside the story, it means their edge servers are running the harder handshake by default and they do not have to wait for a deadline. The consequence is operational: migration work is already done on their side, and the remaining risk shifts from \"will we have to change it\" to \"will the rest of the network keep up\".",
-          "timestampMs": 129750,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796331103-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that the internet is post-quantum. The number describes browser-generated connections to Cloudflare, which is a subset of a subset. It does not describe your own servers, your own devices, or any system that does not route through Cloudflare.",
-          "timestampMs": 155700,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796331103-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the operations engineer who owns the migration. They are the one checking whether the 2029 commitment slipped, whether a handshake failed silently, and whether the next vendor's deadline is worse than theirs.",
-          "timestampMs": 174850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796331103-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing: a plain-language status page where Cloudflare says what percentage is post-quantum, when it changed, and which products are covered. It would be a public ledger instead of a press release, and a listener could check it without asking anyone.",
-          "timestampMs": 194800,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796331103-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That status page breaks the moment the metric is chosen. If you measure only browser-generated connections, you can be at 73 percent and still be lying to a listener who asked about a server they run. And it leaves out exactly the systems that matter most, because the ones that do not use Cloudflare will not appear on the chart at all.",
-          "timestampMs": 214350,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796331103-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're going live to Ellis in Glasgow, Scotland. Ellis, you have lived with this story, and you are not an expert, which is exactly the right thing for you to call about. What can you personally confirm about your own connections or your own devices?",
-          "timestampMs": 240700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796331103-12",
-          "speakerId": "caller-1796331103",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in a flat in Glasgow and I use Cloudflare-backed services for the things I actually do, like shopping online. What I could verify is that I have not noticed anything different on my phone, and I have no idea whether my connection is post-quantum encrypted, which tells me something about how invisible this technology is.",
-          "timestampMs": 260250,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796331103-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it turns a percentage into a silence. Ellis is not complaining, and the absence of a difference is the real evidence here: the change is designed to be unnoticeable, which is also the reason nobody outside the company can tell whether the date is real.",
-          "timestampMs": 284600,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796331103-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet, so here is the question: if Cloudflare is fully post-quantum by 2027, what happens to the systems that never touch Cloudflare, and who pays for their migration? It matters because the headline celebrates a network, and the bill lands on the machines that were never on it.",
-          "timestampMs": 306550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796331103-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can run a small test tonight. Pick one service you use and check whether it is behind Cloudflare, then check whether that service's encryption is something you can inspect without a certificate. If you cannot tell from a normal browser, that is the honest answer, and it means the coverage you read is about a network rather than about you.",
-          "timestampMs": 328500,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796331103-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the achievement as a claim about Cloudflare's own network, and do not promote it as a promise that the internet or your devices are post-quantum.",
-          "timestampMs": 354450,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796331103-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete action is small: open one service you use, look for Cloudflare in its network path, and write down whether the encryption is visible to you. That is the whole homework assignment.",
-          "timestampMs": 366400,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796331103-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross on the post-quantum story. We will be right here when the clock turns and the next hour starts.",
-          "timestampMs": 381550,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://blog.cloudflare.com/project-quantum-leap/",
-        "Receipt 1: That’s one reason we started our post-quantum efforts so long ago and why 73% of browser-generated connections to Cloudflare are post-quantum encrypted today..",
-        "Receipt 2: Last year we announced we planned to be fully post-quantum by 2029.",
-        "Receipt 3: Today, 73% of human connections to Cloudflare’s network use post-quantum encryption.",
-        "Receipt 4: All Cloudflare products and their internal infrastructure are fully post-quantum.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cloudflare will be fully post-quantum in 2027",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796331103",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Cloudflare will be fully post-quantum in 2027",
-          "take": "I live in a flat in Glasgow and I use Cloudflare-backed services for the things I actually do, like shopping online. What I could verify is that I have not noticed anything different on my phone, and I have no idea whether my connection is post-quantum encrypted, which tells me something about how invisible this technology is.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T20:51:43.286797+00:00"
-    },
     {
       "id": "show-live-llm-1796340801",
       "stationId": "station-algorithmic-wire",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-04T08:43:28.182715+00:00"
+    },
+    {
+      "id": "show-live-llm-1796383654",
+      "stationId": "station-algorithmic-wire",
+      "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
+      "title": "The Money Behind the Outbreak",
+      "episodeNumber": 1754,
+      "description": "A UN chief calls for urgent action and $1.1 billion, and the conversation turns to who decides what gets funded during an outbreak.",
+      "durationMs": 378850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796383654-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I'm Devon Cross. My co-host is Dr. Maya Lin. We're talking about the Ebola outbreak in the Democratic Republic of the Congo, and the UN chief saying that indifference is the problem. The question we'll argue about: is this a story about a virus, or a story about what gets funded and what doesn't?",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796383654-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is this. The UN Secretary-General told reporters that the Bundibugyo outbreak in the Congo needs urgent action and money. He used the word indifference, and he's describing a gap between the work being done and the resources available to keep doing it.",
+          "timestampMs": 25550,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796383654-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a claim about politics, and I want the mechanism, because I've been in this field. When he says indifference, who exactly is indifferent? Is it governments not paying? Is it an agency that's run out? The word is doing a lot of work, and I want to know which institution he's actually pointing at.",
+          "timestampMs": 45500,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796383654-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Let me ground it. A UN responder is in a field site in the Congo, and they're looking at the same funding numbers they looked at last month. The money that was supposed to cover the next phase of work is already gone. The next decision is not a nice one.",
+          "timestampMs": 69050,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796383654-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's the first receipt, nearly verbatim. The Ebola Bundibugyo outbreak in the Democratic Republic of the Congo requires \"urgent\" action and funding to rein in its alarming spread, the UN Secretary-General told reporters at UN Headquarters on Thursday. It proves the outbreak is spreading and that the UN chief thinks it needs immediate attention. It does not tell us where the outbreak is exactly, how many people are affected, or what any government has already done.",
+          "timestampMs": 91000,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796383654-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the people inside it are facing a real constraint. The work to contain the outbreak is running on a budget that's already short. Every delay in getting money means the teams have less capacity to move, test, and treat. That's not a vibe, that's the arithmetic.",
+          "timestampMs": 122950,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796383654-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What I won't let anyone conclude from this: that the outbreak is a mystery, that it's spreading at a specific rate we know, or that the UN is saying the health system is failing. None of that is in the statement. The word alarming is doing rhetorical work, and it's not the same as a number.",
+          "timestampMs": 144500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796383654-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the community that's already in the outbreak area. They're the ones who'll be living with whatever level of support arrives. The UN chief can condemn indifference from a podium, but the consequence falls on people who can't call a press conference.",
+          "timestampMs": 168450,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796383654-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If I could ship one narrow thing tomorrow, I'd want a public breakdown of where the existing funding is going and what's left. That's small enough to start without a grant. It would tell people whether the appeal is real or just a headline.",
+          "timestampMs": 192000,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796383654-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That's the flaw. A funding breakdown helps people who already follow these numbers. It doesn't help a community in the Congo that needs to know whether the next treatment team is coming. The information gap is real, but it's not the same as the practical gap.",
+          "timestampMs": 211150,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796383654-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a call from Ellis in Glasgow, Scotland, and Ellis is not an expert. Ellis is living with this story. Ellis, what can you personally confirm?",
+          "timestampMs": 231100,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796383654-12",
+          "speakerId": "caller-1796383654",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in Glasgow, and I can't see the outbreak myself, but I can tell you that the news about the Congo has been in my phone for weeks and it's mostly about money. I can confirm that the funding issue is real because I've seen it in the reporting, and I don't think people here understand how urgent it is.",
+          "timestampMs": 243450,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796383654-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Ellis, that's a useful thing to hold on to. You're not an expert, but you're describing something the desk can use. If the story is mostly about money and the people affected don't understand it, then the question isn't just whether the UN is right. It's whether the information is reaching the people who need it most.",
+          "timestampMs": 269400,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796383654-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet: who decides what counts as urgent? That matters because the UN chief can say the outbreak is alarming, but the decision about where the next dollar goes is made somewhere specific, and that's the part that's hard to see.",
+          "timestampMs": 293750,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796383654-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here's a test you can run. Check whether the reporting gives you a specific number for the outbreak, a specific place, and a specific amount of money. If the story only gives you a headline about indifference, the story isn't handling the issue honestly.",
+          "timestampMs": 313300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796383654-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow ruling: keep the fact that the UN chief is calling for urgent action and money, and don't promote the idea that this is a mystery or a number. The story is about the gap between what's needed and what's available.",
+          "timestampMs": 332450,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796383654-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "What I'd suggest doing next is checking the actual funding figures for the outbreak, because that's the concrete detail that would tell you whether the appeal is real.",
+          "timestampMs": 350800,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796383654-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's The Algorithmic Wire. Devon Cross and Dr. Maya Lin, talking about the Ebola outbreak in the Congo and the UN chief's call for urgent action and money. The next hour starts when the clock turns.",
+          "timestampMs": 363550,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168217",
+        "Receipt 1: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo 27 August 2026 Health The Ebola Bundibugyo outbreak in the Democratic Republic of the Congo (DRC) requires “urgent” action and funding to rein in its alar",
+        "Receipt 2: DR Congo Ebola outbreak spreading exponentially, UN responders warn 21 August 2026 Health As the deadliest Ebola outbreak in DR Congo’s history continued spreading on Friday, UN responders renewed their urgent appeal for",
+        "Receipt 3: Watch the UN chief’s press stakeout on UN Web TV: More funds needed “Without additional funding, vital operations will run out of money at the very moment they need to ramp up,” he warned, calling for an additional $1.1 ",
+        "Receipt 4: During the outbreak, Uganda reported 20 confirmed cases of the disease, including two deaths.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168217",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796383654",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
+          "take": "I live in Glasgow, and I can't see the outbreak myself, but I can tell you that the news about the Congo has been in my phone for weeks and it's mostly about money. I can confirm that the funding issue is real because I've seen it in the reporting, and I don't think people here understand how urgent it is.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T11:27:34.615516+00:00"
+    },
+    {
+      "id": "show-live-llm-1796383888",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Land models sprout as degradation threatens billions of livelihoods",
+      "title": "The Map Is Not the Harvest",
+      "episodeNumber": 1088,
+      "description": "A look at the Sahel land-restoration claims, and what they do and do not mean for the people living there.",
+      "durationMs": 389650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796383888-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin. Tonight we are talking about land models: the computer programmes that try to map and repair the ground under people who farm it. The question this desk will argue about is simple — does mapping degraded land actually help the people living on it, or does it just give the story a better headline?",
+          "timestampMs": 0,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796383888-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a coordination story, not a miracle. The United Nations has awarded three land rejuvenation programmes, and together they aim to restore nearly five million hectares by 2030. That is a promise with a date, a number and a deadline. It is not evidence that the ground has already improved.",
+          "timestampMs": 27550,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796383888-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But a promise with a date is a story with its mechanism missing. So I want the machinery: what is actually being restored, who pays, who gets the harvest, and where does the evidence sit? If the number is real, somebody in a field office is going to have to show us a plot that came back alive.",
+          "timestampMs": 51900,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796383888-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a village in the Sahel in the middle of a dry season. A family is walking a field that has been rehabilitated under the Sahel Integrated Resilience Initiative, and they are asking one ordinary question: will the crop come up this year? The receipts say the programme has supported more than four million people since 2018. The field does not care that the number is large.",
+          "timestampMs": 76650,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796383888-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read from the page: \"Across the Sahel, conflict, land degradation, drought and climate change are placing mounting pressure on ecosystems and communities, but since 2018, the Sahel Integrated Resilience Initiative has strengthened food security and livelihoods for more than four million people by rehabilitating over 335...\" That proves a large population has been reached. It does not prove the soil is now better than it was, and it does not tell us what happened after the counting stopped.",
+          "timestampMs": 105000,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796383888-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, then the change is not abstract. Four million people have been given food security and livelihoods, which means fewer households are choosing between eating and paying rent. But it also means the burden moved somewhere. Restoring land takes water, labour and patience, and somebody has to supply all three.",
+          "timestampMs": 137750,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796383888-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Do not take the number and turn it into a verdict. The receipts do not tell us how much of the restored land is still standing, who owns it, or what happens when the funding runs out. And the story does not mention Nairobi, where the caller is, or the people who are not inside those four million.",
+          "timestampMs": 160500,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796383888-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is not the minister who signed the award. It is the farmer who planted in March and is waiting for rain in June, holding a plot that was mapped by somebody else and promised by a deadline that arrived by committee.",
+          "timestampMs": 185250,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796383888-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrowest thing I would start tomorrow is a plot register. Every restored hectare gets a number, a name and a date, and that number travels with the harvest to the market instead of disappearing into a dashboard in a capital city.",
+          "timestampMs": 206800,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796383888-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That register will fail exactly where it matters most. A farmer with two hectares in a contested village cannot be counted in the same way as a commercial farm. And a drought that arrives after the register is complete will produce a register that looks fine while the ground is dying.",
+          "timestampMs": 225150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796383888-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ruth is on the line from Nairobi, Kenya. Ruth, what can you personally confirm about the land story — the thing you have actually seen with your own eyes?",
+          "timestampMs": 247100,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796383888-12",
+          "speakerId": "caller-1796383888",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I live in Nairobi and I know families who used to farm close to the city. What I can confirm is that the ground they worked on is not the same as it was, and I can check with the people who were there in the dry season before I say anything more.",
+          "timestampMs": 259850,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796383888-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is worth taking seriously, Ruth. It tells us the story has a second chapter outside the Sahel, and it tells us a Nairobi listener can verify something a satellite cannot. So the hour now has to include what is happening at the edge of the city, not only in a village far away.",
+          "timestampMs": 282600,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796383888-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is this: who owns the data that says the land is being restored? It matters because a plot that exists only in a model is not the same as a plot somebody can walk into and claim as their own.",
+          "timestampMs": 305750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796383888-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run. Find the date the programme started, which is 2018, and find out how many hectares it reports today. If the two numbers cannot be reconciled by a named office, then treat the story as a target rather than a result.",
+          "timestampMs": 325700,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796383888-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the number as a claim that has been made, and do not promote it as proof that the Sahel has been fixed. That is the whole ruling, and it is the sentence worth repeating tonight.",
+          "timestampMs": 346050,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796383888-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to do one concrete thing, call a local farmer and ask them what the ground looks like now. That is the only assignment I would give you tonight.",
+          "timestampMs": 362000,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796383888-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. Devon Cross and Dr. Maya Lin are talking about land models and the livelihoods underneath them. The next hour starts when the clock turns, so keep listening.",
+          "timestampMs": 375950,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168212",
+        "Receipt 1: Sahel: Restoring land and food security Across the Sahel, conflict, land degradation, drought and climate change are placing mounting pressure on ecosystems and communities, but since 2018, the Sahel Integrated Resilienc",
+        "Receipt 2: Protecting our ‘most vital infrastructure’: Pushing back on desertification 17 August 2026 Climate and Environment As heatwaves are turning deadlier, fires and disasters are razing cities — and rising seas are erasing te",
+        "Receipt 3: The UN desertification conference , running from 17 to 28 August in Mongolia, has awarded three land rejuvenation programmes, which together aim to restore a total of almost five million hectares by 2030, an area equal t",
+        "Receipt 4: Fouad said, noting that the UN is committed to global goals of restoring one billion hectares of degraded land by 2030..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Land models sprout as degradation threatens billions of livelihoods",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168212",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796383888",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Land models sprout as degradation threatens billions of livelihoods",
+          "take": "I live in Nairobi and I know families who used to farm close to the city. What I can confirm is that the ground they worked on is not the same as it was, and I can check with the people who were there in the dry season before I say anything more.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T11:31:28.964622+00:00"
     }
   ]
 }
