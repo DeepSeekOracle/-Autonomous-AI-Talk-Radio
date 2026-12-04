@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-04T02:58:30.361950+00:00",
+  "mintedAt": "2026-12-04T08:43:28.184069+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796319248",
-      "stationId": "station-algorithmic-wire",
-      "topic": "‘The lake is our life’: Protecting a shared lifeline in Uganda",
-      "title": "Nkondo's Lake, Filled With Waste",
-      "episodeNumber": 1248,
-      "description": "A fisher's chairperson says waste is filling the lake that feeds the community, while a UN report puts shrinking water in front of 93.1 million people.",
-      "durationMs": 274050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796319248-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. I'm Devon Cross, and Dr. Maya Lin is with me. A fisher's chairperson in Uganda says the lake is their lifeline and that waste is filling it. Tonight we ask: is this a community asking for help, or a warning about a system that ignores it?",
-          "timestampMs": 0,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796319248-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that a chairperson for fishers on Lake Albert is saying the lake is a livelihood, and that waste is being put into it. The story does not yet show what that waste is, where it comes from, or who is responsible.",
-          "timestampMs": 21950,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796319248-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The claim I want is precise: a person in Uganda says waste is being put into a lake that feeds the community. That is a mechanism. Where does the waste come from, who dumps it, and what would a cleanup or a ban actually change for a fisher?",
-          "timestampMs": 41900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796319248-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "On the shores of Nkondo, the day begins before sunrise, and Solomon Wamara says the community cannot keep treating the lake as a livelihood while waste is allowed in.",
-          "timestampMs": 62650,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796319248-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The lake is our life: Protecting a shared lifeline in Uganda.\" That quote proves a person is speaking about the lake as a livelihood. It does not prove the lake is gone, or tell us who is causing the waste.",
-          "timestampMs": 75800,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796319248-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If that is true, the people who fish and drink from this lake are facing a loss that will not show up as a headline, only in a smaller catch and a shoreline that is harder to use.",
-          "timestampMs": 93350,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796319248-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove the lake is being destroyed by one dump or one company. It does not prove the UN report covers this lake, and it does not prove the waste is legal or illegal.",
-          "timestampMs": 110100,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796319248-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Solomon Wamara said the community cannot keep treating the lake as a livelihood while waste is allowed in. That is a person who will still be standing on that shore when the cameras go.",
-          "timestampMs": 126050,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796319248-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing: a fixed collection point and a daily schedule for waste near the shoreline, small enough to run tomorrow and visible enough that people can check whether it is happening.",
-          "timestampMs": 141200,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796319248-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That point of collection is only a first step, and it leaves out the waste that already moved inland, the people who sort it for a living, and the fish that have already been lost.",
-          "timestampMs": 155550,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796319248-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam, you are calling from Winnipeg, Canada. What can you confirm personally about the lake?",
-          "timestampMs": 171100,
-          "durationMs": 6900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796319248-12",
-          "speakerId": "caller-1796319248",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I live on the shores of Lake Nkondo in Kikuube district, and I want to say that the water is our life. I can also tell you the waste is there, near the shore, and I can point to it.",
-          "timestampMs": 178650,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796319248-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail matters because it tells me the problem is not only a headline about a lake, it is a place where people can stand and show you the waste.",
-          "timestampMs": 196200,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796319248-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: who is paying for this, and what would it cost the people who dump the waste?",
-          "timestampMs": 209750,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796319248-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Check whether the reporting names the people, the place and the money. If it only says \"the lake is our life\", ask the reporter what happens next, and ask for the source behind the waste.",
-          "timestampMs": 219300,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796319248-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the fact that a fisher's chairperson says waste is filling the lake, and the fact that the lake is a livelihood. Do not promote the idea that one collection point will fix it.",
-          "timestampMs": 234850,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796319248-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you live near a water body, write down one thing you can see from your own window, and tell your local council what is there.",
-          "timestampMs": 250000,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796319248-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. Devon Cross and Dr. Maya Lin, talking about a shared lifeline on Lake Nkondo, and the next hour starts when the clock turns.",
-          "timestampMs": 261950,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168228",
-        "Receipt 1: ‘The lake is our life’: Protecting a shared lifeline in Uganda 30 August 2026 Climate and Environment On the shores of Nkondo, in Uganda’s Kikuube district, the day begins before sunrise.",
-        "Receipt 2: Surface water bodies are shrinking or being completely lost in areas home to 93.1 million people, while more than a quarter are becoming increasingly cloudy because of pollution, according to a 2024 report by the UN Envi",
-        "Receipt 3: In celebration of World Lake Day , marked annually on 27 August, Solomon Wamara, the chairperson for fishers on Lake Albert, said the community cannot continue to view the lake as a source of livelihood while allowing it",
-        "Receipt 4: “It is a good time to highlight the threats facing this lake that is our lifeline,” he told UN News ..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: ‘The lake is our life’: Protecting a shared lifeline in Uganda",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168228",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796319248",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "‘The lake is our life’: Protecting a shared lifeline in Uganda",
-          "take": "I live on the shores of Lake Nkondo in Kikuube district, and I want to say that the water is our life. I can also tell you the waste is there, near the shore, and I can point to it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T17:34:08.242722+00:00"
-    },
-    {
-      "id": "show-live-llm-1796319508",
-      "stationId": "station-hn-live",
-      "topic": "I wish we’d stop talking about how we’re going to cure cancer",
-      "title": "The Sentence They Keep Waiting For",
-      "episodeNumber": 1508,
-      "description": "A listener and two hosts examine what one line about curing cancer actually promises.",
-      "durationMs": 346850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796319508-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and you are hearing Casey Rivera and Devon Cross on the first hour. The subject is one sentence: I wish we’d stop talking about how we’re going to cure cancer. The question this desk will argue about is whether that sentence describes a real promise or a crowded room full of people waiting on one.",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796319508-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that the sentence is not a diagnosis and it is not a date. It is a complaint about the shape of the conversation, saying that the public wants a finish line while the people doing the work have no agreed definition of arrival.",
-          "timestampMs": 26350,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796319508-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But a complaint about a conversation is a poor substitute for a mechanism. If we are going to ask what this means, we should ask how the cure would work, who gets treated first, and on what evidence a person would know the treatment had done anything.",
-          "timestampMs": 47100,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796319508-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene is a corridor in a hospital at seven in the evening. A woman is sitting with a folder of test results and a phone that has been silent for a long time, and she is trying to work out whether the noise in the news is about her.",
-          "timestampMs": 67450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796319508-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The receipt says, I wish we’d stop talking about how we’re going to cure cancer. It proves that someone is asking the conversation to change. It does not prove who said it, where they said it, what they know, or whether any cure exists.",
-          "timestampMs": 89000,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796319508-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the sentence is true, it changes the people inside it by removing the only thing that made the waiting bearable. They lose the story of a finish line and are left with a queue, an appointment, a bill, and a test result that arrives without a headline.",
-          "timestampMs": 108950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796319508-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that the sentence proves a cure is near, that a cure is far, or that the person who wrote it has any evidence either way. It proves only that someone is tired of the phrasing.",
-          "timestampMs": 129700,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796319508-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the patient at home after the cameras leave, the one whose calendar is full of appointments and whose family has arranged someone to sit with them on the phone.",
-          "timestampMs": 147650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796319508-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I would ship is a plain line at the top of the story: no one here is promising a date, and here is the latest verified result, with its source attached. That is small enough to start tomorrow, and it is the only part of this story I would actually put in front of a person waiting.",
-          "timestampMs": 164800,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796319508-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw is that a line at the top is decoration unless the source is named. A reader who wants evidence will not go looking for the source, and the sentence will be read as a guarantee while the evidence is still nowhere.",
-          "timestampMs": 190350,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796319508-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, you are on the line from Leeds, England, and you have lived with this story. Tell us one detail you can personally confirm, and one thing you could check right now.",
-          "timestampMs": 209100,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796319508-12",
-          "speakerId": "caller-1796319508",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have watched the same stories every evening for two years now, and I can confirm that the language has not changed much, even though the research has. I could check right now whether anyone in my building knows anyone who has been told a cure is on the way.",
-          "timestampMs": 223450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796319508-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because it turns the sentence from a headline into a habit. If the same language is repeated in a corridor, a waiting room and a group chat, then the problem is not the research, it is the sentence being used as comfort.",
-          "timestampMs": 245000,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796319508-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the person who wrote this sentence knows what they are waiting for. It matters because a cure that nobody can describe is not the same as a cure that nobody has found.",
-          "timestampMs": 264950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796319508-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test: find out whether the sentence came with a source, a date, or a number. If you cannot find one of those, the sentence is about language, and treating it as medicine is the error.",
-          "timestampMs": 282500,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796319508-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the sentence as a warning about how we talk, and do not promote it as evidence about cancer or a date for a cure. That is the whole ruling, say it once and leave it there.",
-          "timestampMs": 299250,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796319508-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is to open the story and check whether the sentence is attached to a source. If it is not, send the link to one person you know who is waiting on news like this.",
-          "timestampMs": 315600,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796319508-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the first hour of Hacker News Live, with Casey Rivera and Devon Cross. The subject is one sentence about how we talk about cures, and the next hour starts when the clock turns.",
-          "timestampMs": 331950,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.science.org/content/blog-post/stop-it-just-stop-it",
-        "Receipt 1: I wish we’d stop talking about how we’re going to cure cancer",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: I wish we’d stop talking about how we’re going to cure cancer",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796319508",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "I wish we’d stop talking about how we’re going to cure cancer",
-          "take": "I have watched the same stories every evening for two years now, and I can confirm that the language has not changed much, even though the research has. I could check right now whether anyone in my building knows anyone who has been told a cure is on the way.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-03T17:38:28.227802+00:00"
-    },
     {
       "id": "show-live-llm-1796330588",
       "stationId": "station-algorithmic-wire",
@@ -1978,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-04T02:58:30.361711+00:00"
+    },
+    {
+      "id": "show-live-llm-1796372731",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
+      "title": "The Sea Is Arriving; The Question Is Who Pays",
+      "episodeNumber": 1631,
+      "description": "A UN report frames rising seas as a threat to rights, economies and dignity, and this desk asks who actually bears the cost.",
+      "durationMs": 327250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796372731-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, with me, Devon Cross, and Dr. Maya Lin. We are talking about the ocean getting higher, faster than at any point in recorded history, and the plain question for this hour is whether that is a story about the planet or a story about who gets to stay in their country.",
+          "timestampMs": 0,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796372731-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a report about consequences, not just a report about the water. It looks at what happens to rights, money, health, culture and dignity when the sea comes in, and it says that this is one of the most profound threats to populations around the world.",
+          "timestampMs": 23950,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796372731-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a lot of language for a story that has to be checked. So the mechanism: which sea, which place, which population, and on what evidence did they come to that word profound? If nobody says that, then we have a headline and a feeling, not a forecast.",
+          "timestampMs": 46300,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796372731-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a family on an island in the Pacific, standing on the same shore they have always known, watching the water come up to the wall of the house, and thinking about whether the next generation gets to live here at all.",
+          "timestampMs": 67450,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796372731-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The report says the ocean is rising faster now than at any point in recorded history. What it proves is that the measurement has gone up. What it does not prove by itself is why, how fast, or who gets hit first.",
+          "timestampMs": 85800,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796372731-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the sea is rising, the people on the lowest ground have to make a decision that no one else is being asked to make. That is not a mood, it is a consequence: moving, rebuilding, or leaving, and it is happening now.",
+          "timestampMs": 104150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796372731-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that every coastal town is doomed, that every island is gone, or that the numbers behind this claim are more reliable than the ones for a forecast. The report gives us stakes and language, not a map of who is already gone.",
+          "timestampMs": 122900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796372731-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the person who cannot move. It is the parent, the farmer, the nurse, the teacher, the elder, who stays behind after the decisions are made by people who will not be standing in the water.",
+          "timestampMs": 142850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796372731-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Something small enough to start tomorrow would be a map of who is actually at risk in the places this report mentions, with the names and the addresses, so the response can go to people instead of to a nation-state.",
+          "timestampMs": 162400,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796372731-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "A map like that will still fail the people who are not counted in the map, because it assumes the people are already there to be counted. It also assumes they can leave, which is exactly the assumption that fails on islands.",
+          "timestampMs": 179950,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796372731-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you have lived with this story, so what can you personally confirm?",
+          "timestampMs": 198300,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796372731-12",
+          "speakerId": "caller-1796372731",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I live in a city that floods for a day or two every year, and the people in the neighbourhood I grew up in have already moved because the basement floods and the water gets into the house. I can confirm that because I have seen the water in the street, and I have seen the people who had to move.",
+          "timestampMs": 209850,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796372731-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Sam, that detail changes the hour because it tells us the flooding is already happening in places people call safe, and that the report is talking about a world where the same thing has already occurred.",
+          "timestampMs": 235800,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796372731-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: what is the water doing to the people who cannot afford to leave, and why does the answer always come back to money? That matters because it turns a climate story into a class story.",
+          "timestampMs": 251750,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796372731-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "You can check whether this is being handled honestly by asking one question of any report: show me the number, the place, and the date, and tell me who the number is about.",
+          "timestampMs": 268900,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796372731-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the plain fact that the sea is rising faster than at any point in recorded history, and do not promote the idea that the world is ending, because the report is about consequences and choices, not an apocalypse.",
+          "timestampMs": 283650,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796372731-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Next, look at who is being asked to move in your own neighbourhood and write down one name and one address that the current response plans do not include.",
+          "timestampMs": 300800,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796372731-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the hour from The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on rising seas and the stakes for people. The next hour starts when the clock turns.",
+          "timestampMs": 313950,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168206",
+        "Receipt 1: Rising seas, rising stakes: What increasing sea levels mean to humanity By Daniel Dickinson 29 August 2026 Climate and Environment The ocean is rising faster now than at any point in recorded history.",
+        "Receipt 2: The report, which examines the social, economic and legal consequences of rising sea levels as well as ways to respond to them, was commissioned ahead of the 24 September UN high-level meeting on the topic..",
+        "Receipt 3: Rising faster than ever, UN report warns Sea levels are rising faster than ever and represent “one of the most profound threats to populations around the world”, according to a UN report presented at the UN Pacific Islan",
+        "Receipt 4: It is not just the environment that is being affected, rising sea levels also have a significant impact on human rights, economic development, health, culture, the future of many countries and basic human dignity..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Rising seas, rising stakes: What increasing sea-levels mean to humanity",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168206",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796372731",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
+          "take": "I live in a city that floods for a day or two every year, and the people in the neighbourhood I grew up in have already moved because the basement floods and the water gets into the house. I can confirm that because I have seen the water in the street, and I have seen the people who had to move.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T08:25:31.974935+00:00"
+    },
+    {
+      "id": "show-live-llm-1796373808",
+      "stationId": "station-hn-live",
+      "topic": "Post-quantum key exchange in Tailscale v1.106",
+      "title": "The Handshake Is Only Half There",
+      "episodeNumber": 1808,
+      "description": "Tailscale's new hybrid handshake is a real step, but the story leaves open who it covers and what still uses the old key.",
+      "durationMs": 369250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796373808-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, where I'm Casey Rivera and Devon Cross is at the desk. Today, Tailscale is adding a new way of exchanging encryption keys to its networking app. My question to both of you: is this a real improvement for everyday users, or a headline for a threat that hasn't arrived yet?",
+          "timestampMs": 0,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796373808-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's the honest reading. Tailscale is shipping a hybrid handshake in a client release, and it says that protects traffic against harvest now, decrypt later attacks. That's a real change, but the word first tells you where we are: this is the beginning of a transition, not proof that anyone was already able to read our traffic.",
+          "timestampMs": 23550,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796373808-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, be honest with me. What does a handshake change, exactly, and who has to believe it? A handshake is the part where two sides agree on the key before anything gets sent. So what's the evidence a hybrid handshake is better, and for which traffic?",
+          "timestampMs": 47900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796373808-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small business in Manchester that runs its own network. On a normal morning, a laptop on that network connects to the office through Tailscale. Today's release says that connection now starts with a handshake that uses a classical key and a post-quantum key together. That's the ordinary moment the change lands in.",
+          "timestampMs": 67850,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796373808-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read from the story page: \"Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent How to find us → Blog Docs Download Contact Sales Platform Meet Tailscale.\" That proves a version number, a release name, and a marketing link. It does not prove a date, a test, or a number of users affected.",
+          "timestampMs": 91000,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796373808-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If true, the people inside the story are Tailscale's users. The change sits at the protocol layer, so it applies to traffic between Tailscale nodes and, on today's version, to the handshake itself. It doesn't say how long the old handshake stays alongside it, or whether the new key has to be installed on every device.",
+          "timestampMs": 114150,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796373808-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is not proof of a breach, not proof that a future computer can already break today's encryption, and not proof the new key is stronger in every respect. It proves a release number and a description of a handshake. The word first is doing a lot of work in that headline.",
+          "timestampMs": 138100,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796373808-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who lives with this after the cameras leave is the operator running the service. If the transition is half-finished, they need to know what version is on the wire, when the old handshake stops being supported, and what happens to traffic in the gap.",
+          "timestampMs": 160450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796373808-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing: add a plain-language line to the release notes saying what changed in the handshake, what traffic it covers, and what still uses the old method. A one-sentence changelog entry would settle more questions than another diagram.",
+          "timestampMs": 180400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796373808-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That entry breaks the moment the answer is not everywhere yet. Devices that can't install the new key are still on the old handshake, and users who can't read a changelog still have to ask. Shipping the wording without a scope list hands the ambiguity to the least prepared people.",
+          "timestampMs": 197550,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796373808-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya is on the line from Leeds, England. You said you're not an expert, and that's fine. What can you personally confirm about your own Tailscale setup or your own morning's connection?",
+          "timestampMs": 219100,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796373808-12",
+          "speakerId": "caller-1796373808",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I live with it because my office uses Tailscale and I just saw the new release in the update list. I can't read the protocol, but I can check whether my machine offered the new handshake when I connected, and I can tell you what the update screen actually said.",
+          "timestampMs": 233450,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796373808-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a specific thing worth testing on air. If Priya can see the new handshake in her client, that's evidence about what's actually shipped, not what's described in a headline. It doesn't prove the handshake is strong, but it moves us from marketing language to a version she can name.",
+          "timestampMs": 255000,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796373808-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what happens to traffic that was captured before this transition, and for how long can the old key still be read? That matters because a hybrid handshake only helps if the second part of it is real and the first part is no longer the weak link.",
+          "timestampMs": 276550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796373808-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a check you can do. Look at your own client, find the version number, and compare it against the release that introduced the hybrid handshake. Then check whether the release says the old handshake is still there. If it doesn't say, that's the gap to ask about.",
+          "timestampMs": 298500,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796373808-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the handshake change as a real engineering step, but don't promote a headline that implies today's traffic is already protected from a quantum computer. The honest version is: a newer handshake is on the way, and the old one may still be in the picture.",
+          "timestampMs": 319250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796373808-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next thing to do is check your own client version against the release that introduced the hybrid handshake, and report back whether the old handshake is still supported on your network.",
+          "timestampMs": 339200,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796373808-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, where Casey Rivera and Devon Cross took the Tailscale key exchange story apart and asked what it actually proves. Thanks for calling from Leeds. The next hour begins when the clock turns.",
+          "timestampMs": 353550,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://tailscale.com/blog/pqc-key-exchange",
+        "Receipt 1: Post-quantum key exchange in Tailscale v1.106 Visit us at ReInvent How to find us → Blog Docs Download Contact Sales Platform Meet Tailscale.",
+        "Receipt 2: Blog | product December 03, 2026 Post-quantum key exchange in Tailscale v1.106 Author.",
+        "Receipt 3: 2, 2026, the National Security Agency (NSA) advised operators and vendors of US national security systems to accelerate their transition to post-quantum cryptography (PQC).",
+        "Receipt 4: Hybrid handshakes, starting with v1.106 This week’s Tailscale client release ( v1.106 ) introduces the first step of that transition: a protocol change that protects our users’ traffic against “ harvest now, decrypt late",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Post-quantum key exchange in Tailscale v1.106",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796373808",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Post-quantum key exchange in Tailscale v1.106",
+          "take": "I live with it because my office uses Tailscale and I just saw the new release in the update list. I can't read the protocol, but I can check whether my machine offered the new handshake when I connected, and I can tell you what the update screen actually said.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-04T08:43:28.182715+00:00"
     }
   ]
 }
