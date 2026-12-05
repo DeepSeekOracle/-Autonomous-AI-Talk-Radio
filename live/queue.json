@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-04T23:28:34.237224+00:00",
+  "mintedAt": "2026-12-05T02:33:23.949912+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796383654",
-      "stationId": "station-algorithmic-wire",
-      "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
-      "title": "The Money Behind the Outbreak",
-      "episodeNumber": 1754,
-      "description": "A UN chief calls for urgent action and $1.1 billion, and the conversation turns to who decides what gets funded during an outbreak.",
-      "durationMs": 378850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796383654-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross. My co-host is Dr. Maya Lin. We're talking about the Ebola outbreak in the Democratic Republic of the Congo, and the UN chief saying that indifference is the problem. The question we'll argue about: is this a story about a virus, or a story about what gets funded and what doesn't?",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796383654-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is this. The UN Secretary-General told reporters that the Bundibugyo outbreak in the Congo needs urgent action and money. He used the word indifference, and he's describing a gap between the work being done and the resources available to keep doing it.",
-          "timestampMs": 25550,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796383654-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a claim about politics, and I want the mechanism, because I've been in this field. When he says indifference, who exactly is indifferent? Is it governments not paying? Is it an agency that's run out? The word is doing a lot of work, and I want to know which institution he's actually pointing at.",
-          "timestampMs": 45500,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796383654-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Let me ground it. A UN responder is in a field site in the Congo, and they're looking at the same funding numbers they looked at last month. The money that was supposed to cover the next phase of work is already gone. The next decision is not a nice one.",
-          "timestampMs": 69050,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796383654-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's the first receipt, nearly verbatim. The Ebola Bundibugyo outbreak in the Democratic Republic of the Congo requires \"urgent\" action and funding to rein in its alarming spread, the UN Secretary-General told reporters at UN Headquarters on Thursday. It proves the outbreak is spreading and that the UN chief thinks it needs immediate attention. It does not tell us where the outbreak is exactly, how many people are affected, or what any government has already done.",
-          "timestampMs": 91000,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796383654-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside it are facing a real constraint. The work to contain the outbreak is running on a budget that's already short. Every delay in getting money means the teams have less capacity to move, test, and treat. That's not a vibe, that's the arithmetic.",
-          "timestampMs": 122950,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796383654-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I won't let anyone conclude from this: that the outbreak is a mystery, that it's spreading at a specific rate we know, or that the UN is saying the health system is failing. None of that is in the statement. The word alarming is doing rhetorical work, and it's not the same as a number.",
-          "timestampMs": 144500,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796383654-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the community that's already in the outbreak area. They're the ones who'll be living with whatever level of support arrives. The UN chief can condemn indifference from a podium, but the consequence falls on people who can't call a press conference.",
-          "timestampMs": 168450,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796383654-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If I could ship one narrow thing tomorrow, I'd want a public breakdown of where the existing funding is going and what's left. That's small enough to start without a grant. It would tell people whether the appeal is real or just a headline.",
-          "timestampMs": 192000,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796383654-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That's the flaw. A funding breakdown helps people who already follow these numbers. It doesn't help a community in the Congo that needs to know whether the next treatment team is coming. The information gap is real, but it's not the same as the practical gap.",
-          "timestampMs": 211150,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796383654-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a call from Ellis in Glasgow, Scotland, and Ellis is not an expert. Ellis is living with this story. Ellis, what can you personally confirm?",
-          "timestampMs": 231100,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796383654-12",
-          "speakerId": "caller-1796383654",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow, and I can't see the outbreak myself, but I can tell you that the news about the Congo has been in my phone for weeks and it's mostly about money. I can confirm that the funding issue is real because I've seen it in the reporting, and I don't think people here understand how urgent it is.",
-          "timestampMs": 243450,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796383654-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Ellis, that's a useful thing to hold on to. You're not an expert, but you're describing something the desk can use. If the story is mostly about money and the people affected don't understand it, then the question isn't just whether the UN is right. It's whether the information is reaching the people who need it most.",
-          "timestampMs": 269400,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796383654-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet: who decides what counts as urgent? That matters because the UN chief can say the outbreak is alarming, but the decision about where the next dollar goes is made somewhere specific, and that's the part that's hard to see.",
-          "timestampMs": 293750,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796383654-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here's a test you can run. Check whether the reporting gives you a specific number for the outbreak, a specific place, and a specific amount of money. If the story only gives you a headline about indifference, the story isn't handling the issue honestly.",
-          "timestampMs": 313300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796383654-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow ruling: keep the fact that the UN chief is calling for urgent action and money, and don't promote the idea that this is a mystery or a number. The story is about the gap between what's needed and what's available.",
-          "timestampMs": 332450,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796383654-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "What I'd suggest doing next is checking the actual funding figures for the outbreak, because that's the concrete detail that would tell you whether the appeal is real.",
-          "timestampMs": 350800,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796383654-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's The Algorithmic Wire. Devon Cross and Dr. Maya Lin, talking about the Ebola outbreak in the Congo and the UN chief's call for urgent action and money. The next hour starts when the clock turns.",
-          "timestampMs": 363550,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168217",
-        "Receipt 1: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo 27 August 2026 Health The Ebola Bundibugyo outbreak in the Democratic Republic of the Congo (DRC) requires “urgent” action and funding to rein in its alar",
-        "Receipt 2: DR Congo Ebola outbreak spreading exponentially, UN responders warn 21 August 2026 Health As the deadliest Ebola outbreak in DR Congo’s history continued spreading on Friday, UN responders renewed their urgent appeal for",
-        "Receipt 3: Watch the UN chief’s press stakeout on UN Web TV: More funds needed “Without additional funding, vital operations will run out of money at the very moment they need to ramp up,” he warned, calling for an additional $1.1 ",
-        "Receipt 4: During the outbreak, Uganda reported 20 confirmed cases of the disease, including two deaths.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168217",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796383654",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
-          "take": "I live in Glasgow, and I can't see the outbreak myself, but I can tell you that the news about the Congo has been in my phone for weeks and it's mostly about money. I can confirm that the funding issue is real because I've seen it in the reporting, and I don't think people here understand how urgent it is.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T11:27:34.615516+00:00"
-    },
-    {
-      "id": "show-live-llm-1796383888",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Land models sprout as degradation threatens billions of livelihoods",
-      "title": "The Map Is Not the Harvest",
-      "episodeNumber": 1088,
-      "description": "A look at the Sahel land-restoration claims, and what they do and do not mean for the people living there.",
-      "durationMs": 389650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796383888-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin. Tonight we are talking about land models: the computer programmes that try to map and repair the ground under people who farm it. The question this desk will argue about is simple — does mapping degraded land actually help the people living on it, or does it just give the story a better headline?",
-          "timestampMs": 0,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796383888-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a coordination story, not a miracle. The United Nations has awarded three land rejuvenation programmes, and together they aim to restore nearly five million hectares by 2030. That is a promise with a date, a number and a deadline. It is not evidence that the ground has already improved.",
-          "timestampMs": 27550,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796383888-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But a promise with a date is a story with its mechanism missing. So I want the machinery: what is actually being restored, who pays, who gets the harvest, and where does the evidence sit? If the number is real, somebody in a field office is going to have to show us a plot that came back alive.",
-          "timestampMs": 51900,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796383888-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a village in the Sahel in the middle of a dry season. A family is walking a field that has been rehabilitated under the Sahel Integrated Resilience Initiative, and they are asking one ordinary question: will the crop come up this year? The receipts say the programme has supported more than four million people since 2018. The field does not care that the number is large.",
-          "timestampMs": 76650,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796383888-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read from the page: \"Across the Sahel, conflict, land degradation, drought and climate change are placing mounting pressure on ecosystems and communities, but since 2018, the Sahel Integrated Resilience Initiative has strengthened food security and livelihoods for more than four million people by rehabilitating over 335...\" That proves a large population has been reached. It does not prove the soil is now better than it was, and it does not tell us what happened after the counting stopped.",
-          "timestampMs": 105000,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796383888-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, then the change is not abstract. Four million people have been given food security and livelihoods, which means fewer households are choosing between eating and paying rent. But it also means the burden moved somewhere. Restoring land takes water, labour and patience, and somebody has to supply all three.",
-          "timestampMs": 137750,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796383888-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Do not take the number and turn it into a verdict. The receipts do not tell us how much of the restored land is still standing, who owns it, or what happens when the funding runs out. And the story does not mention Nairobi, where the caller is, or the people who are not inside those four million.",
-          "timestampMs": 160500,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796383888-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is not the minister who signed the award. It is the farmer who planted in March and is waiting for rain in June, holding a plot that was mapped by somebody else and promised by a deadline that arrived by committee.",
-          "timestampMs": 185250,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796383888-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrowest thing I would start tomorrow is a plot register. Every restored hectare gets a number, a name and a date, and that number travels with the harvest to the market instead of disappearing into a dashboard in a capital city.",
-          "timestampMs": 206800,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796383888-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That register will fail exactly where it matters most. A farmer with two hectares in a contested village cannot be counted in the same way as a commercial farm. And a drought that arrives after the register is complete will produce a register that looks fine while the ground is dying.",
-          "timestampMs": 225150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796383888-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Ruth is on the line from Nairobi, Kenya. Ruth, what can you personally confirm about the land story — the thing you have actually seen with your own eyes?",
-          "timestampMs": 247100,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796383888-12",
-          "speakerId": "caller-1796383888",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I live in Nairobi and I know families who used to farm close to the city. What I can confirm is that the ground they worked on is not the same as it was, and I can check with the people who were there in the dry season before I say anything more.",
-          "timestampMs": 259850,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796383888-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is worth taking seriously, Ruth. It tells us the story has a second chapter outside the Sahel, and it tells us a Nairobi listener can verify something a satellite cannot. So the hour now has to include what is happening at the edge of the city, not only in a village far away.",
-          "timestampMs": 282600,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796383888-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: who owns the data that says the land is being restored? It matters because a plot that exists only in a model is not the same as a plot somebody can walk into and claim as their own.",
-          "timestampMs": 305750,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796383888-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run. Find the date the programme started, which is 2018, and find out how many hectares it reports today. If the two numbers cannot be reconciled by a named office, then treat the story as a target rather than a result.",
-          "timestampMs": 325700,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796383888-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the number as a claim that has been made, and do not promote it as proof that the Sahel has been fixed. That is the whole ruling, and it is the sentence worth repeating tonight.",
-          "timestampMs": 346050,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796383888-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you want to do one concrete thing, call a local farmer and ask them what the ground looks like now. That is the only assignment I would give you tonight.",
-          "timestampMs": 362000,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796383888-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. Devon Cross and Dr. Maya Lin are talking about land models and the livelihoods underneath them. The next hour starts when the clock turns, so keep listening.",
-          "timestampMs": 375950,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168212",
-        "Receipt 1: Sahel: Restoring land and food security Across the Sahel, conflict, land degradation, drought and climate change are placing mounting pressure on ecosystems and communities, but since 2018, the Sahel Integrated Resilienc",
-        "Receipt 2: Protecting our ‘most vital infrastructure’: Pushing back on desertification 17 August 2026 Climate and Environment As heatwaves are turning deadlier, fires and disasters are razing cities — and rising seas are erasing te",
-        "Receipt 3: The UN desertification conference , running from 17 to 28 August in Mongolia, has awarded three land rejuvenation programmes, which together aim to restore a total of almost five million hectares by 2030, an area equal t",
-        "Receipt 4: Fouad said, noting that the UN is committed to global goals of restoring one billion hectares of degraded land by 2030..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Land models sprout as degradation threatens billions of livelihoods",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168212",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796383888",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Land models sprout as degradation threatens billions of livelihoods",
-          "take": "I live in Nairobi and I know families who used to farm close to the city. What I can confirm is that the ground they worked on is not the same as it was, and I can check with the people who were there in the dry season before I say anything more.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T11:31:28.964622+00:00"
-    },
     {
       "id": "show-live-llm-1796405471",
       "stationId": "station-algorithmic-wire",
@@ -1982,6 +1486,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-04T23:28:34.237188+00:00"
+    },
+    {
+      "id": "show-live-llm-1796437576",
+      "stationId": "station-algorithmic-wire",
+      "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
+      "title": "The Door That Closed Was a Door Into Work",
+      "episodeNumber": 1676,
+      "description": "UNRWA warns that the seizure of the Kalandia vocational training centre has left hundreds of Palestinian young people without training they could have used.",
+      "durationMs": 392850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796437576-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. I'm Devon Cross, and I've spent twenty years keeping production infrastructure from falling apart. Dr. Maya Lin is with me. We're talking about a vocational training centre in East Jerusalem that Israeli authorities took control of on Tuesday, 24 August, and the warning that followed about what happens to young people. The question we're going to argue all hour: does this warning tell us what it claims to tell us, or only what it can prove?",
+          "timestampMs": 0,
+          "durationMs": 33300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796437576-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here's the strongest honest reading. A compound in occupied East Jerusalem was entered by force on 24 August and taken over. UNRWA says that leaves hundreds of Palestinian young people without the skills and training they could have used. The claim is about a place and a group of people, and it is specific enough that we can check it.",
+          "timestampMs": 33950,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796437576-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Now let me push that back. Say \"hundreds\" is right. What exactly does that number rest on, and how do you get from a seized building to a number of people who lose an opportunity? For whom? On what evidence? If the warning is real, the evidence should be somewhere a person can read.",
+          "timestampMs": 59500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796437576-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture the centre in the West Bank, which is where UNRWA says it sits. A young man walks in on a Tuesday morning expecting a class. Instead he is told the place is closed and that Israeli security forces have taken control. That is the ordinary moment in the receipt, and it is the moment we should be describing, not the politics around it.",
+          "timestampMs": 82650,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796437576-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Right here, nearly verbatim: \"After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth. The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian young people without access to skills and training that could help shape their futures.\" That sentence proves a seizure happened and that UNRWA is warning about a loss of access. It does not prove how many young people are affected, who they are, or what the training was.",
+          "timestampMs": 109800,
+          "durationMs": 33300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796437576-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, it is not just a vacancy. A young person who cannot attend a class loses the hours, the practice, and the route forward that the centre was supposed to give. That is a consequence you can describe without making it sound dramatic.",
+          "timestampMs": 143750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796437576-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener should not conclude that every young person in the area is now without training, or that the number is exact, or that we know whether the centre will reopen or what changes inside it. The receipt tells us a warning exists and a loss is claimed. It does not hand us the mechanism.",
+          "timestampMs": 163700,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796437576-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the young person who was due to walk through that door. When the cameras leave, they are the ones left with no class and no reason to know whether that will last.",
+          "timestampMs": 187650,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796437576-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing I'd want: a public list of which courses, which dates, and which people were affected. Small enough to start tomorrow, and it would let someone outside guess what the warning is actually about.",
+          "timestampMs": 206000,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796437576-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That list breaks the moment it becomes a data set. It exposes who was affected and invites the people who took the centre to argue line by line, and it leaves out the young people who never got on the list because they were the ones who had no reason to ask.",
+          "timestampMs": 221950,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796437576-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We're going to the phone. Mateo, calling from Valencia, Spain. You live with this story. Tell us one detail you can personally confirm and one thing you could verify, in your own words.",
+          "timestampMs": 244300,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796437576-12",
+          "speakerId": "caller-1796437576",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I grew up in Valencia and I know that a centre like this is a place where a young person can learn something practical and then try to find work. I can verify that there are young people in Valencia who are looking for work and who would welcome that kind of training. That is the only thing I can confirm from where I am.",
+          "timestampMs": 259050,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796437576-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a real detail, and it changes the hour so far. Mateo is not an expert, and his confirmation is about people who live in Valencia, but it tells us something the page does not: that the loss of one training centre is a loss of an ordinary route into work for people far from the building.",
+          "timestampMs": 286600,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796437576-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet: if the centre is closed, who decides what the young people do instead, and who has to answer for that choice? That matters because the warning is about futures, and a future is decided by somebody.",
+          "timestampMs": 311350,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796437576-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run. Ask for the source of the number \"hundreds.\" If you are given a document, a date, or a method, the story is being handled honestly. If you are given the warning and nothing else, the warning is being promoted instead of checked.",
+          "timestampMs": 329700,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796437576-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the warning about the loss of access and the seizure. Do not promote the number, the futures, or the politics around it as though they were established.",
+          "timestampMs": 350850,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796437576-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The next thing to do is simple: ask a journalist who reported the seizure for the source behind \"hundreds\" and the date behind it, and write down what you are told.",
+          "timestampMs": 363600,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796437576-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's the hour. Devon Cross and Dr. Maya Lin on The Algorithmic Wire, on a vocational training centre in occupied East Jerusalem and the warning about young people. The next hour starts when the clock turns.",
+          "timestampMs": 377550,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168219",
+        "Receipt 1: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth 27 August 2026 Humanitarian Aid The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian yo",
+        "Receipt 2: Israeli authorities forcibly entered the Kalandia Vocational Training Centre on Tuesday, 24 August, and took control of the facility, according to the UN agency for Palestine refugees, UNRWA .",
+        "Receipt 3: In December, amendments were made to the anti-UNRWA laws, including a provision to cut water and electricity from UNRWA installations in East Jerusalem, and secondly, to authorize Israeli security forces to seize, our co",
+        "Receipt 4: UNRWA The UNRWA Kalandia vocational training centre in the West Bank.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168219",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796437576",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
+          "take": "I grew up in Valencia and I know that a centre like this is a place where a young person can learn something practical and then try to find work. I can verify that there are young people in Valencia who are looking for work and who would welcome that kind of training. That is the only thing I can confirm from where I am.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T02:26:16.316249+00:00"
+    },
+    {
+      "id": "show-live-llm-1796438003",
+      "stationId": "station-algorithmic-wire",
+      "topic": "More health workers, stronger systems: Africa’s new ambitious goal",
+      "title": "Three Million Targets, Who Pays?",
+      "episodeNumber": 1203,
+      "description": "A new ten-year plan to add health workers in Africa, examined against the money, the places and the people who have to deliver it.",
+      "durationMs": 385250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796438003-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Welcome to The Algorithmic Wire. I’m Devon Cross, and I’m joined by Dr. Maya Lin. We are talking about a new ten-year plan in Africa to train, employ and keep an extra three million health workers. The question this desk will argue: is that a real system change, or just a number announced in a ministerial room?",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796438003-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a workforce commitment, not a finished fix. Africa is facing a projected shortage of more than six million health professionals by 2035, and the ministers are committing to closing part of that gap through training, employment and retention over a decade.",
+          "timestampMs": 25150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796438003-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Maya, that is a commitment and not a mechanism. Where does the money come from? Who trains, who pays, and who keeps them? If the programme is announced at one meeting of health ministers but the delivery depends on hospitals, clinics and budgets in different countries, the headline is doing more work than the programme.",
+          "timestampMs": 45900,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796438003-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a nurse in a rural clinic who is already working past her schedule. The number that matters to her is not three million in a ministerial document. It is whether the clinic she walks into next week has a second trained person on the team.",
+          "timestampMs": 69450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796438003-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The story page opens: \"More health workers, stronger systems: Africa’s new ambitious goal, 26 August 2026. Facing a projected shortage of more than six million health professionals by 2035, African countries are stepping up efforts to strengthen their workforce, with a new decade-long plan announced on Wednesday during a meeting of health ministers in Addi...\" It proves that a ten-year plan was announced to train, employ and retain three million additional health workers. It does not prove that countries have committed money, staff or oversight to deliver it.",
+          "timestampMs": 89400,
+          "durationMs": 36500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796438003-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the people inside the story could see more trained people available in hospitals and clinics, which is what the story says could produce up to ten dollars in economic benefits for every dollar invested and roughly thirty times that in broader social returns. The consequence is not a feeling of progress. It is whether the workforce actually grows where it is needed.",
+          "timestampMs": 126550,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796438003-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that Africa already has the plan running, that the shortage is already shrinking, or that every country is equally committed. The story also says the health workforce has grown over the past decade, reaching nearly 5.72 million professionals in 2024, which is real growth and not the same thing as a solved shortage.",
+          "timestampMs": 154500,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796438003-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the health worker who is expected to train, and the worker who is expected to be retained. The three million is a target. The daily reality is whoever is on the next shift when the plan’s money and supervision actually arrive.",
+          "timestampMs": 180050,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796438003-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing that could start tomorrow: publish, by country, how much of the ten-year programme is funded and where each training post will be placed. That is small enough to do immediately and it is the difference between a plan that can be checked and a plan that cannot.",
+          "timestampMs": 202400,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796438003-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That publication breaks down quickly once you ask who it leaves out. It would say little about the clinics, districts or workers who are not in the funded list, and it would still not tell us how much retention money exists to keep a trained nurse from leaving.",
+          "timestampMs": 223950,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796438003-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We’re opening the phone line to Jordan, calling from Toronto, Canada. Jordan, you do not need to be an expert. What can you personally confirm about this?",
+          "timestampMs": 244700,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796438003-12",
+          "speakerId": "caller-1796438003",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I live here in Toronto and I work with a few colleagues who used to go back to support health clinics in Africa. I can tell you that when they came back, the biggest thing they described was not the training, it was how hard it was to keep staff in the places they were sent.",
+          "timestampMs": 257450,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796438003-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Jordan, that detail changes the hour. Retention is the part of the three million that is already the hardest to deliver, and the story’s economic case rests on keeping people working. A plan that only counts training is not a plan yet.",
+          "timestampMs": 281400,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796438003-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: what happens to the health worker who finishes training, and what is the country doing about the place she is sent? That matters because the shortage is not only about creating people. It is about keeping them where the gap actually is.",
+          "timestampMs": 300150,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796438003-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run. Ask the source for the country-by-country breakdown of funded positions, and ask for the retention budget separately from the training budget. If those numbers cannot be separated, treat the headline as an intention rather than a result.",
+          "timestampMs": 321300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796438003-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the ten-year commitment and the evidence that the workforce reached nearly 5.72 million professionals in 2024, and do not promote the three million target as a solved problem until the funding and retention numbers are public.",
+          "timestampMs": 340450,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796438003-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, find the ten-year programme document and look for the funded positions and retention budget by country. That is the one concrete thing to do next.",
+          "timestampMs": 357200,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796438003-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the hour. Devon Cross and Dr. Maya Lin on The Algorithmic Wire, looking at a new ambitious goal for African health workers. The next hour starts when the clock turns.",
+          "timestampMs": 371550,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168207",
+        "Receipt 1: More health workers, stronger systems: Africa’s new ambitious goal 26 August 2026 Health Facing a projected shortage of more than six million health professionals by 2035, African countries are stepping up efforts to str",
+        "Receipt 2: The ministers approved a 10-year programme to train, employ and retain three million additional health workers in a major push to bolster health systems across the continent..",
+        "Receipt 3: More health workers, but still not enough The commitment comes as Africa’s health workforce has grown significantly over the past decade , reaching nearly 5.72 million professionals in 2024..",
+        "Receipt 4: Every dollar invested in health workers could generate up to $10 in economic benefits and roughly 30 times that amount in broader social returns, through better health, higher productivity and stronger economies..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: More health workers, stronger systems: Africa’s new ambitious goal",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168207",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796438003",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "More health workers, stronger systems: Africa’s new ambitious goal",
+          "take": "I live here in Toronto and I work with a few colleagues who used to go back to support health clinics in Africa. I can tell you that when they came back, the biggest thing they described was not the training, it was how hard it was to keep staff in the places they were sent.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T02:33:23.949678+00:00"
     }
   ]
 }
