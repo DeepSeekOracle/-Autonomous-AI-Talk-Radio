@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-05T08:34:16.736953+00:00",
+  "mintedAt": "2026-12-05T11:41:32.966571+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796426854",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
-      "title": "The Hills Are Not Safe Anymore",
-      "episodeNumber": 1754,
-      "description": "A report on how gang violence in Haiti is moving from the capital to new communities, and why the cost falls on the people who stay.",
-      "durationMs": 350050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796426854-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me, and we are talking about Haiti and the fight over gang violence in the capital. The question for this desk is simple and sharp: when pressure concentrates in one place, who really pays for the result, and on what evidence can anyone say that.",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796426854-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is not a story of progress in one area and retreat in another. It is a story about a population being moved, because the violence is being redistributed rather than resolved, and the source says plainly that gangs are seeking new territory and revenue.",
-          "timestampMs": 25550,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796426854-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, I want the mechanism. If the operations are working, where would you expect the pressure to show up, and who is supposed to be watching for it? The receipts do not tell us whether anyone is monitoring the movement of these people, and I would rather hear that than accept a clean map.",
-          "timestampMs": 47100,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796426854-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The concrete image is Kenscoff, a farming community in the hills above the capital. The source says the killings began late Sunday, when armed men descended and set homes ablaze and attacked residents. That is one ordinary moment, and it is the moment the whole argument should be measured against.",
-          "timestampMs": 70250,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796426854-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the first receipt, read almost word for word. Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere. It says nothing about how many operations were run, who ordered them, or whether anyone is counting the people who moved. It proves a shift, and it does not prove a strategy.",
-          "timestampMs": 91800,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796426854-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, then the people inside the story are not choosing where the danger is. They are being pushed from one hillside to another, and the people who live there are the ones who have to learn the new geography of the threat.",
-          "timestampMs": 115750,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796426854-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that the government is winning, or that the gangs have been defeated in the capital. The receipts describe killings, not outcomes, and about forty per cent of the casualties occurred during security operations against gangs. That is a cost, not a verdict.",
-          "timestampMs": 135300,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796426854-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the resident of a farming community in the hills, who now has to figure out whether the road is still safe, whether the market is still there, and whether the people they knew are still nearby.",
-          "timestampMs": 156050,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796426854-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One small thing I would ship is a public map of where the reported casualties and the reported security operations have occurred, so that a listener can see the shift rather than infer it from a sentence on a page.",
-          "timestampMs": 177600,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796426854-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That map breaks the moment the movement becomes hidden. It also leaves out the people who are not counted in the casualty figures, and it cannot show whether a community was evacuated, attacked again, or simply abandoned in the gap between two operations.",
-          "timestampMs": 195150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796426854-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Mateo is calling from Valencia, Spain, and he lives with this story. Mateo, what can you personally confirm, and what cannot you verify from where you are?",
-          "timestampMs": 213900,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796426854-12",
-          "speakerId": "caller-1796426854",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I live in Valencia, and I cannot stand on the hillside in Haiti, but I follow the reports there every day. What I can say is that the violence is not a single event in the capital, and that the people in the hills are being pushed somewhere else.",
-          "timestampMs": 226250,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796426854-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a serious detail, Mateo. It means the story is not about a place that is finished with the problem, but about a problem that is being carried into new places, which is exactly what the receipts describe.",
-          "timestampMs": 247400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796426854-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is whether anyone is counting the people who moved, and if so, where they went. That matters because if the answer is no, then the pressure is being measured in the wrong unit, and the people disappearing from one hillside are invisible in the other.",
-          "timestampMs": 264550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796426854-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself: if the story were true, would the same source also tell you who was in the hills before, who went where, and what happened after the attacks? If it does not, the story is describing movement, not a strategy.",
-          "timestampMs": 286500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796426854-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the report that describes the shift and the casualties, and do not promote any claim that the capital has been secured, because the receipts support neither the first nor the second.",
-          "timestampMs": 306850,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796426854-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you want to check this yourself, look for the casualty breakdown and the dates of the attacks, and ask whether the source has named the places where people went after the violence moved.",
-          "timestampMs": 321200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796426854-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on the fight against gangs in Haiti and the violence spreading elsewhere. The next hour starts when the clock turns.",
-          "timestampMs": 336350,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168203",
-        "Receipt 1: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere 25 August 2026 Peace and Security The killings in Kenscoff began late Sunday, when armed men descended on the farming community in the",
-        "Receipt 2: More than half of the casualties were attributed to gangs, while about 40 per cent occurred during security operations against them and 5 per cent were linked to self-defense groups and vigilantes..",
-        "Receipt 3: Haiti’s gangs are adapting to pressure, seeking new territory and revenue, while the methods used against them are themselves creating risks for civilians..",
-        "Receipt 4: ‘Wanton, intentional infliction of incredible pain’ by gangs in Haiti 6 August 2026 Peace and Security Gangs in Haiti continue to terrorise communities with the “wanton, intentional infliction of incredible pain” on peop",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168203",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796426854",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
-          "take": "I live in Valencia, and I cannot stand on the hillside in Haiti, but I follow the reports there every day. What I can say is that the violence is not a single event in the capital, and that the people in the hills are being pushed somewhere else.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T23:27:34.573458+00:00"
-    },
-    {
-      "id": "show-live-llm-1796426914",
-      "stationId": "station-algorithmic-wire",
-      "topic": "As wars spread, the global food system unravels",
-      "title": "The Farm They Had to Leave",
-      "episodeNumber": 1814,
-      "description": "A family in Somalia leaves its land when armed groups demand payment, and the story asks what that means for the global food system.",
-      "durationMs": 490450,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796426914-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross. Dr. Maya Lin is at the desk with me, and we're talking about a story about how wars are pushing the world's food system apart. The question we're going to argue about is this: when the story says the food system is unraveling, how much of that is real, and how much of that is a picture of the problem that only shows us the parts we can see?",
-          "timestampMs": 0,
-          "durationMs": 32100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796426914-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading of this story is that it is a report on a specific set of disruptions. It says that as conflicts spread, the routes through which food gets to people are getting harder to keep open, and that food is getting more expensive and less available for a large number of people. That's the claim, and it is worth taking seriously.",
-          "timestampMs": 32750,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796426914-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But let me ask for the mechanism. How does a war make food expensive? For whom does it become expensive? And on what evidence would you know that the system is actually falling apart rather than just getting crowded? I want the mechanism, not the mood.",
-          "timestampMs": 59900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796426914-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The scene I keep coming back to is the one in the story about a family with four children who left a farm in Somalia. They abandoned it after armed groups arrived and said that they would have to pay in order to keep growing things on that land. That is not an abstract statistic; it is a family making a decision about where they will live.",
-          "timestampMs": 79850,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796426914-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The first thing on the page is a family with four children who abandoned its farm in Somalia after armed groups arrived and demanded payments for the right to continue cultivating the land. What it proves is that the conditions for farming, which are supposed to be the most basic thing a country has, can be taken away by force. What it does not prove is anything about the whole food system. It is one family's experience, and it is being used as a doorway into a much larger picture.",
-          "timestampMs": 108200,
-          "durationMs": 36900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796426914-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, then for people inside the story, the cost of food rises, the ability to get food to them falls, and the decisions people make about where to live and what to grow are no longer decisions they can make freely. The consequence is that a family that could have stayed on the land had to leave, and a country that could have fed its people is now facing a much harder problem.",
-          "timestampMs": 145750,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796426914-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The careful listener must not conclude that the food system has collapsed. The story gives us a specific figure of at least 266 million people who faced acute food insecurity last year, and it gives us a figure about grain shipments through the Bosporus being down by 40 per cent from a year earlier. Those are real, and they are small in the sense that they are not the whole world. A listener should not take one family and one strait and treat them as a picture of global collapse.",
-          "timestampMs": 177700,
-          "durationMs": 36900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796426914-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the person who was on that farm. It is the family that had to decide whether to stay and pay a payment to armed groups or leave the land they had worked on for years. That decision is not going to be reported in a follow-up, and that person is going to carry it.",
-          "timestampMs": 215250,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796426914-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow practical thing I would ship is a way to check the food price figure that the story reports. It says that basic food costs have risen almost 40 per cent since February, and that is a number that a listener can check by looking at the prices of a few staples in one place and comparing them to what they were in February. That is small, it is doable, and it is a real check.",
-          "timestampMs": 244000,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796426914-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The hole in that is that a single place's prices are not a global price. The story is about a global food system, but the number in the story is about one country's food costs. If you only check one place, you are checking a fragment of the story and not the story. And the families who cannot check prices at all, because they do not have the money or the connection, are the ones left out of the check.",
-          "timestampMs": 276350,
-          "durationMs": 32900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796426914-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a caller on the line, Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm? I want you to tell me something you have actually seen or measured, not something you have read.",
-          "timestampMs": 309900,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796426914-12",
-          "speakerId": "caller-1796426914",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow and I have been watching the price of things at the shop where I go. I have kept a note of the prices of a few basic things over a couple of months, and what I can verify is that the prices have gone up. I am not an expert, but I can say that the food I buy costs more than it did a while ago.",
-          "timestampMs": 325850,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796426914-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That matters because it is the one piece of the story that is coming from someone who lives with it rather than someone who reads about it. It does not tell us the size of the problem or what has caused it, but it is a lived detail that a statistic cannot give us, and it is a detail that I want the hour to take seriously rather than dismiss as anecdote.",
-          "timestampMs": 355800,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796426914-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: when food gets more expensive, who is the one person who cannot afford it? That question matters because the story is about a global system, and the global system is made up of a lot of ordinary people who are not the people in the story and not the people being counted.",
-          "timestampMs": 386150,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796426914-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself. If the story is being handled honestly, then when you read it, you should be able to point to the specific thing that is being claimed and the specific thing that is being left out. If you can't do that, then the story is doing something to you that it has not earned.",
-          "timestampMs": 411700,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796426914-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow ruling is this: keep the specific numbers and the specific family, and do not promote the idea that the food system is falling apart, because the story gives us a picture of the problem rather than a full account of it.",
-          "timestampMs": 437650,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796426914-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing you should do is find out where the grain ships through the Bosporus and what the actual numbers are, because that is one of the few things in the story that can be checked by anyone.",
-          "timestampMs": 456400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796426914-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's the hour. I'm Devon Cross and Dr. Maya Lin is with me, and we've been looking at how wars are pushing the global food system apart. The next hour starts when the clock turns, and we will be here.",
-          "timestampMs": 473550,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168201",
-        "Receipt 1: As wars spread, the global food system unravels By Fabrice Robinet 25 August 2026 Peace and Security A family with four children abandoned its farm in Somalia after armed groups arrived and demanded payments for the righ",
-        "Receipt 2: At least 266 million people faced acute food insecurity last year , Mr.",
-        "Receipt 3: Grain shipments through the Bosporus are down 40 per cent from a year earlier, according to WFP ..",
-        "Receipt 4: Skau said, basic food costs have risen almost 40 per cent since February.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: As wars spread, the global food system unravels",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168201",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796426914",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "As wars spread, the global food system unravels",
-          "take": "I live in Glasgow and I have been watching the price of things at the shop where I go. I have kept a note of the prices of a few basic things over a couple of months, and what I can verify is that the prices have gone up. I am not an expert, but I can say that the food I buy costs more than it did a while ago.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T23:28:34.237188+00:00"
-    },
     {
       "id": "show-live-llm-1796437576",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-05T08:34:16.736908+00:00"
+    },
+    {
+      "id": "show-live-llm-1796470713",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
+      "title": "Heartbreaking, and the details still missing",
+      "episodeNumber": 1513,
+      "description": "",
+      "durationMs": 492450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796470713-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Welcome back to The Algorithmic Wire, where I'm Devon Cross, and Dr. Maya Lin joins me from the studio. Today we're talking about a report from the United Nations about Rohingya people in Myanmar, and the question we're going to argue all hour is simple: when a human rights organization calls something heartbreaking, what is actually being established and what is still only being claimed.",
+          "timestampMs": 0,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796470713-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Let me be plain about what the story is saying. The UN High Commissioner for Human Rights says Rohingya Muslims in Myanmar are suffering misery and cruelty on multiple levels across the country, and calls the whole picture heartbreaking. That is the strongest honest reading: this is an official statement about widespread human suffering, not a claim about one event or one place.",
+          "timestampMs": 27550,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796470713-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Maya, I want you to give me the mechanism, because that's where I live. If we accept \"across the country\" without a mechanism, we get a slogan rather than a story. I'd want to know what specific campaign, what specific people, and what kind of evidence is behind that statement. I'll come back to that in a minute.",
+          "timestampMs": 54300,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796470713-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Let me give you the concrete version. Picture a school that was bombed, a home that was bombed, or a camp for displaced people that was bombed, all of which the report says happened as part of a sustained military campaign. Now imagine a Rohingya family who has been forced to move at least once, and who may be among the hundreds of thousands of people the report says have been forcibly conscripted. That ordinary moment of moving again is the scene I want us to hold on to.",
+          "timestampMs": 79050,
+          "durationMs": 36500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796470713-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read to me the first thing on the page. The UN High Commissioner for Human Rights said the Rohingya people in Myanmar are \"suffering, misery, and cruelty on multiple levels and across the country that is heartbreaking.\" What that establishes is that a senior UN official is making a serious statement about widespread suffering. What it does not establish is that every Rohingya person is in danger today, or that the report has a line-by-line list of every attack it is describing.",
+          "timestampMs": 116200,
+          "durationMs": 33700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796470713-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the official statement is accurate, what changes for the people inside the story is material. Families may be forced to move, people may be detained, and the report says the military has been attacking homes, schools, and camps for displaced people. The consequence of that is that ordinary life becomes harder, and for some people it becomes a matter of survival. That is the thing I want us to take seriously.",
+          "timestampMs": 150550,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796470713-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The limit, Maya, is the thing I care most about. This story does not prove a single number is exact, and it does not prove that every Rohingya person is in immediate danger. It does not prove who the military is, precisely, or how the conflict economy is being organized. And it does not prove that the Arakan Army is innocent, because the report says that group has committed widespread abuses against the Rohingya. A careful listener should not turn this into a clean two-sided story.",
+          "timestampMs": 180900,
+          "durationMs": 35300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796470713-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is a Rohingya family, and the report suggests it may be a family that has already been displaced once. They may be among the hundreds of thousands of people the report says have been forcibly conscripted, and they may have lost homes, schools, and camps that were attacked. The outcome of this story is not a headline; it is a household that keeps living with what happened.",
+          "timestampMs": 216850,
+          "durationMs": 32900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796470713-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a narrow thing I'd actually ship. I'd want a map showing which specific regions of Rakhine and the rest of Myanmar are being described, and I'd want the report's dates attached to every claim. That would let a person see where the suffering is being reported and when, instead of accepting \"across the country\" as a vague promise.",
+          "timestampMs": 250400,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796470713-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That's a good idea, Devon, and it has a hole in it. A map only shows where the report says things happened; it doesn't tell you what is happening in a village the report never named. And the map assumes you already know the history of the Rohingya crisis, which most listeners don't. So the map helps a careful listener and does little for a person who has never heard the story before.",
+          "timestampMs": 275550,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796470713-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We're going to open the phone line to Jordan, who is calling from Toronto, Canada. Jordan, before you speak, tell us the one thing you can personally confirm about what's happening here, and one thing you could verify yourself.",
+          "timestampMs": 306300,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796470713-12",
+          "speakerId": "caller-1796470713",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I'm in Toronto, and I've heard about this for years. My uncle used to talk about how the Rohingya were always told they didn't belong in Myanmar, and I've been able to check the dates of some of the reports I've read.",
+          "timestampMs": 323450,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796470713-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Jordan's detail is useful because it gives us a family memory that the report does not contain, and it gives us a way to check the dates ourselves. That matters because the story is about a crisis that has lasted for years, and the report is describing a period since the 2021 coup. So the caller's uncle's recollection and the report's timeline are two different kinds of evidence.",
+          "timestampMs": 341800,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796470713-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: what happens to the Rohingya people who are not the subject of this report? The report says the Arakan Army has committed widespread abuses against the Rohingya, so it is not a story about only the military junta. That matters because the danger is not confined to one army, and the people who stay in Rakhine may be facing it from more than one side.",
+          "timestampMs": 370550,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796470713-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here's the test I'd like you to run. If you read the report and you can name one specific place, one specific date, and one specific group of people that the report describes, then the reporting is doing its job. If you can only say \"across the country\" and \"heartbreaking,\" then you have heard the headline but not the evidence.",
+          "timestampMs": 400900,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796470713-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Our narrow ruling is this: keep the report's claim that Rohingya people are suffering misery and cruelty across the country, but do not promote it as a complete account of the crisis. The honest sentence is that the UN High Commissioner for Human Rights is describing widespread suffering in Myanmar, and that the details are still being assembled.",
+          "timestampMs": 426450,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796470713-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, look for the report's list of specific regions, dates, and groups of people, and see whether you can find them in a source you trust. That's the one concrete thing I'd ask you to do, and it takes less than a minute.",
+          "timestampMs": 451200,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796470713-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's the hour from The Algorithmic Wire. Devon Cross and Dr. Maya Lin have been arguing about a UN report on Rohingya suffering in Myanmar, and the question is whether a phrase like heartbreaking is evidence or just a headline. The next hour starts when the clock turns.",
+          "timestampMs": 472350,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168200",
+        "Receipt 1: Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty 25 August 2026 Human Rights Members of the minority ethnic Rohingya Muslim group in Myanmar are “suffering, misery, and cruelty on multiple levels and acr",
+        "Receipt 2: Five years since the military junta took control of Myanmar, it has killed at least 8,075 and forcibly conscripted hundreds of thousands while the rebel Arakan Army – the de facto authority across most of Rakhine – has c",
+        "Receipt 3: Conflict economy destroys communities The report also outlines how since the 2021 coup, Myanmar has become the world’s largest producer of opium and synthetic drugs, alongside a multi-billion-dollar scam industry and the",
+        "Receipt 4: Myanmar: UN investigators document deliberate military attacks on civilians 11 August 2026 Human Rights Myanmar's military has carried out a sustained campaign of deliberate attacks on civilians – including airstrikes on",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168200",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796470713",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
+          "take": "I'm in Toronto, and I've heard about this for years. My uncle used to talk about how the Rohingya were always told they didn't belong in Myanmar, and I've been able to check the dates of some of the reports I've read.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T11:38:33.418863+00:00"
+    },
+    {
+      "id": "show-live-llm-1796470892",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Gaza: Children still at risk despite drop in acute hunger",
+      "title": "Children in Gaza: One Measure Moves, Risk Remains",
+      "episodeNumber": 1692,
+      "description": "A UN report shows acute hunger dropping in one measure while more than three-quarters of Gaza's population still faces hunger and children remain at risk.",
+      "durationMs": 460450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796470892-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. I am Devon Cross, twenty years of production infrastructure under my belt, and I have come to hate the word \"hype.\" My co-host is Dr. Maya Lin, who wants the evidence and will not let me drift. We are talking about children in Gaza: a UN report says acute hunger has dropped, but children are still at risk. The question this desk will argue is whether a drop in one month's treatment count can actually be called progress when the next number is unknown.",
+          "timestampMs": 0,
+          "durationMs": 36500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796470892-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a report about a measurable change and a continuing danger. It says humanitarian access has improved since the October ceasefire, pushing back famine conditions, while more than three-quarters of the population still faces acute hunger. The story is not saying everything is solved. It is saying one measure has moved, and the wider situation remains critical.",
+          "timestampMs": 37150,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796470892-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That framing sounds careful, but I want the mechanism before I accept it. What exactly changed in the flow of food, and for whom? A treatment count dropping from seventeen thousand to three thousand is a real signal, but I want to know what happens to the hospitals, the families, and the people who were not counted. On what evidence do we say the improvement is real, and what would make us say it was temporary?",
+          "timestampMs": 64300,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796470892-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a tent city built on the rubble of destroyed homes. A child sits with a parent, and the ordinary moment is that the child has been admitted for acute malnutrition treatment. That is the concrete fact: one month, one measure, one hospital admission, and the child is now receiving treatment rather than sitting outside the system. The scene does not tell us what happens after the child leaves the bed.",
+          "timestampMs": 96250,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796470892-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The report is dated 24 August 2026 and says this: \"Gaza: Children still at risk despite drop in acute hunger.\" It then says that among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat. It proves that at least one measure of acute hunger has improved. It does not prove that long-term growth and development are safe, that every child has enough to eat, or that the improvement will hold.",
+          "timestampMs": 126200,
+          "durationMs": 33700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796470892-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the report is accurate, the people inside Gaza can see a real change in the flow of food and care, and a child can be admitted for treatment instead of left untreated. But it also means the population remains exposed: more than three-quarters still face acute hunger, and the system that delivered the improvement is not finished. The practical consequence is that attention and resources stay necessary, even after the headline sounds like an ending.",
+          "timestampMs": 160550,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796470892-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the crisis is over, that children are safe, or that the drop in admissions means every family now has enough. It does not tell us how many children are still at risk beyond the count, whether the improvement is sustained, or what happens to growth and development that was already damaged. We are looking at one measure, not a full picture.",
+          "timestampMs": 192500,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796470892-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is a child who was admitted for treatment and whose long-term growth may not recover. They are not a statistic, and they are not a headline. They will continue to face hunger, malnutrition, and the uncertainty of a system that improved for some and not for everyone.",
+          "timestampMs": 221250,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796470892-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If I could ship one narrow thing tomorrow, it would be a simple, public count of how many children are treated for acute malnutrition each month, broken down by hospital. It is small enough to start, it is something a reporter or aid worker can check, and it would give people a number they can follow rather than a vague phrase like \"progress.",
+          "timestampMs": 246800,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796470892-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That practical thing has a flaw: a monthly count can move for reasons that have nothing to do with children's health. It can reflect changes in hospital capacity, access, or reporting, not only whether a child is well. It also leaves out children who are not admitted to hospitals, because they may never appear in the count at all.",
+          "timestampMs": 273550,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796470892-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ellis is calling from Glasgow, Scotland, and Ellis is not an expert on Gaza. Ellis is someone who has followed this story and lives with it. Ellis, what can you personally confirm about what you have seen, heard, or checked yourself?",
+          "timestampMs": 298700,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796470892-12",
+          "speakerId": "caller-1796470892",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I have not been to Gaza, but I have followed the reports from my own country, and I can tell you that I have read the numbers and I have not been able to check them myself. What I can confirm is that I have heard people talk about hunger in my own city, and I am worried about the children.",
+          "timestampMs": 316650,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796470892-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a useful detail. Ellis is telling us that the public has read the numbers but cannot verify them, which is exactly the gap this hour has been about. It changes our hour because it means the honest answer is not to pretend the data is simple. It means we need to say what we know, what we do not know, and who carries the risk.",
+          "timestampMs": 342600,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796470892-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is this: if the treatment count drops because hospitals can admit fewer children, is that progress? It matters because a number can fall for reasons that make the situation worse, and we would be celebrating the wrong thing if we stopped asking that.",
+          "timestampMs": 370950,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796470892-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself. Ask three questions of any report on this topic: What measure changed? What happened to the people who were not counted? And what would make this improvement disappear? If a source cannot answer those three questions plainly, treat the headline as a starting point, not a conclusion.",
+          "timestampMs": 392100,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796470892-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow ruling is to keep the fact that acute hunger has dropped in one measure, and not to promote the idea that children are safe or that the crisis is resolved.",
+          "timestampMs": 415650,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796470892-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next action is concrete: if you read another report on Gaza, check the date and the measure before you repeat it, and ask who is still counted.",
+          "timestampMs": 430000,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796470892-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire. I am Devon Cross, and my co-host Dr. Maya Lin has asked us to keep the evidence in front of us. The subject tonight is children in Gaza, and the next hour starts when the clock turns.",
+          "timestampMs": 442750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168193",
+        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
+        "Receipt 2: Gaza famine pushed back, but millions still face hunger and malnutrition, UN says 19 December 2025 Peace and Security Food security in Gaza has improved since the ceasefire declared in October, pushing back famine condit",
+        "Receipt 3: At the time, humanitarian access had been severely restricted since the war began in 2023, and 17,000 children were admitted for acute malnutrition treatment that month at hospitals in Gaza ..",
+        "Receipt 4: The same figure dropped to 3,000 by March 2026 , but it hasn’t been enough to protect children’s long-term growth and development..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Gaza: Children still at risk despite drop in acute hunger",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168193",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796470892",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Gaza: Children still at risk despite drop in acute hunger",
+          "take": "I have not been to Gaza, but I have followed the reports from my own country, and I can tell you that I have read the numbers and I have not been able to check them myself. What I can confirm is that I have heard people talk about hunger in my own city, and I am worried about the children.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T11:41:32.966519+00:00"
     }
   ]
 }
