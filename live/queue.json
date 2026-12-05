@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-05T14:51:27.422126+00:00",
+  "mintedAt": "2026-12-05T17:42:22.227093+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796448665",
-      "stationId": "station-algorithmic-wire",
-      "topic": "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-      "title": "The Machines Are Here Already",
-      "episodeNumber": 1065,
-      "description": "A UN and Red Cross appeal says autonomous weapons are already on the battlefield, but the reports behind the claim are still unconfirmed.",
-      "durationMs": 364850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796448665-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross. Dr. Maya Lin is at the desk with me, and we're talking about a joint appeal from the UN chief and the Red Cross asking for rules around lethal autonomous weapons. The question this desk is going to argue about is simple: does this appeal stop the machines, or does it just move the argument forward?",
-          "timestampMs": 0,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796448665-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that the UN secretary-general and the president of the International Committee of the Red Cross are saying the technology has already arrived. They are not describing a hypothetical future. They are saying that machines are being used to target people, and that the rules we have are now too late.",
-          "timestampMs": 27550,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796448665-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, I want to push on that. An appeal is a statement of concern. Unless somebody tells us the mechanism, we don't know who is buying these systems, who is operating them, or what the evidence looks like. So let me ask: what would you need in your hand to prove this is happening?",
-          "timestampMs": 51100,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796448665-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a soldier in an area of operations who is wounded and therefore protected from attack. Now picture a civilian walking into that same area. The machine has no way to understand either of those facts, because the situation on the ground is not the situation the machine was trained to expect.",
-          "timestampMs": 74250,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796448665-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read the first receipt, and it says this: UN chief, Red Cross renew call for rules on lethal autonomous weapons, by Daniel Johnson in Geneva on 25 August 2026, and it says the appeal was made amid unconfirmed reports that fully autonomous and AI-guided drones are now being used on the battlefield. That sentence proves there is a claim about the battlefield. It does not prove who is involved, or that the reports are true.",
-          "timestampMs": 96600,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796448665-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside the story are the ones who lose the ability to surrender, or the civilians who walk into an area where the rules of war no longer protect them. The consequence is not an abstract policy failure. It is a person deciding whether to stand down, and being unable to be understood by a machine that is deciding whether to fire.",
-          "timestampMs": 128150,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796448665-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not conclude that this appeal has already stopped autonomous weapons, or that the technology is in full control. The article says the reports are unconfirmed. That is the limit, and it is the part most headlines drop.",
-          "timestampMs": 156500,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796448665-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with this is the civilian who was in the area of operations. The appeal is addressed to governments and militaries, but the consequence falls on someone standing in the street, or a person lying down after being wounded.",
-          "timestampMs": 174450,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796448665-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The smallest practical thing I could start tomorrow is asking for the source list. If the UN and the Red Cross publish the names of the systems, the companies, and the countries involved, we can check whether the claim survives. That is a small thing, but it is the thing that actually moves the story forward.",
-          "timestampMs": 193600,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796448665-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That practical thing has a hole. The systems may be operated by a group that is not on any public list, or by a contractor working outside the normal rules. So even a published source list would not tell us whether the claim is true.",
-          "timestampMs": 217550,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796448665-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nadia is calling us from Cairo, Egypt, and she has been living with this story. Nadia, what can you personally confirm?",
-          "timestampMs": 237100,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796448665-12",
-          "speakerId": "caller-1796448665",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I live in a city where people can hear the drones overhead, and I can tell you the dates I heard them, and I can tell you the streets where I heard them. I cannot tell you who owns them.",
-          "timestampMs": 247050,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796448665-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Nadia, that changes the hour for me. The story so far has been about documents and appeals, but you have given us a place where the machines are audible from a street. That is evidence of presence, even if it is not evidence of ownership.",
-          "timestampMs": 264600,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796448665-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is: who is paying for these systems, and is the money coming from a country that signs the rules? It matters because the rules can be signed by a government that is not the one buying the weapon.",
-          "timestampMs": 284150,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796448665-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself. Go back to the first sentence, and ask whether the article says the reports are confirmed or unconfirmed. If you cannot find that word, the story has been handled badly.",
-          "timestampMs": 303300,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796448665-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What we keep is the appeal, because it names the fear and puts it in the public record. What we do not promote is the idea that the rules have already stopped autonomous weapons.",
-          "timestampMs": 320050,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796448665-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing I would do is find the original appeal and read the part where they say what kind of rules they want. That tells you whether this is a warning or a proposal.",
-          "timestampMs": 335200,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796448665-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin. We are still asking whether the rules can stop lethal autonomous weapons. The next hour starts when the clock turns.",
-          "timestampMs": 350750,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168196",
-        "Receipt 1: UN chief, Red Cross renew call for rules on lethal autonomous weapons By Daniel Johnson in Geneva 25 August 2026 Peace and Security Amid unconfirmed reports that fully autonomous and AI-guided drones are now being used o",
-        "Receipt 2: “ We are now dangerously close to crossing a moral red line: the autonomous targeting of humans by machines ,” UN Secretary-General Guterres said, in a joint appeal with International Committee of the Red Cross (ICRC) he",
-        "Receipt 3: “A combatant can surrender or be wounded and therefore be protected from attack; civilians can enter the area of operations of the autonomous weapons systems; the weapons may encounter a situation that would not have bee",
-        "Receipt 4: Egger noted that autonomous weapons were “not part of a distant future”, as the race towards greater autonomy is already underway.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168196",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796448665",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-          "take": "I live in a city where people can hear the drones overhead, and I can tell you the dates I heard them, and I can tell you the streets where I heard them. I cannot tell you who owns them.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T05:31:05.583688+00:00"
-    },
-    {
-      "id": "show-live-llm-1796448716",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
-      "title": "When Restoration Turns Into a Business",
-      "episodeNumber": 1116,
-      "description": "Four young entrepreneurs in the Youth Ecopreneur Programme are trying to make land restoration pay, and the story asks whether that can become lasting value.",
-      "durationMs": 367650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796448716-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross and Dr. Maya Lin are at the desk at The Algorithmic Wire, and we are talking about a story about young people running businesses that put trees back into land. The question this hour will argue about is simple: does restoring land create jobs, or does it just create work for a while?",
-          "timestampMs": 0,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796448716-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "What the story is actually claiming is that a new generation of entrepreneurs is turning restoration into an economic opportunity, not just an activity that depends on someone else paying for it. That is a real claim, and it rests on a small number of people, so we should be careful about how loudly we play it.",
-          "timestampMs": 23550,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796448716-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, I want the mechanism, because \"economic opportunity\" is doing a lot of work in that sentence. How would it work? Who gets paid, for what, and on what evidence? If I cannot name the mechanism, I cannot say this is more than a nice photograph with a hopeful caption.",
-          "timestampMs": 47900,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796448716-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The scene in the story is a young man named Daniel Halman, planting a young tree in Senegal, among four entrepreneurs taking part in the Youth Ecopreneur Programme. That is one ordinary moment in one ordinary place, and the story is built on a handful of moments like it.",
-          "timestampMs": 69450,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796448716-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The page says, \"Daniel Halman of Féro plants a young tree in Senegal.\" What that proves is that a specific person is doing a physical task in a named country. What it does not prove is that the tree is part of a business, that the business pays anyone, or that the work survives after the planting.",
-          "timestampMs": 90600,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796448716-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the story is true, then the people inside it are getting a reason to keep doing the work, because the work is starting to carry value rather than waiting for the next round of funding. That is a real consequence, and it is different from the money arriving from above and stopping when the cheque runs out.",
-          "timestampMs": 114950,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796448716-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that jobs are being created, and it certainly does not prove that the scale in the headline is achievable. Four people, one programme, and the phrase \"if their ideas can scale\" is a conditional, not a result. A careful listener should not hear a labour report in this.",
-          "timestampMs": 139700,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796448716-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is Daniel Halman, in Senegal. If the business model works, he has work and a reason to keep it going. If it does not work, he is left holding the tree and hoping that someone else's funding does not disappear.",
-          "timestampMs": 162050,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796448716-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is something small enough to start tomorrow: a public business plan for the four entrepreneurs, written in plain language, showing who is paid and on what terms. That would let a listener decide whether the opportunity is real without trusting the story's optimism.",
-          "timestampMs": 183200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796448716-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That plan has a flaw, and it is the flaw in the whole hour. A business plan describes an intention. It cannot show that people are currently being paid, and it cannot cover the workers who are not in the programme, who are not named, and who are not photographed.",
-          "timestampMs": 202350,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796448716-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam in Winnipeg, Canada, you are on the line. What can you personally confirm about this story? Not a theory, not a trend, but something you have actually seen or experienced.",
-          "timestampMs": 223900,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796448716-12",
-          "speakerId": "caller-1796448716",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I grew up in Winnipeg and I have seen the same story about the prairie land where people say you have to fix it before it will give anything back. I could verify that the words in the story are about land being restored and people making something out of it, but I have not seen the business side of it.",
-          "timestampMs": 237850,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796448716-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Sam, that detail changes the shape of what we were arguing about. It tells us the story is about a promise that people can live with, and a promise is not the same as a payment. We should not let the hour turn into a story about hope when the question is whether anyone is actually paid.",
-          "timestampMs": 263800,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796448716-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked is this: who decides when a restored landscape is worth more than the land it used to be? That matters because the answer decides whether the work is a livelihood or a waiting room for the next grant.",
-          "timestampMs": 288150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796448716-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run. Find the four entrepreneurs in the Youth Ecopreneur Programme, ask what each of them pays a person who is not the founder, and ask what happens when the next round of funding does not arrive. If you cannot get both answers, the story is describing a hope.",
-          "timestampMs": 306900,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796448716-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the story as a description of what four young entrepreneurs are trying, and do not promote it as proof that restoring land creates jobs.",
-          "timestampMs": 330050,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796448716-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The concrete thing to do is to open the Youth Ecopreneur Programme page, find the four names, and ask what each business pays and who it pays.",
-          "timestampMs": 341600,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796448716-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross and Dr. Maya Lin are signing off at The Algorithmic Wire. The question about whether restoring land creates jobs stays open, and the next hour starts when the clock turns.",
-          "timestampMs": 353950,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168194",
-        "Receipt 1: These young entrepreneurs are proving it 24-08-2026_LandRestoration_Fero (AaA0Su-9_6RXmc6tQs6B) Daniel Halman of Féro plants a young tree in Senegal.",
-        "Receipt 2: These young entrepreneurs are proving it By Laura Quinones 24 August 2026 Climate and Environment From Ecuador to Bangladesh, a new generation of entrepreneurs is turning land restoration into economic opportunity.",
-        "Receipt 3: If their ideas, and those of other young entrepreneurs like them, can scale, they could help turn restoration from an activity dependent on repeated funding into one that creates lasting economic value for the people res",
-        "Receipt 4: Building businesses around land restoration The four entrepreneurs are among those taking part in the Youth Ecopreneur Programme (YECO), an initiative of the International Trade Centre and UNCCD’s G20 Global Land Initiat",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Can restoring land create jobs? These young entrepreneurs are proving it",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168194",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796448716",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
-          "take": "I grew up in Winnipeg and I have seen the same story about the prairie land where people say you have to fix it before it will give anything back. I could verify that the words in the story are about land being restored and people making something out of it, but I have not seen the business side of it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T05:31:56.719499+00:00"
-    },
     {
       "id": "show-live-llm-1796459601",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,492 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-05T14:51:27.421937+00:00"
+    },
+    {
+      "id": "show-live-llm-1796492178",
+      "stationId": "station-algorithmic-wire",
+      "topic": "WHO statement on notification of withdrawal of the United States",
+      "title": "A Safety Claim, Not a Verdict",
+      "episodeNumber": 1378,
+      "description": "A WHO statement calls the US withdrawal a safety risk, and the desk separates what it proves from what it accuses.",
+      "durationMs": 385650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796492178-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The Algorithmic Wire, and this hour is about one statement the World Health Organization sent out about the United States deciding to leave. Maya and I will argue about whether that sentence is a warning or a verdict, and whether the world can actually enforce it. Nadia is calling from Cairo later, and she will tell us what she can personally confirm.",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796492178-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The statement says the United States is withdrawing, and it says that decision makes the United States and the world less safe. That is the honest core: an organization that coordinates health rules is losing one of its most important members, and the organization itself says that outcome is a risk, not a victory.",
+          "timestampMs": 26350,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796492178-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The United States named WHO failures during the COVID-19 pandemic, including obstructing the timely and accurate sharing of critical information, and said WHO concealed those failures. It also said WHO pursued a politicized, bureaucratic agenda driven by nations hostile to American interests. That is the mechanism I want opened up: what is actually being accused, by whom, on what evidence, and how a health body becomes a political instrument in a listener's mind.",
+          "timestampMs": 49500,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796492178-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a WHO officer in Geneva on a Tuesday, opening a shared document that a country has asked to be shown only to its own health ministry. The document may be accurate and still not reach the people who need it, and that ordinary failure is what the statement points at.",
+          "timestampMs": 80250,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796492178-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The statement says WHO therefore regrets the United States' notification of withdrawal from WHO, and calls it a decision that makes both the United States and the world less safe. That proves the organization regrets the departure and judges it a risk. It does not prove who was right about the pandemic, and it does not prove what the executive board will decide at its regular meeting starting on 2 February or what the World Health Assembly decides at its annual meeting in May 2026.",
+          "timestampMs": 102200,
+          "durationMs": 34900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796492178-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the statement is true, health rules written to move across borders now have to be negotiated with a country that has walked away. That is slower coordination, weaker early warnings, and more work for the staff who carry it, not a new wave of politics.",
+          "timestampMs": 137750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796492178-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A listener should not conclude that WHO covered up the pandemic. The receipts say WHO was accused of obstructing sharing and concealing failures, and that is a claim about process and access, not a verdict on the science. The statement also does not prove the US decision was wrong, only that the organization says the outcome is a risk.",
+          "timestampMs": 157700,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796492178-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who lives with this is the WHO officer who now has to explain to a ministry in another country why a shared document arrived late, and who will be judged by that delay even though the delay had nothing to do with them.",
+          "timestampMs": 182850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796492178-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Start with a simple shared channel where a health document is marked with the date it was sent, the date it arrived, and the country it reached, so the next argument is about facts rather than about who is to blame.",
+          "timestampMs": 202400,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796492178-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That channel works for the documents that already exist, and it says nothing about the countries that never receive a document in the first place. It also assumes the people sending the documents are the ones who get to define what counts as critical information.",
+          "timestampMs": 220350,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796492178-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nadia is joining us from Cairo, Egypt. Nadia, you do not need to be an expert. Tell me one thing you can personally confirm about how a health notice reaches you here, and what you could verify yourself.",
+          "timestampMs": 239900,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796492178-12",
+          "speakerId": "caller-1796492178",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "When a health notice comes here, it usually reaches me through a local clinic or a message from a family member, not from a website. I can confirm that the clinic tells me what to do, and I can verify that I never know the date the notice was first issued or who sent it to the clinic.",
+          "timestampMs": 256650,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796492178-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Nadia, that is the mechanism you were asking me to explain, and it changes the hour: the statement is about documents crossing borders, but the person it most affects may never see the document. The shared-channel idea is useful, but it assumes a channel exists.",
+          "timestampMs": 281400,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796492178-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What does a health organization owe a country that is not a member, and who gets to decide what counts as critical information when the world is split? That question matters because the statement argues safety depends on that shared list.",
+          "timestampMs": 300950,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796492178-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check whether this is being handled honestly, ask the source of the statement for the date it was sent, the version it used, and who was told first. A statement that cannot answer those three questions is not evidence yet.",
+          "timestampMs": 318900,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796492178-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the statement as a claim about a decision and its risk, and do not promote it as proof that WHO concealed anything. The United States said WHO obscured failures and concealed them, and that is an accusation, not a finding.",
+          "timestampMs": 338050,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796492178-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Next, go to the WHO Executive Board meeting that starts on 2 February, and watch whether the withdrawal is discussed as a health risk or as a political act. That single distinction tells you more than the statement does.",
+          "timestampMs": 356000,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796492178-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross and Dr. Maya Lin on The Algorithmic Wire, and that is the hour on WHO and the United States. The next hour starts when the clock turns.",
+          "timestampMs": 373150,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (who_news): https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
+        "Receipt 1: WHO therefore regrets the United States&rsquo; notification of withdrawal from WHO – a decision that makes both the United States and the world less safe.",
+        "Receipt 2: In its statements, the United States cited as one of the reasons for its decision, &ldquo;WHO failures during the COVID-19 pandemic&rdquo;, including &ldquo;obstructing the timely and accurate sharing of critical informa",
+        "Receipt 3: The United States also said in its statements that WHO has &ldquo;pursued a politicized, bureaucratic agenda driven by nations hostile to American interests&rdquo;.",
+        "Receipt 4: The notification of withdrawal raises issues that will be considered by the WHO Executive Board at its regular meeting starting on 2 February and by the World Health Assembly at its annual meeting in May 2026.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: WHO statement on notification of withdrawal of the United States",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "who_news",
+          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796492178",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "WHO statement on notification of withdrawal of the United States",
+          "take": "When a health notice comes here, it usually reaches me through a local clinic or a message from a family member, not from a website. I can confirm that the clinic tells me what to do, and I can verify that I never know the date the notice was first issued or who sent it to the clinic.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T17:36:18.377385+00:00"
+    },
+    {
+      "id": "show-live-llm-1796492542",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Paying tribute to David Nabarro",
+      "title": "A Public Health Life, Remembered in Words",
+      "episodeNumber": 1742,
+      "description": "The desk reads the statements about David Nabarro, keeps the family's words separate from the WHO Director-General's, and asks what a title can prove.",
+      "durationMs": 342900,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796492542-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. Devon Cross is at the desk with me, and we are talking about David Nabarro, the man who most recently served as a WHO Special Envoy on COVID-19. The question we will argue all hour: when a public service dies, whose memory does the story serve?",
+          "timestampMs": 0,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796492542-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a tribute to a man whose public record is thin, so the tribute does a lot of the work. The receipts tell us he passed at home on Friday 25 July and that he was a WHO Envoy. They do not tell us what he did, so the story is about how much weight people put on a title.",
+          "timestampMs": 21950,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796492542-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "How does that work? A title is a mechanism, but only if you know what the mechanism did. WHO Special Envoy on COVID-19 sounds like a job with duties, contacts and decisions. The receipts give us the title, not the mechanism, so we cannot argue about outcomes.",
+          "timestampMs": 50300,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796492542-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture the Friday in July when the family said he had passed at his home. One house, one person, and the ordinary detail is that it happened at home. That is the whole scene the receipts give us, and it is smaller than the story wants it to be.",
+          "timestampMs": 70650,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796492542-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "On 30 July, David's family issued a statement saying: 'We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.'\" It proves the family received messages and felt kindness. It does not prove how many there were, who sent them, or whether the gratitude was to the public or to the people who rang them.",
+          "timestampMs": 91800,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796492542-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the outpouring is real, then people who lost a colleague in a public-health crisis got something after the cameras stopped: a statement from the WHO Director-General, and a family saying they were grateful. That is a consequence, not a feeling — recognition in writing, from the person who led the organisation.",
+          "timestampMs": 119350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796492542-7",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "It is the family who stays. David Nabarro's family issued the statement on 30 July, and the receipt says they are grateful for tributes and for kindness to all who mourn. The people who must live with this are the people in that house.",
+          "timestampMs": 141300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796492542-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I would ship one small thing: a short, dated list of who said what, pulled from the statements we can actually read. It would keep the tribute honest by separating the family's words from the WHO Director-General's, so nobody blends them into a single voice.",
+          "timestampMs": 160450,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796492542-9",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The flaw is that this list is built from what is already written. If David's work was never documented in a way we can read, the list will be short and it will look like a small tribute. It leaves out the people whose record was never written down.",
+          "timestampMs": 180000,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796492542-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya, you are calling from Leeds, England, and you live with this story. What can you personally confirm? What did you see, hear or read yourself?",
+          "timestampMs": 201150,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796492542-11",
+          "speakerId": "caller-1796492542",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I live in Leeds with my family, and when I heard David Nabarro had passed I went and read the family statement on 30 July. I could confirm the words themselves, that they thanked people for the kindness to all who mourn his passing, but I could not check who sent the messages they were talking about.",
+          "timestampMs": 213100,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796492542-12",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Priya, that is a real detail and it changes the hour. You can confirm the words but not the messages behind them, which means the outpouring is still an untested claim. The desk will hold that line until someone gives us a source for it.",
+          "timestampMs": 237450,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796492542-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked is this: what happened to the public-health work he was named for? The receipts tell us he was a WHO Special Envoy on COVID-19, and nothing about what that role required.",
+          "timestampMs": 257000,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796492542-14",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Run this test: find the original statement text, not a summary of it, and read the exact wording. If a tribute says the family said one thing and the WHO Director-General said another, that is a real record. If a source blends them into one voice, it has already done the argument for you.",
+          "timestampMs": 272950,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796492542-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the dates, the words from the family, the words from Tedros Adhanom Ghebreyesus, and the title of his last role. Do not promote a single merged tribute to David Nabarro as if one voice had spoken.",
+          "timestampMs": 296100,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796492542-16",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Read the family statement on 30 July yourself, and read the WHO Director-General's statement separately. Keep the two versions side by side when you talk about it, and do not add a sentence of your own to either.",
+          "timestampMs": 312450,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796492542-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, Devon Cross and Dr. Maya Lin, on David Nabarro and the words we are told he was remembered by. The next hour starts when the clock turns.",
+          "timestampMs": 329200,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (who_news): https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
+        "Receipt 1: On 30 July, David&rsquo;s family issued a statement saying: &ldquo;We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.",
+        "Receipt 2: In a statement, WHO Director-General Dr Tedros Adhanom Ghebreyesus said he was &ldquo;Deeply shocked and saddened by the passing of our dear friend, colleague and WHO Envoy David Nabarro.",
+        "Receipt 3: In a statement titled &ldquo;A Difficult Announcement,&rdquo; the 4SD Foundation said David passed at his home on Friday 25 July.",
+        "Receipt 4: Most recently, David served as a WHO Special Envoy on COVID-19.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Paying tribute to David Nabarro",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "who_news",
+          "url": "https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796492542",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Paying tribute to David Nabarro",
+          "take": "I live in Leeds with my family, and when I heard David Nabarro had passed I went and read the family statement on 30 July. I could confirm the words themselves, that they thanked people for the kindness to all who mourn his passing, but I could not check who sent the messages they were talking about.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T17:42:22.226988+00:00"
     }
   ]
 }
