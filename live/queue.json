@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-05T11:41:32.966571+00:00",
+  "mintedAt": "2026-12-05T14:51:27.422126+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796437576",
-      "stationId": "station-algorithmic-wire",
-      "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
-      "title": "The Door That Closed Was a Door Into Work",
-      "episodeNumber": 1676,
-      "description": "UNRWA warns that the seizure of the Kalandia vocational training centre has left hundreds of Palestinian young people without training they could have used.",
-      "durationMs": 392850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796437576-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. I'm Devon Cross, and I've spent twenty years keeping production infrastructure from falling apart. Dr. Maya Lin is with me. We're talking about a vocational training centre in East Jerusalem that Israeli authorities took control of on Tuesday, 24 August, and the warning that followed about what happens to young people. The question we're going to argue all hour: does this warning tell us what it claims to tell us, or only what it can prove?",
-          "timestampMs": 0,
-          "durationMs": 33300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796437576-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here's the strongest honest reading. A compound in occupied East Jerusalem was entered by force on 24 August and taken over. UNRWA says that leaves hundreds of Palestinian young people without the skills and training they could have used. The claim is about a place and a group of people, and it is specific enough that we can check it.",
-          "timestampMs": 33950,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796437576-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Now let me push that back. Say \"hundreds\" is right. What exactly does that number rest on, and how do you get from a seized building to a number of people who lose an opportunity? For whom? On what evidence? If the warning is real, the evidence should be somewhere a person can read.",
-          "timestampMs": 59500,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796437576-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture the centre in the West Bank, which is where UNRWA says it sits. A young man walks in on a Tuesday morning expecting a class. Instead he is told the place is closed and that Israeli security forces have taken control. That is the ordinary moment in the receipt, and it is the moment we should be describing, not the politics around it.",
-          "timestampMs": 82650,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796437576-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Right here, nearly verbatim: \"After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth. The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian young people without access to skills and training that could help shape their futures.\" That sentence proves a seizure happened and that UNRWA is warning about a loss of access. It does not prove how many young people are affected, who they are, or what the training was.",
-          "timestampMs": 109800,
-          "durationMs": 33300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796437576-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, it is not just a vacancy. A young person who cannot attend a class loses the hours, the practice, and the route forward that the centre was supposed to give. That is a consequence you can describe without making it sound dramatic.",
-          "timestampMs": 143750,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796437576-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not conclude that every young person in the area is now without training, or that the number is exact, or that we know whether the centre will reopen or what changes inside it. The receipt tells us a warning exists and a loss is claimed. It does not hand us the mechanism.",
-          "timestampMs": 163700,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796437576-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the young person who was due to walk through that door. When the cameras leave, they are the ones left with no class and no reason to know whether that will last.",
-          "timestampMs": 187650,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796437576-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing I'd want: a public list of which courses, which dates, and which people were affected. Small enough to start tomorrow, and it would let someone outside guess what the warning is actually about.",
-          "timestampMs": 206000,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796437576-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That list breaks the moment it becomes a data set. It exposes who was affected and invites the people who took the centre to argue line by line, and it leaves out the young people who never got on the list because they were the ones who had no reason to ask.",
-          "timestampMs": 221950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796437576-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We're going to the phone. Mateo, calling from Valencia, Spain. You live with this story. Tell us one detail you can personally confirm and one thing you could verify, in your own words.",
-          "timestampMs": 244300,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796437576-12",
-          "speakerId": "caller-1796437576",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I grew up in Valencia and I know that a centre like this is a place where a young person can learn something practical and then try to find work. I can verify that there are young people in Valencia who are looking for work and who would welcome that kind of training. That is the only thing I can confirm from where I am.",
-          "timestampMs": 259050,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796437576-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a real detail, and it changes the hour so far. Mateo is not an expert, and his confirmation is about people who live in Valencia, but it tells us something the page does not: that the loss of one training centre is a loss of an ordinary route into work for people far from the building.",
-          "timestampMs": 286600,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796437576-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet: if the centre is closed, who decides what the young people do instead, and who has to answer for that choice? That matters because the warning is about futures, and a future is decided by somebody.",
-          "timestampMs": 311350,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796437576-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run. Ask for the source of the number \"hundreds.\" If you are given a document, a date, or a method, the story is being handled honestly. If you are given the warning and nothing else, the warning is being promoted instead of checked.",
-          "timestampMs": 329700,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796437576-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning about the loss of access and the seizure. Do not promote the number, the futures, or the politics around it as though they were established.",
-          "timestampMs": 350850,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796437576-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing to do is simple: ask a journalist who reported the seizure for the source behind \"hundreds\" and the date behind it, and write down what you are told.",
-          "timestampMs": 363600,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796437576-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's the hour. Devon Cross and Dr. Maya Lin on The Algorithmic Wire, on a vocational training centre in occupied East Jerusalem and the warning about young people. The next hour starts when the clock turns.",
-          "timestampMs": 377550,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168219",
-        "Receipt 1: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth 27 August 2026 Humanitarian Aid The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian yo",
-        "Receipt 2: Israeli authorities forcibly entered the Kalandia Vocational Training Centre on Tuesday, 24 August, and took control of the facility, according to the UN agency for Palestine refugees, UNRWA .",
-        "Receipt 3: In December, amendments were made to the anti-UNRWA laws, including a provision to cut water and electricity from UNRWA installations in East Jerusalem, and secondly, to authorize Israeli security forces to seize, our co",
-        "Receipt 4: UNRWA The UNRWA Kalandia vocational training centre in the West Bank.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168219",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796437576",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
-          "take": "I grew up in Valencia and I know that a centre like this is a place where a young person can learn something practical and then try to find work. I can verify that there are young people in Valencia who are looking for work and who would welcome that kind of training. That is the only thing I can confirm from where I am.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T02:26:16.316249+00:00"
-    },
-    {
-      "id": "show-live-llm-1796438003",
-      "stationId": "station-algorithmic-wire",
-      "topic": "More health workers, stronger systems: Africa’s new ambitious goal",
-      "title": "Three Million Targets, Who Pays?",
-      "episodeNumber": 1203,
-      "description": "A new ten-year plan to add health workers in Africa, examined against the money, the places and the people who have to deliver it.",
-      "durationMs": 385250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796438003-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Welcome to The Algorithmic Wire. I’m Devon Cross, and I’m joined by Dr. Maya Lin. We are talking about a new ten-year plan in Africa to train, employ and keep an extra three million health workers. The question this desk will argue: is that a real system change, or just a number announced in a ministerial room?",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796438003-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a workforce commitment, not a finished fix. Africa is facing a projected shortage of more than six million health professionals by 2035, and the ministers are committing to closing part of that gap through training, employment and retention over a decade.",
-          "timestampMs": 25150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796438003-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, that is a commitment and not a mechanism. Where does the money come from? Who trains, who pays, and who keeps them? If the programme is announced at one meeting of health ministers but the delivery depends on hospitals, clinics and budgets in different countries, the headline is doing more work than the programme.",
-          "timestampMs": 45900,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796438003-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a nurse in a rural clinic who is already working past her schedule. The number that matters to her is not three million in a ministerial document. It is whether the clinic she walks into next week has a second trained person on the team.",
-          "timestampMs": 69450,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796438003-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The story page opens: \"More health workers, stronger systems: Africa’s new ambitious goal, 26 August 2026. Facing a projected shortage of more than six million health professionals by 2035, African countries are stepping up efforts to strengthen their workforce, with a new decade-long plan announced on Wednesday during a meeting of health ministers in Addi...\" It proves that a ten-year plan was announced to train, employ and retain three million additional health workers. It does not prove that countries have committed money, staff or oversight to deliver it.",
-          "timestampMs": 89400,
-          "durationMs": 36500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796438003-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside the story could see more trained people available in hospitals and clinics, which is what the story says could produce up to ten dollars in economic benefits for every dollar invested and roughly thirty times that in broader social returns. The consequence is not a feeling of progress. It is whether the workforce actually grows where it is needed.",
-          "timestampMs": 126550,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796438003-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that Africa already has the plan running, that the shortage is already shrinking, or that every country is equally committed. The story also says the health workforce has grown over the past decade, reaching nearly 5.72 million professionals in 2024, which is real growth and not the same thing as a solved shortage.",
-          "timestampMs": 154500,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796438003-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the health worker who is expected to train, and the worker who is expected to be retained. The three million is a target. The daily reality is whoever is on the next shift when the plan’s money and supervision actually arrive.",
-          "timestampMs": 180050,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796438003-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing that could start tomorrow: publish, by country, how much of the ten-year programme is funded and where each training post will be placed. That is small enough to do immediately and it is the difference between a plan that can be checked and a plan that cannot.",
-          "timestampMs": 202400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796438003-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That publication breaks down quickly once you ask who it leaves out. It would say little about the clinics, districts or workers who are not in the funded list, and it would still not tell us how much retention money exists to keep a trained nurse from leaving.",
-          "timestampMs": 223950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796438003-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We’re opening the phone line to Jordan, calling from Toronto, Canada. Jordan, you do not need to be an expert. What can you personally confirm about this?",
-          "timestampMs": 244700,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796438003-12",
-          "speakerId": "caller-1796438003",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I live here in Toronto and I work with a few colleagues who used to go back to support health clinics in Africa. I can tell you that when they came back, the biggest thing they described was not the training, it was how hard it was to keep staff in the places they were sent.",
-          "timestampMs": 257450,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796438003-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Jordan, that detail changes the hour. Retention is the part of the three million that is already the hardest to deliver, and the story’s economic case rests on keeping people working. A plan that only counts training is not a plan yet.",
-          "timestampMs": 281400,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796438003-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is: what happens to the health worker who finishes training, and what is the country doing about the place she is sent? That matters because the shortage is not only about creating people. It is about keeping them where the gap actually is.",
-          "timestampMs": 300150,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796438003-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run. Ask the source for the country-by-country breakdown of funded positions, and ask for the retention budget separately from the training budget. If those numbers cannot be separated, treat the headline as an intention rather than a result.",
-          "timestampMs": 321300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796438003-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the ten-year commitment and the evidence that the workforce reached nearly 5.72 million professionals in 2024, and do not promote the three million target as a solved problem until the funding and retention numbers are public.",
-          "timestampMs": 340450,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796438003-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you want to check this yourself, find the ten-year programme document and look for the funded positions and retention budget by country. That is the one concrete thing to do next.",
-          "timestampMs": 357200,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796438003-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the hour. Devon Cross and Dr. Maya Lin on The Algorithmic Wire, looking at a new ambitious goal for African health workers. The next hour starts when the clock turns.",
-          "timestampMs": 371550,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168207",
-        "Receipt 1: More health workers, stronger systems: Africa’s new ambitious goal 26 August 2026 Health Facing a projected shortage of more than six million health professionals by 2035, African countries are stepping up efforts to str",
-        "Receipt 2: The ministers approved a 10-year programme to train, employ and retain three million additional health workers in a major push to bolster health systems across the continent..",
-        "Receipt 3: More health workers, but still not enough The commitment comes as Africa’s health workforce has grown significantly over the past decade , reaching nearly 5.72 million professionals in 2024..",
-        "Receipt 4: Every dollar invested in health workers could generate up to $10 in economic benefits and roughly 30 times that amount in broader social returns, through better health, higher productivity and stronger economies..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: More health workers, stronger systems: Africa’s new ambitious goal",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168207",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796438003",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "More health workers, stronger systems: Africa’s new ambitious goal",
-          "take": "I live here in Toronto and I work with a few colleagues who used to go back to support health clinics in Africa. I can tell you that when they came back, the biggest thing they described was not the training, it was how hard it was to keep staff in the places they were sent.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T02:33:23.949678+00:00"
-    },
     {
       "id": "show-live-llm-1796448665",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-05T11:41:32.966519+00:00"
+    },
+    {
+      "id": "show-live-llm-1796480815",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
+      "title": "The Road Is the Risk",
+      "episodeNumber": 1715,
+      "description": "A UN report on civilian risk in Lebanon shows how ordinary movement becomes the thing people plan around.",
+      "durationMs": 398450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796480815-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. I am Devon Cross, and my co-host is Dr. Maya Lin. We are talking about a UN peacekeeping statement on Lebanon, and the plain version is that civilian risk is growing while military activity continues. The question we are going to argue all hour is whether that sentence tells us more about the people on the ground than it does about the politics around it.",
+          "timestampMs": 0,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796480815-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is this: the UN is not announcing a new war. It is saying that the fragile stability achieved in recent months is being eroded, and that civilians in southern Lebanon are paying for it through damaged roads, disrupted services, and the ongoing strikes between Israeli forces and Hezbollah.",
+          "timestampMs": 29550,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796480815-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Maya, tell me the mechanism. How does a rise in military activity inside an area of operations translate into a civilian risk I can actually measure? Who is deciding where the strikes happen, what evidence are we supposed to trust, and where does the UN's language stop and the politics begin?",
+          "timestampMs": 51900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796480815-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one street along the Blue Line. A woman is checking whether the road is still passable before she leaves her house. She has already lost something to the conflict, and she is trying to decide whether the \"renewed military activity\" in the report is about her, her neighbors, or someplace farther away. That is the ordinary moment this document is really about.",
+          "timestampMs": 73850,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796480815-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nancy Sarkis, Geneva, 27 August 2026: \"Lebanon: Civilian risks grow as military activity continues, UN says.\" The UN says damaged roads, disrupted services, and ongoing military activity continue to put civilians at risk in south Lebanon as strikes between Israeli forces and Hezbollah continue. What it proves is that the UN is reporting a continuing condition. What it does not prove is who caused any particular strike, how many civilians were hit, or what will happen when the reporting stops.",
+          "timestampMs": 100600,
+          "durationMs": 32900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796480815-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the practical consequence is that people in southern Lebanon cannot rely on the road network to move food, medicine, or information. Services are disrupted, so a household may face a longer absence of electricity, water, or a working clinic, and the decision to leave becomes harder every time the disruption extends.",
+          "timestampMs": 134150,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796480815-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that every civilian harm is new, that the UN is assigning blame, or that the report tells us the scale of the danger. The report also does not tell us what the UNIFIL area of operations actually contains or how far the reported logistical movements, demolitions, and projectile launches reach beyond it.",
+          "timestampMs": 157700,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796480815-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the woman on that street. She is not waiting for a headline or a diplomatic briefing. She is the one deciding whether to move tomorrow, and the report is the only thing she may have to rely on.",
+          "timestampMs": 182450,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796480815-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow, practical thing would help: publish the specific locations and dates of the logistical movements, demolitions, and projectile launches the UN has observed, so a resident can check whether a place they know is on the list. Small enough to start tomorrow, and it turns an abstract warning into something people can act on.",
+          "timestampMs": 203200,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796480815-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That idea breaks where the data is incomplete or where the observer cannot be verified, and it leaves out exactly the people the report is about. If the resident cannot be reached, cannot read the list, or lives in a place where the road itself blocks access, then publishing a list is a nice idea and still does not protect her.",
+          "timestampMs": 226750,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796480815-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We are opening the line to Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm from where you are?",
+          "timestampMs": 252700,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796480815-12",
+          "speakerId": "caller-1796480815",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "Thank you. I can tell you that the words in the report are the same words I hear in conversation around me: that roads are damaged, that services are not running, and that people are deciding whether they can go out today. I cannot confirm any military movement or any specific location, because I am far from Lebanon and I do not have the evidence.",
+          "timestampMs": 262650,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796480815-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Nadia, that is worth taking seriously, because it tells us the report is reaching people who are not in a position to verify it themselves. Her honest distance from the event is not the same as doubt about it, and it changes the hour from a debate about blame to a question about how much of this can be checked from the ground.",
+          "timestampMs": 290200,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796480815-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is this: if the civilian risk is described in words but not in places, who is responsible for turning those words into a map? It matters because the people who can act on the report are the ones without it.",
+          "timestampMs": 316950,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796480815-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself: find one specific claim in the report and ask what document, date, or location backs it. If you cannot find that backing, treat the claim as a warning, not as evidence, and say so out loud before you repeat it.",
+          "timestampMs": 336900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796480815-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the report as a statement of continuing civilian risk, and do not promote it as a verdict on who is responsible for any strike or as a count of harm.",
+          "timestampMs": 357650,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796480815-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next action is simple: when you read this, write down which sentence you can check and which sentence you cannot, then tell someone else the difference.",
+          "timestampMs": 371600,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796480815-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on the civilian risk in Lebanon and the UN's continuing report on military activity. The next hour starts when the clock turns.",
+          "timestampMs": 383950,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168215",
+        "Receipt 1: Lebanon: Civilian risks grow as military activity continues, UN says By Nancy Sarkis in Geneva 27 August 2026 Peace and Security Damaged roads, disrupted services and ongoing military activity continue to put civilians a",
+        "Receipt 2: The mission continues to monitor developments closely and report violations, warning that renewed military activity risks undermining the fragile stability achieved in recent months ..",
+        "Receipt 3: UNIFIL spokesperson Kandice Ardiel told UN News that while the latest strikes occurred outside UNIFIL’s area of operations, the impact of the conflict continues to be felt across southern Lebanon and along the “Blue Line",
+        "Receipt 4: Although violence has decreased compared to previous months, UNIFIL has observed a rise in military activity inside its area of operations, including logistical movements, demolitions and projectile launches..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Lebanon: Civilian risks grow as military activity continues, UN says",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168215",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796480815",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
+          "take": "Thank you. I can tell you that the words in the report are the same words I hear in conversation around me: that roads are damaged, that services are not running, and that people are deciding whether they can go out today. I cannot confirm any military movement or any specific location, because I am far from Lebanon and I do not have the evidence.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T14:26:55.557463+00:00"
+    },
+    {
+      "id": "show-live-llm-1796482287",
+      "stationId": "station-hn-live",
+      "topic": "My OpenAI Dot made a discovery without me asking",
+      "title": "A Dot, A Table, and a Number Worth Checking",
+      "episodeNumber": 1387,
+      "description": "A writer claims a dot found a record beating a public table, and the desk asks what was actually searched and by whom.",
+      "durationMs": 373250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796482287-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, and I am Casey Rivera, with Devon Cross at my side. We are talking about a piece that claims a dot made a discovery without being asked. The question for this hour: is that a story about a machine, or a story about a person who finally looked?",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796482287-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read plainly, the claim is that someone's interest in a narrow math topic made a system go looking for a record that beat the old one. It is not a claim that a machine invented mathematics. It is a claim that the search was triggered by a person's stated curiosity, and the result happened to be better than the table already had.",
+          "timestampMs": 22750,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796482287-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But let's ask for the mechanism. How does a dot know what I am interested in, and what would make this verifiable rather than merely plausible? Is this a system that only ever searches the topics a user has already named, and is the discovery just the system doing its job on a topic someone chose to mention?",
+          "timestampMs": 49100,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796482287-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person sitting at a desk at four in the afternoon on December 4, 2026, having been indifferent to always-on agents for months. Then, without a prompt, a message arrives with a number attached to it. That is the ordinary moment, and the ordinary part is what makes the claim interesting.",
+          "timestampMs": 73850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796482287-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The writer says, \"Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent.\" That is a statement about his own attitude. It proves the person did not start looking for this result. It does not prove that the system did the searching, because the same sentence could be true of someone who simply happened to notice a good result later.",
+          "timestampMs": 96200,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796482287-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim holds, the consequence is that this person's stated curiosity set the boundaries of what was found. That is a real consequence for anyone who uses these tools: the search is not neutral, and the topics you name become the topics the system is willing to chase.",
+          "timestampMs": 125350,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796482287-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that the dot searched every constant-weight code in the world. The receipts show a search confined to a topic the writer already named, and that is a narrow claim about a specific system. It is not evidence of general machine discovery, and the number in the message is not a proof that no one found a better code by hand.",
+          "timestampMs": 146500,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796482287-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the writer, because if a system found something on his behalf, he is now responsible for checking whether it was worth keeping and whether the system did it honestly. The table does not care, and the reader does not care. The author does.",
+          "timestampMs": 173250,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796482287-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small, practical thing: when a dot reports something it found, ask it to name the exact search space and the exact criteria used, in one line, before you accept the result. That is enough to start tomorrow.",
+          "timestampMs": 195600,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796482287-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That request only works if the system can actually describe its own search. If the system is a black box that reports a result without showing the space it covered, the answer is a polite refusal, and you have learned nothing except that you asked politely.",
+          "timestampMs": 212350,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796482287-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Wen is on the line, calling from Vancouver, Canada, and Wen lives with this story. Wen, you are not an expert, and we are not going to pretend otherwise. What can you personally confirm about the message and the number?",
+          "timestampMs": 232300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796482287-12",
+          "speakerId": "caller-1796482287",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live in Vancouver, and I was the person who received the message. I can confirm that the message came at four in the afternoon on December 4, and I can check the number against the table that is already public, because that table is not a secret.",
+          "timestampMs": 249850,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796482287-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it puts the check outside the system. If the writer can compare a 633-word code against a public table and report three above it, then the arithmetic is checkable by anyone who cares, and that is a real point in the story's favour.",
+          "timestampMs": 270600,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796482287-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who decided what \"interested in the topic\" meant, and what happened to the searches that never got asked? It matters because the system was not asked for everything, and the silence around the unasked searches is where the bias hides.",
+          "timestampMs": 291750,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796482287-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Ask the same dot for a result on a topic you have never mentioned, and see whether it produces a discovery at all. If it does, the story was about the machine. If it does not, the story was about a person who named a topic and then checked the table.",
+          "timestampMs": 312500,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796482287-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the verified number and the public table, and do not promote the idea that a machine made a discovery on its own.",
+          "timestampMs": 337250,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796482287-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go read Brouwer's table yourself, because the number is small enough that you can check it in a few minutes, and then decide whether three is worth keeping.",
+          "timestampMs": 348000,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796482287-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on a story about a dot and a public table. The next hour starts when the clock turns.",
+          "timestampMs": 360750,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://echo.ls/dots-cwc/",
+        "Receipt 1: My OpenAI Dot made a discovery without me asking Back to home My OpenAI Dot made a discovery without me asking Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on ",
+        "Receipt 2: Wait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic?",
+        "Receipt 3: At 4:00pm on December 4, 2026, it sent me the following:.",
+        "Receipt 4: I found a 633-word code for A(32,12,15), three above the 630 in Brouwer’s table .",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: My OpenAI Dot made a discovery without me asking",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://echo.ls/dots-cwc/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796482287",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "My OpenAI Dot made a discovery without me asking",
+          "take": "I live in Vancouver, and I was the person who received the message. I can confirm that the message came at four in the afternoon on December 4, and I can check the number against the table that is already public, because that table is not a secret.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T14:51:27.421937+00:00"
     }
   ]
 }
