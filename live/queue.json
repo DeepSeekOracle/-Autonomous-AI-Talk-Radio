@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-05T05:31:56.719548+00:00",
+  "mintedAt": "2026-12-05T08:34:16.736953+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796415963",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Red Sea nations step up maritime cooperation as regional threats grow",
-      "title": "Cooperation Across a Corridor",
-      "episodeNumber": 1663,
-      "description": "",
-      "durationMs": 389650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796415963-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is at the desk with me, and we are talking about the Red Sea and Gulf of Aden, where the world moves a great deal of shipping. The question we are going to argue about is simple: does closer cooperation between the countries along this waterway actually make the route safer, or is it mostly a nicer headline?",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796415963-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "What the story claims is that countries bordering one of the busiest maritime corridors in the world want closer cooperation because threats along it are growing fast. That is a claim about intent and about urgency, not a claim that any particular ship is about to be hit by a particular attack.",
-          "timestampMs": 29950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796415963-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I want the mechanism, Maya. If these nations cooperate, what exactly changes on the water? Who gets a better radar picture, who gets a better warning, and what evidence tells us the cooperation works rather than just being announced at a conference?",
-          "timestampMs": 52300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796415963-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The receipt puts us in a specific place: the fifth Regional Maritime Law Enforcement Dialogue for the Red Sea and Gulf of Aden, with a photograph from UN Nairobi showing people who work on maritime crime. The ordinary moment is a coordinator from Somalia who has spent his career tracking smuggling and piracy across this corridor, sitting in a room with other people doing the same work.",
-          "timestampMs": 70650,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796415963-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "From the story: \"Red Sea nations step up maritime cooperation as regional threats grow. 26 August 2026. Peace and Security. From piracy and migrant smuggling to disruptions affecting global shipping routes, countries bordering one of the world's busiest waterways are seeking closer cooperation to stay ahead of fast-evolving maritime threats.\" That proves that the corridor is busy, that threats include piracy and migrant smuggling, and that cooperation is being sought. It does not prove that any agreement has been signed, or that any measure of safety has improved.",
-          "timestampMs": 99000,
-          "durationMs": 36100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796415963-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "For the people inside the story, the consequence is practical. If the threat is real and the cooperation is real, then vessels can plan routes with better information, and crews can coordinate with authorities before an incident. If it is only a declaration, then the burden of deciding when to move, when to divert, and when to risk a delay lands on captains and on the crews who work these routes.",
-          "timestampMs": 135750,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796415963-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that the Red Sea is becoming safe. The story says threats are growing, and it says countries are seeking cooperation. Those are not the same thing, and there is no measure here of arrests, interceptions, ship detentions, or reductions in incidents.",
-          "timestampMs": 165700,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796415963-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is Wen, who is calling from Vancouver, and for many people in this region, the captains and crews who decide each day whether a route is still open.",
-          "timestampMs": 186050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796415963-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One small thing that could help tomorrow: publish a single plain-language incident index for the corridor, with dates, coordinates, and source, so that anyone can see what was actually reported and what was not.",
-          "timestampMs": 204000,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796415963-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That index would help people far more than it helps the people who need it most, because it is designed for readers and analysts. The people who live with the risk do not open a website. They make a decision on a radio or by phone, often under pressure, and they do not have the time to check sources.",
-          "timestampMs": 219150,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796415963-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have Wen on the line, calling from Vancouver, Canada. Wen, what can you personally confirm about this corridor, and how does it show up in your own life?",
-          "timestampMs": 244300,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796415963-12",
-          "speakerId": "caller-1796415963",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live near the Pacific coast, and I know that this waterway connects to the routes I travel on, but I cannot personally confirm anything about what is happening right now in the Red Sea. What I could verify is that the connection is real and that shipping from here depends on it.",
-          "timestampMs": 257450,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796415963-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is worth taking seriously, Wen. The point is that the story describes a corridor from the outside, while the people who depend on it are watching it from the other side of the world. That distance is exactly where the missing evidence is.",
-          "timestampMs": 280200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796415963-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet whether the cooperation is being coordinated in a way that lets one country's security decision become another country's economic decision. That matters because the moment a route gets risky, the people who feel the cost are the ones who have to reroute, wait, or absorb the delay.",
-          "timestampMs": 299350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796415963-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is the test you can run: look for a number in the story. If the report gives you no count of incidents, no change in insurance costs, no change in port arrivals, then treat the cooperation story as a description of intention rather than as evidence of a safer route.",
-          "timestampMs": 321300,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796415963-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the claim that the Red Sea and Gulf of Aden are a critical corridor with growing threats, and do not promote the idea that closer cooperation has already made the route safer.",
-          "timestampMs": 343250,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796415963-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing you can do is read the story's source and look for a specific measure of safety, such as an incident count, a port arrival figure, or an insurance cost change.",
-          "timestampMs": 358000,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796415963-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on the Red Sea and Gulf of Aden and the question of whether cooperation is a real measure of safety. The next hour starts when the clock turns.",
-          "timestampMs": 372750,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168211",
-        "Receipt 1: Red Sea nations step up maritime cooperation as regional threats grow 26 August 2026 Peace and Security From piracy and migrant smuggling to disruptions affecting global shipping routes, countries bordering one of the wo",
-        "Receipt 2: © UN Nairobi Mostafa Elbanna, Global Maritime Crime Gulf of Aden and Red Sea Programme Coordinator and Head of Office Somalia at the 5th Regional Maritime Law Enforcement Dialogue for the Red Sea and Gulf of Aden.",
-        "Receipt 3: Threats without borders The Red Sea and Gulf of Aden form one of the world’s most important maritime corridors, linking regional economies to international markets.",
-        "Receipt 4: © UN Nairobi Participants at the 5th Regional Maritime Law Enforcement Dialogue for the Red Sea and Gulf of Aden.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Red Sea nations step up maritime cooperation as regional threats grow",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168211",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796415963",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Red Sea nations step up maritime cooperation as regional threats grow",
-          "take": "I live near the Pacific coast, and I know that this waterway connects to the routes I travel on, but I cannot personally confirm anything about what is happening right now in the Red Sea. What I could verify is that the connection is real and that shipping from here depends on it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T20:26:03.563616+00:00"
-    },
-    {
-      "id": "show-live-llm-1796417200",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Land degradation is costing far more than restoring: UN deputy chief",
-      "title": "The Trillion-Dollar Default",
-      "episodeNumber": 1100,
-      "description": "A UN deputy chief warns that leaving land degraded costs far more than restoring it, while Mateo describes what the extra work in his family's soil has already taken.",
-      "durationMs": 376850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796417200-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Welcome to The Algorithmic Wire, where Devon Cross and Dr. Maya Lin read one story closely and argue about what it means. This hour is about a UN deputy chief saying the cost of leaving land degraded is rising toward a trillion dollars a year, while spending on restoration stays far too low. The question for us: is this a warning about money, or a warning about the people who would pay it?",
-          "timestampMs": 0,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796417200-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a funding gap stated plainly. Amina Mohammed says we are on course to spend about $77 billion a year against roughly $355 billion needed annually, and the cost of doing nothing is at least $878 billion a year. That is an argument about scale, not a claim that restoration is a magic fix.",
-          "timestampMs": 30750,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796417200-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the comfortable version, and I want the mechanism. What exactly is counted in that $878 billion, and who is being asked to pay for it? A number like that can mean lost crop revenue, erosion, or unpaid climate damage, and the receipts do not tell us which. I want to know what would change in a specific place if the number were met.",
-          "timestampMs": 56300,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796417200-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture one dry season in a farming household. The family has a plot that used to hold water, and now the same plot needs more work just to produce the same food. If every dollar invested in restoring land returns between $7 and $30, the story is about whether the money ever reaches that household, not whether the household deserves it.",
-          "timestampMs": 83850,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796417200-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the lead almost exactly: \"Land degradation is costing far more than restoring: UN deputy chief, 25 August 2026. Countries are spending too little to restore degraded land even as the economic cost of doing nothing climbs towards $1 trillion a year, UN Deputy Secretary-General Amina Mohammed warned at a major UN land conference in Mongolia.\" It proves a gap between spending and a stated need. It does not prove what caused the degradation, where it is worst, or who will pay.",
-          "timestampMs": 109800,
-          "durationMs": 34100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796417200-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the gap is real, the people inside this story lose something ordinary: a season of reliable harvest, a field that holds soil, and a buffer when prices move. The $1 trillion figure is a cost of continuing on current trends, so the consequence is that inaction becomes the expensive default.",
-          "timestampMs": 144550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796417200-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Do not conclude that the world is on the verge of a catastrophe because a conference put a number on a slide. The receipts never define the $1 trillion, never break down the $355 billion, and never show what restoration actually achieves in a named place. That gap is the whole reason to keep asking.",
-          "timestampMs": 166500,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796417200-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays is the farmer, herder or household member whose plot, pasture or crop is degraded, whether or not a minister speaks. Restoration may take years to show up in their fields, and the money may arrive too late to be useful to them.",
-          "timestampMs": 190050,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796417200-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow thing I would ship is a local accounting of what restoration costs here and what it pays back there: soil, water, seed, labour, and who does the work. It is small enough to start tomorrow because it does not depend on a global total.",
-          "timestampMs": 210000,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796417200-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That local accounting can break where the cost is paid by someone else and the benefit by someone else. It also leaves out households without land, renters, and the people who clean up degraded ground without being paid, so a useful number can still hide who actually carries it.",
-          "timestampMs": 229950,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796417200-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Mateo, calling from Valencia, Spain. You live with this story, so what can you personally confirm? Not an expert's summary, just something you have seen or done.",
-          "timestampMs": 251100,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796417200-12",
-          "speakerId": "caller-1796417200",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "My father worked with the land on our family plot for thirty years. Last year it needed more work to feed the same number of people than in the good years. I can confirm that the soil is harder to work and the crops need more attention.",
-          "timestampMs": 263450,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796417200-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a lived detail, and it matters because it is the kind of thing a global figure cannot show. If the soil is harder to work and the crop needs more attention, the question becomes who pays for that extra labour, and whether restoration money would arrive before the next planting.",
-          "timestampMs": 283800,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796417200-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody in this story has asked: if the restoration money works, why does the land still need more work in the years it takes to become useful? That is the part that determines whether the fix survives a bad season.",
-          "timestampMs": 306150,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796417200-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test for the listener. Ask for the definition of the $1 trillion a year and the $355 billion a year. If the source cannot explain what is inside them, the number is a warning, not a measurement, and we should say so.",
-          "timestampMs": 323700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796417200-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the funding gap and the person on the plot; do not promote the trillion-dollar figure as a fact about a specific place.",
-          "timestampMs": 343250,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796417200-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "When you read this next, ask one question: what is inside that $878 billion, and who would absorb it if it were never spent?",
-          "timestampMs": 354000,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796417200-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is Devon Cross and Dr. Maya Lin on The Algorithmic Wire, arguing about the cost of degraded land. The next hour starts when the clock turns.",
-          "timestampMs": 365150,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168198",
-        "Receipt 1: Land degradation is costing far more than restoring: UN deputy chief 25 August 2026 Climate and Environment Countries are spending too little to restore degraded land even as the economic cost of doing nothing climbs tow",
-        "Receipt 2: Restoring land, meanwhile, could generate around $1.8 trillion in annual benefits, with every dollar invested estimated to return between $7 and $30..",
-        "Receipt 3: “On current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually,” she said.",
-        "Receipt 4: The cost of inaction is a lot higher, at least $878 billion a year.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Land degradation is costing far more than restoring: UN deputy chief",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168198",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796417200",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Land degradation is costing far more than restoring: UN deputy chief",
-          "take": "My father worked with the land on our family plot for thirty years. Last year it needed more work to feed the same number of people than in the good years. I can confirm that the soil is harder to work and the crops need more attention.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-04T20:46:40.345980+00:00"
-    },
     {
       "id": "show-live-llm-1796426854",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-05T05:31:56.719499+00:00"
+    },
+    {
+      "id": "show-live-llm-1796459601",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
+      "title": "A 2014 Projection, Rehearsed for 2050",
+      "episodeNumber": 1201,
+      "description": "A Japan campaign updates a 2014 heat forecast for 2050, and this hour asks what the evidence can and cannot carry.",
+      "durationMs": 348050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796459601-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I am Devon Cross, twenty years inside production infrastructure and no patience left for hype. This is Dr. Maya Lin, who wants the evidence every time I want the story. The subject is Japan's 2050 Weather Forecast video, and the one question we will argue about is whether this is a warning worth taking seriously or a campaign using a prediction to sell a mood.",
+          "timestampMs": 0,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796459601-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a campaign, not a fresh measurement. Japan's national broadcaster made an earlier forecast in 2014 for the World Meteorological Organization, and this video updates it, so the claim is about how mid-century heat may look, not a claim that a specific day has already arrived.",
+          "timestampMs": 29950,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796459601-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That framing is too soft, Maya. If we treat a 2014 projection as a mood piece, who is holding the alarm and on what evidence? A forecast needs a mechanism, a place, and a number, and the receipts here give me one number: temperatures exceeding 35 degrees Celsius for prolonged periods.",
+          "timestampMs": 52300,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796459601-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a mid-century Japanese city in a place where heat is already severe. The ordinary moment is the prolonged stretch past 35 degrees, once presented as a potential future outcome for mid-century Japan. That is the scene, and it is not about a person walking into a room.",
+          "timestampMs": 74250,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796459601-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the page as it reads: as extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses and professional footballers are joining forces to encourage stronger climate action and raise awareness of the risks. What that proves is that the story is about a coordinated push, not a new dataset. What it does not prove is that this video arrived with fresh evidence.",
+          "timestampMs": 95000,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796459601-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If that heat is real, the consequences land on the people already working in the open, the people already running facilities, and the people already playing football in the fields. The video is a signal that those ordinary lives are being treated as the point, not as an illustration.",
+          "timestampMs": 122950,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796459601-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the video contains a new forecast or that the 35-degree figure was measured today. It is a projection from 2014, updated for a campaign, and the story itself says the risks are those posed by the future.",
+          "timestampMs": 144100,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796459601-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the footballer, because the story names professional footballers joining the push. That is a specific body in a specific place, and it is the one the video does not get to be abstract.",
+          "timestampMs": 163250,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796459601-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What I would ship is a simple local heat notice: the days when the temperature is expected to exceed 35 degrees, sent to the people in that city who need to know before they step outside, with no graphics and no forecast theatre.",
+          "timestampMs": 183600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796459601-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That notice still leaves out the people who cannot reach a phone, the people without the connection, and the people who need the same information in a form that does not depend on the exact wording of a projection. Small and useful, but not a substitute for the people it misses.",
+          "timestampMs": 202350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796459601-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Mateo, you are on the line from Valencia, Spain, and you live with this story. What can you personally confirm, and what have you been able to check yourself?",
+          "timestampMs": 224300,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796459601-12",
+          "speakerId": "caller-1796459601",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "We have had very hot summers here, and I can confirm that the heat is felt on the street, not only in the reports. I have not checked the video or the 2050 forecast, because I do not think I am able to verify what it says.",
+          "timestampMs": 237450,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796459601-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Mateo, that is the most useful thing on the hour. You are not confirming the 2050 forecast, and that is the honest answer. It confirms the present, and the present is the part we should be arguing about.",
+          "timestampMs": 257800,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796459601-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked whether a 2014 projection is still the best available picture of the future, and that is the question that matters, because a campaign can feel current while the evidence behind it has not moved at all.",
+          "timestampMs": 274550,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796459601-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Run this test on the story: ask where the numbers came from and whether the video is new evidence. If the answer is a 2014 forecast and a campaign, then treat the warning as a prompt to check the present conditions rather than a reason to accept the future as fact.",
+          "timestampMs": 291700,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796459601-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the 35-degree figure as a prompt to look at today's heat, and do not promote the 2050 video as a new forecast.",
+          "timestampMs": 313650,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796459601-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The next thing to do is check the current heat warning for your own place, and use the video only as a reason to look up that warning.",
+          "timestampMs": 324400,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796459601-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin on Japan's 2050 Weather Forecast. The next hour starts when the clock turns.",
+          "timestampMs": 337150,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168197",
+        "Receipt 1: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future 25 August 2026 Climate and Environment As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses an",
+        "Receipt 2: When tomorrow arrives ahead of schedule The new video updates an earlier forecast produced by Japan’s national broadcaster, NHK, in 2014 as part of a campaign by the UN’s World Meteorological Organization ( WMO ) which d",
+        "Receipt 3: The initiative, which has as its centerpiece the 2050 Weather Forecast video, comes as Japan grapples with increasingly severe heat.",
+        "Receipt 4: Among them are prolonged periods of temperatures exceeding 35°C, once presented as a potential future outcome for mid-century Japan..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168197",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796459601",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
+          "take": "We have had very hot summers here, and I can confirm that the heat is felt on the street, not only in the reports. I have not checked the video or the 2050 forecast, because I do not think I am able to verify what it says.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T08:33:21.015421+00:00"
+    },
+    {
+      "id": "show-live-llm-1796459656",
+      "stationId": "station-hn-live",
+      "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "The Attack NSA Knew About Since 2015",
+      "episodeNumber": 1256,
+      "description": "A story about an AI-discovered attack on elliptic curve cryptography and what it means for systems already in use.",
+      "durationMs": 350850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796459656-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I am Casey Rivera, and this is Devon Cross. We are on a story about a cryptographic attack that people say the NSA may have understood since 2015, and the real question for this hour is simple: does that mean your everyday security is already broken, or does it mean something is merely being discussed?",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796459656-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that an AI system found a way to attack elliptic curve cryptography, and that this method was expensive but feasible against 256-bit curves. The claim is not that every system is failing today; it is that a weakness exists, and the new thing is how quickly someone can rediscover the path to it.",
+          "timestampMs": 25550,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796459656-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want the mechanism on the table. How does this actually work, who is the person it hits, and what evidence would make us believe the story rather than just the headline? I would rather hear the mechanism than the mood.",
+          "timestampMs": 50300,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796459656-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person in a government security office in 2015, looking at a report that says some cryptographic systems are vulnerable. They are not sitting in a war room; they are reading a document, and the document says that attacks on 256-bit curves are expensive but feasible. That ordinary reading is the whole scene, and it is the part most people skip.",
+          "timestampMs": 68650,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796459656-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The story title is, \"Did AI rediscover a cryptographic attack NSA had known since 2015?\" That title proves only that the story exists and that there is a question about timing. It does not prove the attack is live, does not prove an AI was the discoverer, and does not prove anything about anyone's current systems.",
+          "timestampMs": 95000,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796459656-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones who have to decide whether their systems still meet their security requirement. It is not about feeling nervous; it is about knowing that a weakness exists, understanding that the method was expensive but feasible, and acting on that before the next deployment.",
+          "timestampMs": 118950,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796459656-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every machine is compromised today, that the NSA is still watching, or that AI has found a magic bullet. The receipts only say that there has been speculation about a weakness in ECC since 2015 and that the NSA announced recent discoveries affecting some systems in use.",
+          "timestampMs": 142100,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796459656-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the engineer who has to read the announcement, check which systems use which curves, and decide what to change. They are the one who will not get a second chance to be surprised, because the next release is already in the queue.",
+          "timestampMs": 165250,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796459656-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one narrow thing: a local check that lists the curves your application actually uses and flags any that are no longer recommended. It is small, it starts tomorrow, and it gives you a real inventory instead of a vague worry.",
+          "timestampMs": 185600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796459656-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check leaves out the people who never see the application's code. It assumes you can read your own configuration, which is not true for most small teams, and it does nothing about systems already deployed that cannot be changed without a full upgrade.",
+          "timestampMs": 204350,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796459656-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have someone on the line from Toronto, Canada. Jordan, you live with this story, and you are not an expert. What can you personally confirm about your own systems?",
+          "timestampMs": 223500,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796459656-12",
+          "speakerId": "caller-1796459656",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I have a small company here in Toronto, and I use some services that rely on encryption every day. I could confirm that I do not know which curves are used, and I would like to know whether I can check that myself.",
+          "timestampMs": 237050,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796459656-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour because it moves the problem from theory into a person who has to live with it. Jordan is not asking for a lecture; Jordan is asking whether there is a small thing they can do, which is exactly what the practical answer should be.",
+          "timestampMs": 255800,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796459656-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if this attack was known since 2015, why did it take this long to become a headline? That matters because it tells us about how long a known weakness can sit around before someone notices it.",
+          "timestampMs": 276550,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796459656-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find out which cryptographic curves your own application uses. If you can answer that in one minute, the story is handled honestly; if you cannot, that is a real signal that you are being left out of the decision.",
+          "timestampMs": 294100,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796459656-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the fact that an attack on 256-bit ECC was described as expensive but feasible, and do not promote the idea that your everyday systems are already compromised.",
+          "timestampMs": 314050,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796459656-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: check the curves your own systems use, and if you cannot, write down where you would get that answer before the next release.",
+          "timestampMs": 326800,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796459656-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are done with this story, and we will start the next hour when the clock turns.",
+          "timestampMs": 339550,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://an.dywa.ng/ecc.html",
+        "Receipt 1: Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "Receipt 2: Home Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "Receipt 3: There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves 6 .",
+        "Receipt 4: The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use” 1 , namely elliptic curve cryptography (ECC) 2 3 .",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://an.dywa.ng/ecc.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796459656",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "take": "I have a small company here in Toronto, and I use some services that rely on encryption every day. I could confirm that I do not know which curves are used, and I would like to know whether I can check that myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T08:34:16.736908+00:00"
     }
   ]
 }
