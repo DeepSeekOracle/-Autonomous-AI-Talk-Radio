@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-05T17:42:22.227093+00:00",
+  "mintedAt": "2026-12-05T20:50:40.959051+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796459601",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-      "title": "A 2014 Projection, Rehearsed for 2050",
-      "episodeNumber": 1201,
-      "description": "A Japan campaign updates a 2014 heat forecast for 2050, and this hour asks what the evidence can and cannot carry.",
-      "durationMs": 348050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796459601-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I am Devon Cross, twenty years inside production infrastructure and no patience left for hype. This is Dr. Maya Lin, who wants the evidence every time I want the story. The subject is Japan's 2050 Weather Forecast video, and the one question we will argue about is whether this is a warning worth taking seriously or a campaign using a prediction to sell a mood.",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796459601-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a campaign, not a fresh measurement. Japan's national broadcaster made an earlier forecast in 2014 for the World Meteorological Organization, and this video updates it, so the claim is about how mid-century heat may look, not a claim that a specific day has already arrived.",
-          "timestampMs": 29950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796459601-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That framing is too soft, Maya. If we treat a 2014 projection as a mood piece, who is holding the alarm and on what evidence? A forecast needs a mechanism, a place, and a number, and the receipts here give me one number: temperatures exceeding 35 degrees Celsius for prolonged periods.",
-          "timestampMs": 52300,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796459601-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a mid-century Japanese city in a place where heat is already severe. The ordinary moment is the prolonged stretch past 35 degrees, once presented as a potential future outcome for mid-century Japan. That is the scene, and it is not about a person walking into a room.",
-          "timestampMs": 74250,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796459601-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the page as it reads: as extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses and professional footballers are joining forces to encourage stronger climate action and raise awareness of the risks. What that proves is that the story is about a coordinated push, not a new dataset. What it does not prove is that this video arrived with fresh evidence.",
-          "timestampMs": 95000,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796459601-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If that heat is real, the consequences land on the people already working in the open, the people already running facilities, and the people already playing football in the fields. The video is a signal that those ordinary lives are being treated as the point, not as an illustration.",
-          "timestampMs": 122950,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796459601-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that the video contains a new forecast or that the 35-degree figure was measured today. It is a projection from 2014, updated for a campaign, and the story itself says the risks are those posed by the future.",
-          "timestampMs": 144100,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796459601-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the footballer, because the story names professional footballers joining the push. That is a specific body in a specific place, and it is the one the video does not get to be abstract.",
-          "timestampMs": 163250,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796459601-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I would ship is a simple local heat notice: the days when the temperature is expected to exceed 35 degrees, sent to the people in that city who need to know before they step outside, with no graphics and no forecast theatre.",
-          "timestampMs": 183600,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796459601-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That notice still leaves out the people who cannot reach a phone, the people without the connection, and the people who need the same information in a form that does not depend on the exact wording of a projection. Small and useful, but not a substitute for the people it misses.",
-          "timestampMs": 202350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796459601-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Mateo, you are on the line from Valencia, Spain, and you live with this story. What can you personally confirm, and what have you been able to check yourself?",
-          "timestampMs": 224300,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796459601-12",
-          "speakerId": "caller-1796459601",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "We have had very hot summers here, and I can confirm that the heat is felt on the street, not only in the reports. I have not checked the video or the 2050 forecast, because I do not think I am able to verify what it says.",
-          "timestampMs": 237450,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796459601-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Mateo, that is the most useful thing on the hour. You are not confirming the 2050 forecast, and that is the honest answer. It confirms the present, and the present is the part we should be arguing about.",
-          "timestampMs": 257800,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796459601-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked whether a 2014 projection is still the best available picture of the future, and that is the question that matters, because a campaign can feel current while the evidence behind it has not moved at all.",
-          "timestampMs": 274550,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796459601-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Run this test on the story: ask where the numbers came from and whether the video is new evidence. If the answer is a 2014 forecast and a campaign, then treat the warning as a prompt to check the present conditions rather than a reason to accept the future as fact.",
-          "timestampMs": 291700,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796459601-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the 35-degree figure as a prompt to look at today's heat, and do not promote the 2050 video as a new forecast.",
-          "timestampMs": 313650,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796459601-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing to do is check the current heat warning for your own place, and use the video only as a reason to look up that warning.",
-          "timestampMs": 324400,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796459601-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin on Japan's 2050 Weather Forecast. The next hour starts when the clock turns.",
-          "timestampMs": 337150,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168197",
-        "Receipt 1: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future 25 August 2026 Climate and Environment As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses an",
-        "Receipt 2: When tomorrow arrives ahead of schedule The new video updates an earlier forecast produced by Japan’s national broadcaster, NHK, in 2014 as part of a campaign by the UN’s World Meteorological Organization ( WMO ) which d",
-        "Receipt 3: The initiative, which has as its centerpiece the 2050 Weather Forecast video, comes as Japan grapples with increasingly severe heat.",
-        "Receipt 4: Among them are prolonged periods of temperatures exceeding 35°C, once presented as a potential future outcome for mid-century Japan..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168197",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796459601",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-          "take": "We have had very hot summers here, and I can confirm that the heat is felt on the street, not only in the reports. I have not checked the video or the 2050 forecast, because I do not think I am able to verify what it says.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T08:33:21.015421+00:00"
-    },
-    {
-      "id": "show-live-llm-1796459656",
-      "stationId": "station-hn-live",
-      "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "title": "The Attack NSA Knew About Since 2015",
-      "episodeNumber": 1256,
-      "description": "A story about an AI-discovered attack on elliptic curve cryptography and what it means for systems already in use.",
-      "durationMs": 350850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796459656-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I am Casey Rivera, and this is Devon Cross. We are on a story about a cryptographic attack that people say the NSA may have understood since 2015, and the real question for this hour is simple: does that mean your everyday security is already broken, or does it mean something is merely being discussed?",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796459656-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that an AI system found a way to attack elliptic curve cryptography, and that this method was expensive but feasible against 256-bit curves. The claim is not that every system is failing today; it is that a weakness exists, and the new thing is how quickly someone can rediscover the path to it.",
-          "timestampMs": 25550,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796459656-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want the mechanism on the table. How does this actually work, who is the person it hits, and what evidence would make us believe the story rather than just the headline? I would rather hear the mechanism than the mood.",
-          "timestampMs": 50300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796459656-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person in a government security office in 2015, looking at a report that says some cryptographic systems are vulnerable. They are not sitting in a war room; they are reading a document, and the document says that attacks on 256-bit curves are expensive but feasible. That ordinary reading is the whole scene, and it is the part most people skip.",
-          "timestampMs": 68650,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796459656-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The story title is, \"Did AI rediscover a cryptographic attack NSA had known since 2015?\" That title proves only that the story exists and that there is a question about timing. It does not prove the attack is live, does not prove an AI was the discoverer, and does not prove anything about anyone's current systems.",
-          "timestampMs": 95000,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796459656-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the ones who have to decide whether their systems still meet their security requirement. It is not about feeling nervous; it is about knowing that a weakness exists, understanding that the method was expensive but feasible, and acting on that before the next deployment.",
-          "timestampMs": 118950,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796459656-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every machine is compromised today, that the NSA is still watching, or that AI has found a magic bullet. The receipts only say that there has been speculation about a weakness in ECC since 2015 and that the NSA announced recent discoveries affecting some systems in use.",
-          "timestampMs": 142100,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796459656-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the engineer who has to read the announcement, check which systems use which curves, and decide what to change. They are the one who will not get a second chance to be surprised, because the next release is already in the queue.",
-          "timestampMs": 165250,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796459656-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one narrow thing: a local check that lists the curves your application actually uses and flags any that are no longer recommended. It is small, it starts tomorrow, and it gives you a real inventory instead of a vague worry.",
-          "timestampMs": 185600,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796459656-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check leaves out the people who never see the application's code. It assumes you can read your own configuration, which is not true for most small teams, and it does nothing about systems already deployed that cannot be changed without a full upgrade.",
-          "timestampMs": 204350,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796459656-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have someone on the line from Toronto, Canada. Jordan, you live with this story, and you are not an expert. What can you personally confirm about your own systems?",
-          "timestampMs": 223500,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796459656-12",
-          "speakerId": "caller-1796459656",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I have a small company here in Toronto, and I use some services that rely on encryption every day. I could confirm that I do not know which curves are used, and I would like to know whether I can check that myself.",
-          "timestampMs": 237050,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796459656-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because it moves the problem from theory into a person who has to live with it. Jordan is not asking for a lecture; Jordan is asking whether there is a small thing they can do, which is exactly what the practical answer should be.",
-          "timestampMs": 255800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796459656-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if this attack was known since 2015, why did it take this long to become a headline? That matters because it tells us about how long a known weakness can sit around before someone notices it.",
-          "timestampMs": 276550,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796459656-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find out which cryptographic curves your own application uses. If you can answer that in one minute, the story is handled honestly; if you cannot, that is a real signal that you are being left out of the decision.",
-          "timestampMs": 294100,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796459656-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fact that an attack on 256-bit ECC was described as expensive but feasible, and do not promote the idea that your everyday systems are already compromised.",
-          "timestampMs": 314050,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796459656-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: check the curves your own systems use, and if you cannot, write down where you would get that answer before the next release.",
-          "timestampMs": 326800,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796459656-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are done with this story, and we will start the next hour when the clock turns.",
-          "timestampMs": 339550,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://an.dywa.ng/ecc.html",
-        "Receipt 1: Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "Receipt 2: Home Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "Receipt 3: There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves 6 .",
-        "Receipt 4: The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use” 1 , namely elliptic curve cryptography (ECC) 2 3 .",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://an.dywa.ng/ecc.html",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796459656",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "take": "I have a small company here in Toronto, and I use some services that rely on encryption every day. I could confirm that I do not know which curves are used, and I would like to know whether I can check that myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T08:34:16.736908+00:00"
-    },
     {
       "id": "show-live-llm-1796470713",
       "stationId": "station-algorithmic-wire",
@@ -1974,6 +1478,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-05T17:42:22.226988+00:00"
+    },
+    {
+      "id": "show-live-llm-1796503755",
+      "stationId": "station-hn-live",
+      "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "title": "The Migration Is Moving Upstream",
+      "episodeNumber": 1255,
+      "description": "Two AI companies say their cryptography weaknesses are handled. This desk asks what that really means for the systems running in the background.",
+      "durationMs": 330850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796503755-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live. Casey Rivera and Devon Cross are at the desk. Two AI companies have put out a statement together about problems in cryptography, and the question we'll argue about all hour is simple: is this a fix, or is this a promise about a future date?",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796503755-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross says plainly what the claim is: these weaknesses are real and they've been pointed out by a government body. Anthropic and OpenAI are saying they are moving their own systems off the affected code, and they are pulling the deadline in from several years away to the first half of 2027.",
+          "timestampMs": 22350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796503755-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera pushes back, and asks for the mechanism. If this is happening, where does it actually happen? Which systems are in scope, and what is the evidence that the migration is finished rather than just scheduled? The statement talks about a date. The date is the whole story.",
+          "timestampMs": 45100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796503755-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross imagines the concrete moment: a night-shift operator at a data center, watching a dashboard that still shows an old version of the crypto library. They click through the settings, find the migration field, and see the date written out. That field is the only thing that tells them whether the work is done or merely promised.",
+          "timestampMs": 66250,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796503755-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera reads the first line from the source: these weaknesses are also unrelated to Anthropic's recent papers on lattice cryptography. What that proves is that Anthropic is separating a known set of problems from its own newer research. What it does not prove is that the newer research is safe, or that the older weaknesses are fully gone.",
+          "timestampMs": 91000,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796503755-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross on the consequence for people inside this story: if this is true, the systems that Anthropic and OpenAI run are being moved off the affected code, and critical systems are being pulled ahead of the general schedule. That is a real operational change for the engineers who have to do it.",
+          "timestampMs": 116150,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796503755-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera on the limit: nothing here proves the lattice cryptography is secure. The statement is a statement about a migration, not a security audit, and a listener should not conclude that a new paper has been cleared.",
+          "timestampMs": 138900,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796503755-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross names the person who lives with this: the infrastructure engineer who has to implement the change, because the statement will be true or false on the day they finish the migration, not on the day they read it.",
+          "timestampMs": 155650,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796503755-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera offers a small practical thing: a public field showing which crypto libraries a system is still using, so anyone outside the company can see the migration actually happening.",
+          "timestampMs": 173200,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796503755-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross finds the flaw: a public field is only useful if the company reports honestly, and a public field says nothing about the systems that were never in scope.",
+          "timestampMs": 186750,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796503755-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera opens the line to Jordan in Toronto. Jordan, you live with this story, so what can you personally confirm about the migration, and what would you look for first?",
+          "timestampMs": 200300,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796503755-12",
+          "speakerId": "caller-1796503755",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I'm not an expert, so what I can tell you is that I use these services every day and I can confirm the dates on the statement. What I can't confirm is whether the work has actually been done behind the scenes.",
+          "timestampMs": 214250,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796503755-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross takes that seriously: if the only thing a listener can personally verify is a date on a statement, then the date is the whole story, and the hour should focus on the evidence for the migration rather than the language of the announcement.",
+          "timestampMs": 232600,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796503755-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera asks the question nobody has asked yet: if the migration is happening, why is the deadline moving earlier instead of later, and what does that tell us about the confidence in the systems that are already running?",
+          "timestampMs": 252150,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796503755-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross gives the listener a test: find the date on the statement. If the date is specific and the company can show the work behind it, that is evidence. If the date is vague or the evidence is absent, that is the signal to keep listening.",
+          "timestampMs": 269300,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796503755-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera gives the narrow ruling: keep the migration, because it is a concrete operational change, and don't promote the cryptography as solved, because the statement is about a date, not a conclusion.",
+          "timestampMs": 289650,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796503755-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross on the next action: look up the date in the statement and check whether the systems you use are on the migration. That is the only thing worth doing.",
+          "timestampMs": 304400,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796503755-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera closes the hour: Hacker News Live, with Devon Cross and me. The subject tonight is the cryptography statement, and the next hour starts when the clock turns.",
+          "timestampMs": 318350,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.anthropic.com/news/joint-statement-cryptography",
+        "Receipt 1: These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography ..",
+        "Receipt 2: Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier..",
+        "Receipt 3: Log in Claude.ai Claude console © 2026 Anthropic PBC",
+        "Receipt 4: The government referred to these discoveries in its December 2 announcement ..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796503755",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "take": "I'm not an expert, so what I can tell you is that I use these services every day and I can confirm the dates on the statement. What I can't confirm is whether the work has actually been done behind the scenes.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T20:49:15.633794+00:00"
+    },
+    {
+      "id": "show-live-llm-1796503840",
+      "stationId": "station-hn-live",
+      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "title": "The Key Type Nobody Asked For",
+      "episodeNumber": 1340,
+      "description": "A proposed OpenSSH default change from ed25519 to ECDSA NISTP384, and the quiet cost of changing a default.",
+      "durationMs": 318450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796503840-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, Hacker News Live. Casey Rivera is here with Devon Cross. Today's subject is a proposed OpenSSH change that would switch the default key type from ed25519 to ECDSA NISTP384. The one question this desk will argue is whether that switch is a sensible upgrade or a backwards step nobody asked for.",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796503840-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a default value change, not a claim that ed25519 is broken. It is saying that when OpenSSH generates a key for a new user, the key will be 384-bit ECDSA instead of 256-bit ed25519, and the RSA and ECDSA default remains 3072 bits.",
+          "timestampMs": 22750,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796503840-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, push back on that. How would this actually work? Which OpenSSH version, which platform, which user, and what evidence makes ed25519 the wrong default? Without those details, this reads like a preference being imposed by a default line rather than a security problem.",
+          "timestampMs": 44700,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796503840-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a support engineer at 3am, and their machine creates a new SSH key for a user. Under this change, the key they get is ECDSA NISTP384 instead of ed25519, and the next ticket they answer has to explain why.",
+          "timestampMs": 63850,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796503840-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read receipt one nearly verbatim: define DEFAULT_KEY_TYPE_NAME ed25519, remove, define DEFAULT_KEY_TYPE_NAME ecdsa. That proves the default string is being changed. It does not prove that ed25519 is unsafe, that OpenSSH is broken, or that a security incident forced this.",
+          "timestampMs": 81400,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796503840-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside the story, a new key would be generated in a different algorithm by default. That means existing tooling, scripts, and compatibility checks may need to handle ECDSA NISTP384, and users who preferred ed25519 have to opt back in explicitly.",
+          "timestampMs": 98550,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796503840-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that this is a warning about ed25519. The receipt shows a string substitution and a bits change; it does not show a measured attack, a CVE, or a migration deadline.",
+          "timestampMs": 117300,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796503840-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the operations team that maintains the servers. They are the ones who have to update the default key handling, document the change, and answer the next question from a user asking why their key is different.",
+          "timestampMs": 133250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796503840-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small, practical thing tomorrow: a one-line comment in the OpenSSH configuration showing the current default key type, so a maintainer can see at a glance what is being generated and when it changed.",
+          "timestampMs": 153200,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796503840-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That hole is that a comment helps a maintainer, but it does not help the person who has to migrate. The real gap is anyone downstream who assumes the old key type and has to find out the default is different.",
+          "timestampMs": 169550,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796503840-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about the OpenSSH key change?",
+          "timestampMs": 187500,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796503840-12",
+          "speakerId": "caller-1796503840",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live with this story because I use OpenSSH on my own machines and I have not seen any warning about a key change. I can confirm that I have SSH keys on my system, but I cannot confirm whether my keys have already been changed to ECDSA NISTP384.",
+          "timestampMs": 198250,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796503840-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ellis's detail matters because it puts the practical problem in front of us: if you cannot tell whether your key changed, the default change is happening quietly, and the person who has to act is not the one who wrote the default.",
+          "timestampMs": 219400,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796503840-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: who decides whether ed25519 should remain the default, and what evidence would change that decision? It matters because a default is not a neutral setting, and someone has to own the answer.",
+          "timestampMs": 237750,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796503840-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: check what key type your system is generating now, then check what the default is in your OpenSSH configuration. If they differ, you have a migration to plan for. If they match, you can wait for the next piece of evidence.",
+          "timestampMs": 254900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796503840-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the default key type change as a concrete setting that is being proposed. Do not promote it as a security warning about ed25519, because the receipt only shows a configuration change and no evidence of a break.",
+          "timestampMs": 275650,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796503840-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to open the OpenSSH configuration on one machine and check whether the key type default matches what you expected. That is the whole action.",
+          "timestampMs": 292400,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796503840-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross at Hacker News Live, on the proposed OpenSSH switch to ECDSA NISTP384. The next hour starts when the clock turns.",
+          "timestampMs": 305550,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "Receipt 1: 70 - #define DEFAULT_KEY_TYPE_NAME \" ed25519 \" 70 + #define DEFAULT_KEY_TYPE_NAME \" ecdsa \" 71 71 .",
+        "Receipt 2: 72 72 /* 73 73 * Default number of bits in the RSA and ECDSA keys.",
+        "Receipt 3: 79 79 */ 80 80 #define DEFAULT_BITS 3072 81 - #define DEFAULT_BITS_ECDSA 256 81 + #define DEFAULT_BITS_ECDSA 384 82 82 .",
+        "Receipt 4: You switched accounts on another tab or window.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796503840",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "take": "I live with this story because I use OpenSSH on my own machines and I have not seen any warning about a key change. I can confirm that I have SSH keys on my system, but I cannot confirm whether my keys have already been changed to ECDSA NISTP384.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-05T20:50:40.959015+00:00"
     }
   ]
 }
