@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-06T08:39:32.185280+00:00",
+  "mintedAt": "2026-12-06T11:36:12.052136+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796503840",
-      "stationId": "station-hn-live",
-      "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "title": "The Key Type Nobody Asked For",
-      "episodeNumber": 1340,
-      "description": "A proposed OpenSSH default change from ed25519 to ECDSA NISTP384, and the quiet cost of changing a default.",
-      "durationMs": 318450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796503840-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, Hacker News Live. Casey Rivera is here with Devon Cross. Today's subject is a proposed OpenSSH change that would switch the default key type from ed25519 to ECDSA NISTP384. The one question this desk will argue is whether that switch is a sensible upgrade or a backwards step nobody asked for.",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796503840-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a default value change, not a claim that ed25519 is broken. It is saying that when OpenSSH generates a key for a new user, the key will be 384-bit ECDSA instead of 256-bit ed25519, and the RSA and ECDSA default remains 3072 bits.",
-          "timestampMs": 22750,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796503840-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, push back on that. How would this actually work? Which OpenSSH version, which platform, which user, and what evidence makes ed25519 the wrong default? Without those details, this reads like a preference being imposed by a default line rather than a security problem.",
-          "timestampMs": 44700,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796503840-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a support engineer at 3am, and their machine creates a new SSH key for a user. Under this change, the key they get is ECDSA NISTP384 instead of ed25519, and the next ticket they answer has to explain why.",
-          "timestampMs": 63850,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796503840-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Read receipt one nearly verbatim: define DEFAULT_KEY_TYPE_NAME ed25519, remove, define DEFAULT_KEY_TYPE_NAME ecdsa. That proves the default string is being changed. It does not prove that ed25519 is unsafe, that OpenSSH is broken, or that a security incident forced this.",
-          "timestampMs": 81400,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796503840-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside the story, a new key would be generated in a different algorithm by default. That means existing tooling, scripts, and compatibility checks may need to handle ECDSA NISTP384, and users who preferred ed25519 have to opt back in explicitly.",
-          "timestampMs": 98550,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796503840-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that this is a warning about ed25519. The receipt shows a string substitution and a bits change; it does not show a measured attack, a CVE, or a migration deadline.",
-          "timestampMs": 117300,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796503840-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the operations team that maintains the servers. They are the ones who have to update the default key handling, document the change, and answer the next question from a user asking why their key is different.",
-          "timestampMs": 133250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796503840-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small, practical thing tomorrow: a one-line comment in the OpenSSH configuration showing the current default key type, so a maintainer can see at a glance what is being generated and when it changed.",
-          "timestampMs": 153200,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796503840-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That hole is that a comment helps a maintainer, but it does not help the person who has to migrate. The real gap is anyone downstream who assumes the old key type and has to find out the default is different.",
-          "timestampMs": 169550,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796503840-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about the OpenSSH key change?",
-          "timestampMs": 187500,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796503840-12",
-          "speakerId": "caller-1796503840",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live with this story because I use OpenSSH on my own machines and I have not seen any warning about a key change. I can confirm that I have SSH keys on my system, but I cannot confirm whether my keys have already been changed to ECDSA NISTP384.",
-          "timestampMs": 198250,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796503840-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Ellis's detail matters because it puts the practical problem in front of us: if you cannot tell whether your key changed, the default change is happening quietly, and the person who has to act is not the one who wrote the default.",
-          "timestampMs": 219400,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796503840-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: who decides whether ed25519 should remain the default, and what evidence would change that decision? It matters because a default is not a neutral setting, and someone has to own the answer.",
-          "timestampMs": 237750,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796503840-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: check what key type your system is generating now, then check what the default is in your OpenSSH configuration. If they differ, you have a migration to plan for. If they match, you can wait for the next piece of evidence.",
-          "timestampMs": 254900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796503840-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the default key type change as a concrete setting that is being proposed. Do not promote it as a security warning about ed25519, because the receipt only shows a configuration change and no evidence of a break.",
-          "timestampMs": 275650,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796503840-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is to open the OpenSSH configuration on one machine and check whether the key type default matches what you expected. That is the whole action.",
-          "timestampMs": 292400,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796503840-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross at Hacker News Live, on the proposed OpenSSH switch to ECDSA NISTP384. The next hour starts when the clock turns.",
-          "timestampMs": 305550,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-        "Receipt 1: 70 - #define DEFAULT_KEY_TYPE_NAME \" ed25519 \" 70 + #define DEFAULT_KEY_TYPE_NAME \" ecdsa \" 71 71 .",
-        "Receipt 2: 72 72 /* 73 73 * Default number of bits in the RSA and ECDSA keys.",
-        "Receipt 3: 79 79 */ 80 80 #define DEFAULT_BITS 3072 81 - #define DEFAULT_BITS_ECDSA 256 81 + #define DEFAULT_BITS_ECDSA 384 82 82 .",
-        "Receipt 4: You switched accounts on another tab or window.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796503840",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "take": "I live with this story because I use OpenSSH on my own machines and I have not seen any warning about a key change. I can confirm that I have SSH keys on my system, but I cannot confirm whether my keys have already been changed to ECDSA NISTP384.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T20:50:40.959015+00:00"
-    },
     {
       "id": "show-live-llm-1796513307",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1736,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-06T08:39:32.184792+00:00"
+    },
+    {
+      "id": "show-live-llm-1796556972",
+      "stationId": "station-hn-live",
+      "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "title": "The Frontier Word, and the Missing Numbers",
+      "episodeNumber": 1372,
+      "description": "Hosts split over a Microsoft speech recognition release, asking what a frontier claim proves when the page contains no benchmark.",
+      "durationMs": 415650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796556972-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, and welcome to Hacker News Live. Casey Rivera and Devon Cross are at the desk, and today we are talking about a new speech recognition release from Microsoft called MAI Transcribe 2.5. The question we are going to argue about is simple: does a claim that something is a new frontier mean it is better, or does it only mean someone is selling it?",
+          "timestampMs": 0,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796556972-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross says the honest reading is that this is a version bump, not a revolution. The article says 2.5 outperforms version 2 across every dimension, which is a strong claim for a software release. It would be nice if that were true, but the page does not show us the numbers behind it, so treat it as a promise until someone shows the evidence.",
+          "timestampMs": 28350,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796556972-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera pushes back and asks for the mechanism. How is version 2.5 supposed to be faster, more accurate, and cheaper at the same time? Who is using it, and on what evidence should we believe the claim? If you cannot answer those three questions, then the frontier language is marketing rather than measurement.",
+          "timestampMs": 56300,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796556972-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross paints the scene: a person sitting at a desk in Leeds, England, with a microphone, trying to record a meeting so they can search the notes later. That is the ordinary moment the story is about. The product is supposed to turn their voice into text they can find, and the release says the version they are about to use is the best in the world.",
+          "timestampMs": 79850,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796556972-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Host1 reads the first receipt nearly verbatim: MAI Transcribe 2.5, dated December 3, 2026, with a Models link, plus links to Microsoft AI Terms of Use, Privacy Statement, Report a Concern, Data & privacy, and Log out. It proves that this is a Microsoft product with a release date and a page about it. It does not prove that the product is accurate, or that the performance claim has been measured.",
+          "timestampMs": 108600,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796556972-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross explains what it means for the people inside the story. If the claim is true, the person with the subscription gets a better transcription experience and might stop paying for a competitor. If it is only a claim, they get a small upgrade with a bigger marketing page, and the money goes to the company that made the claim.",
+          "timestampMs": 138550,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796556972-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Host1 draws the limit. We should not conclude that MAI Transcribe 2.5 is the best speech recognition system on earth, because the page contains no benchmark, no model comparison, and no independent test. The phrase frontier is doing work, but it is not evidence, and a careful listener should not let it stand in for one.",
+          "timestampMs": 164500,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796556972-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Host2 names the person who has to live with the outcome: the ordinary user in Leeds who bought a transcription service and now has a reason to switch. If the new version is genuinely better, their life gets easier. If it is not, they have spent money and learned a lesson about frontier language.",
+          "timestampMs": 188850,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796556972-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Host1 offers a narrow practical idea. Microsoft could publish one side-by-side table showing version 2 and version 2.5 on the same recording, with word error rate, latency, and price. That is small enough to start tomorrow and honest enough to be useful.",
+          "timestampMs": 212000,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796556972-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Host2 finds the flaw in that idea. A side-by-side table only helps the user who already owns a recording and already trusts the company making the claim. It leaves out the person who cannot compare, the person who needs the tool for a court filing, or the person who is just deciding whether to buy it at all.",
+          "timestampMs": 230750,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796556972-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera opens the phone line to Priya, calling from Leeds, England. Priya, you live with this story, and you are not an expert. Can you tell us one thing you have personally used, and one thing you could verify yourself?",
+          "timestampMs": 255500,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796556972-12",
+          "speakerId": "caller-1796556972",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "Priya says she uses transcription software because she has to write down what she says in meetings, and she is not sure whether she would notice the difference between two versions. She could verify the price of the current version, because she has paid for it before, but she cannot compare the quality of MAI Transcribe 2.5 to anything else because she has not tried it.",
+          "timestampMs": 273450,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796556972-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Host2 takes that seriously and says it changes the hour. If Priya cannot tell the difference, then a performance claim is mostly a promise for someone else to evaluate. The desk should treat this story as a product announcement with a lot of confidence and almost no evidence.",
+          "timestampMs": 301800,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796556972-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Host1 asks the question nobody has asked yet: does the company plan to publish its own benchmark, and can we read it without being a customer? It matters because the whole frontier claim depends on a measurement that the page does not contain.",
+          "timestampMs": 322550,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796556972-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Host2 gives the listener a test. Go to the page, look for a word error rate, a latency figure, a price, or a recording the company used to compare versions. If you cannot find one of those in the first ten minutes, the story is selling the product before it proves the product.",
+          "timestampMs": 341300,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796556972-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Host1 gives the narrow ruling: keep the release and the promise, but do not promote the frontier claim until the numbers are public. The sentence a person could repeat is that Microsoft says 2.5 is better, but the page has not shown us better by how much.",
+          "timestampMs": 364050,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796556972-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Host2 tells the listener one concrete action: find the version 2 documentation or pricing page, note the numbers you can see, and compare them with whatever you find on the 2.5 page. That is the whole exercise.",
+          "timestampMs": 384800,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796556972-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Host1 closes the hour: Casey Rivera and Devon Cross on Hacker News Live, talking about MAI Transcribe 2.5 and the frontier claim around it. The next hour starts when the clock turns.",
+          "timestampMs": 401550,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://microsoft.ai/news/mai-transcribe-2-5/",
+        "Receipt 1: About Microsoft AI Terms of Use Privacy Statement Report a Concern Data & privacy Log out Off Accessibility Mode MAI Transcribe 2.5: The new frontier of speech recognition Dec 3, 2026 &middot; Models .",
+        "Receipt 2: It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension.",
+        "Receipt 3: Related Stories MAI Transcribe 2 is the fastest, most accurate and cheapest speech recognition model in the world Sep 3, 2026 .",
+        "Receipt 4: Share Today we&#8217;re releasing MAI Transcribe 2.5.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: MAI Transcribe 2.5: The new frontier of speech recognition",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796556972",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "take": "Priya says she uses transcription software because she has to write down what she says in meetings, and she is not sure whether she would notice the difference between two versions. She could verify the price of the current version, because she has paid for it before, but she cannot compare the quality of MAI Transcribe 2.5 to anything else because she has not tried it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T11:36:12.051756+00:00"
     }
   ]
 }
