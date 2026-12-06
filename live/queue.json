@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-05T23:36:23.441680+00:00",
+  "mintedAt": "2026-12-06T02:57:03.783805+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796480815",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
-      "title": "The Road Is the Risk",
-      "episodeNumber": 1715,
-      "description": "A UN report on civilian risk in Lebanon shows how ordinary movement becomes the thing people plan around.",
-      "durationMs": 398450,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796480815-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. I am Devon Cross, and my co-host is Dr. Maya Lin. We are talking about a UN peacekeeping statement on Lebanon, and the plain version is that civilian risk is growing while military activity continues. The question we are going to argue all hour is whether that sentence tells us more about the people on the ground than it does about the politics around it.",
-          "timestampMs": 0,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796480815-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is this: the UN is not announcing a new war. It is saying that the fragile stability achieved in recent months is being eroded, and that civilians in southern Lebanon are paying for it through damaged roads, disrupted services, and the ongoing strikes between Israeli forces and Hezbollah.",
-          "timestampMs": 29550,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796480815-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Maya, tell me the mechanism. How does a rise in military activity inside an area of operations translate into a civilian risk I can actually measure? Who is deciding where the strikes happen, what evidence are we supposed to trust, and where does the UN's language stop and the politics begin?",
-          "timestampMs": 51900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796480815-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture one street along the Blue Line. A woman is checking whether the road is still passable before she leaves her house. She has already lost something to the conflict, and she is trying to decide whether the \"renewed military activity\" in the report is about her, her neighbors, or someplace farther away. That is the ordinary moment this document is really about.",
-          "timestampMs": 73850,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796480815-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nancy Sarkis, Geneva, 27 August 2026: \"Lebanon: Civilian risks grow as military activity continues, UN says.\" The UN says damaged roads, disrupted services, and ongoing military activity continue to put civilians at risk in south Lebanon as strikes between Israeli forces and Hezbollah continue. What it proves is that the UN is reporting a continuing condition. What it does not prove is who caused any particular strike, how many civilians were hit, or what will happen when the reporting stops.",
-          "timestampMs": 100600,
-          "durationMs": 32900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796480815-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the practical consequence is that people in southern Lebanon cannot rely on the road network to move food, medicine, or information. Services are disrupted, so a household may face a longer absence of electricity, water, or a working clinic, and the decision to leave becomes harder every time the disruption extends.",
-          "timestampMs": 134150,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796480815-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that every civilian harm is new, that the UN is assigning blame, or that the report tells us the scale of the danger. The report also does not tell us what the UNIFIL area of operations actually contains or how far the reported logistical movements, demolitions, and projectile launches reach beyond it.",
-          "timestampMs": 157700,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796480815-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the woman on that street. She is not waiting for a headline or a diplomatic briefing. She is the one deciding whether to move tomorrow, and the report is the only thing she may have to rely on.",
-          "timestampMs": 182450,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796480815-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow, practical thing would help: publish the specific locations and dates of the logistical movements, demolitions, and projectile launches the UN has observed, so a resident can check whether a place they know is on the list. Small enough to start tomorrow, and it turns an abstract warning into something people can act on.",
-          "timestampMs": 203200,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796480815-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That idea breaks where the data is incomplete or where the observer cannot be verified, and it leaves out exactly the people the report is about. If the resident cannot be reached, cannot read the list, or lives in a place where the road itself blocks access, then publishing a list is a nice idea and still does not protect her.",
-          "timestampMs": 226750,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796480815-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the line to Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm from where you are?",
-          "timestampMs": 252700,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796480815-12",
-          "speakerId": "caller-1796480815",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "Thank you. I can tell you that the words in the report are the same words I hear in conversation around me: that roads are damaged, that services are not running, and that people are deciding whether they can go out today. I cannot confirm any military movement or any specific location, because I am far from Lebanon and I do not have the evidence.",
-          "timestampMs": 262650,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796480815-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Nadia, that is worth taking seriously, because it tells us the report is reaching people who are not in a position to verify it themselves. Her honest distance from the event is not the same as doubt about it, and it changes the hour from a debate about blame to a question about how much of this can be checked from the ground.",
-          "timestampMs": 290200,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796480815-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is this: if the civilian risk is described in words but not in places, who is responsible for turning those words into a map? It matters because the people who can act on the report are the ones without it.",
-          "timestampMs": 316950,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796480815-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself: find one specific claim in the report and ask what document, date, or location backs it. If you cannot find that backing, treat the claim as a warning, not as evidence, and say so out loud before you repeat it.",
-          "timestampMs": 336900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796480815-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the report as a statement of continuing civilian risk, and do not promote it as a verdict on who is responsible for any strike or as a count of harm.",
-          "timestampMs": 357650,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796480815-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next action is simple: when you read this, write down which sentence you can check and which sentence you cannot, then tell someone else the difference.",
-          "timestampMs": 371600,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796480815-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on the civilian risk in Lebanon and the UN's continuing report on military activity. The next hour starts when the clock turns.",
-          "timestampMs": 383950,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168215",
-        "Receipt 1: Lebanon: Civilian risks grow as military activity continues, UN says By Nancy Sarkis in Geneva 27 August 2026 Peace and Security Damaged roads, disrupted services and ongoing military activity continue to put civilians a",
-        "Receipt 2: The mission continues to monitor developments closely and report violations, warning that renewed military activity risks undermining the fragile stability achieved in recent months ..",
-        "Receipt 3: UNIFIL spokesperson Kandice Ardiel told UN News that while the latest strikes occurred outside UNIFIL’s area of operations, the impact of the conflict continues to be felt across southern Lebanon and along the “Blue Line",
-        "Receipt 4: Although violence has decreased compared to previous months, UNIFIL has observed a rise in military activity inside its area of operations, including logistical movements, demolitions and projectile launches..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Lebanon: Civilian risks grow as military activity continues, UN says",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168215",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796480815",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
-          "take": "Thank you. I can tell you that the words in the report are the same words I hear in conversation around me: that roads are damaged, that services are not running, and that people are deciding whether they can go out today. I cannot confirm any military movement or any specific location, because I am far from Lebanon and I do not have the evidence.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T14:26:55.557463+00:00"
-    },
-    {
-      "id": "show-live-llm-1796482287",
-      "stationId": "station-hn-live",
-      "topic": "My OpenAI Dot made a discovery without me asking",
-      "title": "A Dot, A Table, and a Number Worth Checking",
-      "episodeNumber": 1387,
-      "description": "A writer claims a dot found a record beating a public table, and the desk asks what was actually searched and by whom.",
-      "durationMs": 373250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796482287-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, and I am Casey Rivera, with Devon Cross at my side. We are talking about a piece that claims a dot made a discovery without being asked. The question for this hour: is that a story about a machine, or a story about a person who finally looked?",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796482287-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read plainly, the claim is that someone's interest in a narrow math topic made a system go looking for a record that beat the old one. It is not a claim that a machine invented mathematics. It is a claim that the search was triggered by a person's stated curiosity, and the result happened to be better than the table already had.",
-          "timestampMs": 22750,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796482287-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But let's ask for the mechanism. How does a dot know what I am interested in, and what would make this verifiable rather than merely plausible? Is this a system that only ever searches the topics a user has already named, and is the discovery just the system doing its job on a topic someone chose to mention?",
-          "timestampMs": 49100,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796482287-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person sitting at a desk at four in the afternoon on December 4, 2026, having been indifferent to always-on agents for months. Then, without a prompt, a message arrives with a number attached to it. That is the ordinary moment, and the ordinary part is what makes the claim interesting.",
-          "timestampMs": 73850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796482287-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The writer says, \"Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent.\" That is a statement about his own attitude. It proves the person did not start looking for this result. It does not prove that the system did the searching, because the same sentence could be true of someone who simply happened to notice a good result later.",
-          "timestampMs": 96200,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796482287-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim holds, the consequence is that this person's stated curiosity set the boundaries of what was found. That is a real consequence for anyone who uses these tools: the search is not neutral, and the topics you name become the topics the system is willing to chase.",
-          "timestampMs": 125350,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796482287-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that the dot searched every constant-weight code in the world. The receipts show a search confined to a topic the writer already named, and that is a narrow claim about a specific system. It is not evidence of general machine discovery, and the number in the message is not a proof that no one found a better code by hand.",
-          "timestampMs": 146500,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796482287-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the writer, because if a system found something on his behalf, he is now responsible for checking whether it was worth keeping and whether the system did it honestly. The table does not care, and the reader does not care. The author does.",
-          "timestampMs": 173250,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796482287-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small, practical thing: when a dot reports something it found, ask it to name the exact search space and the exact criteria used, in one line, before you accept the result. That is enough to start tomorrow.",
-          "timestampMs": 195600,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796482287-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That request only works if the system can actually describe its own search. If the system is a black box that reports a result without showing the space it covered, the answer is a polite refusal, and you have learned nothing except that you asked politely.",
-          "timestampMs": 212350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796482287-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Wen is on the line, calling from Vancouver, Canada, and Wen lives with this story. Wen, you are not an expert, and we are not going to pretend otherwise. What can you personally confirm about the message and the number?",
-          "timestampMs": 232300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796482287-12",
-          "speakerId": "caller-1796482287",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live in Vancouver, and I was the person who received the message. I can confirm that the message came at four in the afternoon on December 4, and I can check the number against the table that is already public, because that table is not a secret.",
-          "timestampMs": 249850,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796482287-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it puts the check outside the system. If the writer can compare a 633-word code against a public table and report three above it, then the arithmetic is checkable by anyone who cares, and that is a real point in the story's favour.",
-          "timestampMs": 270600,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796482287-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who decided what \"interested in the topic\" meant, and what happened to the searches that never got asked? It matters because the system was not asked for everything, and the silence around the unasked searches is where the bias hides.",
-          "timestampMs": 291750,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796482287-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Ask the same dot for a result on a topic you have never mentioned, and see whether it produces a discovery at all. If it does, the story was about the machine. If it does not, the story was about a person who named a topic and then checked the table.",
-          "timestampMs": 312500,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796482287-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the verified number and the public table, and do not promote the idea that a machine made a discovery on its own.",
-          "timestampMs": 337250,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796482287-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go read Brouwer's table yourself, because the number is small enough that you can check it in a few minutes, and then decide whether three is worth keeping.",
-          "timestampMs": 348000,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796482287-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on a story about a dot and a public table. The next hour starts when the clock turns.",
-          "timestampMs": 360750,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://echo.ls/dots-cwc/",
-        "Receipt 1: My OpenAI Dot made a discovery without me asking Back to home My OpenAI Dot made a discovery without me asking Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on ",
-        "Receipt 2: Wait, did you construct a new best-known constant weight code without me asking, just because you knew I was interested in the topic?",
-        "Receipt 3: At 4:00pm on December 4, 2026, it sent me the following:.",
-        "Receipt 4: I found a 633-word code for A(32,12,15), three above the 630 in Brouwer’s table .",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: My OpenAI Dot made a discovery without me asking",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://echo.ls/dots-cwc/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796482287",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "My OpenAI Dot made a discovery without me asking",
-          "take": "I live in Vancouver, and I was the person who received the message. I can confirm that the message came at four in the afternoon on December 4, and I can check the number against the table that is already public, because that table is not a secret.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T14:51:27.421937+00:00"
-    },
     {
       "id": "show-live-llm-1796492178",
       "stationId": "station-algorithmic-wire",
@@ -1974,6 +1478,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-05T23:36:23.441638+00:00"
+    },
+    {
+      "id": "show-live-llm-1796525544",
+      "stationId": "station-hn-live",
+      "topic": "Yes, P-256 is probably cooked",
+      "title": "The Warning About a Shrinking Margin",
+      "episodeNumber": 1444,
+      "description": "What a warning about P-256's shrinking security margin means for the people who have to decide what to do next.",
+      "durationMs": 360050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796525544-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera, joined by Devon Cross. The story on our desk is that P-256, a widely used way of making and checking secret keys, may not be safe the way everyone assumed. The one question we will argue about all hour: is this a real break, or is it a lot of noise?",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796525544-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The claim, said plainly, is that P-256 probably offers significantly less than the 128 bits of security people have counted on. That is a warning about a margin, not a certificate saying the keys are broken. It says the gap between what we expect and what we can prove has grown larger than the safety margin we were comfortable with.",
+          "timestampMs": 25550,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796525544-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a strong claim sitting on a soft word. \"Probably\" means someone is betting. I want the mechanism: which system would break, what would the attacker need, and what evidence would change the number. If nobody can point to a key that has actually been recovered, this is a forecast and not a finding.",
+          "timestampMs": 51100,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796525544-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete scene is a researcher reading a post on December 2 and deciding, quietly, that they need to talk to someone else before they ship anything. The ordinary moment is a team that has trusted this curve for years now having to ask whether that trust was borrowed from somewhere else.",
+          "timestampMs": 74650,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796525544-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one, almost verbatim: \"Yes, P-256 is probably cooked.\" That is the claim, and it proves the author is making a strong statement. It does not prove a single key has been cracked, it does not name a system, and it does not tell us which versions are affected.",
+          "timestampMs": 97000,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796525544-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones with the least authority to decide. A researcher, a small team, an organization that had to choose a curve last year and is now discovering the choice may be a smaller choice than the paperwork suggested.",
+          "timestampMs": 118150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796525544-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "So the careful listener must not conclude that every key out there is compromised, or that the internet is in immediate danger. This story does not establish a recovered key, a failed audit, or a specific deadline. It establishes a disagreement about a margin.",
+          "timestampMs": 138900,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796525544-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is whoever is running the service that used this curve: the person who has to migrate, answer to a customer, or defend a decision made without a warning that arrived late.",
+          "timestampMs": 158050,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796525544-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I would ship is a short internal note that says which curves our service uses, what our security margin is assumed to be, and who is allowed to change it. That is small, it can start tomorrow, and it makes the next decision easier to defend.",
+          "timestampMs": 177200,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796525544-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw is that a note is only as good as the people who read it, and it leaves out the team that did not build the service. The person doing the migration, or the contractor asked to change a line, gets the note as an instruction, not as a decision.",
+          "timestampMs": 198350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796525544-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo is on the line from Valencia, Spain, and you have lived with this story rather than studied it. What can you personally confirm, and what is the one thing you cannot verify from your desk?",
+          "timestampMs": 220300,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796525544-12",
+          "speakerId": "caller-1796525544",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I use these systems every day and I cannot tell whether they are broken or not. What I can confirm is that the warning reached me through the same news I read on my phone, and I could not check the technical detail myself.",
+          "timestampMs": 236250,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796525544-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour because the story is not only about a curve. It is about how a technical warning travels to a person who cannot verify it, and that person is the one who has to decide whether to wait.",
+          "timestampMs": 255400,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796525544-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who decided which curve to use, and what happened to that decision when the warning arrived? That matters because the warning is late, and late warnings are a cost that nobody budgets for.",
+          "timestampMs": 273350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796525544-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: look for the evidence in the post. Is there a recovered key, a named system, or a number you can check? If you find none of those, then treat the headline as a warning about a margin and not as a report of a break.",
+          "timestampMs": 289700,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796525544-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the warning about the shrinking margin, and do not promote the word \"cooked\" as though it described a confirmed failure in a specific system. For now.",
+          "timestampMs": 312050,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796525544-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next thing you can do is look at the curve your own service uses, and write down who made that choice and when. That is one concrete step, and it tells you whether you are the one who has to live with the answer.",
+          "timestampMs": 326400,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796525544-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the whole hour from Hacker News Live, with Casey Rivera and Devon Cross talking about P-256 and the warning about its security margin. The next hour starts when the clock turns.",
+          "timestampMs": 345950,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.int08h.com/post/how-cooked-are-your-keys/",
+        "Receipt 1: Yes, P-256 is probably cooked - int08h int08h About Github Blog Yes, P-256 is probably cooked December 04, 2026 CONTENTS How badly is P-256 cooked?",
+        "Receipt 2: Reading between the lines, the consensus is that P-256 probably offers significantly less than the 128 bits of security we’ve counted on.",
+        "Receipt 3: November 30: “OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math” December 2: Matthew Prince weighs in and makes us more scared December 2: The internet piles on December 3: Bruce Schneier tries to cal",
+        "Receipt 4: Specific to the past week Appendix 1: Other responses to this conundrum Appendix 2: While the NSA was futzing around, the tech industry shipped AI Disclosure There was a LOT to take in this week in cryptography.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Yes, P-256 is probably cooked",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796525544",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Yes, P-256 is probably cooked",
+          "take": "I use these systems every day and I cannot tell whether they are broken or not. What I can confirm is that the warning reached me through the same news I read on my phone, and I could not check the technical detail myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T02:52:24.445390+00:00"
+    },
+    {
+      "id": "show-live-llm-1796525823",
+      "stationId": "station-hn-live",
+      "topic": "OpenBridge, a modern standard for industrial UIs",
+      "title": "The Library That Wants to Be Standard",
+      "episodeNumber": 1723,
+      "description": "A design toolkit for industrial screens is called a standard, but the story offers no evidence of adoption or governance.",
+      "durationMs": 346850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796525823-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and we're opening the hour on a design toolkit called OpenBridge, made to help people build interfaces for industrial workplaces. The question we're going to argue about is simple: when a library starts calling itself a standard, is that a useful promise, or is it a marketing move with no evidence behind it?",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796525823-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is a component library with a research background. It is not a specification, it has no mandate, and nobody has told us what happens to anyone who builds differently. So treat the word standard as the story's claim, not as a fact it has already delivered.",
+          "timestampMs": 24750,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796525823-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But tell me the mechanism. If a library becomes a standard, who decides which components belong in it, how is disagreement resolved, and what would a factory floor see change this month? Give me the process or I'm not buying the standard.",
+          "timestampMs": 47100,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796525823-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The receipt puts us in a specific place: since 2017, this has been a series of research projects funded by the Norwegian Research Council and the EU. That is a lab-to-floor story with grant money behind it, which is respectable, and it also means the timeline is a research timeline, not a rollout you can see.",
+          "timestampMs": 65450,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796525823-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says the library is an open-source design toolkit for industrial workplaces, and it says that almost verbatim. It proves the library exists and has a stated purpose. It does not prove adoption, it does not prove anyone uses it, and it does not tell us who pays for the work.",
+          "timestampMs": 89400,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796525823-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If OpenBridge is genuinely useful, the person building an operator screen gets a structured foundation instead of reinventing the same panels over and over. If it is not, the person writing code still has to make the same decisions, and the library has only added a folder to their project.",
+          "timestampMs": 111750,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796525823-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We must not conclude that industrial workplaces have standardized their interfaces, or that this is the standard, or that it has been adopted by the companies it is meant to serve. Those are three separate claims, and the story only supports the first one.",
+          "timestampMs": 133300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796525823-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is whoever is on the maintenance side: the developer keeping this library current after the research funding stops, because a design toolkit that nobody maintains quietly becomes a dead download.",
+          "timestampMs": 152450,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796525823-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a one-page usage guide for the library's most common industrial screens, with the real component names in it, so a new operator screen can be started without opening a design document.",
+          "timestampMs": 169600,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796525823-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That guide only helps if the components are actually stable and if the documentation is kept current. If the library's interface is still being redesigned behind the scenes, the guide becomes a roadmap of a version that no longer exists, and it leaves the teams who maintain the library out of the loop.",
+          "timestampMs": 184750,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796525823-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line from Toronto, Jordan, who lives with this story rather than reading about it. Jordan, what can you personally confirm about OpenBridge that you have seen or used?",
+          "timestampMs": 207500,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796525823-12",
+          "speakerId": "caller-1796525823",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I don't work in the software, but my brother builds machines in Ontario and he uses screens from this kind of thing at work. I can confirm that the screens he touches are often hard to understand and that he has never heard of OpenBridge by name.",
+          "timestampMs": 222650,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796525823-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the useful part of the hour, because it tells us what a standard is actually for: a shared vocabulary that a person on a shift can recognize without training. If Jordan's brother has never heard of the library, that is evidence about reach, and reach is the part we have been missing.",
+          "timestampMs": 243000,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796525823-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether OpenBridge has been used by a real factory, and if so, which factory. That matters because the word standard only means anything once someone has actually built an interface with it and shipped it.",
+          "timestampMs": 266150,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796525823-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can run a small test tonight: look at the repository, find the version that is in the interface, and see whether there is a single documented interface for an industrial screen. If the answer is a folder of components with no agreed screen, the story is a toolkit, not a standard.",
+          "timestampMs": 284500,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796525823-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the library and its research history, but do not promote it as an industrial standard or assume that factory floors have already moved to it.",
+          "timestampMs": 306850,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796525823-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Before you go, open the code repository and check whether the components are documented for a single industrial screen. That is the whole test, and it takes about ten minutes.",
+          "timestampMs": 318800,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796525823-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on OpenBridge and the question of whether a design toolkit has earned the word standard. The next hour starts when the clock turns.",
+          "timestampMs": 332350,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.openbridge.no",
+        "Receipt 1: OpenBridge Library Web Components OpenBridge Library OpenBridge provides designers with a comprehensive, open-source design toolkit for industrial workplaces.",
+        "Receipt 2: Open in Figma Code Repository OpenBridge equips developers with a structured, open-source foundation for building industrial interfaces.",
+        "Receipt 3: View Cases Research Since 2017, OpenBridge has evolved through a series of research projects funded by The Norwegian Research Council and EU.",
+        "Receipt 4: This is the core library for designing OpenBridge interfaces.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: OpenBridge, a modern standard for industrial UIs",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.openbridge.no",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796525823",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "OpenBridge, a modern standard for industrial UIs",
+          "take": "I don't work in the software, but my brother builds machines in Ontario and he uses screens from this kind of thing at work. I can confirm that the screens he touches are often hard to understand and that he has never heard of OpenBridge by name.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T02:57:03.783703+00:00"
     }
   ]
 }
