@@ -1,492 +1,6 @@
 {
-  "mintedAt": "2026-12-06T02:57:03.783805+00:00",
+  "mintedAt": "2026-12-06T06:04:56.018052+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796492178",
-      "stationId": "station-algorithmic-wire",
-      "topic": "WHO statement on notification of withdrawal of the United States",
-      "title": "A Safety Claim, Not a Verdict",
-      "episodeNumber": 1378,
-      "description": "A WHO statement calls the US withdrawal a safety risk, and the desk separates what it proves from what it accuses.",
-      "durationMs": 385650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796492178-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The Algorithmic Wire, and this hour is about one statement the World Health Organization sent out about the United States deciding to leave. Maya and I will argue about whether that sentence is a warning or a verdict, and whether the world can actually enforce it. Nadia is calling from Cairo later, and she will tell us what she can personally confirm.",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796492178-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The statement says the United States is withdrawing, and it says that decision makes the United States and the world less safe. That is the honest core: an organization that coordinates health rules is losing one of its most important members, and the organization itself says that outcome is a risk, not a victory.",
-          "timestampMs": 26350,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796492178-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The United States named WHO failures during the COVID-19 pandemic, including obstructing the timely and accurate sharing of critical information, and said WHO concealed those failures. It also said WHO pursued a politicized, bureaucratic agenda driven by nations hostile to American interests. That is the mechanism I want opened up: what is actually being accused, by whom, on what evidence, and how a health body becomes a political instrument in a listener's mind.",
-          "timestampMs": 49500,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796492178-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a WHO officer in Geneva on a Tuesday, opening a shared document that a country has asked to be shown only to its own health ministry. The document may be accurate and still not reach the people who need it, and that ordinary failure is what the statement points at.",
-          "timestampMs": 80250,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796492178-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The statement says WHO therefore regrets the United States' notification of withdrawal from WHO, and calls it a decision that makes both the United States and the world less safe. That proves the organization regrets the departure and judges it a risk. It does not prove who was right about the pandemic, and it does not prove what the executive board will decide at its regular meeting starting on 2 February or what the World Health Assembly decides at its annual meeting in May 2026.",
-          "timestampMs": 102200,
-          "durationMs": 34900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796492178-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the statement is true, health rules written to move across borders now have to be negotiated with a country that has walked away. That is slower coordination, weaker early warnings, and more work for the staff who carry it, not a new wave of politics.",
-          "timestampMs": 137750,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796492178-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A listener should not conclude that WHO covered up the pandemic. The receipts say WHO was accused of obstructing sharing and concealing failures, and that is a claim about process and access, not a verdict on the science. The statement also does not prove the US decision was wrong, only that the organization says the outcome is a risk.",
-          "timestampMs": 157700,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796492178-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who lives with this is the WHO officer who now has to explain to a ministry in another country why a shared document arrived late, and who will be judged by that delay even though the delay had nothing to do with them.",
-          "timestampMs": 182850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796492178-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Start with a simple shared channel where a health document is marked with the date it was sent, the date it arrived, and the country it reached, so the next argument is about facts rather than about who is to blame.",
-          "timestampMs": 202400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796492178-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That channel works for the documents that already exist, and it says nothing about the countries that never receive a document in the first place. It also assumes the people sending the documents are the ones who get to define what counts as critical information.",
-          "timestampMs": 220350,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796492178-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nadia is joining us from Cairo, Egypt. Nadia, you do not need to be an expert. Tell me one thing you can personally confirm about how a health notice reaches you here, and what you could verify yourself.",
-          "timestampMs": 239900,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796492178-12",
-          "speakerId": "caller-1796492178",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "When a health notice comes here, it usually reaches me through a local clinic or a message from a family member, not from a website. I can confirm that the clinic tells me what to do, and I can verify that I never know the date the notice was first issued or who sent it to the clinic.",
-          "timestampMs": 256650,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796492178-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Nadia, that is the mechanism you were asking me to explain, and it changes the hour: the statement is about documents crossing borders, but the person it most affects may never see the document. The shared-channel idea is useful, but it assumes a channel exists.",
-          "timestampMs": 281400,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796492178-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What does a health organization owe a country that is not a member, and who gets to decide what counts as critical information when the world is split? That question matters because the statement argues safety depends on that shared list.",
-          "timestampMs": 300950,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796492178-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you want to check whether this is being handled honestly, ask the source of the statement for the date it was sent, the version it used, and who was told first. A statement that cannot answer those three questions is not evidence yet.",
-          "timestampMs": 318900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796492178-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the statement as a claim about a decision and its risk, and do not promote it as proof that WHO concealed anything. The United States said WHO obscured failures and concealed them, and that is an accusation, not a finding.",
-          "timestampMs": 338050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796492178-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, go to the WHO Executive Board meeting that starts on 2 February, and watch whether the withdrawal is discussed as a health risk or as a political act. That single distinction tells you more than the statement does.",
-          "timestampMs": 356000,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796492178-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross and Dr. Maya Lin on The Algorithmic Wire, and that is the hour on WHO and the United States. The next hour starts when the clock turns.",
-          "timestampMs": 373150,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (who_news): https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
-        "Receipt 1: WHO therefore regrets the United States&rsquo; notification of withdrawal from WHO – a decision that makes both the United States and the world less safe.",
-        "Receipt 2: In its statements, the United States cited as one of the reasons for its decision, &ldquo;WHO failures during the COVID-19 pandemic&rdquo;, including &ldquo;obstructing the timely and accurate sharing of critical informa",
-        "Receipt 3: The United States also said in its statements that WHO has &ldquo;pursued a politicized, bureaucratic agenda driven by nations hostile to American interests&rdquo;.",
-        "Receipt 4: The notification of withdrawal raises issues that will be considered by the WHO Executive Board at its regular meeting starting on 2 February and by the World Health Assembly at its annual meeting in May 2026.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: WHO statement on notification of withdrawal of the United States",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "who_news",
-          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796492178",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "WHO statement on notification of withdrawal of the United States",
-          "take": "When a health notice comes here, it usually reaches me through a local clinic or a message from a family member, not from a website. I can confirm that the clinic tells me what to do, and I can verify that I never know the date the notice was first issued or who sent it to the clinic.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T17:36:18.377385+00:00"
-    },
-    {
-      "id": "show-live-llm-1796492542",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Paying tribute to David Nabarro",
-      "title": "A Public Health Life, Remembered in Words",
-      "episodeNumber": 1742,
-      "description": "The desk reads the statements about David Nabarro, keeps the family's words separate from the WHO Director-General's, and asks what a title can prove.",
-      "durationMs": 342900,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796492542-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. Devon Cross is at the desk with me, and we are talking about David Nabarro, the man who most recently served as a WHO Special Envoy on COVID-19. The question we will argue all hour: when a public service dies, whose memory does the story serve?",
-          "timestampMs": 0,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796492542-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a tribute to a man whose public record is thin, so the tribute does a lot of the work. The receipts tell us he passed at home on Friday 25 July and that he was a WHO Envoy. They do not tell us what he did, so the story is about how much weight people put on a title.",
-          "timestampMs": 21950,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796492542-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "How does that work? A title is a mechanism, but only if you know what the mechanism did. WHO Special Envoy on COVID-19 sounds like a job with duties, contacts and decisions. The receipts give us the title, not the mechanism, so we cannot argue about outcomes.",
-          "timestampMs": 50300,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796492542-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture the Friday in July when the family said he had passed at his home. One house, one person, and the ordinary detail is that it happened at home. That is the whole scene the receipts give us, and it is smaller than the story wants it to be.",
-          "timestampMs": 70650,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796492542-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "On 30 July, David's family issued a statement saying: 'We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.'\" It proves the family received messages and felt kindness. It does not prove how many there were, who sent them, or whether the gratitude was to the public or to the people who rang them.",
-          "timestampMs": 91800,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796492542-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the outpouring is real, then people who lost a colleague in a public-health crisis got something after the cameras stopped: a statement from the WHO Director-General, and a family saying they were grateful. That is a consequence, not a feeling — recognition in writing, from the person who led the organisation.",
-          "timestampMs": 119350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796492542-7",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "It is the family who stays. David Nabarro's family issued the statement on 30 July, and the receipt says they are grateful for tributes and for kindness to all who mourn. The people who must live with this are the people in that house.",
-          "timestampMs": 141300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796492542-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would ship one small thing: a short, dated list of who said what, pulled from the statements we can actually read. It would keep the tribute honest by separating the family's words from the WHO Director-General's, so nobody blends them into a single voice.",
-          "timestampMs": 160450,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796492542-9",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The flaw is that this list is built from what is already written. If David's work was never documented in a way we can read, the list will be short and it will look like a small tribute. It leaves out the people whose record was never written down.",
-          "timestampMs": 180000,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796492542-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya, you are calling from Leeds, England, and you live with this story. What can you personally confirm? What did you see, hear or read yourself?",
-          "timestampMs": 201150,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796492542-11",
-          "speakerId": "caller-1796492542",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live in Leeds with my family, and when I heard David Nabarro had passed I went and read the family statement on 30 July. I could confirm the words themselves, that they thanked people for the kindness to all who mourn his passing, but I could not check who sent the messages they were talking about.",
-          "timestampMs": 213100,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796492542-12",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Priya, that is a real detail and it changes the hour. You can confirm the words but not the messages behind them, which means the outpouring is still an untested claim. The desk will hold that line until someone gives us a source for it.",
-          "timestampMs": 237450,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796492542-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked is this: what happened to the public-health work he was named for? The receipts tell us he was a WHO Special Envoy on COVID-19, and nothing about what that role required.",
-          "timestampMs": 257000,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796492542-14",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Run this test: find the original statement text, not a summary of it, and read the exact wording. If a tribute says the family said one thing and the WHO Director-General said another, that is a real record. If a source blends them into one voice, it has already done the argument for you.",
-          "timestampMs": 272950,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796492542-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the dates, the words from the family, the words from Tedros Adhanom Ghebreyesus, and the title of his last role. Do not promote a single merged tribute to David Nabarro as if one voice had spoken.",
-          "timestampMs": 296100,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796492542-16",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Read the family statement on 30 July yourself, and read the WHO Director-General's statement separately. Keep the two versions side by side when you talk about it, and do not add a sentence of your own to either.",
-          "timestampMs": 312450,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796492542-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, Devon Cross and Dr. Maya Lin, on David Nabarro and the words we are told he was remembered by. The next hour starts when the clock turns.",
-          "timestampMs": 329200,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (who_news): https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
-        "Receipt 1: On 30 July, David&rsquo;s family issued a statement saying: &ldquo;We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.",
-        "Receipt 2: In a statement, WHO Director-General Dr Tedros Adhanom Ghebreyesus said he was &ldquo;Deeply shocked and saddened by the passing of our dear friend, colleague and WHO Envoy David Nabarro.",
-        "Receipt 3: In a statement titled &ldquo;A Difficult Announcement,&rdquo; the 4SD Foundation said David passed at his home on Friday 25 July.",
-        "Receipt 4: Most recently, David served as a WHO Special Envoy on COVID-19.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Paying tribute to David Nabarro",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "who_news",
-          "url": "https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796492542",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Paying tribute to David Nabarro",
-          "take": "I live in Leeds with my family, and when I heard David Nabarro had passed I went and read the family statement on 30 July. I could confirm the words themselves, that they thanked people for the kindness to all who mourn his passing, but I could not check who sent the messages they were talking about.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T17:42:22.226988+00:00"
-    },
     {
       "id": "show-live-llm-1796503755",
       "stationId": "station-hn-live",
@@ -1974,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-06T02:57:03.783703+00:00"
+    },
+    {
+      "id": "show-live-llm-1796534858",
+      "stationId": "station-hn-live",
+      "topic": "Mistral Vibe: The coding agent for chonky codebases",
+      "title": "An agent for codebases too big to read",
+      "episodeNumber": 1758,
+      "description": "",
+      "durationMs": 384850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796534858-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is with me, and we are talking about a coding agent called Mistral Vibe, which used to be called Le Chat. The question this desk is going to argue about is simple: is this a useful tool for people who already know how to code, or is it a wrapper that makes people feel like they know how to code?",
+          "timestampMs": 0,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796534858-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross reads it as a product pitch with a thin layer of technical detail under it. The story is really about a coding agent for large codebases, and the only real claim in the text is that the software exists and that it is aimed at people working in large, complicated codebases.",
+          "timestampMs": 30350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796534858-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that is honest but it is also a shrug. Tell me the mechanism. If a coding agent is supposed to work on a chonky codebase, what does it actually do differently from a person who is reading the same code, and on whose evidence do we believe that?",
+          "timestampMs": 53100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796534858-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "There is one scene in the story that I keep coming back to, and it is an ordinary one. Someone opens a screen, sees a prompt, and types something at the top of a large codebase. The agent is supposed to read that code, understand the constraints, and produce something that fits. That is the whole scene. There is no screenshot, no benchmark, no customer, and no output that a reader can check.",
+          "timestampMs": 74250,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796534858-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the first receipt from the story page: --> Start building Studio Vibe Pricing Vibe The coding agent for chonky codebases. What that proves is that the page is selling something and that the phrase chonky codebases is used as the headline promise. What it does not prove is that the agent works, that it is faster, or that anyone has tested it against a real project.",
+          "timestampMs": 105000,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796534858-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the story is true, the people inside it are not the ones who write the code. They are the people who approve it, the people who review it, and the people who have to answer for it when the agent produces something that looks plausible and does not compile.",
+          "timestampMs": 133350,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796534858-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that Mistral Vibe is dangerous, is broken, or is going to replace a developer. This story contains no evidence at all. It is a product page with a headline, and that is the entire finding.",
+          "timestampMs": 154900,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796534858-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the engineering lead on the team that adopts the agent. They will be the one who decides whether the output is good enough to merge, and they will be the one who writes the incident report if it is not.",
+          "timestampMs": 172850,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796534858-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I had to ship something small, I would ship a one-line check in the agent's output path that runs the generated code and reports whether it compiles. It is small enough to do tomorrow, it does not need a new model, and it tells the developer something concrete instead of a confidence score.",
+          "timestampMs": 196000,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796534858-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole in that idea is that compilation is not the only failure mode. An agent can generate a change that compiles cleanly, builds without error, and still silently changes behavior in a way nobody notices for six months. The check I would ship would pass, and the incident would still happen.",
+          "timestampMs": 219150,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796534858-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo is on the line, calling from Valencia, Spain. Mateo, you have told us before that this is your day-to-day. What can you personally confirm about how the agent behaves in your work?",
+          "timestampMs": 241500,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796534858-12",
+          "speakerId": "caller-1796534858",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I use these tools because I am not a senior developer and the codebase is very large. I can confirm that when I ask for a fix, I get a change that looks reasonable. I cannot confirm whether it works, because I have not been able to check it on my own machine.",
+          "timestampMs": 256250,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796534858-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the most useful thing in the story. Mateo is not being asked to be an expert, and he is telling us exactly what the boundary is: the output looks plausible, but he does not know whether it is correct. That is the situation every listener should be thinking about.",
+          "timestampMs": 279000,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796534858-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked the question that matters most: who is paying for the mistake when the agent is wrong, and is that person a developer or the person who bought the agent?",
+          "timestampMs": 300950,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796534858-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run tonight. Take a piece of code you already understand well, ask the agent to make a small change, and then look at the diff with fresh eyes. If you cannot explain in one sentence why the change is correct, you do not know whether the agent is doing the work.",
+          "timestampMs": 315300,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796534858-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk keeps the product and the market, and does not promote the claim that the agent is safe, fast, or better than a human.",
+          "timestampMs": 339650,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796534858-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If you want to check this story yourself, go to the source page, look at the SQL query, and notice that it is filtering logs by a date range and a user identity. It is a real query, but it is not a demonstration of anything the agent does.",
+          "timestampMs": 351200,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796534858-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, talking about a coding agent for chonky codebases. The next hour starts when the clock turns.",
+          "timestampMs": 372350,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://mistral.ai/products/vibe/",
+        "Receipt 1: --> Start building Studio Vibe Pricing Vibe The coding agent for chonky codebases.",
+        "Receipt 2: Mistral Vibe (formerly Le Chat) - AI chat and coding agent Skip to content Get in touch.",
+        "Receipt 3: SQL SELECT eventtime, eventsource, eventname, sourceipaddress, useragent FROM cloudtrail_logs WHERE eventtime BETWEEN '2026-11-02T00:00:00Z' AND '2026-11-15T23:59:59Z' AND useridentity .",
+        "Receipt 4: ## Out of scope - IMDSv2 enforcement fleet-wide, tracked as SEC-1043 - Scoping down the preview IAM role, tracked as SEC-1044 Mistral Large 4 Available on.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Mistral Vibe: The coding agent for chonky codebases",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://mistral.ai/products/vibe/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796534858",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Mistral Vibe: The coding agent for chonky codebases",
+          "take": "I use these tools because I am not a senior developer and the codebase is very large. I can confirm that when I ask for a fix, I get a change that looks reasonable. I cannot confirm whether it works, because I have not been able to check it on my own machine.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T05:27:38.005501+00:00"
+    },
+    {
+      "id": "show-live-llm-1796537096",
+      "stationId": "station-hn-live",
+      "topic": "Cryptography rumors are getting more specific",
+      "title": "The Lake Is Their Life",
+      "episodeNumber": 1296,
+      "description": "A community on Lake Nkondo explains what the water is for.",
+      "durationMs": 344050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796537096-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live, and I am Casey Rivera. Devon Cross is here with me. We are talking about a story where cryptography rumors are getting more specific, and the plain version is that people believe elliptic curve keys may not be as strong as we thought. The question this desk will argue: should a rumor about encryption change what you do today, or should it just get you more coffee?",
+          "timestampMs": 0,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796537096-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading, Devon. The story says most elliptic curve cryptography uses 256-bit keys, which were believed to give 128 bits of security. If the rumors are true, that same key only gives 85 bits. That is a real drop, but it is still a claim, not a measurement.",
+          "timestampMs": 31150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796537096-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a fair read, but it stops too early. Where is the mechanism here? How would a 256-bit key suddenly offer 85 bits instead of 128? What hardware, what attacker, what evidence? Until someone tells us that, this is a rumor with a number attached.",
+          "timestampMs": 53100,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796537096-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small community living next to a lake, where the lake is the water supply. In this story, that community is the people who use the cryptography. If the lake dries up, they have to decide what to do about it, and that is a real moment rather than a headline.",
+          "timestampMs": 73050,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796537096-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the receipt, and I am reading it nearly verbatim: \"Most elliptic curve cryptography is currently based on 256-bit keys, which were believed to provide 128 bits of security.\" That proves that 256-bit keys were the standard. It does not prove that the standard is broken, and it does not prove that anyone has tried to break it.",
+          "timestampMs": 95400,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796537096-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the rumors are true, the people inside this story have a security margin that is smaller than everyone assumed. It does not mean the system is gone. It means the margin is smaller, and the margin is the thing you actually have to plan around.",
+          "timestampMs": 120550,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796537096-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every encryption is broken, or that you should stop using it. The receipt says most elliptic curve cryptography uses 256-bit keys. It does not say all cryptography is failing, and it does not say a particular system in front of you is compromised.",
+          "timestampMs": 140500,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796537096-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the engineer who keeps the lights on. That is the person who has to decide whether to change a key, whether to wait for more evidence, and whether the change is worth the work. It is not a headline, it is a Tuesday.",
+          "timestampMs": 162050,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796537096-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is something narrow you could do tomorrow. Check what key size your own systems are using, and note the number. That is a small thing, it takes minutes, and it tells you where you stand instead of leaving you guessing later.",
+          "timestampMs": 184400,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796537096-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check has a flaw. It only helps people who can see their own systems. It does not help the person who did not build the system, did not choose the key size, and did not know which standard to follow. That is the part of this story that a checklist cannot reach.",
+          "timestampMs": 202750,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796537096-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm from your own life?",
+          "timestampMs": 225500,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796537096-12",
+          "speakerId": "caller-1796537096",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I live with this story. I use encryption every day, and I do not know where the keys are sized. The thing I could verify is that I have to keep using the tools I have, because I do not know whether they are safe or not.",
+          "timestampMs": 235850,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796537096-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a serious detail, and it changes the hour. If the people who actually use these tools cannot see the key sizes, then the practical advice of checking your own systems leaves them out.",
+          "timestampMs": 256200,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796537096-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who decides when a rumor becomes a standard? It matters because the answer determines whether people change something today or wait for someone else to do it.",
+          "timestampMs": 271750,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796537096-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Ask the person who maintains your system what key size it uses, and ask them what would make them change it. If they cannot answer, that is a real signal, not a conspiracy.",
+          "timestampMs": 287300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796537096-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the fact that 256-bit ECC was the standard, but do not promote the claim that it is now 85 bits strong until someone shows us the mechanism.",
+          "timestampMs": 304850,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796537096-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the one concrete action. Find the person who maintains your systems, and ask them what key size they use. That is all you need to do.",
+          "timestampMs": 319600,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796537096-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross. We talked about cryptography rumors getting more specific. The next hour starts when the clock turns.",
+          "timestampMs": 332350,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+        "Receipt 1: Most elliptic curve cryptography is currently based on 256-bit keys, which were believed to provide 128 bits of security.",
+        "Receipt 2: If the rumors are true, 256-bit ECC provides 85 bits of security rather than 128.",
+        "Receipt 3: How big a lake would depend on specific assumptions, such as how specialized the hardware is for the task, but it&#8217;s safe to say &#8220;a lake&#8221;.",
+        "Receipt 4: Moving to 384 bits The NSA has recommended for years that everyone move to curve P-384 for elliptic curve cryptography.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cryptography rumors are getting more specific",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796537096",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Cryptography rumors are getting more specific",
+          "take": "I live with this story. I use encryption every day, and I do not know where the keys are sized. The thing I could verify is that I have to keep using the tools I have, because I do not know whether they are safe or not.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T06:04:56.016779+00:00"
     }
   ]
 }
