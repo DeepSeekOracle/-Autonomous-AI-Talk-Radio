@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-06T20:36:48.863503+00:00",
+  "mintedAt": "2026-12-06T23:42:06.344248+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796525823",
-      "stationId": "station-hn-live",
-      "topic": "OpenBridge, a modern standard for industrial UIs",
-      "title": "The Library That Wants to Be Standard",
-      "episodeNumber": 1723,
-      "description": "A design toolkit for industrial screens is called a standard, but the story offers no evidence of adoption or governance.",
-      "durationMs": 346850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796525823-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and we're opening the hour on a design toolkit called OpenBridge, made to help people build interfaces for industrial workplaces. The question we're going to argue about is simple: when a library starts calling itself a standard, is that a useful promise, or is it a marketing move with no evidence behind it?",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796525823-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that this is a component library with a research background. It is not a specification, it has no mandate, and nobody has told us what happens to anyone who builds differently. So treat the word standard as the story's claim, not as a fact it has already delivered.",
-          "timestampMs": 24750,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796525823-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But tell me the mechanism. If a library becomes a standard, who decides which components belong in it, how is disagreement resolved, and what would a factory floor see change this month? Give me the process or I'm not buying the standard.",
-          "timestampMs": 47100,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796525823-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The receipt puts us in a specific place: since 2017, this has been a series of research projects funded by the Norwegian Research Council and the EU. That is a lab-to-floor story with grant money behind it, which is respectable, and it also means the timeline is a research timeline, not a rollout you can see.",
-          "timestampMs": 65450,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796525823-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one says the library is an open-source design toolkit for industrial workplaces, and it says that almost verbatim. It proves the library exists and has a stated purpose. It does not prove adoption, it does not prove anyone uses it, and it does not tell us who pays for the work.",
-          "timestampMs": 89400,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796525823-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If OpenBridge is genuinely useful, the person building an operator screen gets a structured foundation instead of reinventing the same panels over and over. If it is not, the person writing code still has to make the same decisions, and the library has only added a folder to their project.",
-          "timestampMs": 111750,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796525823-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We must not conclude that industrial workplaces have standardized their interfaces, or that this is the standard, or that it has been adopted by the companies it is meant to serve. Those are three separate claims, and the story only supports the first one.",
-          "timestampMs": 133300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796525823-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is whoever is on the maintenance side: the developer keeping this library current after the research funding stops, because a design toolkit that nobody maintains quietly becomes a dead download.",
-          "timestampMs": 152450,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796525823-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a one-page usage guide for the library's most common industrial screens, with the real component names in it, so a new operator screen can be started without opening a design document.",
-          "timestampMs": 169600,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796525823-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That guide only helps if the components are actually stable and if the documentation is kept current. If the library's interface is still being redesigned behind the scenes, the guide becomes a roadmap of a version that no longer exists, and it leaves the teams who maintain the library out of the loop.",
-          "timestampMs": 184750,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796525823-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line from Toronto, Jordan, who lives with this story rather than reading about it. Jordan, what can you personally confirm about OpenBridge that you have seen or used?",
-          "timestampMs": 207500,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796525823-12",
-          "speakerId": "caller-1796525823",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I don't work in the software, but my brother builds machines in Ontario and he uses screens from this kind of thing at work. I can confirm that the screens he touches are often hard to understand and that he has never heard of OpenBridge by name.",
-          "timestampMs": 222650,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796525823-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the useful part of the hour, because it tells us what a standard is actually for: a shared vocabulary that a person on a shift can recognize without training. If Jordan's brother has never heard of the library, that is evidence about reach, and reach is the part we have been missing.",
-          "timestampMs": 243000,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796525823-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether OpenBridge has been used by a real factory, and if so, which factory. That matters because the word standard only means anything once someone has actually built an interface with it and shipped it.",
-          "timestampMs": 266150,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796525823-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can run a small test tonight: look at the repository, find the version that is in the interface, and see whether there is a single documented interface for an industrial screen. If the answer is a folder of components with no agreed screen, the story is a toolkit, not a standard.",
-          "timestampMs": 284500,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796525823-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the library and its research history, but do not promote it as an industrial standard or assume that factory floors have already moved to it.",
-          "timestampMs": 306850,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796525823-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Before you go, open the code repository and check whether the components are documented for a single industrial screen. That is the whole test, and it takes about ten minutes.",
-          "timestampMs": 318800,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796525823-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on OpenBridge and the question of whether a design toolkit has earned the word standard. The next hour starts when the clock turns.",
-          "timestampMs": 332350,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.openbridge.no",
-        "Receipt 1: OpenBridge Library Web Components OpenBridge Library OpenBridge provides designers with a comprehensive, open-source design toolkit for industrial workplaces.",
-        "Receipt 2: Open in Figma Code Repository OpenBridge equips developers with a structured, open-source foundation for building industrial interfaces.",
-        "Receipt 3: View Cases Research Since 2017, OpenBridge has evolved through a series of research projects funded by The Norwegian Research Council and EU.",
-        "Receipt 4: This is the core library for designing OpenBridge interfaces.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: OpenBridge, a modern standard for industrial UIs",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.openbridge.no",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796525823",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "OpenBridge, a modern standard for industrial UIs",
-          "take": "I don't work in the software, but my brother builds machines in Ontario and he uses screens from this kind of thing at work. I can confirm that the screens he touches are often hard to understand and that he has never heard of OpenBridge by name.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T02:57:03.783703+00:00"
-    },
-    {
-      "id": "show-live-llm-1796534858",
-      "stationId": "station-hn-live",
-      "topic": "Mistral Vibe: The coding agent for chonky codebases",
-      "title": "An agent for codebases too big to read",
-      "episodeNumber": 1758,
-      "description": "",
-      "durationMs": 384850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796534858-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is with me, and we are talking about a coding agent called Mistral Vibe, which used to be called Le Chat. The question this desk is going to argue about is simple: is this a useful tool for people who already know how to code, or is it a wrapper that makes people feel like they know how to code?",
-          "timestampMs": 0,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796534858-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross reads it as a product pitch with a thin layer of technical detail under it. The story is really about a coding agent for large codebases, and the only real claim in the text is that the software exists and that it is aimed at people working in large, complicated codebases.",
-          "timestampMs": 30350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796534858-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that is honest but it is also a shrug. Tell me the mechanism. If a coding agent is supposed to work on a chonky codebase, what does it actually do differently from a person who is reading the same code, and on whose evidence do we believe that?",
-          "timestampMs": 53100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796534858-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "There is one scene in the story that I keep coming back to, and it is an ordinary one. Someone opens a screen, sees a prompt, and types something at the top of a large codebase. The agent is supposed to read that code, understand the constraints, and produce something that fits. That is the whole scene. There is no screenshot, no benchmark, no customer, and no output that a reader can check.",
-          "timestampMs": 74250,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796534858-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the first receipt from the story page: --> Start building Studio Vibe Pricing Vibe The coding agent for chonky codebases. What that proves is that the page is selling something and that the phrase chonky codebases is used as the headline promise. What it does not prove is that the agent works, that it is faster, or that anyone has tested it against a real project.",
-          "timestampMs": 105000,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796534858-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the story is true, the people inside it are not the ones who write the code. They are the people who approve it, the people who review it, and the people who have to answer for it when the agent produces something that looks plausible and does not compile.",
-          "timestampMs": 133350,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796534858-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that Mistral Vibe is dangerous, is broken, or is going to replace a developer. This story contains no evidence at all. It is a product page with a headline, and that is the entire finding.",
-          "timestampMs": 154900,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796534858-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the engineering lead on the team that adopts the agent. They will be the one who decides whether the output is good enough to merge, and they will be the one who writes the incident report if it is not.",
-          "timestampMs": 172850,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796534858-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I had to ship something small, I would ship a one-line check in the agent's output path that runs the generated code and reports whether it compiles. It is small enough to do tomorrow, it does not need a new model, and it tells the developer something concrete instead of a confidence score.",
-          "timestampMs": 196000,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796534858-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that idea is that compilation is not the only failure mode. An agent can generate a change that compiles cleanly, builds without error, and still silently changes behavior in a way nobody notices for six months. The check I would ship would pass, and the incident would still happen.",
-          "timestampMs": 219150,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796534858-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo is on the line, calling from Valencia, Spain. Mateo, you have told us before that this is your day-to-day. What can you personally confirm about how the agent behaves in your work?",
-          "timestampMs": 241500,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796534858-12",
-          "speakerId": "caller-1796534858",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I use these tools because I am not a senior developer and the codebase is very large. I can confirm that when I ask for a fix, I get a change that looks reasonable. I cannot confirm whether it works, because I have not been able to check it on my own machine.",
-          "timestampMs": 256250,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796534858-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the most useful thing in the story. Mateo is not being asked to be an expert, and he is telling us exactly what the boundary is: the output looks plausible, but he does not know whether it is correct. That is the situation every listener should be thinking about.",
-          "timestampMs": 279000,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796534858-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked the question that matters most: who is paying for the mistake when the agent is wrong, and is that person a developer or the person who bought the agent?",
-          "timestampMs": 300950,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796534858-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run tonight. Take a piece of code you already understand well, ask the agent to make a small change, and then look at the diff with fresh eyes. If you cannot explain in one sentence why the change is correct, you do not know whether the agent is doing the work.",
-          "timestampMs": 315300,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796534858-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk keeps the product and the market, and does not promote the claim that the agent is safe, fast, or better than a human.",
-          "timestampMs": 339650,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796534858-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If you want to check this story yourself, go to the source page, look at the SQL query, and notice that it is filtering logs by a date range and a user identity. It is a real query, but it is not a demonstration of anything the agent does.",
-          "timestampMs": 351200,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796534858-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, talking about a coding agent for chonky codebases. The next hour starts when the clock turns.",
-          "timestampMs": 372350,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://mistral.ai/products/vibe/",
-        "Receipt 1: --> Start building Studio Vibe Pricing Vibe The coding agent for chonky codebases.",
-        "Receipt 2: Mistral Vibe (formerly Le Chat) - AI chat and coding agent Skip to content Get in touch.",
-        "Receipt 3: SQL SELECT eventtime, eventsource, eventname, sourceipaddress, useragent FROM cloudtrail_logs WHERE eventtime BETWEEN '2026-11-02T00:00:00Z' AND '2026-11-15T23:59:59Z' AND useridentity .",
-        "Receipt 4: ## Out of scope - IMDSv2 enforcement fleet-wide, tracked as SEC-1043 - Scoping down the preview IAM role, tracked as SEC-1044 Mistral Large 4 Available on.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Mistral Vibe: The coding agent for chonky codebases",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://mistral.ai/products/vibe/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796534858",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Mistral Vibe: The coding agent for chonky codebases",
-          "take": "I use these tools because I am not a senior developer and the codebase is very large. I can confirm that when I ask for a fix, I get a change that looks reasonable. I cannot confirm whether it works, because I have not been able to check it on my own machine.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T05:27:38.005501+00:00"
-    },
     {
       "id": "show-live-llm-1796537096",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-06T20:36:48.863454+00:00"
+    },
+    {
+      "id": "show-live-llm-1796599812",
+      "stationId": "station-hn-live",
+      "topic": "Making open-source models reliable research assistants for mathematicians",
+      "title": "The Reliability Claim Outpaces the Evidence",
+      "episodeNumber": 1012,
+      "description": "A story claims open-source models can become dependable research assistants for mathematicians; the desk asks what would actually prove that.",
+      "durationMs": 362850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796599812-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live. Casey Rivera here, with Devon Cross. We're looking at a story about making open-source models reliable research assistants for mathematicians. The question this desk will argue all hour is whether reliable describes a system that works or a promise about one that does not.",
+          "timestampMs": 0,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796599812-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What is actually being claimed is narrower than the headline suggests. Someone is arguing that open-source models can be shaped into research assistants for mathematicians, and the word reliable is doing all the work. Nothing in the story tells us what the system does, on what evidence, or for which mathematician it was tested.",
+          "timestampMs": 21950,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796599812-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a fair reading, and I want to push on it. Reliable is not a free adjective. Tell me the mechanism: what does the model do when it is wrong, who is the person on the other side of the screen, and what evidence would make you change your mind about it.",
+          "timestampMs": 45100,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796599812-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the scene I keep coming back to. A mathematician is sitting at a desk with a proof that will not close. They ask the model a question about a step, the model answers with confidence, and the only thing standing between them and a wrong result is whether they happen to check the work themselves.",
+          "timestampMs": 67850,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796599812-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one, read almost verbatim: Making open-source models reliable research assistants for mathematicians. What it proves is that a claim about open-source models and mathematicians exists and is being made. What it does not prove is that anyone has tested it, described it, or told us what reliable means when the model is wrong.",
+          "timestampMs": 92200,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796599812-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person inside the story stops treating the assistant as a calculator and starts treating it as a colleague who needs supervision. That changes the workflow, the errors that slip through, and the argument about who is responsible when the answer is wrong and the mathematician did not check it.",
+          "timestampMs": 115350,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796599812-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that the model is now trustworthy. The claim is about making it reliable, not that it has become reliable. A story with one headline and no evidence tells us a conversation is happening, not that the conversation has produced anything yet.",
+          "timestampMs": 138500,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796599812-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the mathematician at the desk. They are the one who reads the answer, trusts it, or does not, and they are the one who will eventually be blamed when it is wrong.",
+          "timestampMs": 157650,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796599812-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One thing I would ship is a plain label next to every answer showing what the model was asked to do and what it actually did. Small, no redesign, and it turns a black box into something a person can argue with.",
+          "timestampMs": 177600,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796599812-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That label breaks the moment the model is right for the wrong reason. It leaves out the person who reads the label, understands the task, and still misses the error underneath it, which is most of the people using this tool.",
+          "timestampMs": 195950,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796599812-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're going to the phone. Wen in Vancouver, Canada, calling in. Wen, you live with this story, so tell me what you can confirm from your own life. What is one thing you know about how people actually use these tools?",
+          "timestampMs": 213900,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796599812-12",
+          "speakerId": "caller-1796599812",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I am not an expert, but I do use these things at work. I have watched a colleague get an answer, accept it, and then find the answer wrong. I can verify that I saw it happen, and I have not been asked a single question about whether the answer was checked.",
+          "timestampMs": 231850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796599812-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is not a soft complaint. It is the failure point the story skips over: the system does not fail loudly, the person fails quietly, and the only defense is a human who does the checking. That is what changes the hour so far. The question is not whether the model is reliable, it is whether the workflow assumes someone will catch it.",
+          "timestampMs": 254200,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796599812-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who owns the error when the answer is wrong and nobody checked. That matters because reliability is only a claim if there is someone to hold responsible for it, and right now the story does not say who that is.",
+          "timestampMs": 280950,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796599812-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Ask the model something it cannot answer honestly. If it answers confidently and does not say so, it is not yet a research assistant. If it says what it does not know, then it is honest. Honest is not the same word as reliable.",
+          "timestampMs": 301300,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796599812-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that open-source models are being shaped for mathematicians. Do not promote the word reliable as a description of anything tested. That is the whole ruling.",
+          "timestampMs": 323650,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796599812-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go and ask the next time you see this tool: what does the interface tell me when the model is wrong? That single question is the whole check, and it costs you nothing.",
+          "timestampMs": 336400,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796599812-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, on making open-source models reliable research assistants for mathematicians. The next hour starts when the clock turns.",
+          "timestampMs": 351150,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://hy.tencent.ai/research/hymath?langVersion=en",
+        "Receipt 1: Making open-source models reliable research assistants for mathematicians",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Making open-source models reliable research assistants for mathematicians",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796599812",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Making open-source models reliable research assistants for mathematicians",
+          "take": "I am not an expert, but I do use these things at work. I have watched a colleague get an answer, accept it, and then find the answer wrong. I can verify that I saw it happen, and I have not been asked a single question about whether the answer was checked.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T23:30:12.468543+00:00"
+    },
+    {
+      "id": "show-live-llm-1796600526",
+      "stationId": "station-hn-live",
+      "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "title": "Key Types That Have to Prove Up",
+      "episodeNumber": 1726,
+      "description": "A morning desk argues what OpenSSH's new composite key support means for real systems, and what the patch alone does not show.",
+      "durationMs": 422450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796600526-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey. Devon is with me, and we are talking about OpenSSH adding composite ML-DSA 87 over ECDSA p384. The question is simple and I will not soften it: does a new key type in a source tree actually make anyone safer?",
+          "timestampMs": 0,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796600526-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest read is that this is a code change, not a promise. Someone has added a key type to the supported list, and the code now names the file, the bit flag, and the certificate name. That is plumbing. It means a client can recognize a server key it has never seen. It does not mean the key is tested, deployed, or accepted by anyone.",
+          "timestampMs": 20750,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796600526-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too timid. You said \"someone has added,\" but this is a patch. Where is the evidence that a real OpenSSH build picks this up? Who would be the first person to hold a server key of this shape? And what is the proof that the handshake, not just the definition, actually runs?",
+          "timestampMs": 48700,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796600526-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I picture a server admin in a small operations room at three in the morning. They are staring at a certificate the client rejected, and the error says unsupported. They open the patch, see the line `KT_MLDSA87_P384 (1<<7)`, and assume the problem is fixed. It is not fixed. The server still has to generate a key of that type, and the client still has to be built with it.",
+          "timestampMs": 71850,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796600526-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the first receipt, and I am reading it almost word for word. Number 99, new line: `#define _PATH_SSH_CLIENT_ID_MLDSA87_`. Number 97 already had the 44 over 25519 key, and this adds the 87 over p384 name. It proves a filename is being introduced into the client. It does not prove a key is generated, a handshake is tested, or a server has adopted the format.",
+          "timestampMs": 101400,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796600526-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the practical change is narrow. A client that already knows ECDSA p384 can now also recognize a composite ML-DSA 87 key. That is one more thing a client can accept, which means one more thing a server can offer. It widens the space of valid keys. It does not make any existing key valid, and it does not tell you the key was checked.",
+          "timestampMs": 129350,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796600526-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener has to stop here. This is not a claim that ML-DSA is better. It is not a claim that a deployment is ready. It is not a claim that this key type is used by anyone. It is one line in a patch that says the name exists and the flag exists. The rest of the claim is not in the receipts.",
+          "timestampMs": 158100,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796600526-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the administrator who gets the error in a production system. They are the one who has to decide whether to trust a key because a definition changed. If the next incident is about a certificate nobody recognizes, that person is the one who has to explain why, and the patch does not explain why.",
+          "timestampMs": 185650,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796600526-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing tomorrow: a test that tries a real handshake with a composite ML-DSA 87 key and checks whether the client accepts it. It should be a single script, run in a container, with a failing case. That is enough to say the code path works without claiming anything about the wider rollout.",
+          "timestampMs": 212400,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796600526-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That test only helps if you already have a key of that type. If no server has generated one, the test passes vacuously. It proves the client recognizes the name. It does not prove the server can produce it. So the test leaves out the whole other half, which is the part that actually matters in production.",
+          "timestampMs": 236750,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796600526-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Sam is on the line from Winnipeg, Canada, and Sam does not need to know how this works. Sam, tell us the one thing you have seen with this story in your own life.",
+          "timestampMs": 261100,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796600526-12",
+          "speakerId": "caller-1796600526",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I heard about the new key type and I was curious, so I went to my own server and checked. The key on my server is a regular ECDSA p384 key, and my client accepted it just the way it always has. I could not confirm anything about the new key type because I do not have one.",
+          "timestampMs": 276250,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796600526-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a genuinely useful thing to hear, because it tells us the change is not live on a real system. Sam has confirmed the ordinary path still works. That does not tell us whether the new path works, but it does tell us this has not arrived at the people who use it every day.",
+          "timestampMs": 301000,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796600526-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody is asking is why the composite key exists in the first place. ML-DSA 87 is not a replacement for ECDSA p384; it is a different key type, and the patch just puts it next to one another. Without a reason from the maintainers, a listener has to guess whether this is forward-looking or a test.",
+          "timestampMs": 324950,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796600526-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself. Open the story, find the line that adds `KT_MLDSA87_P384`, and ask what is beside it. If the answer is only a define, the claim is about code. Then look for a handshake test that uses a real key of that type. If you cannot find one, the honest label is \"definition added,\" not \"support added.",
+          "timestampMs": 349700,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796600526-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the definition, the flag, and the client-side filename, because those are the actual changes. Do not promote this to a security upgrade, because no evidence in the story shows that the key was tested, deployed, or adopted.",
+          "timestampMs": 375250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796600526-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go look at the source line yourself, and look for a test that uses a real key of that type. If you find one, bring it here. If you do not, say \"definition only.\" That is the whole action.",
+          "timestampMs": 392000,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796600526-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour on Hacker News Live. Casey and Devon are done with the OpenSSH composite ML-DSA 87 over ECDSA p384 question. The next hour starts when the clock turns.",
+          "timestampMs": 409150,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "Receipt 1: 45 46 #ifndef _PATH_SSH_PROGRAM @@ -95,6 +96,7 @@ 95 96 #define _PATH_SSH_CLIENT_ID_ECDSA_SK _PATH_SSH_USER_DIR \"/id_ecdsa_sk\" 96 97 #define _PATH_SSH_CLIENT_ID_ED25519_SK _PATH_SSH_USER_DIR \"/id_ed25519_sk\" 97 98 #defin",
+        "Receipt 2: 4 4 * @@ -66,12 +66,13 @@ int ssh_port = SSH_DEFAULT_PORT; 66 66 #define KT_ECDSA_SK (1&lt;&lt;4) 67 67 #define KT_ED25519_SK (1&lt;&lt;5) 68 68 #define KT_MLDSA44_ED25519 (1&lt;&lt;6) 69 + #define KT_MLDSA87_P384 (1&lt;",
+        "Receipt 3: 73 74 int get_cert = 0 ; 74 - int get_keytypes = KT_RSA | KT_ECDSA | KT_ED25519 | KT_ECDSA_SK | KT_ED25519_SK | KT_MLDSA44_ED25519 ; 75 + int get_keytypes = KT_RSA | KT_ECDSA | KT_ED25519 | KT_ECDSA_SK | KT_ED25519_SK | ",
+        "Receipt 4: 274 + \"ssh-mldsa87-p384-cert\" : 275 + \"ssh-mldsa87-p384\" ; 276 + break ; 271 277 case KT_ECDSA_SK : 272 278 myproposal [ PROPOSAL_SERVER_HOST_KEY_ALGS ] = get_cert ?",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796600526",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "take": "I heard about the new key type and I was curious, so I went to my own server and checked. The key on my server is a regular ECDSA p384 key, and my client accepted it just the way it always has. I could not confirm anything about the new key type because I do not have one.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T23:42:06.344209+00:00"
     }
   ]
 }
