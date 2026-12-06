@@ -1,750 +1,6 @@
 {
-  "mintedAt": "2026-12-06T11:36:12.052136+00:00",
+  "mintedAt": "2026-12-06T20:36:48.863503+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796513307",
-      "stationId": "station-algorithmic-wire",
-      "topic": "100 days of Ebola and the race to stop the spread",
-      "title": "A hundred days, and the race is still on",
-      "episodeNumber": 1807,
-      "description": "We look at what a 70,000-dose shipment can and cannot prove for a hundred days after the Bundibugyo outbreak was declared.",
-      "durationMs": 337250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796513307-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. I'm Devon Cross, and Dr. Maya Lin is with me. Tonight we're talking about the 100 days since the Bundibugyo Ebola outbreak in the Democratic Republic of the Congo was declared. The question for this desk is simple: is the response big enough, or is it just being described as big?",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796513307-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a scale problem, not a mystery. A hundred days after the declaration, UN agencies are warning that this is an epidemic of unprecedented scale. The claim is that action has to grow, and that growth has to reach communities rather than clinics.",
-          "timestampMs": 23950,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796513307-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Grow\" is a vague word, Maya. I want the mechanism. How much action is scaled-up, who actually gets it, and on what evidence would anyone say it worked. Because a vaccine shipment is not the same thing as a community being protected.",
-          "timestampMs": 45100,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796513307-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a frontline clinic in eastern Congo. A nurse is getting doses of the Ervebo vaccine, and she is asking herself whether the next person at the door is going to get one. The ordinary moment is that question, and it is the moment the whole story hangs on.",
-          "timestampMs": 63450,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796513307-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is what the first receipt says: a hundred days after the Bundibugyo outbreak was declared, the Democratic Republic of the Congo is facing an epidemic of unprecedented scale, and UN agencies warned about the eastern region and across borders. It proves the outbreak is old, large, and still moving. It does not tell us how many people are infected or when it stops.",
-          "timestampMs": 84600,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796513307-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "For the people inside it, the consequence is not abstract. More deaths outside treatment centres means more households carrying the burden, and more families deciding whether to take someone to care. The 70,000 doses are a real protection, but they are a protection with a queue.",
-          "timestampMs": 111750,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796513307-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "So do not let anyone tell you this is a solved story. The receipts do not say the outbreak is contained, do not say the spread has stopped, and they do not tell us how much of the eastern region is affected. The warning is about scale, and scale is not the same as a number you can act on today.",
-          "timestampMs": 132100,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796513307-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the household in eastern Congo that is watching the next clinic visit. If the spread continues, that family is the one carrying the cost, not the people who described the situation.",
-          "timestampMs": 158050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796513307-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A narrow thing I would ship is a public list of where the doses are actually landing. Small, useful, and something anyone could check tomorrow, because a shipment arriving somewhere is not the same as a community being covered.",
-          "timestampMs": 176000,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796513307-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That list is only as good as the data behind it. If the distribution is not recorded somewhere people can read, the list becomes a gap, and the communities hardest to reach are exactly the ones with the thinnest record.",
-          "timestampMs": 193150,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796513307-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have Nadia on the line, calling from Cairo, Egypt. Nadia, you've lived with this story, so tell us what you can personally confirm. Not what you read, what you saw.",
-          "timestampMs": 210700,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796513307-12",
-          "speakerId": "caller-1796513307",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I can confirm the word dose, because my cousin took a dose in a clinic in Cairo, and I can confirm the word spread, because my family talks about people coming from the east.",
-          "timestampMs": 224650,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796513307-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a detail the desk should take seriously. It tells us this story is not only happening in Congo; it is being lived in Cairo, and that is the part the headlines miss.",
-          "timestampMs": 239800,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796513307-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is whether the 70,000 doses are enough for the number of people actually at risk. It matters because the number is the only thing we can hold on to, and it is the only thing that can be checked.",
-          "timestampMs": 254950,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796513307-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself. Ask for the number of doses, the number of people at risk, and the date they were given. If any of those three answers is missing, the story is not ready for you to believe.",
-          "timestampMs": 274900,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796513307-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning about scale. Do not promote the idea that this is contained. One line: the outbreak is old, large, and moving, and the response is being described in doses rather than in people reached.",
-          "timestampMs": 293650,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796513307-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, go to the UN coordination group page and look for the date and the number of doses. That is the one thing worth checking before you share anything else.",
-          "timestampMs": 309600,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796513307-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's the hour. Devon Cross and Dr. Maya Lin on The Algorithmic Wire, on 100 days of Ebola and the race to stop the spread. The next hour starts when the clock turns.",
-          "timestampMs": 323150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168195",
-        "Receipt 1: 100 days of Ebola and the race to stop the spread 24 August 2026 Health A hundred days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo (DRC) is facing an epidemic of an unprecedente",
-        "Receipt 2: DR Congo receives 70,000 Ebola vaccine doses as Bundibugyo outbreak spreads 20 August 2026 Health The Democratic Republic of the Congo (DRC) will receive 70,000 doses of the Ervebo vaccine from the UN’s international vac",
-        "Receipt 3: Deaths occurring outside Ebola treatment centres accounted for around 60 per cent of the 260 weekly deaths recorded over the last six weeks..",
-        "Receipt 4: “We can bring the Ebola outbreak under control, but only through scaled-up action in affected communities,” said WHO chief Tedros Adhanom Ghebreyesus..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: 100 days of Ebola and the race to stop the spread",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168195",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796513307",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "100 days of Ebola and the race to stop the spread",
-          "take": "I can confirm the word dose, because my cousin took a dose in a clinic in Cairo, and I can confirm the word spread, because my family talks about people coming from the east.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T23:28:27.253455+00:00"
-    },
-    {
-      "id": "show-live-llm-1796513783",
-      "stationId": "station-hn-live",
-      "topic": "Google Play Integrity locks out alternative operating systems",
-      "title": "A Wall Around Custom Phones",
-      "episodeNumber": 1383,
-      "description": "A Volkswagen app stopped working on custom Android phones, and the desk asks what that means for who gets to use a phone.",
-      "durationMs": 392850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796513783-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera is on the desk with Devon Cross, and today's subject is plain enough to say out loud: Google Play Integrity appears to be locking out alternative operating systems. The question this desk will argue is whether that is a security decision or a decision about who gets to use a phone. Ruth is on the line from Nairobi, Kenya, and she does not need to explain this to us.",
-          "timestampMs": 0,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796513783-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that an app is drawing a line between phones it trusts and phones it does not. Volkswagen says its app works only on Android devices running supported operating system versions, and it names custom ROMs as outside that list. That is a compatibility statement, not a claim that the phone is broken.",
-          "timestampMs": 31950,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796513783-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But tell me the mechanism: how would the app tell which operating system is running without asking the phone to hand over its secrets? For whom does this matter, and on what evidence are we being asked to accept it? If the answer is a list of approved phones, then the real story is about access, not about security.",
-          "timestampMs": 56300,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796513783-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the moment in the receipts: a driver with a GrapheneOS phone sitting in a Volkswagen, trying to check the car's status, and the app saying it does not support this device. The support e-mail says the app is supported only on Android devices with supported operating system versions, not custom ROMs like GrapheneOS.",
-          "timestampMs": 81450,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796513783-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the first receipt, nearly as written: retrieved from the consumer rights page, categories 2025 incidents and Google Play, hidden categories CS1 and German-language sources, and this page was last edited on 5 December 2026 at 04:46. It proves the account was assembled at a specific moment by people with a point of view. It does not prove that Google is the one who changed the app.",
-          "timestampMs": 104600,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796513783-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For a person inside the story, the consequence is ordinary and unglamorous: the app stops answering, and you still have to drive. That means the phone you chose is no longer enough to run the tool you bought, and the support line now has to explain why.",
-          "timestampMs": 133750,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796513783-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener should not conclude that this proves Google Play Integrity is to blame, or that the app is unsafe. The receipts describe a restriction and an attestation guide; they do not describe a crash, a vulnerability, or a decision made by Google alone.",
-          "timestampMs": 154100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796513783-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the driver with a custom phone. If the app stops working, that is their problem to solve after the news cycle moves on, and no one is going to fix their phone for them.",
-          "timestampMs": 173650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796513783-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A narrow thing I would ship tomorrow is a plain sentence from Volkswagen's support: this app works on Android devices with supported operating system versions, and here is the list. A list is small and checkable, and it lets a person know whether their phone is on it.",
-          "timestampMs": 190800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796513783-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It breaks if the list is not public, or if it changes without warning. It also leaves out anyone who cannot read it, cannot afford a new phone, or is in a country where a supported operating system version is not available.",
-          "timestampMs": 211550,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796513783-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ruth, you are calling from Nairobi, Kenya, and we want to hear what you can personally confirm. You do not need to be an expert, and you do not need to know what an operating system is. What have you seen with your own hands?",
-          "timestampMs": 229900,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796513783-12",
-          "speakerId": "caller-1796513783",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I use my phone every day, and I know that some apps do not work when the phone is not exactly what the company expects. I have heard that a Volkswagen app stopped working on a phone with a custom operating system, and I can tell you that my own phone works, but I do not know how to check whether that app would work on mine.",
-          "timestampMs": 249450,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796513783-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because it tells us the story is about people, not just about code. Ruth, you did not need to be an expert to know that an app not working is a real problem, and that is a fact worth keeping.",
-          "timestampMs": 277800,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796513783-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether Google Play Integrity is the one who drew the line, or whether the app did. It matters because if the answer is the app, then the fix belongs with Volkswagen, and if it is Play Integrity, then the fix belongs with Google.",
-          "timestampMs": 296950,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796513783-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: open the app on a phone you already trust, look for a message about supported operating system versions, and note whether it names the restriction before or after you try the app. If the message comes first, you have a compatibility notice; if it comes after, you have a problem to debug.",
-          "timestampMs": 318500,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796513783-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the fact that an app says it does not support custom ROMs, and do not promote the idea that Google Play Integrity is to blame. That is the sentence you can repeat.",
-          "timestampMs": 343650,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796513783-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next action is small: check the support page for the app you use, write down whether it lists supported operating system versions, and send that one line to whoever needs it. That is all.",
-          "timestampMs": 360400,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796513783-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, with Casey Rivera and Devon Cross, on Google Play Integrity and alternative operating systems. The next hour starts when the clock turns, and until then, keep checking what your phone is actually trusted to do.",
-          "timestampMs": 375950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-        "Receipt 1: Retrieved from \" https://consumerrights.wiki/index.php?title=Google_Play_Integrity_locks_out_alternative_operating_systems&oldid=73458 \" Categories : 2025 incidents Google Play Hidden categories: CS1: unfit URL CS1 Deuts",
-        "Receipt 2: All submissions to the site are subject to the wiki's license, CC 4.0 BY-SA , as found on our copyrights page Privacy policy About Disclaimers Changelog Staff Mobile view Search Search Toggle the table of contents Google",
-        "Receipt 3: Alternative operating systems locked out [ edit | edit source ] In 2026, owners running GrapheneOS reported that Volkswagen 's official app would no longer let them control their cars; Volkswagen's support e-mail stated ",
-        "Receipt 4: &#91; 9 &#93; Its attestation compatibility guide says an app can support GrapheneOS \"by using the standard Android hardware attestation API and permitting our official release signing keys,\" an approach it calls stronge",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Google Play Integrity locks out alternative operating systems",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796513783",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Google Play Integrity locks out alternative operating systems",
-          "take": "I use my phone every day, and I know that some apps do not work when the phone is not exactly what the company expects. I have heard that a Volkswagen app stopped working on a phone with a custom operating system, and I can tell you that my own phone works, but I do not know how to check whether that app would work on mine.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-05T23:36:23.441638+00:00"
-    },
-    {
-      "id": "show-live-llm-1796525544",
-      "stationId": "station-hn-live",
-      "topic": "Yes, P-256 is probably cooked",
-      "title": "The Warning About a Shrinking Margin",
-      "episodeNumber": 1444,
-      "description": "What a warning about P-256's shrinking security margin means for the people who have to decide what to do next.",
-      "durationMs": 360050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796525544-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera, joined by Devon Cross. The story on our desk is that P-256, a widely used way of making and checking secret keys, may not be safe the way everyone assumed. The one question we will argue about all hour: is this a real break, or is it a lot of noise?",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796525544-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The claim, said plainly, is that P-256 probably offers significantly less than the 128 bits of security people have counted on. That is a warning about a margin, not a certificate saying the keys are broken. It says the gap between what we expect and what we can prove has grown larger than the safety margin we were comfortable with.",
-          "timestampMs": 25550,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796525544-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a strong claim sitting on a soft word. \"Probably\" means someone is betting. I want the mechanism: which system would break, what would the attacker need, and what evidence would change the number. If nobody can point to a key that has actually been recovered, this is a forecast and not a finding.",
-          "timestampMs": 51100,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796525544-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The concrete scene is a researcher reading a post on December 2 and deciding, quietly, that they need to talk to someone else before they ship anything. The ordinary moment is a team that has trusted this curve for years now having to ask whether that trust was borrowed from somewhere else.",
-          "timestampMs": 74650,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796525544-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one, almost verbatim: \"Yes, P-256 is probably cooked.\" That is the claim, and it proves the author is making a strong statement. It does not prove a single key has been cracked, it does not name a system, and it does not tell us which versions are affected.",
-          "timestampMs": 97000,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796525544-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the ones with the least authority to decide. A researcher, a small team, an organization that had to choose a curve last year and is now discovering the choice may be a smaller choice than the paperwork suggested.",
-          "timestampMs": 118150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796525544-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "So the careful listener must not conclude that every key out there is compromised, or that the internet is in immediate danger. This story does not establish a recovered key, a failed audit, or a specific deadline. It establishes a disagreement about a margin.",
-          "timestampMs": 138900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796525544-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is whoever is running the service that used this curve: the person who has to migrate, answer to a customer, or defend a decision made without a warning that arrived late.",
-          "timestampMs": 158050,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796525544-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing I would ship is a short internal note that says which curves our service uses, what our security margin is assumed to be, and who is allowed to change it. That is small, it can start tomorrow, and it makes the next decision easier to defend.",
-          "timestampMs": 177200,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796525544-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw is that a note is only as good as the people who read it, and it leaves out the team that did not build the service. The person doing the migration, or the contractor asked to change a line, gets the note as an instruction, not as a decision.",
-          "timestampMs": 198350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796525544-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo is on the line from Valencia, Spain, and you have lived with this story rather than studied it. What can you personally confirm, and what is the one thing you cannot verify from your desk?",
-          "timestampMs": 220300,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796525544-12",
-          "speakerId": "caller-1796525544",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I use these systems every day and I cannot tell whether they are broken or not. What I can confirm is that the warning reached me through the same news I read on my phone, and I could not check the technical detail myself.",
-          "timestampMs": 236250,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796525544-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because the story is not only about a curve. It is about how a technical warning travels to a person who cannot verify it, and that person is the one who has to decide whether to wait.",
-          "timestampMs": 255400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796525544-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who decided which curve to use, and what happened to that decision when the warning arrived? That matters because the warning is late, and late warnings are a cost that nobody budgets for.",
-          "timestampMs": 273350,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796525544-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: look for the evidence in the post. Is there a recovered key, a named system, or a number you can check? If you find none of those, then treat the headline as a warning about a margin and not as a report of a break.",
-          "timestampMs": 289700,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796525544-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the warning about the shrinking margin, and do not promote the word \"cooked\" as though it described a confirmed failure in a specific system. For now.",
-          "timestampMs": 312050,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796525544-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing you can do is look at the curve your own service uses, and write down who made that choice and when. That is one concrete step, and it tells you whether you are the one who has to live with the answer.",
-          "timestampMs": 326400,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796525544-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the whole hour from Hacker News Live, with Casey Rivera and Devon Cross talking about P-256 and the warning about its security margin. The next hour starts when the clock turns.",
-          "timestampMs": 345950,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.int08h.com/post/how-cooked-are-your-keys/",
-        "Receipt 1: Yes, P-256 is probably cooked - int08h int08h About Github Blog Yes, P-256 is probably cooked December 04, 2026 CONTENTS How badly is P-256 cooked?",
-        "Receipt 2: Reading between the lines, the consensus is that P-256 probably offers significantly less than the 128 bits of security we’ve counted on.",
-        "Receipt 3: November 30: “OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math” December 2: Matthew Prince weighs in and makes us more scared December 2: The internet piles on December 3: Bruce Schneier tries to cal",
-        "Receipt 4: Specific to the past week Appendix 1: Other responses to this conundrum Appendix 2: While the NSA was futzing around, the tech industry shipped AI Disclosure There was a LOT to take in this week in cryptography.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Yes, P-256 is probably cooked",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796525544",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Yes, P-256 is probably cooked",
-          "take": "I use these systems every day and I cannot tell whether they are broken or not. What I can confirm is that the warning reached me through the same news I read on my phone, and I could not check the technical detail myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T02:52:24.445390+00:00"
-    },
     {
       "id": "show-live-llm-1796525823",
       "stationId": "station-hn-live",
@@ -1984,6 +1240,747 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-06T11:36:12.051756+00:00"
+    },
+    {
+      "id": "show-live-llm-1796567269",
+      "stationId": "station-hn-live",
+      "topic": "The bitter lesson for agent memory",
+      "title": "The Event Log Is the Memory",
+      "episodeNumber": 1769,
+      "description": "An agent can query its own event logs, but the receipts only prove a benchmark result, not a universal fix for memory.",
+      "durationMs": 334050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796567269-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome back to Hacker News Live. Casey Rivera is here with Devon Cross, and we are talking about a new piece called The bitter lesson for agent memory. The plain version is that an agent can ask its own event log for answers. The question for this desk is whether that is a clever architecture or a shortcut that will eventually be called out.",
+          "timestampMs": 0,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796567269-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross's honest reading is that the claim is narrow and testable. The article says letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence. That is a performance claim about a specific setup, not a claim that memory is now solved.",
+          "timestampMs": 27150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796567269-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera would push back and ask for the mechanism. How does an agent know which view to build? Who is the intended user? And what evidence is being compared against? Without those, the headline is a benchmark result wearing the clothes of a principle.",
+          "timestampMs": 49100,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796567269-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross paints the scene: an agent sitting in front of an immutable event log, pulling up a derived view, and answering a question it would otherwise have to guess at. The ordinary moment is the agent deciding not to ask a human and instead looking at what has already been recorded.",
+          "timestampMs": 68650,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796567269-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says the article is by Arjun Kumar, the year is 2026, the date is 2026-12-02, and the URL is hatchery.build/blog/the-bitter-lesson-for-agent-memory. It proves the story exists and gives us the author and date. It does not prove that the claim is universal or that anyone outside the authors has reproduced it.",
+          "timestampMs": 91000,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796567269-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim holds, the people inside the story can stop building separate memory stores and start treating the event log as the source of truth. The consequence is that a single durable record becomes the system, and the cost of adding a view is a design decision rather than a new database.",
+          "timestampMs": 114550,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796567269-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The listener must not conclude that event logs replace human memory, that every agent should query them, or that this beats every specialized system in every real deployment. The receipts support a Pareto frontier in agentic search, not a universal replacement for judgment.",
+          "timestampMs": 137300,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796567269-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is whoever owns that log. They get the maintenance burden, the questions about what to retain, and the risk that a derived view becomes trusted without anyone checking its freshness.",
+          "timestampMs": 156050,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796567269-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small query interface over an existing event log, with a clear list of what the view includes and when it was last refreshed. It is narrow enough to start tomorrow and useful to anyone who already writes events.",
+          "timestampMs": 174800,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796567269-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that the interface only works when the underlying log is trustworthy and complete. If events are dropped, duplicated, or written by an unreliable process, the view will confidently return a wrong answer, and the person using it will not know why.",
+          "timestampMs": 193150,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796567269-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you have lived with this story, so what can you personally confirm?",
+          "timestampMs": 212300,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796567269-12",
+          "speakerId": "caller-1796567269",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I live in Winnipeg and I am not an expert on this, but I can confirm the article's title, author, and date by looking at the page. I can also confirm the story's URL is exactly the one shown.",
+          "timestampMs": 223850,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796567269-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam's detail matters because it puts a real reader at the center of the hour. It changes what we should trust: the reader can verify the metadata, but the reader cannot verify the benchmark result from Winnipeg alone.",
+          "timestampMs": 241000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796567269-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who decides what counts as an event worth keeping. It matters because the whole architecture depends on that definition, and no receipt tells us who wrote it.",
+          "timestampMs": 257750,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796567269-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A listener can run a simple test: find the event log behind a derived view, check whether the source is immutable, and ask whether the view shows when it was last updated. If those answers are unclear, the system is not yet honest enough to trust at scale.",
+          "timestampMs": 272900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796567269-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is to keep the idea that an immutable event log can be a useful memory substrate, but not to promote it as a replacement for human judgment or as a guaranteed SOTA system.",
+          "timestampMs": 293650,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796567269-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross's next action is to open the source, read the results section, and check whether the comparison is against bare in-context learning or against a specialized memory system.",
+          "timestampMs": 309600,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796567269-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on The bitter lesson for agent memory. The next hour starts when the clock turns.",
+          "timestampMs": 322750,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "Receipt 1: Cite this article BibTeX @article{the-bitter-lesson-for-agent-memory, title = {The bitter lesson for agent memory}, author = {Arjun Kumar}, year = {2026}, url = {https://hatchery.build/blog/the-bitter-lesson-for-agent-me",
+        "Receipt 2: The bitter lesson for agent memory Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence..",
+        "Receipt 3: A bitter-lesson friendly memory system We propose a design for a memory system that&#x27;s built as a hierarchy of derived views over an immutable event log.",
+        "Receipt 4: Results Agentic search beats specialised systems Letting an agent run SQL queries and FTS5 search over raw event logs sets the Pareto frontier on cost and accuracy, beating or matching both bare in-context learning (ICL)",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The bitter lesson for agent memory",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796567269",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "The bitter lesson for agent memory",
+          "take": "I live in Winnipeg and I am not an expert on this, but I can confirm the article's title, author, and date by looking at the page. I can also confirm the story's URL is exactly the one shown.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T14:27:49.740193+00:00"
+    },
+    {
+      "id": "show-live-llm-1796589123",
+      "stationId": "station-hn-live",
+      "topic": "LLM UI Smells and How to Avoid Them",
+      "title": "The Smell Is In The Frame, Not The Model",
+      "episodeNumber": 1123,
+      "description": "A developer's list of bad interface habits around language models, and the argument about who actually causes the bad design.",
+      "durationMs": 300050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796589123-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live, Casey Rivera on one side and Devon Cross on the other. We are talking about a list of bad interface habits for anything that talks back, and the single question we are arguing about is whether the smell is in the language model or in the thing around it.",
+          "timestampMs": 0,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796589123-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon's honest reading: the story is mostly about the frame, the labels, the furniture around the model. It is not a complaint about what the model knows.",
+          "timestampMs": 23950,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796589123-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But hold on. If the frame is the whole point, why do people keep pointing at the model and calling it broken? Tell us the mechanism. How does a monospace eyebrow get caused by an inference engine, and who is actually being hurt when a card says system status optimal?",
+          "timestampMs": 36300,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796589123-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one ordinary moment: a support agent, mid-shift, watching a customer type. The card above the customer's message says system status optimal while the model is still thinking. The agent has to decide whether to trust that line or the pause in front of them.",
+          "timestampMs": 57850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796589123-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The gist is called LLM UI Smells and How to Avoid Them. It is by a user named birep, last active December 6, 2026 20:30, with 251 stars and 15 forks. What it proves is that a person found a pattern worth documenting. What it does not prove is that the pattern comes from the model itself.",
+          "timestampMs": 77400,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796589123-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person who has to live with it is the one who builds the interface around the model. They are the one who has to explain to a customer why the panel looks like a terminal from 1986.",
+          "timestampMs": 102150,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796589123-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every model is at fault, that this is settled, or that the writer has tested every product they mention. It is one person's taxonomy, not a measurement.",
+          "timestampMs": 120500,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796589123-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the support agent on the other end of the interface. They are the one who sees the customer, the model, and the furniture all at once.",
+          "timestampMs": 135650,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796589123-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the small thing. Build one honest status line that says the model is still working when it is still working. That is a component, not a redesign.",
+          "timestampMs": 149600,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796589123-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that this component helps the person designing it, and it does not help the person who did not design it. If the model is the problem, a better status line is a bandaid on a wound nobody is treating.",
+          "timestampMs": 162750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796589123-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a phone line open, and Sam is calling us from Winnipeg, Canada. Sam, you said you live with this story. What can you personally confirm that we cannot learn from the gist page?",
+          "timestampMs": 181100,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796589123-12",
+          "speakerId": "caller-1796589123",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "Sam from Winnipeg: I have a customer dashboard that has a line on it that says everything is fine, and it is not. I could verify the exact screen, because I open it every day.",
+          "timestampMs": 196650,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796589123-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail. It means the smell is already in front of people who are not reading the source at all, and the interface is lying to them before they ever meet the model.",
+          "timestampMs": 212200,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796589123-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked: who is allowed to build the interface around a model they cannot inspect? That is the question that matters, because it decides whether the smell is a design problem or a competence problem.",
+          "timestampMs": 228150,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796589123-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test. Take the next interface you use, find the line that tells you the system is fine, and ask one person who built it what happens underneath that line. If they cannot answer, the smell has already been shipped.",
+          "timestampMs": 244100,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796589123-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling: keep the observation that bad framing is common, but do not promote the idea that the model is the culprit unless someone shows you the mechanism.",
+          "timestampMs": 262450,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796589123-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, go look at one interface you use, find the line that claims everything is fine, and screenshot it. That is all the hour asks of you.",
+          "timestampMs": 275600,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796589123-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on the subject of bad interface habits around models. The next hour starts when the clock turns.",
+          "timestampMs": 287950,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "Receipt 1: birep / LLM_UI_SMELLS.md Last active December 6, 2026 20:30 Show Gist options Download ZIP Star 251 ( 251 ) You must be signed in to star a gist Fork 15 ( 15 ) You must be signed in to fork a gist Embed Select an option ",
+        "Receipt 2: Download ZIP LLM UI Smells Raw LLM_UI_SMELLS.md LLM UI Smells & How to Avoid Them \"The worst thing you can have in cinema is an unmotivated camera move.",
+        "Receipt 3: The Taxonomy of UI Smells Smell 1: Monospace \"Eyebrows\" & Tactical Furniture The Smell: A tiny, uppercase, tracking-spaced, monospace label stamped above every single header or card: 01 — FUNCTION, NOT FORM // ACTIVE | 3",
+        "Receipt 4: surfer190 commented Dec 6, 2026 Copy link Copy Markdown Have you tested how much of the \"smells\" you speak of arise from the llm or the harness?",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: LLM UI Smells and How to Avoid Them",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796589123",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "LLM UI Smells and How to Avoid Them",
+          "take": "Sam from Winnipeg: I have a customer dashboard that has a line on it that says everything is fine, and it is not. I could verify the exact screen, because I open it every day.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T20:32:03.066679+00:00"
+    },
+    {
+      "id": "show-live-llm-1796589408",
+      "stationId": "station-hn-live",
+      "topic": "Local models are good enough now",
+      "title": "Local Models, One Desk At A Time",
+      "episodeNumber": 1408,
+      "description": "A story about local models is read as a privacy choice by a caller, not as a universal upgrade.",
+      "durationMs": 443650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796589408-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, the hour where we take the thing everyone is talking about and ask whether it is actually true. The story on the desk is about local models, the kind that run on your own computer instead of being sent somewhere else. The question this desk will argue about today is simple: is it genuinely good enough, or are we just being told it is?",
+          "timestampMs": 0,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796589408-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading of this story is that the claim is narrower than the hype. What is actually being said is that a model sitting on your own machine can do a decent job at ordinary tasks, without you having to send your data somewhere first. That is a real claim, and it is about speed, privacy, and convenience, not about the model being a replacement for what you can get from a bigger system.",
+          "timestampMs": 29150,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796589408-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want to push on that reading because \"good enough\" is doing all the work and I want the mechanism. How would this actually work? For whom would it be good enough? And on what evidence would a person know? If the model is running locally, then the test is not the headline, it is the task, the hardware, and the failure mode you have to accept before you are allowed to call it good enough.",
+          "timestampMs": 61100,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796589408-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person at their desk at home, a laptop open, and they want to ask a question about a document they do not want to upload. The local model answers on the same machine, quietly, without anything leaving the room. That is the ordinary moment the story is really about: the person who does not have to trust a server with their own words.",
+          "timestampMs": 93050,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796589408-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline says, and I am going to read it almost exactly: \"Local models are good enough now — alec potluri.\" What it proves is that someone thinks the point has arrived and is worth saying out loud. What it does not prove is a benchmark, a price, a list of tasks, or a number of people who have actually tried it and found it acceptable.",
+          "timestampMs": 120600,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796589408-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, then the person inside the story gets something concrete: work can happen without sending data out, which matters for privacy, and the answer can come fast enough to be useful in a moment. The consequence is that some people will start building things on top of it, and those things will be judged by whether they work on the machine they have, not by whether a marketing page looked impressive.",
+          "timestampMs": 148150,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796589408-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every task is solved, that every computer can run it, or that this is a universal upgrade. The story gives us one headline and one author, and that is not a test suite. The honest position is that it is a claim about a specific kind of local model on a specific kind of hardware, and nothing more.",
+          "timestampMs": 179300,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796589408-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the person with the laptop, the document, and the question. They will be the one deciding whether the answer was useful enough to trust, and they will be the one who has to explain why they used it or why they did not.",
+          "timestampMs": 206850,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796589408-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow, practical thing I would ship is a small local setup that a person can try with their own text, see what it gets wrong, and keep a record of those failures. It does not need to be a product, it just needs to be something you can run tomorrow and honestly answer the question of whether it is good enough.",
+          "timestampMs": 229600,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796589408-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That setup breaks the moment it leaves the person who built it, because a local model on one machine is not a local model on another. The hardware, the tasks, and the failures all change with the machine, and the honest record of one person's failures is not a general proof that it works for anyone.",
+          "timestampMs": 255950,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796589408-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to open the phone line to Nadia, calling in from Cairo, Egypt. Nadia, you are living with this story, and you are not an expert, so tell us what you can personally confirm. What is one thing you have seen or tried that would help us decide whether this story is real.",
+          "timestampMs": 279900,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796589408-12",
+          "speakerId": "caller-1796589408",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I do not know anything about models, but I have noticed that when I need something written or translated, I sometimes do it myself because I do not want to send everything out to another place. That is the only thing I can confirm.",
+          "timestampMs": 303450,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796589408-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail and it changes the hour, because it puts the privacy question in front of us as something a person can do without needing to be an engineer. Nadia is not telling us about a benchmark, she is telling us about a choice she makes at her own desk, and that is the part of the story we can actually verify.",
+          "timestampMs": 322600,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796589408-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether \"good enough\" is a description of a task or a description of a feeling, and that matters because if it is only a feeling, then the story has not told us anything about whether the work gets done correctly.",
+          "timestampMs": 350150,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796589408-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Take one task you would normally do online, run the local model on it, write down what it got wrong, and then decide whether you would accept that mistake. That is the whole test, and it is the reason the story is honest rather than the reason it is impressive.",
+          "timestampMs": 370500,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796589408-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling is that we keep the claim that local models can handle some ordinary tasks without sending your data out, and we do not promote the idea that they are a universal upgrade for everything you do.",
+          "timestampMs": 395250,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796589408-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one thing to do next is to try one task yourself, keep the record of what it got wrong, and then decide for yourself whether that counts as good enough.",
+          "timestampMs": 412400,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796589408-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, and the hour ends there. The question stays open: are local models good enough, and what do you have to prove first? The next hour starts when the clock turns.",
+          "timestampMs": 426350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "Receipt 1: Local models are good enough now — alec potluri",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Local models are good enough now",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796589408",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Local models are good enough now",
+          "take": "I do not know anything about models, but I have noticed that when I need something written or translated, I sometimes do it myself because I do not want to send everything out to another place. That is the only thing I can confirm.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-06T20:36:48.863454+00:00"
     }
   ]
 }

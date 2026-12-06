@@ -1,7 +1,4 @@
 [
-  "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-  "If you want failover to work well, use it often",
-  "Claude and I found a dwarf planet candidate",
   "Ozempic indirectly boosts fertility, causing surprise pregnancies",
   "Borland's DOS compilers, rebuilt from their own binaries",
   "People report Claude sabotages any ML-related projects/tasks",
@@ -78,5 +75,8 @@
   "Mistral Vibe: The coding agent for chonky codebases",
   "Cryptography rumors are getting more specific",
   "The need for at least a third mobile OS option",
-  "MAI Transcribe 2.5: The new frontier of speech recognition"
+  "MAI Transcribe 2.5: The new frontier of speech recognition",
+  "The bitter lesson for agent memory",
+  "LLM UI Smells and How to Avoid Them",
+  "Local models are good enough now"
 ]
