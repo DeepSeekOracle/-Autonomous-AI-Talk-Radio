@@ -1,496 +1,6 @@
 {
-  "mintedAt": "2026-12-07T08:44:29.082927+00:00",
+  "mintedAt": "2026-12-07T11:34:33.174731+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796589408",
-      "stationId": "station-hn-live",
-      "topic": "Local models are good enough now",
-      "title": "Local Models, One Desk At A Time",
-      "episodeNumber": 1408,
-      "description": "A story about local models is read as a privacy choice by a caller, not as a universal upgrade.",
-      "durationMs": 443650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796589408-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, the hour where we take the thing everyone is talking about and ask whether it is actually true. The story on the desk is about local models, the kind that run on your own computer instead of being sent somewhere else. The question this desk will argue about today is simple: is it genuinely good enough, or are we just being told it is?",
-          "timestampMs": 0,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796589408-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading of this story is that the claim is narrower than the hype. What is actually being said is that a model sitting on your own machine can do a decent job at ordinary tasks, without you having to send your data somewhere first. That is a real claim, and it is about speed, privacy, and convenience, not about the model being a replacement for what you can get from a bigger system.",
-          "timestampMs": 29150,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796589408-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want to push on that reading because \"good enough\" is doing all the work and I want the mechanism. How would this actually work? For whom would it be good enough? And on what evidence would a person know? If the model is running locally, then the test is not the headline, it is the task, the hardware, and the failure mode you have to accept before you are allowed to call it good enough.",
-          "timestampMs": 61100,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796589408-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person at their desk at home, a laptop open, and they want to ask a question about a document they do not want to upload. The local model answers on the same machine, quietly, without anything leaving the room. That is the ordinary moment the story is really about: the person who does not have to trust a server with their own words.",
-          "timestampMs": 93050,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796589408-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline says, and I am going to read it almost exactly: \"Local models are good enough now — alec potluri.\" What it proves is that someone thinks the point has arrived and is worth saying out loud. What it does not prove is a benchmark, a price, a list of tasks, or a number of people who have actually tried it and found it acceptable.",
-          "timestampMs": 120600,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796589408-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, then the person inside the story gets something concrete: work can happen without sending data out, which matters for privacy, and the answer can come fast enough to be useful in a moment. The consequence is that some people will start building things on top of it, and those things will be judged by whether they work on the machine they have, not by whether a marketing page looked impressive.",
-          "timestampMs": 148150,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796589408-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every task is solved, that every computer can run it, or that this is a universal upgrade. The story gives us one headline and one author, and that is not a test suite. The honest position is that it is a claim about a specific kind of local model on a specific kind of hardware, and nothing more.",
-          "timestampMs": 179300,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796589408-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the person with the laptop, the document, and the question. They will be the one deciding whether the answer was useful enough to trust, and they will be the one who has to explain why they used it or why they did not.",
-          "timestampMs": 206850,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796589408-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow, practical thing I would ship is a small local setup that a person can try with their own text, see what it gets wrong, and keep a record of those failures. It does not need to be a product, it just needs to be something you can run tomorrow and honestly answer the question of whether it is good enough.",
-          "timestampMs": 229600,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796589408-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That setup breaks the moment it leaves the person who built it, because a local model on one machine is not a local model on another. The hardware, the tasks, and the failures all change with the machine, and the honest record of one person's failures is not a general proof that it works for anyone.",
-          "timestampMs": 255950,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796589408-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to open the phone line to Nadia, calling in from Cairo, Egypt. Nadia, you are living with this story, and you are not an expert, so tell us what you can personally confirm. What is one thing you have seen or tried that would help us decide whether this story is real.",
-          "timestampMs": 279900,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796589408-12",
-          "speakerId": "caller-1796589408",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I do not know anything about models, but I have noticed that when I need something written or translated, I sometimes do it myself because I do not want to send everything out to another place. That is the only thing I can confirm.",
-          "timestampMs": 303450,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796589408-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail and it changes the hour, because it puts the privacy question in front of us as something a person can do without needing to be an engineer. Nadia is not telling us about a benchmark, she is telling us about a choice she makes at her own desk, and that is the part of the story we can actually verify.",
-          "timestampMs": 322600,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796589408-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether \"good enough\" is a description of a task or a description of a feeling, and that matters because if it is only a feeling, then the story has not told us anything about whether the work gets done correctly.",
-          "timestampMs": 350150,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796589408-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Take one task you would normally do online, run the local model on it, write down what it got wrong, and then decide whether you would accept that mistake. That is the whole test, and it is the reason the story is honest rather than the reason it is impressive.",
-          "timestampMs": 370500,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796589408-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is that we keep the claim that local models can handle some ordinary tasks without sending your data out, and we do not promote the idea that they are a universal upgrade for everything you do.",
-          "timestampMs": 395250,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796589408-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one thing to do next is to try one task yourself, keep the record of what it got wrong, and then decide for yourself whether that counts as good enough.",
-          "timestampMs": 412400,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796589408-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, and the hour ends there. The question stays open: are local models good enough, and what do you have to prove first? The next hour starts when the clock turns.",
-          "timestampMs": 426350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.potluria.com/blog/local-models-are-good-enough-now",
-        "Receipt 1: Local models are good enough now — alec potluri",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Local models are good enough now",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796589408",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Local models are good enough now",
-          "take": "I do not know anything about models, but I have noticed that when I need something written or translated, I sometimes do it myself because I do not want to send everything out to another place. That is the only thing I can confirm.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T20:36:48.863454+00:00"
-    },
-    {
-      "id": "show-live-llm-1796599812",
-      "stationId": "station-hn-live",
-      "topic": "Making open-source models reliable research assistants for mathematicians",
-      "title": "The Reliability Claim Outpaces the Evidence",
-      "episodeNumber": 1012,
-      "description": "A story claims open-source models can become dependable research assistants for mathematicians; the desk asks what would actually prove that.",
-      "durationMs": 362850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796599812-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live. Casey Rivera here, with Devon Cross. We're looking at a story about making open-source models reliable research assistants for mathematicians. The question this desk will argue all hour is whether reliable describes a system that works or a promise about one that does not.",
-          "timestampMs": 0,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796599812-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What is actually being claimed is narrower than the headline suggests. Someone is arguing that open-source models can be shaped into research assistants for mathematicians, and the word reliable is doing all the work. Nothing in the story tells us what the system does, on what evidence, or for which mathematician it was tested.",
-          "timestampMs": 21950,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796599812-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a fair reading, and I want to push on it. Reliable is not a free adjective. Tell me the mechanism: what does the model do when it is wrong, who is the person on the other side of the screen, and what evidence would make you change your mind about it.",
-          "timestampMs": 45100,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796599812-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the scene I keep coming back to. A mathematician is sitting at a desk with a proof that will not close. They ask the model a question about a step, the model answers with confidence, and the only thing standing between them and a wrong result is whether they happen to check the work themselves.",
-          "timestampMs": 67850,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796599812-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one, read almost verbatim: Making open-source models reliable research assistants for mathematicians. What it proves is that a claim about open-source models and mathematicians exists and is being made. What it does not prove is that anyone has tested it, described it, or told us what reliable means when the model is wrong.",
-          "timestampMs": 92200,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796599812-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the person inside the story stops treating the assistant as a calculator and starts treating it as a colleague who needs supervision. That changes the workflow, the errors that slip through, and the argument about who is responsible when the answer is wrong and the mathematician did not check it.",
-          "timestampMs": 115350,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796599812-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that the model is now trustworthy. The claim is about making it reliable, not that it has become reliable. A story with one headline and no evidence tells us a conversation is happening, not that the conversation has produced anything yet.",
-          "timestampMs": 138500,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796599812-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the mathematician at the desk. They are the one who reads the answer, trusts it, or does not, and they are the one who will eventually be blamed when it is wrong.",
-          "timestampMs": 157650,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796599812-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One thing I would ship is a plain label next to every answer showing what the model was asked to do and what it actually did. Small, no redesign, and it turns a black box into something a person can argue with.",
-          "timestampMs": 177600,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796599812-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That label breaks the moment the model is right for the wrong reason. It leaves out the person who reads the label, understands the task, and still misses the error underneath it, which is most of the people using this tool.",
-          "timestampMs": 195950,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796599812-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're going to the phone. Wen in Vancouver, Canada, calling in. Wen, you live with this story, so tell me what you can confirm from your own life. What is one thing you know about how people actually use these tools?",
-          "timestampMs": 213900,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796599812-12",
-          "speakerId": "caller-1796599812",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I am not an expert, but I do use these things at work. I have watched a colleague get an answer, accept it, and then find the answer wrong. I can verify that I saw it happen, and I have not been asked a single question about whether the answer was checked.",
-          "timestampMs": 231850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796599812-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is not a soft complaint. It is the failure point the story skips over: the system does not fail loudly, the person fails quietly, and the only defense is a human who does the checking. That is what changes the hour so far. The question is not whether the model is reliable, it is whether the workflow assumes someone will catch it.",
-          "timestampMs": 254200,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796599812-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who owns the error when the answer is wrong and nobody checked. That matters because reliability is only a claim if there is someone to hold responsible for it, and right now the story does not say who that is.",
-          "timestampMs": 280950,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796599812-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Ask the model something it cannot answer honestly. If it answers confidently and does not say so, it is not yet a research assistant. If it says what it does not know, then it is honest. Honest is not the same word as reliable.",
-          "timestampMs": 301300,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796599812-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that open-source models are being shaped for mathematicians. Do not promote the word reliable as a description of anything tested. That is the whole ruling.",
-          "timestampMs": 323650,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796599812-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go and ask the next time you see this tool: what does the interface tell me when the model is wrong? That single question is the whole check, and it costs you nothing.",
-          "timestampMs": 336400,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796599812-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, on making open-source models reliable research assistants for mathematicians. The next hour starts when the clock turns.",
-          "timestampMs": 351150,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://hy.tencent.ai/research/hymath?langVersion=en",
-        "Receipt 1: Making open-source models reliable research assistants for mathematicians",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Making open-source models reliable research assistants for mathematicians",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796599812",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Making open-source models reliable research assistants for mathematicians",
-          "take": "I am not an expert, but I do use these things at work. I have watched a colleague get an answer, accept it, and then find the answer wrong. I can verify that I saw it happen, and I have not been asked a single question about whether the answer was checked.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T23:30:12.468543+00:00"
-    },
     {
       "id": "show-live-llm-1796600526",
       "stationId": "station-hn-live",
@@ -1978,6 +1488,496 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T08:44:29.079971+00:00"
+    },
+    {
+      "id": "show-live-llm-1796643186",
+      "stationId": "station-hn-live",
+      "topic": "Anonymous Lean proof of resolution of singularities",
+      "title": "The Proof Is the Poster",
+      "episodeNumber": 1186,
+      "description": "A one-line story about a claim that a major mathematical proof has been written in Lean, and what the evidence actually supports.",
+      "durationMs": 465250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796643186-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live. I'm Casey Rivera, and this is Devon Cross. We're starting with the one story that has been sitting here since the morning: someone posted a Lean proof of the resolution of singularities. I don't want to get ahead of the math. The simple version is a claim about equations that turn wild. The one question I want this desk to answer: how much of this is a proof, and how much is a poster?",
+          "timestampMs": 0,
+          "durationMs": 32500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796643186-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's the honest reading. This is a claim that the resolution of singularities is provable, and the person behind it has written something in Lean. That's a real programming language, and it's not a toy. The claim is that a difficult area of algebraic geometry can be handled by a machine-checkable proof. The thing I want to be careful about is that a claim about a proof is not the same as a proof.",
+          "timestampMs": 33150,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796643186-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want to push on that. If this is real, tell me the mechanism. What does the proof actually do? Who is it for? A mathematician? An engineer? And what is the evidence? Right now, the evidence in the receipts is one headline. I want you to tell me what would change your mind.",
+          "timestampMs": 64300,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796643186-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Let me make it concrete. Picture a person in Winnipeg who has been following this for a while. They open the page, and the headline says something that sounds like the hardest problem in the field is now solved. They don't know the field. What they can do is look at the link, look at the language, and decide whether that is a research paper or a poster. That's the whole scene. It's an ordinary moment, and it's the moment where hype does damage.",
+          "timestampMs": 87850,
+          "durationMs": 34500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796643186-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The only thing on the page right now is the headline itself: \"Anonymous Lean proof of resolution of singularities.\" Nearly verbatim, that is the whole evidence we have. It proves that someone has written something in Lean about singularities. It does not prove that the proof is correct, that it is complete, or that anyone outside the author has checked it. The name is anonymous, and the word anonymous is doing real work here.",
+          "timestampMs": 123000,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796643186-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are a mathematician, and possibly a community that has been waiting on a proof for years. The consequence of a real Lean proof would be that the machinery of proof-checking moves into an area that used to be done by hand. That is not a vibe. It would mean someone could run the proof, not just read it, and that's the part worth watching.",
+          "timestampMs": 154150,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796643186-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here's the limit, and I want it to be specific. This story does not prove that singularities are resolved. It does not prove that the proof is finished. It does not prove that the author's version is the correct version. A careful listener should not conclude that a major open problem is closed. The receipts give us a headline and a claim about a language. Nothing more.",
+          "timestampMs": 184900,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796643186-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this outcome is the author. They are anonymous, and that's the whole problem. If the proof is right, someone has to maintain it, explain it, and defend it. If it's wrong, someone has to be the one who finds the gap. The author is the one who will still be here when the cameras leave, and right now they have no name attached to any of it.",
+          "timestampMs": 213250,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796643186-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here's a small thing I'd ship. A short, readable summary of what the proof actually claims, in plain language, with the definitions spelled out. Not a marketing page. Something an engineer who has never seen Lean can read and say, \"Okay, I know what is being asserted.\" That's the whole thing. It's a paragraph, maybe two, and it would take a person ten minutes to write.",
+          "timestampMs": 244400,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796643186-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a hole in my own idea. A plain-language summary assumes the author will write one. Right now, the author is anonymous, and there's no one to ask. So the summary becomes a second thing someone else has to guess at, and the guessing is exactly what this story is about. The summary would help, but it would also be another version of the story that nobody is accountable for.",
+          "timestampMs": 272350,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796643186-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's a good point, and it's exactly why I want to hear from someone who isn't in the room. Sam, calling from Winnipeg, Canada. You've said you live with this story, and you're not an expert. Sam, what can you personally confirm?",
+          "timestampMs": 301900,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796643186-12",
+          "speakerId": "caller-1796643186",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I'm not a mathematician, and I don't know what a Lean proof is. But I know that I read the headline twice, and I didn't know what to do with it. I could check that the link goes somewhere, and I checked it. That's the only thing I can verify. I can't tell you whether the proof is right.",
+          "timestampMs": 320250,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796643186-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam, that's a detail I take seriously, because it tells you something about the problem. The person who is most affected by this story is the person who has no training. You checked the link, and that's the highest bar available to you. The hour has been treating this as a proof, and the fact that the checkable thing is only the link is the point.",
+          "timestampMs": 345400,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796643186-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: if the author is anonymous, who is going to be responsible when the proof turns out to be wrong? That matters because a wrong proof in a hard field doesn't just sit quietly. It gets copied, and then people build on it. The accountability question is the one the headline leaves open.",
+          "timestampMs": 373350,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796643186-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a test you can run yourself. Open the page. Read the headline. Then look at what is actually there, not what the headline promises. If you can't find a definition, a reference, or a checkable claim, that's the honest answer. Not a verdict on the proof. A verdict on how much of the story you have.",
+          "timestampMs": 398900,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796643186-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's narrow ruling: keep the claim that someone has written something in Lean. Don't promote the claim that singularities are resolved. That's the sentence a person could repeat.",
+          "timestampMs": 423250,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796643186-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What should you do next? Go read the page yourself, and note what you can and can't verify. That's the concrete action. Don't forward the headline to anyone who needs to understand it.",
+          "timestampMs": 436400,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796643186-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour. I'm Casey Rivera. Devon Cross is with me. We're covering the anonymous Lean proof of resolution of singularities on Hacker News Live. The next hour starts when the clock turns.",
+          "timestampMs": 451150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.math.ias.edu/~bhatt/resolutions/index.html",
+        "Receipt 1: Anonymous Lean proof of resolution of singularities",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Anonymous Lean proof of resolution of singularities",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796643186",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Anonymous Lean proof of resolution of singularities",
+          "take": "I'm not a mathematician, and I don't know what a Lean proof is. But I know that I read the headline twice, and I didn't know what to do with it. I could check that the link goes somewhere, and I checked it. That's the only thing I can verify. I can't tell you whether the proof is right.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T11:33:06.986301+00:00"
+    },
+    {
+      "id": "show-live-llm-1796643273",
+      "stationId": "station-hn-live",
+      "topic": "NSA weighing restrictions on AI-powered cryptography work",
+      "title": "The Rules Are Being Weighed, Not Written Yet",
+      "episodeNumber": 1273,
+      "description": "",
+      "durationMs": 403650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796643273-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, the morning hour where we take the stories developers are arguing about and take them apart at the desk. Today the subject is the United States agency that sets cryptography rules weighing restrictions on AI-powered cryptography work. The question we are going to argue about all hour: does this protect people, or does it quietly change who gets to build the tools people rely on?",
+          "timestampMs": 0,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796643273-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is an agency deciding whether it can still issue the rules it currently issues. The claim in the headline is not that the work has been found harmful. It is that restrictions are being considered. That is a real statement, but it is a statement about a process, not a verdict on cryptography.",
+          "timestampMs": 29550,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796643273-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the problem with stopping there. A restriction sounds like a rule, but rules require a mechanism. Which agencies are affected? Which people would have to stop shipping something? And on what evidence would anyone have to act on it? The headline gives us none of that, so the mechanism is the thing we owe ourselves to find out.",
+          "timestampMs": 54700,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796643273-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small company in a small city. A developer opens a ticket on a Tuesday, writes a few lines, and gets a package back saying it cannot be built. That is the ordinary moment. It is not a courtroom, it is not a warning, and it is not a technical review. It is a form, a delay, and a person deciding whether the work can continue.",
+          "timestampMs": 80250,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796643273-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is what the source says nearly verbatim: \"NSA weighing restrictions on AI-powered cryptography work.\" That sentence proves an agency is considering a policy. It does not prove that the work is bad, that anyone has been harmed, or that a decision has already been made. It is a picture of a decision in progress, and that is all we have.",
+          "timestampMs": 108600,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796643273-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the developers who would have to wait to know whether a package could be published. They are not the ones setting the rules. The consequence is not a dramatic shutdown. It is a queue, a second round of review, and a change in who is fast enough to ship.",
+          "timestampMs": 134550,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796643273-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that AI cryptography has been banned, that cryptography is unsafe, or that the agency has already decided anything. The word weighing means the outcome is open. The only thing the story supports is that a conversation is happening and that the conversation has not been finished.",
+          "timestampMs": 159700,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796643273-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who wrote the code and the customer who needed it. They are the ones who will get a message, a delay, or a different version. After the cameras leave, they are the ones who have to build around whatever the answer turns out to be.",
+          "timestampMs": 182050,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796643273-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing that could help: a plain-language checklist attached to the policy itself, saying who the rules apply to, what evidence is required, and how long a review takes. It is small enough to start tomorrow, and it turns a vague concern into something a developer can plan around.",
+          "timestampMs": 206400,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796643273-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That checklist breaks the moment someone is not in the category the checklist names. It leaves out the developer who is building for a different industry, for a smaller company, or for a country where the same tool has already been restricted. The checklist is clear for the people it covers and silent for everyone it does not.",
+          "timestampMs": 227950,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796643273-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Sam, who is calling in from Winnipeg, Canada. Sam, this is your story if it touches your work, so tell us what you can actually confirm. What have you personally seen, or what can you verify right now?",
+          "timestampMs": 252700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796643273-12",
+          "speakerId": "caller-1796643273",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I do not work in cryptography, but I have heard people say that things are being watched. I can confirm that I have seen a few of my coworkers talk about delays on a project, and I have not been told exactly what is being looked at or who is deciding.",
+          "timestampMs": 272250,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796643273-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam, that is the detail that matters most, because it is the one nobody has been told. You have not been given the mechanism. That means the hour so far has been about a process that has not yet been explained to the people who live inside it, and the delay your coworkers feel is the only real evidence we have.",
+          "timestampMs": 294200,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796643273-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: if restrictions are being considered, who is allowed to decide what counts as AI-powered cryptography? That matters because the answer decides whether the rules apply to a person building a small tool or only to a person building a large one.",
+          "timestampMs": 320150,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796643273-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Look at the policy and find the sentence that says who it applies to. If that sentence is missing, vague, or written in language only insiders understand, then the story is being handled honestly only up to the point where it stops.",
+          "timestampMs": 341300,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796643273-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is this: keep the fact that restrictions are being considered, and do not promote the idea that AI cryptography has been stopped or that it is unsafe.",
+          "timestampMs": 362850,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796643273-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: look for the policy and read the section that names who it applies to, then tell us whether the answer is clear or missing.",
+          "timestampMs": 376400,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796643273-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross at Hacker News Live, on the story about the agency weighing restrictions on AI-powered cryptography work. The next hour starts when the clock turns.",
+          "timestampMs": 389550,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "Receipt 1: NSA weighing restrictions on AI-powered cryptography work",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: NSA weighing restrictions on AI-powered cryptography work",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796643273",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "NSA weighing restrictions on AI-powered cryptography work",
+          "take": "I do not work in cryptography, but I have heard people say that things are being watched. I can confirm that I have seen a few of my coworkers talk about delays on a project, and I have not been told exactly what is being looked at or who is deciding.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T11:34:33.174682+00:00"
     }
   ]
 }
