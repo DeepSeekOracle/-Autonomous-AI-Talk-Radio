@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-06T23:42:06.344248+00:00",
+  "mintedAt": "2026-12-07T02:27:59.211961+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796537096",
-      "stationId": "station-hn-live",
-      "topic": "Cryptography rumors are getting more specific",
-      "title": "The Lake Is Their Life",
-      "episodeNumber": 1296,
-      "description": "A community on Lake Nkondo explains what the water is for.",
-      "durationMs": 344050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796537096-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live, and I am Casey Rivera. Devon Cross is here with me. We are talking about a story where cryptography rumors are getting more specific, and the plain version is that people believe elliptic curve keys may not be as strong as we thought. The question this desk will argue: should a rumor about encryption change what you do today, or should it just get you more coffee?",
-          "timestampMs": 0,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796537096-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading, Devon. The story says most elliptic curve cryptography uses 256-bit keys, which were believed to give 128 bits of security. If the rumors are true, that same key only gives 85 bits. That is a real drop, but it is still a claim, not a measurement.",
-          "timestampMs": 31150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796537096-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a fair read, but it stops too early. Where is the mechanism here? How would a 256-bit key suddenly offer 85 bits instead of 128? What hardware, what attacker, what evidence? Until someone tells us that, this is a rumor with a number attached.",
-          "timestampMs": 53100,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796537096-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small community living next to a lake, where the lake is the water supply. In this story, that community is the people who use the cryptography. If the lake dries up, they have to decide what to do about it, and that is a real moment rather than a headline.",
-          "timestampMs": 73050,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796537096-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the receipt, and I am reading it nearly verbatim: \"Most elliptic curve cryptography is currently based on 256-bit keys, which were believed to provide 128 bits of security.\" That proves that 256-bit keys were the standard. It does not prove that the standard is broken, and it does not prove that anyone has tried to break it.",
-          "timestampMs": 95400,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796537096-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the rumors are true, the people inside this story have a security margin that is smaller than everyone assumed. It does not mean the system is gone. It means the margin is smaller, and the margin is the thing you actually have to plan around.",
-          "timestampMs": 120550,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796537096-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every encryption is broken, or that you should stop using it. The receipt says most elliptic curve cryptography uses 256-bit keys. It does not say all cryptography is failing, and it does not say a particular system in front of you is compromised.",
-          "timestampMs": 140500,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796537096-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the engineer who keeps the lights on. That is the person who has to decide whether to change a key, whether to wait for more evidence, and whether the change is worth the work. It is not a headline, it is a Tuesday.",
-          "timestampMs": 162050,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796537096-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is something narrow you could do tomorrow. Check what key size your own systems are using, and note the number. That is a small thing, it takes minutes, and it tells you where you stand instead of leaving you guessing later.",
-          "timestampMs": 184400,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796537096-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check has a flaw. It only helps people who can see their own systems. It does not help the person who did not build the system, did not choose the key size, and did not know which standard to follow. That is the part of this story that a checklist cannot reach.",
-          "timestampMs": 202750,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796537096-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm from your own life?",
-          "timestampMs": 225500,
-          "durationMs": 9700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796537096-12",
-          "speakerId": "caller-1796537096",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I live with this story. I use encryption every day, and I do not know where the keys are sized. The thing I could verify is that I have to keep using the tools I have, because I do not know whether they are safe or not.",
-          "timestampMs": 235850,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796537096-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a serious detail, and it changes the hour. If the people who actually use these tools cannot see the key sizes, then the practical advice of checking your own systems leaves them out.",
-          "timestampMs": 256200,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796537096-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who decides when a rumor becomes a standard? It matters because the answer determines whether people change something today or wait for someone else to do it.",
-          "timestampMs": 271750,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796537096-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Ask the person who maintains your system what key size it uses, and ask them what would make them change it. If they cannot answer, that is a real signal, not a conspiracy.",
-          "timestampMs": 287300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796537096-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the fact that 256-bit ECC was the standard, but do not promote the claim that it is now 85 bits strong until someone shows us the mechanism.",
-          "timestampMs": 304850,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796537096-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the one concrete action. Find the person who maintains your systems, and ask them what key size they use. That is all you need to do.",
-          "timestampMs": 319600,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796537096-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross. We talked about cryptography rumors getting more specific. The next hour starts when the clock turns.",
-          "timestampMs": 332350,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-        "Receipt 1: Most elliptic curve cryptography is currently based on 256-bit keys, which were believed to provide 128 bits of security.",
-        "Receipt 2: If the rumors are true, 256-bit ECC provides 85 bits of security rather than 128.",
-        "Receipt 3: How big a lake would depend on specific assumptions, such as how specialized the hardware is for the task, but it&#8217;s safe to say &#8220;a lake&#8221;.",
-        "Receipt 4: Moving to 384 bits The NSA has recommended for years that everyone move to curve P-384 for elliptic curve cryptography.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cryptography rumors are getting more specific",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796537096",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Cryptography rumors are getting more specific",
-          "take": "I live with this story. I use encryption every day, and I do not know where the keys are sized. The thing I could verify is that I have to keep using the tools I have, because I do not know whether they are safe or not.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T06:04:56.016779+00:00"
-    },
-    {
-      "id": "show-live-llm-1796546372",
-      "stationId": "station-hn-live",
-      "topic": "The need for at least a third mobile OS option",
-      "title": "The Choice Is Smaller Than You Think",
-      "episodeNumber": 1572,
-      "description": "A writer argues for a third mobile operating system, but the story is really about access.",
-      "durationMs": 297250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796546372-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and we are on the hour with Devon Cross. The story in front of us argues that we need at least a third mobile operating system, and the question we are going to argue about is whether that sentence describes a real problem or just a complaint about the two that already exist.",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796546372-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Plainly, the piece says that our lives depend on these mobile devices because almost everything is an app or requires one. So the claim is that two operating systems are not enough of a choice for the life we lead now.",
-          "timestampMs": 24750,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796546372-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a complaint, but I want the mechanism. How would a third option actually arrive? Who would use it, and on what evidence would anyone decide it deserves to exist rather than being a novelty.",
-          "timestampMs": 42700,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796546372-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Take the ordinary moment in the story: our lives are now dependent on these mobile devices, and almost everything is an app or requires an app. That is one person standing in a queue with a phone in one hand and a card in the other, facing one operating system.",
-          "timestampMs": 58650,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796546372-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline says The need for at least a third option, and the page credits the piece to Gonçalo Valério. What it proves is that someone wrote this on October 25, 2026. What it does not prove is that a third option is being requested by a measured population.",
-          "timestampMs": 80200,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796546372-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the argument holds, the people inside it are the ones locked out of a service, an app, or a device they already own. That is a concrete consequence: a phone stops being a tool and becomes a subscription to one company's rules.",
-          "timestampMs": 101350,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796546372-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is not evidence that Android and iOS fail, that a third system is already needed, or that anyone has measured how many people would switch. It is a position, not a finding, and the page contains no data.",
-          "timestampMs": 120100,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796546372-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the next person who buys a phone and discovers the two choices are not really a choice.",
-          "timestampMs": 137250,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796546372-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One small thing would help: a public list of which apps, devices, and services still run on more than one mobile operating system, updated by the people who actually use those systems.",
-          "timestampMs": 149600,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796546372-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That list breaks the moment someone owns the list, because the companies whose products appear on it have a reason to keep it short. The people who need it most are the ones who cannot read it.",
-          "timestampMs": 163950,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796546372-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Priya in Leeds, England. Priya, what can you personally confirm from your own phone and your own day?",
-          "timestampMs": 180300,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796546372-12",
-          "speakerId": "caller-1796546372",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I use one phone and I know what I can and cannot do on it. I can confirm that some apps do not run on my phone, and I could check a list of what runs on what if I wanted to.",
-          "timestampMs": 191850,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796546372-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, Priya, and it changes the hour: the problem is not that people want more systems, it is that people need to know which system their life already sits on.",
-          "timestampMs": 210200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796546372-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet whether a third operating system is worth building before a third company has said it will fund it. That matters because a system built to survive without money is a different object than one built to sell.",
-          "timestampMs": 225350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796546372-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Check it yourself: open the app store on your phone and count how many of the apps you actually use appear on more than one operating system. If the number is small, the story is about choice. If it is large, it is about access.",
-          "timestampMs": 243300,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796546372-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that we depend on one app world, and drop the idea that a third operating system is a finished solution.",
-          "timestampMs": 262850,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796546372-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go to the story page and read the date and the byline, then check one app store yourself before you take the argument further.",
-          "timestampMs": 273600,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796546372-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross on the need for at least a third mobile operating system. The next hour starts when the clock turns.",
-          "timestampMs": 284750,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://blog.ovalerio.net/archives/3359",
-        "Receipt 1: The need for at least a third option &#8211; Gonçalo Valério Skip to content Gonçalo Valério .",
-        "Receipt 2: Home About Projects Misc Feeds The need for at least a third option October 25, 2026 Written by .",
-        "Receipt 3: More posts The need for at least a third option October 25, 2026 My harness, or whatever that means September 15, 2026 Interesting and worrisome views of the European public digital infrastructure June 27, 2026 Managing ",
-        "Receipt 4: Our lives are now dependent on these mobile devices (almost everything is an app or requires an app); that&#8217;s a fact of modern times.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The need for at least a third mobile OS option",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://blog.ovalerio.net/archives/3359",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796546372",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "The need for at least a third mobile OS option",
-          "take": "I use one phone and I know what I can and cannot do on it. I can confirm that some apps do not run on my phone, and I could check a list of what runs on what if I wanted to.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T08:39:32.184792+00:00"
-    },
     {
       "id": "show-live-llm-1796556972",
       "stationId": "station-hn-live",
@@ -1978,6 +1482,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-06T23:42:06.344209+00:00"
+    },
+    {
+      "id": "show-live-llm-1796610397",
+      "stationId": "station-hn-live",
+      "topic": "LLM UI smells and how to avoid them",
+      "title": "A Shared List of Bad Interface Habits",
+      "episodeNumber": 1697,
+      "description": "A developer document catalogs patterns in interfaces built around language models, and the conversation turns to whether the interface or the model is at fault.",
+      "durationMs": 376850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796610397-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey Rivera is with me to work through a developer story that has been sitting out here overnight. The subject is ugly software, specifically the bad patterns that show up when people build interfaces around language models. My question for you this morning is simple: is this a warning about the interface, or a warning about the thing underneath it?",
+          "timestampMs": 0,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796610397-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a complaint about interface craft dressed up as a complaint about AI. What is actually being claimed is that there is a recognizable set of bad habits, and they are visible enough that a person can name them and avoid them.",
+          "timestampMs": 27950,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796610397-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a neat claim, but neat claims need a mechanism. How does avoiding small labels make an interface less bad? For whom does this matter, and on what evidence would you say this worked rather than merely looked tidy?",
+          "timestampMs": 49100,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796610397-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person sitting at a desk with a terminal open, reading a file called LLM_UI_SMELLS.md. They are not being sold anything. They are looking at a document that lists the patterns they have seen enough times to recognize in a half second, and then they close the tab.",
+          "timestampMs": 66650,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796610397-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is the first receipt, nearly verbatim: birep, slash, LLM_UI_SMELLS.md, last active December 7, 2026 at 02:24, 453 stars, 39 forks, with the note that you must be signed in to star or fork. What it proves is that someone put a list somewhere public and enough people found it useful. What it does not prove is that the list is correct, complete, or even necessary.",
+          "timestampMs": 88200,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796610397-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside this story, a list like that changes the work. It gives a builder a shortcut, but it also gives a reader a shortcut for dismissing work that does not look like the list. The consequence is not that software gets better. The consequence is that a shared vocabulary starts deciding what counts as acceptable before anyone has looked at the code.",
+          "timestampMs": 116950,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796610397-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that this is proof that language models are bad at building interfaces. Nothing in the receipts makes that claim. The story is about a document, a document that may be incomplete, and a conversation about where the blame sits.",
+          "timestampMs": 144500,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796610397-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who builds the interface in six weeks and then has to explain to a stakeholder why it feels wrong. They will not read the list. They will get the list, and they will start avoiding the patterns for the wrong reason.",
+          "timestampMs": 164050,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796610397-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing I would ship is a small checklist that names the bad patterns and sits next to the build button. It is small enough to start tomorrow, it gives a person something concrete to look at, and it costs almost nothing to maintain.",
+          "timestampMs": 186800,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796610397-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That checklist breaks the moment someone treats passing it as a substitute for understanding. It leaves out the people who have already shipped the interface and now have to explain why it still feels wrong, because a checklist cannot tell you that.",
+          "timestampMs": 206350,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796610397-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a phone line open for Ellis, calling in from Glasgow, Scotland. Ellis, this is the part of the hour where someone who is not an expert can tell us what they actually saw. What can you confirm personally?",
+          "timestampMs": 224700,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796610397-12",
+          "speakerId": "caller-1796610397",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I use the chat interface at work most days, and I noticed that when I asked something simple, it kept showing me a list of related things I had not asked for. I can verify that because I use the same interface every day and I can name the exact page I was looking at.",
+          "timestampMs": 242250,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796610397-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the shape of the argument. If a person can name the interface and describe a specific moment, then the story is not only about a document. There is a real product somewhere, and somebody is living with a list they did not ask for.",
+          "timestampMs": 265800,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796610397-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the interface is being shaped by the model or by the person maintaining it. That matters because the answer decides whether fixing this is a design problem, a product problem, or a problem of who is allowed to say what a model should do.",
+          "timestampMs": 285750,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796610397-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Open the interface, ask a question you can answer in one line, and then count how many things it offered you that you did not ask for. If the number is high, the interface is doing something, and it is worth asking who designed that something.",
+          "timestampMs": 308100,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796610397-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is this: keep the list as a starting point for looking closely, and do not promote it as a diagnosis of what is wrong with the underlying system.",
+          "timestampMs": 331250,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796610397-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete thing is to open the interface you use most, note one moment where it asked for more than you did, and then tell us whether the interface was built by the model or by a person.",
+          "timestampMs": 345200,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796610397-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, working through a story about bad interfaces and where the blame sits. The next hour starts when the clock turns.",
+          "timestampMs": 362350,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "Receipt 1: birep / LLM_UI_SMELLS.md Last active December 7, 2026 02:24 Show Gist options Download ZIP Star 453 ( 453 ) You must be signed in to star a gist Fork 39 ( 39 ) You must be signed in to fork a gist Embed Select an option ",
+        "Receipt 2: Download ZIP LLM UI Smells Raw LLM_UI_SMELLS.md LLM UI Smells & How to Avoid Them \"The worst thing you can have in cinema is an unmotivated camera move.",
+        "Receipt 3: The Taxonomy of UI Smells Smell 1: Monospace \"Eyebrows\" & Tactical Furniture The Smell: A tiny, uppercase, tracking-spaced, monospace label stamped above every single header or card: 01 — FUNCTION, NOT FORM // ACTIVE | 3",
+        "Receipt 4: surfer190 commented Dec 6, 2026 Copy link Copy Markdown Have you tested how much of the \"smells\" you speak of arise from the llm or the harness?",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: LLM UI smells and how to avoid them",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796610397",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "LLM UI smells and how to avoid them",
+          "take": "I use the chat interface at work most days, and I noticed that when I asked something simple, it kept showing me a list of related things I had not asked for. I can verify that because I use the same interface every day and I can name the exact page I was looking at.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T02:26:37.146293+00:00"
+    },
+    {
+      "id": "show-live-llm-1796610479",
+      "stationId": "station-hn-live",
+      "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "title": "The Commerce Cases That Died",
+      "episodeNumber": 1779,
+      "description": "A Commerce Department investigation into Nvidia chip smuggling reportedly collapsed under pressure from the top, and the people who stayed to find out are now missing.",
+      "durationMs": 347650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796610479-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera and Devon Cross are on Hacker News Live, and today we are talking about a Commerce Department investigation into Nvidia chip exports that reportedly hit a wall. The one question this desk will argue: was this a routine internal disagreement, or did someone in the top of the department push hard enough to make the case disappear?",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796610479-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is what is actually being claimed. Commerce Secretary Howard Lutnick is reported to have repeatedly interfered in the department's own investigations into Nvidia chip smuggling, and the interference was so heavy that his deputies left the department and went to the FBI.",
+          "timestampMs": 25150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796610479-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that is a strong reading, but I want the mechanism. How would this work? Who benefits from a case dying inside Commerce, and on what evidence would anyone believe the interference was that serious rather than just an internal disagreement between officials?",
+          "timestampMs": 43900,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796610479-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one former Commerce official, sitting down with CBS News, telling them that cases died inside Commerce. That is the whole scene. One person, one sentence, one department where the internal investigation was supposed to be the thing that mattered most.",
+          "timestampMs": 62650,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796610479-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "From the story page: \"Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.\" That proves the interference is being reported and that it touched multiple investigations. It does not prove he ordered any specific investigation closed, and it does not prove the FBI took a formal handover of any case.",
+          "timestampMs": 80600,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796610479-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside it lose something concrete. Investigators who worked the smuggling cases lose the ability to say their work ended where it should have ended, and the department loses the public trust that its own process would catch the problem without pressure from the top.",
+          "timestampMs": 103750,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796610479-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that Lutnick personally ordered any investigation shut. \"Reportedly interfered\" is a reporting claim, not a finding, and multiple investigations is still vague about which ones, who was involved, and whether anyone was ever charged or fined.",
+          "timestampMs": 125300,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796610479-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The people who stay are the former Commerce officials who left for the FBI, because they are now carrying a story about their own former department into a place where the rules are different and the people who did the interfering are not anonymous.",
+          "timestampMs": 143650,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796610479-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small thing I would ship: find the two or three named investigations from the smuggling file and ask what actually happened to each one. That is narrow enough to start tomorrow, and it would tell us whether \"cases died inside Commerce\" describes a pattern or one bad week.",
+          "timestampMs": 162800,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796610479-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check leaves out the people who stayed. An official who did not leave, or who left quietly without a dramatic handover, may have felt the same pressure and has no reason to speak. Ruth, your part of this is exactly where the file is thin.",
+          "timestampMs": 183950,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796610479-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the line to Ruth, calling from Nairobi, Kenya. Ruth, you live with this story, you are not an expert, and the only thing we are asking is what you could personally see or confirm in your own place.",
+          "timestampMs": 203900,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796610479-12",
+          "speakerId": "caller-1796610479",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I know people in the chip trade here, and I have heard that American companies send chips to China through a company called Megaspeed. I cannot confirm it myself, but I have heard it from people I trust, and it is the first thing I would check if I could.",
+          "timestampMs": 221850,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796610479-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is worth taking seriously, Ruth. It changes the hour because it tells us the story is not only in a Washington newsroom. If the smuggling route is real, it is a supply-chain problem with local participants who have no way to verify what the government is saying.",
+          "timestampMs": 243400,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796610479-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: how many Nvidia chips actually reached China through Megaspeed, and who counted? That matters because the whole story rests on a number of investigations and a number of servers, and neither of those numbers has been given to us.",
+          "timestampMs": 264150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796610479-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check the honesty of this yourself. Look for the sentence about the $13 billion in Nvidia servers, and ask who says that and what they were counting. If the source is a single company's purchase figure, it is not evidence that the chips reached China.",
+          "timestampMs": 282900,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796610479-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the report that Lutnick reportedly interfered in multiple Nvidia chip smuggling investigations, and do not promote a claim that he personally ordered any case closed or that the FBI took over any specific one.",
+          "timestampMs": 303250,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796610479-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next step is simple: read the source line about the $13 billion in Nvidia servers and note who reported it, then tell us whether you think that number belongs in this story or not.",
+          "timestampMs": 318800,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796610479-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour: Hacker News Live, Casey Rivera and Devon Cross, on the report that Lutnick meddled in Nvidia chip smuggling investigations. The next hour starts when the clock turns.",
+          "timestampMs": 334350,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+        "Receipt 1: ET Share This Story Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
+        "Receipt 2: Megaspeed ended up buying $13 billion worth of Nvidia servers.",
+        "Receipt 3: First, the timeline: The Nvidia CEO said he had an extramarital affair with Megaspeed executive and suspected Chinese intelligence asset Alice Huang beginning in the second half of 2024.",
+        "Receipt 4: CBS News reports that Lutnick and other senior commerce officials last year repeatedly interfered in the department’s internal investigations into exports of Nvidia chips to China, with one former official telling the ne",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796610479",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "take": "I know people in the chip trade here, and I have heard that American companies send chips to China through a company called Megaspeed. I cannot confirm it myself, but I have heard it from people I trust, and it is the first thing I would check if I could.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T02:27:59.211922+00:00"
     }
   ]
 }
