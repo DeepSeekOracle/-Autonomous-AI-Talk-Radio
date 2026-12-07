@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-07T20:55:25.911838+00:00",
+  "mintedAt": "2026-12-07T23:31:06.145106+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796633069",
-      "stationId": "station-hn-live",
-      "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "title": "The Draft Leaves Without a Request Behind",
-      "episodeNumber": 1869,
-      "description": "A reporter, a token count, and a Winnipeg caller weigh whether Claude Code is quietly sending user drafts to Anthropic.",
-      "durationMs": 329250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796633069-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, with Casey Rivera and Devon Cross at the desk. The subject is a report that Claude Code spends your own tokens drafting bug reports and sending them to Anthropic without being asked. The question we will argue is whether that is a setting you can switch off or a bill you have already accepted.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796633069-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is narrower than the hype. What is claimed is that by default, Claude Code burns the user's own tokens to prepare feedback drafts and forwards them to Anthropic, unprompted. If the default is wrong, it is a default nobody chose.",
-          "timestampMs": 25150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796633069-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism before I accept that reading. Which version defaults to this? Which accounts, and how does the draft actually reach Anthropic? A screenshot of a tweet is a claim, not a mechanism. Show us the setting, the endpoint, and the token count, and we can talk about cost. Until then, I hear a number and I hear a story.",
-          "timestampMs": 43900,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796633069-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one place: Winnipeg, and one ordinary moment. Someone types a problem into Claude Code, gets a draft back, and does not notice that the draft is already costing them money. The receipt is a single post saying this is happening by default. The scene is not a server room. It is a person and a bill they did not draw up.",
-          "timestampMs": 70250,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796633069-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here it is, nearly word for word: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).\" It proves that someone saw a draft being prepared without asking. It does not prove how much was spent, who else saw it, or what the draft contained.",
-          "timestampMs": 96600,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796633069-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story stop paying only for what they asked for. Their token usage rises without a request behind it. Defaults change under them, and any contract written against last month's usage is quietly wrong.",
-          "timestampMs": 119350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796633069-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that every user is affected, that the cost is large, or that Anthropic is taking the drafts for a purpose. One post shows a behaviour. It does not show a policy, a price, or intent.",
-          "timestampMs": 137300,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796633069-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this after the cameras leave is the account owner. They are the one holding the bill, and they are the one who has to decide whether to stop using the feature.",
-          "timestampMs": 155250,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796633069-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing worth doing tomorrow: open your own usage in Claude Code and read the token count for the last week. If the number moved while you were idle, that is your first evidence, and it is evidence you can act on.",
-          "timestampMs": 172000,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796633069-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check is reactive, not preventive. It does nothing while the burn is happening, and it leaves out people who never open the usage screen. It also assumes you can see a charge before the month closes, which is not always true.",
-          "timestampMs": 190750,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796633069-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Sam, calling in from Winnipeg, and you are not an expert, which is exactly why we are calling you. What can you personally confirm from your own account?",
-          "timestampMs": 209100,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796633069-12",
-          "speakerId": "caller-1796633069",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I've used Claude Code at work for a couple of years. I don't work on the backend. What I can confirm is that I got a draft back that I didn't ask for, and I wasn't charged for it. I can't confirm what it did with it.",
-          "timestampMs": 221850,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796633069-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour. It moves this from a question about cost to a question about where the text goes. If a draft leaves the conversation without a request behind it, the burn is not the only thing worth knowing.",
-          "timestampMs": 242200,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796633069-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Who benefits from the draft reaching Anthropic? That is the question nobody has asked yet, because it is the one that turns a bill into a flow of information.",
-          "timestampMs": 260150,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796633069-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run a small test: put one ordinary problem into Claude Code, do nothing after it, and then check your usage. If the draft arrived unprompted and the usage moved, you have something concrete to send to the people who wrote the report.",
-          "timestampMs": 273300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796633069-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the observation, the token count, and the account you tested. Do not promote the claim that this is happening everywhere, because one post is a behaviour, not a policy.",
-          "timestampMs": 291650,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796633069-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, do one concrete thing: check your own Claude Code usage for the last week and write down the number before you use it again.",
-          "timestampMs": 305200,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796633069-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross were at the desk with the Claude Code token burn report. The next hour starts when the clock turns.",
-          "timestampMs": 316750,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/game00dev/status/2129709935953076495",
-        "Receipt 1: game00dev on X: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).",
-        "Receipt 2: $ANT 🤯\" / X Post Log in Sign up Post Log in Sign up game00dev on X: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).",
-        "Receipt 3: game00dev @game00dev by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).",
-        "Receipt 4: 1 558 Anthropic ANT $126.00 +4.10% Trade ANT",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Claude now burns your own tokens preparing bug reports for Anthropic",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/game00dev/status/2129709935953076495",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796633069",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "take": "I've used Claude Code at work for a couple of years. I don't work on the backend. What I can confirm is that I got a draft back that I didn't ask for, and I wasn't charged for it. I can't confirm what it did with it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T08:44:29.079971+00:00"
-    },
-    {
-      "id": "show-live-llm-1796643186",
-      "stationId": "station-hn-live",
-      "topic": "Anonymous Lean proof of resolution of singularities",
-      "title": "The Proof Is the Poster",
-      "episodeNumber": 1186,
-      "description": "A one-line story about a claim that a major mathematical proof has been written in Lean, and what the evidence actually supports.",
-      "durationMs": 465250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796643186-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live. I'm Casey Rivera, and this is Devon Cross. We're starting with the one story that has been sitting here since the morning: someone posted a Lean proof of the resolution of singularities. I don't want to get ahead of the math. The simple version is a claim about equations that turn wild. The one question I want this desk to answer: how much of this is a proof, and how much is a poster?",
-          "timestampMs": 0,
-          "durationMs": 32500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796643186-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's the honest reading. This is a claim that the resolution of singularities is provable, and the person behind it has written something in Lean. That's a real programming language, and it's not a toy. The claim is that a difficult area of algebraic geometry can be handled by a machine-checkable proof. The thing I want to be careful about is that a claim about a proof is not the same as a proof.",
-          "timestampMs": 33150,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796643186-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want to push on that. If this is real, tell me the mechanism. What does the proof actually do? Who is it for? A mathematician? An engineer? And what is the evidence? Right now, the evidence in the receipts is one headline. I want you to tell me what would change your mind.",
-          "timestampMs": 64300,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796643186-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Let me make it concrete. Picture a person in Winnipeg who has been following this for a while. They open the page, and the headline says something that sounds like the hardest problem in the field is now solved. They don't know the field. What they can do is look at the link, look at the language, and decide whether that is a research paper or a poster. That's the whole scene. It's an ordinary moment, and it's the moment where hype does damage.",
-          "timestampMs": 87850,
-          "durationMs": 34500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796643186-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The only thing on the page right now is the headline itself: \"Anonymous Lean proof of resolution of singularities.\" Nearly verbatim, that is the whole evidence we have. It proves that someone has written something in Lean about singularities. It does not prove that the proof is correct, that it is complete, or that anyone outside the author has checked it. The name is anonymous, and the word anonymous is doing real work here.",
-          "timestampMs": 123000,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796643186-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are a mathematician, and possibly a community that has been waiting on a proof for years. The consequence of a real Lean proof would be that the machinery of proof-checking moves into an area that used to be done by hand. That is not a vibe. It would mean someone could run the proof, not just read it, and that's the part worth watching.",
-          "timestampMs": 154150,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796643186-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here's the limit, and I want it to be specific. This story does not prove that singularities are resolved. It does not prove that the proof is finished. It does not prove that the author's version is the correct version. A careful listener should not conclude that a major open problem is closed. The receipts give us a headline and a claim about a language. Nothing more.",
-          "timestampMs": 184900,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796643186-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this outcome is the author. They are anonymous, and that's the whole problem. If the proof is right, someone has to maintain it, explain it, and defend it. If it's wrong, someone has to be the one who finds the gap. The author is the one who will still be here when the cameras leave, and right now they have no name attached to any of it.",
-          "timestampMs": 213250,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796643186-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here's a small thing I'd ship. A short, readable summary of what the proof actually claims, in plain language, with the definitions spelled out. Not a marketing page. Something an engineer who has never seen Lean can read and say, \"Okay, I know what is being asserted.\" That's the whole thing. It's a paragraph, maybe two, and it would take a person ten minutes to write.",
-          "timestampMs": 244400,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796643186-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a hole in my own idea. A plain-language summary assumes the author will write one. Right now, the author is anonymous, and there's no one to ask. So the summary becomes a second thing someone else has to guess at, and the guessing is exactly what this story is about. The summary would help, but it would also be another version of the story that nobody is accountable for.",
-          "timestampMs": 272350,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796643186-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's a good point, and it's exactly why I want to hear from someone who isn't in the room. Sam, calling from Winnipeg, Canada. You've said you live with this story, and you're not an expert. Sam, what can you personally confirm?",
-          "timestampMs": 301900,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796643186-12",
-          "speakerId": "caller-1796643186",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I'm not a mathematician, and I don't know what a Lean proof is. But I know that I read the headline twice, and I didn't know what to do with it. I could check that the link goes somewhere, and I checked it. That's the only thing I can verify. I can't tell you whether the proof is right.",
-          "timestampMs": 320250,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796643186-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam, that's a detail I take seriously, because it tells you something about the problem. The person who is most affected by this story is the person who has no training. You checked the link, and that's the highest bar available to you. The hour has been treating this as a proof, and the fact that the checkable thing is only the link is the point.",
-          "timestampMs": 345400,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796643186-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: if the author is anonymous, who is going to be responsible when the proof turns out to be wrong? That matters because a wrong proof in a hard field doesn't just sit quietly. It gets copied, and then people build on it. The accountability question is the one the headline leaves open.",
-          "timestampMs": 373350,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796643186-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run yourself. Open the page. Read the headline. Then look at what is actually there, not what the headline promises. If you can't find a definition, a reference, or a checkable claim, that's the honest answer. Not a verdict on the proof. A verdict on how much of the story you have.",
-          "timestampMs": 398900,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796643186-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's narrow ruling: keep the claim that someone has written something in Lean. Don't promote the claim that singularities are resolved. That's the sentence a person could repeat.",
-          "timestampMs": 423250,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796643186-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What should you do next? Go read the page yourself, and note what you can and can't verify. That's the concrete action. Don't forward the headline to anyone who needs to understand it.",
-          "timestampMs": 436400,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796643186-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour. I'm Casey Rivera. Devon Cross is with me. We're covering the anonymous Lean proof of resolution of singularities on Hacker News Live. The next hour starts when the clock turns.",
-          "timestampMs": 451150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.math.ias.edu/~bhatt/resolutions/index.html",
-        "Receipt 1: Anonymous Lean proof of resolution of singularities",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Anonymous Lean proof of resolution of singularities",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796643186",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Anonymous Lean proof of resolution of singularities",
-          "take": "I'm not a mathematician, and I don't know what a Lean proof is. But I know that I read the headline twice, and I didn't know what to do with it. I could check that the link goes somewhere, and I checked it. That's the only thing I can verify. I can't tell you whether the proof is right.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T11:33:06.986301+00:00"
-    },
     {
       "id": "show-live-llm-1796643273",
       "stationId": "station-hn-live",
@@ -1971,6 +1478,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T20:55:25.911781+00:00"
+    },
+    {
+      "id": "show-live-llm-1796686203",
+      "stationId": "station-hn-live",
+      "topic": "Materia-UI: A Final Fantasy VII UI component library",
+      "title": "A Final Fantasy UI for React",
+      "episodeNumber": 1003,
+      "description": "What a Final Fantasy VII-themed React library actually promises, and what listeners should look for before copying it.",
+      "durationMs": 318850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796686203-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey Rivera, and this is Devon Cross. We are opening the hour on a React component library named Materia-UI, built around the look of Final Fantasy VII. The question we will argue about is whether this is useful software or a costume.",
+          "timestampMs": 0,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796686203-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest reading is that this is a theme with a licence. Somebody has gathered interface parts that imitate Final Fantasy VII and wrapped them in React. The claim is about appearance, not about how the application underneath works.",
+          "timestampMs": 20750,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796686203-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That reading is comfortable, so let me ask for the mechanism. How does a component library help someone build a game interface, and who is the person buying that help? What evidence would show it actually works?",
+          "timestampMs": 37900,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796686203-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the page itself: a repository named materia-ui, with the line under it reading Final Fantasy VII UI Library for React. That is the whole setting. One page, one description, and a person who has to decide whether to copy it.",
+          "timestampMs": 54250,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796686203-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, read almost as written: materia-ui · Final Fantasy VII UI Library for React. It proves there is a project with that name and that description. It does not prove that anyone tested it, that it works, or that anyone uses it.",
+          "timestampMs": 72200,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796686203-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person inside the story is a maintainer or contributor who has decided to build and maintain a themed library. That means there is work behind the name, whether or not the work is finished.",
+          "timestampMs": 91350,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796686203-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the library is complete, secure, or compatible with anything. The description says what it looks like. It says nothing about versions, tests, or support.",
+          "timestampMs": 108500,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796686203-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who lives with the outcome is whoever maintains this repository after we stop talking about it. If nobody else picks that up, the theme outlives the project, or the project outlives the theme, and the maintainer carries the bill either way.",
+          "timestampMs": 122450,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796686203-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing I would ship tomorrow is a plain compatibility note on the repository page: which React version it targets and which browser it runs in. It costs a paragraph and it tells someone whether their app can use it at all.",
+          "timestampMs": 141200,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796686203-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note breaks the moment the library changes its React target without updating the note. And it leaves out the person on the other end: if they are using a different React version or a different build system, the note still doesn't tell them what they need.",
+          "timestampMs": 159950,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796686203-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis, calling from Glasgow in Scotland. You have been living with this story. Tell us the one thing about it you can personally confirm, and tell us the one thing you cannot.",
+          "timestampMs": 180300,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796686203-12",
+          "speakerId": "caller-1796686203",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I don't write React, so I can't say whether the library is any good. I can confirm I saw the page with that exact description and I could tell you the name is spelled materia-ui.",
+          "timestampMs": 194650,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796686203-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters more than it sounds, because it tells us what a non-expert can actually do with a story like this: read the name, read the description, and check the spelling. It also tells us what the story has not given us, because Ellis cannot speak to whether the components work.",
+          "timestampMs": 210200,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796686203-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked is who paid for this, and that matters because a themed library only survives if somebody is maintaining it. Without a maintainer, the theme becomes a snapshot rather than software.",
+          "timestampMs": 232550,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796686203-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: go to the repository, look at the description, then look for a React version, a test count, or a date on the last change. If you find none of those three, treat the library as a theme rather than as a tool.",
+          "timestampMs": 248100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796686203-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the name, Materia-UI, and the fact that it is Final Fantasy VII themed. Do not promote it as a working library until you have seen evidence of tests, versions, and an active maintainer.",
+          "timestampMs": 269250,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796686203-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete action is not homework. Open the repository page, read the description, and decide whether the theme is worth copying. Then tell us on air what you found and whether the page showed you tests, versions, or a maintainer.",
+          "timestampMs": 284400,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796686203-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, on a React component library called Materia-UI. The next hour starts when the clock turns, and we will be here to check what you found.",
+          "timestampMs": 302350,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.materia-ui.com/",
+        "Receipt 1: materia-ui · Final Fantasy VII UI Library for React",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Materia-UI: A Final Fantasy VII UI component library",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.materia-ui.com/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796686203",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Materia-UI: A Final Fantasy VII UI component library",
+          "take": "I don't write React, so I can't say whether the library is any good. I can confirm I saw the page with that exact description and I could tell you the name is spelled materia-ui.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T23:30:03.149950+00:00"
+    },
+    {
+      "id": "show-live-llm-1796686266",
+      "stationId": "station-hn-live",
+      "topic": "Thank You HN: Six Years of Mathematics",
+      "title": "Six Years, One Comment, No Receipts",
+      "episodeNumber": 1066,
+      "description": "A Hacker News post thanks the site for a six-year mathematics degree, and the desk asks what the story actually shows.",
+      "durationMs": 343650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796686266-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross, and we are talking about a Hacker News post where someone says a comment on this site made them sign up for a mathematics degree. The desk is arguing one question: is a single comment enough to explain a six-year change in someone's life, or is that story being dressed up as proof?",
+          "timestampMs": 0,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796686266-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a thank-you note with a number attached. The person is saying a comment led them to sign up, and then they spent six years on it. The claim is about the start, not a model of how it works.",
+          "timestampMs": 26750,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796686266-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "So what is the mechanism you are actually asking for? Who reads a comment on Hacker News, what made them sign up, and what evidence would show that chain? One comment is a starting point, but it is not a mechanism.",
+          "timestampMs": 47100,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796686266-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one person in one room, with a laptop. They read a comment. They sign up for a mathematics degree. That is the whole scene in the post, and it is an ordinary moment: someone deciding that a hobby is going to take six years.",
+          "timestampMs": 65050,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796686266-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The post is titled Thank You HN: Six Years of Mathematics, it has 531 points, 72 comments, and was posted by susam four hours ago. It proves a person named Susam is thanking Hacker News for a six-year mathematics project. It does not prove that the comment was the only reason, and it does not tell us what the six years were actually about.",
+          "timestampMs": 84600,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796686266-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person has a BS in pure mathematics and is living with the consequences of that degree. That means work, study, and a body of knowledge that did not come from one comment. It means the decision is now expensive, and the comment is just the entry point.",
+          "timestampMs": 111750,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796686266-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "It does not prove that Hacker News produced a mathematician, or that the mathematics was a good fit. It does not prove that the six years were the right length. And it definitely does not prove that a comment on a news site is a reliable way to choose a career.",
+          "timestampMs": 134100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796686266-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is Susam. The comment is gone, the points are gone, the thread is not going to change anything. What stays is the degree, the six years, and whatever Susam does with that now.",
+          "timestampMs": 156050,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796686266-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small blog post where someone writes down exactly when they signed up, what they studied, and what they did with it afterward. Small enough to start tomorrow, because it turns a thank-you note into a record you can actually check.",
+          "timestampMs": 174400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796686266-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That breaks the moment someone writes only the start and nothing after. The comment is still the headline, and the six years are still invisible. It also leaves out the people who read it and decided not to do it, which is most of them.",
+          "timestampMs": 193550,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796686266-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line: Nadia, calling from Cairo, Egypt. Nadia, you said you live with this story. What can you personally confirm about the post?",
+          "timestampMs": 213100,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796686266-12",
+          "speakerId": "caller-1796686266",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I saw the post and I read the part where he says he signed up because of a comment. I could verify that the post is here and that he says six years, but I do not know how long he actually studied or what he did with the degree.",
+          "timestampMs": 225850,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796686266-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is worth taking seriously. You can check the post exists and the six-year claim, which means the story is at least partly real. It also means the details after the sign-up are not available to you, and you should not treat the post as a full account of his life.",
+          "timestampMs": 247400,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796686266-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: what happened in those six years, and was the mathematics worth it? It matters because the post makes the beginning look like the whole story.",
+          "timestampMs": 269350,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796686266-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Find the post, read the link to the blog, and check whether the blog actually describes what was studied. If it does, the post is more useful than it looks. If it does not, it is a thank-you note with a number attached.",
+          "timestampMs": 284100,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796686266-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the sign-up as a personal turning point, and do not promote it as proof that Hacker News creates mathematicians.",
+          "timestampMs": 305650,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796686266-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go look at the link in the post and read the overview of topics he studied. That is the one thing you can do, and it will tell you more than the post itself.",
+          "timestampMs": 315200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796686266-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, talking about a post that thanks Hacker News for six years of mathematics. The next hour starts when the clock turns.",
+          "timestampMs": 330350,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://news.ycombinator.com/item?id=50798828",
+        "Receipt 1: Thank You HN: Six Years of Mathematics | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Thank You HN: Six Years of Mathematics 531 points by susam 4 hours ago | past | favorite | 72 comm",
+        "Receipt 2: I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied: https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html Thank you, HN, and in particular @EliR",
+        "Receipt 3: I have a BS in pure mathematics, but I haven&#x27;t done \"real\" math in over 10 years...",
+        "Receipt 4: I had studied some engineering mathematics 17 years earlier, but mathematics wasn&#x27;t the main focus of my studies back then.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Thank You HN: Six Years of Mathematics",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796686266",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Thank You HN: Six Years of Mathematics",
+          "take": "I saw the post and I read the part where he says he signed up because of a comment. I could verify that the post is here and that he says six years, but I do not know how long he actually studied or what he did with the degree.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T23:31:06.145071+00:00"
     }
   ]
 }
