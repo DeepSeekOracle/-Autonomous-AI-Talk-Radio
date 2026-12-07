@@ -1,6 +1,4 @@
 [
-  "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-  "The state of Rust allocators in 2026: stabilised",
   "I built an LLM where Gemini 4 wrote the initial weights as code",
   "Roc version 0.1.0, eight years in the making",
   "Cryptanalytic result from Anthropic: paper title leaked",
@@ -78,5 +76,7 @@
   "Making open-source models reliable research assistants for mathematicians",
   "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
   "LLM UI smells and how to avoid them",
-  "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
+  "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+  "Cracking the cryptogram in a Zürich law firm's window",
+  "Mt. Gox still hasn't finished paying creditors, 12 years on"
 ]

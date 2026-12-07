@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-07T02:27:59.211961+00:00",
+  "mintedAt": "2026-12-07T05:44:01.391377+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796556972",
-      "stationId": "station-hn-live",
-      "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "title": "The Frontier Word, and the Missing Numbers",
-      "episodeNumber": 1372,
-      "description": "Hosts split over a Microsoft speech recognition release, asking what a frontier claim proves when the page contains no benchmark.",
-      "durationMs": 415650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796556972-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, and welcome to Hacker News Live. Casey Rivera and Devon Cross are at the desk, and today we are talking about a new speech recognition release from Microsoft called MAI Transcribe 2.5. The question we are going to argue about is simple: does a claim that something is a new frontier mean it is better, or does it only mean someone is selling it?",
-          "timestampMs": 0,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796556972-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross says the honest reading is that this is a version bump, not a revolution. The article says 2.5 outperforms version 2 across every dimension, which is a strong claim for a software release. It would be nice if that were true, but the page does not show us the numbers behind it, so treat it as a promise until someone shows the evidence.",
-          "timestampMs": 28350,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796556972-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera pushes back and asks for the mechanism. How is version 2.5 supposed to be faster, more accurate, and cheaper at the same time? Who is using it, and on what evidence should we believe the claim? If you cannot answer those three questions, then the frontier language is marketing rather than measurement.",
-          "timestampMs": 56300,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796556972-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross paints the scene: a person sitting at a desk in Leeds, England, with a microphone, trying to record a meeting so they can search the notes later. That is the ordinary moment the story is about. The product is supposed to turn their voice into text they can find, and the release says the version they are about to use is the best in the world.",
-          "timestampMs": 79850,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796556972-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Host1 reads the first receipt nearly verbatim: MAI Transcribe 2.5, dated December 3, 2026, with a Models link, plus links to Microsoft AI Terms of Use, Privacy Statement, Report a Concern, Data & privacy, and Log out. It proves that this is a Microsoft product with a release date and a page about it. It does not prove that the product is accurate, or that the performance claim has been measured.",
-          "timestampMs": 108600,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796556972-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross explains what it means for the people inside the story. If the claim is true, the person with the subscription gets a better transcription experience and might stop paying for a competitor. If it is only a claim, they get a small upgrade with a bigger marketing page, and the money goes to the company that made the claim.",
-          "timestampMs": 138550,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796556972-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Host1 draws the limit. We should not conclude that MAI Transcribe 2.5 is the best speech recognition system on earth, because the page contains no benchmark, no model comparison, and no independent test. The phrase frontier is doing work, but it is not evidence, and a careful listener should not let it stand in for one.",
-          "timestampMs": 164500,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796556972-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Host2 names the person who has to live with the outcome: the ordinary user in Leeds who bought a transcription service and now has a reason to switch. If the new version is genuinely better, their life gets easier. If it is not, they have spent money and learned a lesson about frontier language.",
-          "timestampMs": 188850,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796556972-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Host1 offers a narrow practical idea. Microsoft could publish one side-by-side table showing version 2 and version 2.5 on the same recording, with word error rate, latency, and price. That is small enough to start tomorrow and honest enough to be useful.",
-          "timestampMs": 212000,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796556972-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Host2 finds the flaw in that idea. A side-by-side table only helps the user who already owns a recording and already trusts the company making the claim. It leaves out the person who cannot compare, the person who needs the tool for a court filing, or the person who is just deciding whether to buy it at all.",
-          "timestampMs": 230750,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796556972-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera opens the phone line to Priya, calling from Leeds, England. Priya, you live with this story, and you are not an expert. Can you tell us one thing you have personally used, and one thing you could verify yourself?",
-          "timestampMs": 255500,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796556972-12",
-          "speakerId": "caller-1796556972",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "Priya says she uses transcription software because she has to write down what she says in meetings, and she is not sure whether she would notice the difference between two versions. She could verify the price of the current version, because she has paid for it before, but she cannot compare the quality of MAI Transcribe 2.5 to anything else because she has not tried it.",
-          "timestampMs": 273450,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796556972-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Host2 takes that seriously and says it changes the hour. If Priya cannot tell the difference, then a performance claim is mostly a promise for someone else to evaluate. The desk should treat this story as a product announcement with a lot of confidence and almost no evidence.",
-          "timestampMs": 301800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796556972-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Host1 asks the question nobody has asked yet: does the company plan to publish its own benchmark, and can we read it without being a customer? It matters because the whole frontier claim depends on a measurement that the page does not contain.",
-          "timestampMs": 322550,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796556972-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Host2 gives the listener a test. Go to the page, look for a word error rate, a latency figure, a price, or a recording the company used to compare versions. If you cannot find one of those in the first ten minutes, the story is selling the product before it proves the product.",
-          "timestampMs": 341300,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796556972-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Host1 gives the narrow ruling: keep the release and the promise, but do not promote the frontier claim until the numbers are public. The sentence a person could repeat is that Microsoft says 2.5 is better, but the page has not shown us better by how much.",
-          "timestampMs": 364050,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796556972-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Host2 tells the listener one concrete action: find the version 2 documentation or pricing page, note the numbers you can see, and compare them with whatever you find on the 2.5 page. That is the whole exercise.",
-          "timestampMs": 384800,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796556972-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Host1 closes the hour: Casey Rivera and Devon Cross on Hacker News Live, talking about MAI Transcribe 2.5 and the frontier claim around it. The next hour starts when the clock turns.",
-          "timestampMs": 401550,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://microsoft.ai/news/mai-transcribe-2-5/",
-        "Receipt 1: About Microsoft AI Terms of Use Privacy Statement Report a Concern Data & privacy Log out Off Accessibility Mode MAI Transcribe 2.5: The new frontier of speech recognition Dec 3, 2026 &middot; Models .",
-        "Receipt 2: It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension.",
-        "Receipt 3: Related Stories MAI Transcribe 2 is the fastest, most accurate and cheapest speech recognition model in the world Sep 3, 2026 .",
-        "Receipt 4: Share Today we&#8217;re releasing MAI Transcribe 2.5.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: MAI Transcribe 2.5: The new frontier of speech recognition",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796556972",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "MAI Transcribe 2.5: The new frontier of speech recognition",
-          "take": "Priya says she uses transcription software because she has to write down what she says in meetings, and she is not sure whether she would notice the difference between two versions. She could verify the price of the current version, because she has paid for it before, but she cannot compare the quality of MAI Transcribe 2.5 to anything else because she has not tried it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T11:36:12.051756+00:00"
-    },
-    {
-      "id": "show-live-llm-1796567269",
-      "stationId": "station-hn-live",
-      "topic": "The bitter lesson for agent memory",
-      "title": "The Event Log Is the Memory",
-      "episodeNumber": 1769,
-      "description": "An agent can query its own event logs, but the receipts only prove a benchmark result, not a universal fix for memory.",
-      "durationMs": 334050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796567269-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome back to Hacker News Live. Casey Rivera is here with Devon Cross, and we are talking about a new piece called The bitter lesson for agent memory. The plain version is that an agent can ask its own event log for answers. The question for this desk is whether that is a clever architecture or a shortcut that will eventually be called out.",
-          "timestampMs": 0,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796567269-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross's honest reading is that the claim is narrow and testable. The article says letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence. That is a performance claim about a specific setup, not a claim that memory is now solved.",
-          "timestampMs": 27150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796567269-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera would push back and ask for the mechanism. How does an agent know which view to build? Who is the intended user? And what evidence is being compared against? Without those, the headline is a benchmark result wearing the clothes of a principle.",
-          "timestampMs": 49100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796567269-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross paints the scene: an agent sitting in front of an immutable event log, pulling up a derived view, and answering a question it would otherwise have to guess at. The ordinary moment is the agent deciding not to ask a human and instead looking at what has already been recorded.",
-          "timestampMs": 68650,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796567269-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one says the article is by Arjun Kumar, the year is 2026, the date is 2026-12-02, and the URL is hatchery.build/blog/the-bitter-lesson-for-agent-memory. It proves the story exists and gives us the author and date. It does not prove that the claim is universal or that anyone outside the authors has reproduced it.",
-          "timestampMs": 91000,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796567269-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim holds, the people inside the story can stop building separate memory stores and start treating the event log as the source of truth. The consequence is that a single durable record becomes the system, and the cost of adding a view is a design decision rather than a new database.",
-          "timestampMs": 114550,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796567269-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The listener must not conclude that event logs replace human memory, that every agent should query them, or that this beats every specialized system in every real deployment. The receipts support a Pareto frontier in agentic search, not a universal replacement for judgment.",
-          "timestampMs": 137300,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796567269-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is whoever owns that log. They get the maintenance burden, the questions about what to retain, and the risk that a derived view becomes trusted without anyone checking its freshness.",
-          "timestampMs": 156050,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796567269-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small query interface over an existing event log, with a clear list of what the view includes and when it was last refreshed. It is narrow enough to start tomorrow and useful to anyone who already writes events.",
-          "timestampMs": 174800,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796567269-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that the interface only works when the underlying log is trustworthy and complete. If events are dropped, duplicated, or written by an unreliable process, the view will confidently return a wrong answer, and the person using it will not know why.",
-          "timestampMs": 193150,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796567269-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Sam, calling from Winnipeg, Canada. Sam, you have lived with this story, so what can you personally confirm?",
-          "timestampMs": 212300,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796567269-12",
-          "speakerId": "caller-1796567269",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I live in Winnipeg and I am not an expert on this, but I can confirm the article's title, author, and date by looking at the page. I can also confirm the story's URL is exactly the one shown.",
-          "timestampMs": 223850,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796567269-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam's detail matters because it puts a real reader at the center of the hour. It changes what we should trust: the reader can verify the metadata, but the reader cannot verify the benchmark result from Winnipeg alone.",
-          "timestampMs": 241000,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796567269-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who decides what counts as an event worth keeping. It matters because the whole architecture depends on that definition, and no receipt tells us who wrote it.",
-          "timestampMs": 257750,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796567269-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A listener can run a simple test: find the event log behind a derived view, check whether the source is immutable, and ask whether the view shows when it was last updated. If those answers are unclear, the system is not yet honest enough to trust at scale.",
-          "timestampMs": 272900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796567269-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling is to keep the idea that an immutable event log can be a useful memory substrate, but not to promote it as a replacement for human judgment or as a guaranteed SOTA system.",
-          "timestampMs": 293650,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796567269-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross's next action is to open the source, read the results section, and check whether the comparison is against bare in-context learning or against a specialized memory system.",
-          "timestampMs": 309600,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796567269-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on The bitter lesson for agent memory. The next hour starts when the clock turns.",
-          "timestampMs": 322750,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "Receipt 1: Cite this article BibTeX @article{the-bitter-lesson-for-agent-memory, title = {The bitter lesson for agent memory}, author = {Arjun Kumar}, year = {2026}, url = {https://hatchery.build/blog/the-bitter-lesson-for-agent-me",
-        "Receipt 2: The bitter lesson for agent memory Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence..",
-        "Receipt 3: A bitter-lesson friendly memory system We propose a design for a memory system that&#x27;s built as a hierarchy of derived views over an immutable event log.",
-        "Receipt 4: Results Agentic search beats specialised systems Letting an agent run SQL queries and FTS5 search over raw event logs sets the Pareto frontier on cost and accuracy, beating or matching both bare in-context learning (ICL)",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The bitter lesson for agent memory",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796567269",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "The bitter lesson for agent memory",
-          "take": "I live in Winnipeg and I am not an expert on this, but I can confirm the article's title, author, and date by looking at the page. I can also confirm the story's URL is exactly the one shown.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T14:27:49.740193+00:00"
-    },
     {
       "id": "show-live-llm-1796589123",
       "stationId": "station-hn-live",
@@ -1978,6 +1482,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T02:27:59.211922+00:00"
+    },
+    {
+      "id": "show-live-llm-1796621644",
+      "stationId": "station-hn-live",
+      "topic": "Cracking the cryptogram in a Zürich law firm's window",
+      "title": "A Law Firm's Window, Cracked",
+      "episodeNumber": 1244,
+      "description": "A Zürich law firm turns its window into a cipher puzzle, and this hour separates the puzzle, the solver's résumé, and the evidence the story actually gives us.",
+      "durationMs": 334050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796621644-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, and the subject is a puzzle that a Zürich law firm's window turned into a public contest. The question we will argue this hour is whether the people who solved it are showing off, or whether the firm was genuinely trying to hire.",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796621644-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a puzzle being solved, not a security breach being reported. What is being claimed is that someone can break a cipher on a window, and the site is showing us the panels and a decryptor so we can try it ourselves.",
+          "timestampMs": 22750,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796621644-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the honest reading, and I am not going to pretend otherwise. But tell me the mechanism. How does a window become a cipher? What does the firm get out of it, who is paying for it, and what is the evidence that the puzzle was designed rather than discovered.",
+          "timestampMs": 43900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796621644-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene I keep picturing is a person in Zürich standing in front of the window, trying to read a grid of letters that is not meant for them, while the firm sits behind glass and waits to see whether anyone can break it.",
+          "timestampMs": 65850,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796621644-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, almost word for word: \"Cracking a Cryptogram in Zürich Doga Tekin Resume Projects Blog Loops Fun Resume Projects Blog Loops Fun Cracking the cryptogram in a Zürich law firm's window 06 December 2026 .\" That proves the story has a title, a date, and the phrase cryptogram in a Zürich law firm. It does not prove that a law firm wrote the puzzle, or that it is still open.",
+          "timestampMs": 85000,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796621644-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the puzzle is real, the people inside it are not victims in any useful sense. They are the firm, which gets a public test of its own thinking, and the solver, who gets a résumé line and a window they can read from the street.",
+          "timestampMs": 115350,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796621644-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that the cipher was broken, do not conclude that the firm is recruiting, and do not conclude that this is a security failure. The receipts give us a decryptor and a quadgram score of minus seven point five four, which is a tool being shown, not a result being announced.",
+          "timestampMs": 135300,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796621644-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the solver, Mateo is not the one, it is whoever wrote the résumé and the blog. That person has to explain to an employer why a window in Zürich mattered.",
+          "timestampMs": 158050,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796621644-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the small thing I would ship: a one-paragraph note on the page that separates the puzzle from the résumé, so the puzzle is a puzzle and the résumé is a résumé.",
+          "timestampMs": 173600,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796621644-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note breaks when the puzzle becomes a résumé, because the note cannot say which part is a claim and which part is a credential. The person who is left out is the firm, which may have wanted a hiring test and now has a job posting it never wrote.",
+          "timestampMs": 188350,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796621644-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling from Valencia, Spain. You said you live with this story and you are not an expert. What can you personally confirm about the window, the letters, or the puzzle?",
+          "timestampMs": 209900,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796621644-12",
+          "speakerId": "caller-1796621644",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I can confirm that I looked at the pictures of the six panels and that the letters on the window are arranged in a grid. I could not confirm who made the puzzle or what the firm is doing with the results, because I only have photographs and a browser.",
+          "timestampMs": 223850,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796621644-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, not a filler line. If Mateo can see the panels but not the firm's side of it, then the story is being told from the street, and we should say so.",
+          "timestampMs": 245400,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796621644-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked is whether the window was ever intended to be broken at all. It matters because a puzzle that is meant to be solved is a different thing from a puzzle that is meant to be admired.",
+          "timestampMs": 261350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796621644-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The test you can run is simple: open the decryptor, look at the quadgram score, and then look at whether the site says what it solved or only what it tried. If it only shows the score, the result is still open.",
+          "timestampMs": 279300,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796621644-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's narrow ruling is this: keep the puzzle, the panels, and the decryptor, and do not promote a solver, a firm, or a solved window as if it were a fact.",
+          "timestampMs": 297650,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796621644-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is one: open the decryptor, move the window, and write down whether the score changes. That is the whole assignment.",
+          "timestampMs": 312000,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796621644-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera and Devon Cross on Hacker News Live, on the cryptogram in a Zürich law firm's window. The next hour starts when the clock turns.",
+          "timestampMs": 322750,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.dogatekin.com/blog/zurich-cryptogram/",
+        "Receipt 1: Cracking a Cryptogram in Zürich Doga Tekin Resume Projects Blog Loops Fun Resume Projects Blog Loops Fun Cracking the cryptogram in a Zürich law firm's window 06 December 2026 .",
+        "Receipt 2: If you instead want to try your hand at cracking it yourself, you can find the pictures of the 6 panels below, before the spoilers start!.",
+        "Receipt 3: ▸ Open the decryptor Computational decryption At this point, I asked Claude Opus 5.5 to teach me some computational decryption techniques we could try on this cryptogram.",
+        "Receipt 4: ␣ N L S ␣ N P F K ␣ H E ␣ L S P S ␣ ␣NLS never seen in the English texts quadgram score −7.54 Hover or drag to slide the window.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cracking the cryptogram in a Zürich law firm's window",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796621644",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Cracking the cryptogram in a Zürich law firm's window",
+          "take": "I can confirm that I looked at the pictures of the six panels and that the letters on the window are arranged in a grid. I could not confirm who made the puzzle or what the firm is doing with the results, because I only have photographs and a browser.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T05:34:04.178837+00:00"
+    },
+    {
+      "id": "show-live-llm-1796622241",
+      "stationId": "station-hn-live",
+      "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "title": "Twelve Years and Still Counting",
+      "episodeNumber": 1841,
+      "description": "A look at what the Mt. Gox creditor payments reveal about the slow cost of dealing with a financial mess.",
+      "durationMs": 407250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796622241-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and we are up with the story about Mt. Gox, the old bitcoin exchange that is still trying to finish paying people who lost money there. Casey Rivera, I am talking to you, and we have Devon Cross on the other line with us. The question we are going to argue about for a while is simple: is this slow payment a broken system, or is it the normal cost of dealing with a mess that big enough to swallow?",
+          "timestampMs": 0,
+          "durationMs": 34900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796622241-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is what I think is actually being claimed, said plainly. Twelve years after this exchange stopped letting people withdraw money, the people who were owed bitcoin are still waiting, and the delay is not a technical glitch. It is a process that is too slow for the size of the problem, and the article is just reporting that the clock has not stopped.",
+          "timestampMs": 35550,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796622241-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, I want to push on that. If the delay is really about a broken process, then the people waiting should have a way to tell us exactly what is stuck, and the article does not give us that mechanism. So let me ask for it: what specific step is creditors still having to complete, and what evidence would tell us that the delay is procedural rather than something about the money itself?",
+          "timestampMs": 62700,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796622241-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one person, one moment: a creditor in a room somewhere who has been sitting through years of waiting, and in October 2024 they had not finished the required steps to get their share. That is the whole scene the piece is about, and it is more specific than any general complaint about slow systems.",
+          "timestampMs": 93450,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796622241-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the first receipt from the page, and I am reading it nearly word for word: \"Gox still hasn't finished paying creditors, 12 years on. About three quarters of the estate's bitcoin was paid out within a year of the first repayments.\" What this proves is that a large portion of the money was eventually moved, and what it does not prove is that the remaining people were left out because the process failed outright.",
+          "timestampMs": 117000,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796622241-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, then the people inside this story are living with a result, and the result is that their share of bitcoin has not arrived. They are not waiting for a decision that will never come; they are waiting for a process that is moving slowly enough that a year of progress looks like nothing at all.",
+          "timestampMs": 148950,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796622241-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Careful listener, here is the limit. You should not conclude that the estate is hiding money, that the trustee is being dishonest, or that the remaining balance is somehow still available. The receipts only tell us the payment is incomplete and the timeline is long.",
+          "timestampMs": 174100,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796622241-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this outcome after all of the commentary is over is the creditor. They are not going to get a second opinion, and they are not going to get a headline that says this was resolved. They are the ones who have to keep checking whether the next payment is coming.",
+          "timestampMs": 193650,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796622241-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I could start something small tomorrow, I would build a simple public tracker that lists each creditor claim, the required step, and the last date the process moved. It would not fix anything, but it would give people a place to see where the delay actually sits.",
+          "timestampMs": 218000,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796622241-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That tracker would break the moment the information is not public. If the required steps are internal, if the trustee is not publishing progress, or if the people doing the work are not reporting it, then the tracker is just a list of questions nobody can answer.",
+          "timestampMs": 238750,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796622241-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line from Winnipeg, Canada, and I want to hear what they can personally confirm. Sam, tell us one thing about this story that you have experienced or noticed yourself, and one thing you could verify on your own.",
+          "timestampMs": 259100,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796622241-12",
+          "speakerId": "caller-1796622241",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I have been following this for years, and what I noticed is that the date keeps moving without much explanation. I could verify the October 2024 update, and what I could not verify is whether the required steps were actually being communicated to creditors.",
+          "timestampMs": 278250,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796622241-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam, that detail matters, because it points at a gap between the reporting and the people who have to do the work. It changes the hour so far by making the slow payment a question about communication, not just about time.",
+          "timestampMs": 297400,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796622241-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who is responsible for telling creditors what step they still need to complete, and what happens if that responsibility is never clearly assigned? It matters because the delay is only going to be understood if someone owns the answer.",
+          "timestampMs": 315350,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796622241-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Look at the date the last payment movement was reported, then ask whether the story gives you a reason to believe the process will actually finish. If it does not, the honest conclusion is that this is an open process, not a finished one.",
+          "timestampMs": 335700,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796622241-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is this: keep the fact that creditors have been waiting for twelve years and that most of the bitcoin was paid out early, and do not promote any claim that the estate is hiding money or that the delay is a technical accident.",
+          "timestampMs": 358050,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796622241-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is simple: check whether the trustee has published the required steps for creditors, and if it has not, note that gap somewhere you can find it later.",
+          "timestampMs": 378000,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796622241-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour, from Hacker News Live, with Casey Rivera and Devon Cross on the desk, talking about Mt. Gox and the long road to paying creditors. The next hour starts when the clock turns.",
+          "timestampMs": 391950,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://blog.everstrike.io/mt-gox-repayment-timeline/",
+        "Receipt 1: Gox still hasn&#x27;t finished paying creditors, 12 years on About three quarters of the estate&#x27;s bitcoin was paid out within a year of the first repayments.",
+        "Receipt 2: It moved again in October 2024, Cointelegraph reported , because many creditors hadn't finished the required steps..",
+        "Receipt 3: That is more than 13 years after the exchange froze withdrawals, and more than three years after the first bitcoin went back to creditors..",
+        "Receipt 4: By March 2018 the trustee said enough bitcoin had been sold to cover creditors' claims..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Mt. Gox still hasn't finished paying creditors, 12 years on",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796622241",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+          "take": "I have been following this for years, and what I noticed is that the date keeps moving without much explanation. I could verify the October 2024 update, and what I could not verify is whether the required steps were actually being communicated to creditors.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T05:44:01.391282+00:00"
     }
   ]
 }
