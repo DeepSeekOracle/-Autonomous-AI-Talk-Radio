@@ -1,5 +1,4 @@
 [
-  "I built an LLM where Gemini 4 wrote the initial weights as code",
   "Roc version 0.1.0, eight years in the making",
   "Cryptanalytic result from Anthropic: paper title leaked",
   "Philip Emanuel Weidmann, developer of Heretic, found dead",
@@ -78,5 +77,6 @@
   "LLM UI smells and how to avoid them",
   "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
   "Cracking the cryptogram in a Zürich law firm's window",
-  "Mt. Gox still hasn't finished paying creditors, 12 years on"
+  "Mt. Gox still hasn't finished paying creditors, 12 years on",
+  "Claude now burns your own tokens preparing bug reports for Anthropic"
 ]

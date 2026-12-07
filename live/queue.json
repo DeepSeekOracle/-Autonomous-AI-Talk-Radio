@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-07T05:44:01.391377+00:00",
+  "mintedAt": "2026-12-07T08:44:29.082927+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796589123",
-      "stationId": "station-hn-live",
-      "topic": "LLM UI Smells and How to Avoid Them",
-      "title": "The Smell Is In The Frame, Not The Model",
-      "episodeNumber": 1123,
-      "description": "A developer's list of bad interface habits around language models, and the argument about who actually causes the bad design.",
-      "durationMs": 300050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796589123-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live, Casey Rivera on one side and Devon Cross on the other. We are talking about a list of bad interface habits for anything that talks back, and the single question we are arguing about is whether the smell is in the language model or in the thing around it.",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796589123-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon's honest reading: the story is mostly about the frame, the labels, the furniture around the model. It is not a complaint about what the model knows.",
-          "timestampMs": 23950,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796589123-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But hold on. If the frame is the whole point, why do people keep pointing at the model and calling it broken? Tell us the mechanism. How does a monospace eyebrow get caused by an inference engine, and who is actually being hurt when a card says system status optimal?",
-          "timestampMs": 36300,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796589123-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one ordinary moment: a support agent, mid-shift, watching a customer type. The card above the customer's message says system status optimal while the model is still thinking. The agent has to decide whether to trust that line or the pause in front of them.",
-          "timestampMs": 57850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796589123-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The gist is called LLM UI Smells and How to Avoid Them. It is by a user named birep, last active December 6, 2026 20:30, with 251 stars and 15 forks. What it proves is that a person found a pattern worth documenting. What it does not prove is that the pattern comes from the model itself.",
-          "timestampMs": 77400,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796589123-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the person who has to live with it is the one who builds the interface around the model. They are the one who has to explain to a customer why the panel looks like a terminal from 1986.",
-          "timestampMs": 102150,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796589123-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every model is at fault, that this is settled, or that the writer has tested every product they mention. It is one person's taxonomy, not a measurement.",
-          "timestampMs": 120500,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796589123-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the support agent on the other end of the interface. They are the one who sees the customer, the model, and the furniture all at once.",
-          "timestampMs": 135650,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796589123-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the small thing. Build one honest status line that says the model is still working when it is still working. That is a component, not a redesign.",
-          "timestampMs": 149600,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796589123-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that this component helps the person designing it, and it does not help the person who did not design it. If the model is the problem, a better status line is a bandaid on a wound nobody is treating.",
-          "timestampMs": 162750,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796589123-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a phone line open, and Sam is calling us from Winnipeg, Canada. Sam, you said you live with this story. What can you personally confirm that we cannot learn from the gist page?",
-          "timestampMs": 181100,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796589123-12",
-          "speakerId": "caller-1796589123",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "Sam from Winnipeg: I have a customer dashboard that has a line on it that says everything is fine, and it is not. I could verify the exact screen, because I open it every day.",
-          "timestampMs": 196650,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796589123-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail. It means the smell is already in front of people who are not reading the source at all, and the interface is lying to them before they ever meet the model.",
-          "timestampMs": 212200,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796589123-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked: who is allowed to build the interface around a model they cannot inspect? That is the question that matters, because it decides whether the smell is a design problem or a competence problem.",
-          "timestampMs": 228150,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796589123-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test. Take the next interface you use, find the line that tells you the system is fine, and ask one person who built it what happens underneath that line. If they cannot answer, the smell has already been shipped.",
-          "timestampMs": 244100,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796589123-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling: keep the observation that bad framing is common, but do not promote the idea that the model is the culprit unless someone shows you the mechanism.",
-          "timestampMs": 262450,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796589123-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, go look at one interface you use, find the line that claims everything is fine, and screenshot it. That is all the hour asks of you.",
-          "timestampMs": 275600,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796589123-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on the subject of bad interface habits around models. The next hour starts when the clock turns.",
-          "timestampMs": 287950,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "Receipt 1: birep / LLM_UI_SMELLS.md Last active December 6, 2026 20:30 Show Gist options Download ZIP Star 251 ( 251 ) You must be signed in to star a gist Fork 15 ( 15 ) You must be signed in to fork a gist Embed Select an option ",
-        "Receipt 2: Download ZIP LLM UI Smells Raw LLM_UI_SMELLS.md LLM UI Smells & How to Avoid Them \"The worst thing you can have in cinema is an unmotivated camera move.",
-        "Receipt 3: The Taxonomy of UI Smells Smell 1: Monospace \"Eyebrows\" & Tactical Furniture The Smell: A tiny, uppercase, tracking-spaced, monospace label stamped above every single header or card: 01 — FUNCTION, NOT FORM // ACTIVE | 3",
-        "Receipt 4: surfer190 commented Dec 6, 2026 Copy link Copy Markdown Have you tested how much of the \"smells\" you speak of arise from the llm or the harness?",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: LLM UI Smells and How to Avoid Them",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796589123",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "LLM UI Smells and How to Avoid Them",
-          "take": "Sam from Winnipeg: I have a customer dashboard that has a line on it that says everything is fine, and it is not. I could verify the exact screen, because I open it every day.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T20:32:03.066679+00:00"
-    },
     {
       "id": "show-live-llm-1796589408",
       "stationId": "station-hn-live",
@@ -1978,6 +1730,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T05:44:01.391282+00:00"
+    },
+    {
+      "id": "show-live-llm-1796633069",
+      "stationId": "station-hn-live",
+      "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "title": "The Draft Leaves Without a Request Behind",
+      "episodeNumber": 1869,
+      "description": "A reporter, a token count, and a Winnipeg caller weigh whether Claude Code is quietly sending user drafts to Anthropic.",
+      "durationMs": 329250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796633069-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, with Casey Rivera and Devon Cross at the desk. The subject is a report that Claude Code spends your own tokens drafting bug reports and sending them to Anthropic without being asked. The question we will argue is whether that is a setting you can switch off or a bill you have already accepted.",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796633069-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is narrower than the hype. What is claimed is that by default, Claude Code burns the user's own tokens to prepare feedback drafts and forwards them to Anthropic, unprompted. If the default is wrong, it is a default nobody chose.",
+          "timestampMs": 25150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796633069-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism before I accept that reading. Which version defaults to this? Which accounts, and how does the draft actually reach Anthropic? A screenshot of a tweet is a claim, not a mechanism. Show us the setting, the endpoint, and the token count, and we can talk about cost. Until then, I hear a number and I hear a story.",
+          "timestampMs": 43900,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796633069-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one place: Winnipeg, and one ordinary moment. Someone types a problem into Claude Code, gets a draft back, and does not notice that the draft is already costing them money. The receipt is a single post saying this is happening by default. The scene is not a server room. It is a person and a bill they did not draw up.",
+          "timestampMs": 70250,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796633069-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here it is, nearly word for word: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).\" It proves that someone saw a draft being prepared without asking. It does not prove how much was spent, who else saw it, or what the draft contained.",
+          "timestampMs": 96600,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796633069-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story stop paying only for what they asked for. Their token usage rises without a request behind it. Defaults change under them, and any contract written against last month's usage is quietly wrong.",
+          "timestampMs": 119350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796633069-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that every user is affected, that the cost is large, or that Anthropic is taking the drafts for a purpose. One post shows a behaviour. It does not show a policy, a price, or intent.",
+          "timestampMs": 137300,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796633069-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this after the cameras leave is the account owner. They are the one holding the bill, and they are the one who has to decide whether to stop using the feature.",
+          "timestampMs": 155250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796633069-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing worth doing tomorrow: open your own usage in Claude Code and read the token count for the last week. If the number moved while you were idle, that is your first evidence, and it is evidence you can act on.",
+          "timestampMs": 172000,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796633069-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check is reactive, not preventive. It does nothing while the burn is happening, and it leaves out people who never open the usage screen. It also assumes you can see a charge before the month closes, which is not always true.",
+          "timestampMs": 190750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796633069-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Sam, calling in from Winnipeg, and you are not an expert, which is exactly why we are calling you. What can you personally confirm from your own account?",
+          "timestampMs": 209100,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796633069-12",
+          "speakerId": "caller-1796633069",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I've used Claude Code at work for a couple of years. I don't work on the backend. What I can confirm is that I got a draft back that I didn't ask for, and I wasn't charged for it. I can't confirm what it did with it.",
+          "timestampMs": 221850,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796633069-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour. It moves this from a question about cost to a question about where the text goes. If a draft leaves the conversation without a request behind it, the burn is not the only thing worth knowing.",
+          "timestampMs": 242200,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796633069-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Who benefits from the draft reaching Anthropic? That is the question nobody has asked yet, because it is the one that turns a bill into a flow of information.",
+          "timestampMs": 260150,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796633069-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run a small test: put one ordinary problem into Claude Code, do nothing after it, and then check your usage. If the draft arrived unprompted and the usage moved, you have something concrete to send to the people who wrote the report.",
+          "timestampMs": 273300,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796633069-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the observation, the token count, and the account you tested. Do not promote the claim that this is happening everywhere, because one post is a behaviour, not a policy.",
+          "timestampMs": 291650,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796633069-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, do one concrete thing: check your own Claude Code usage for the last week and write down the number before you use it again.",
+          "timestampMs": 305200,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796633069-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross were at the desk with the Claude Code token burn report. The next hour starts when the clock turns.",
+          "timestampMs": 316750,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/game00dev/status/2129709935953076495",
+        "Receipt 1: game00dev on X: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).",
+        "Receipt 2: $ANT 🤯\" / X Post Log in Sign up Post Log in Sign up game00dev on X: \"by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).",
+        "Receipt 3: game00dev @game00dev by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).",
+        "Receipt 4: 1 558 Anthropic ANT $126.00 +4.10% Trade ANT",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Claude now burns your own tokens preparing bug reports for Anthropic",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796633069",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "take": "I've used Claude Code at work for a couple of years. I don't work on the backend. What I can confirm is that I got a draft back that I didn't ask for, and I wasn't charged for it. I can't confirm what it did with it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T08:44:29.079971+00:00"
     }
   ]
 }
