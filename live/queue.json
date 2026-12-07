@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-07T11:34:33.174731+00:00",
+  "mintedAt": "2026-12-07T14:26:51.714412+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796600526",
-      "stationId": "station-hn-live",
-      "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "title": "Key Types That Have to Prove Up",
-      "episodeNumber": 1726,
-      "description": "A morning desk argues what OpenSSH's new composite key support means for real systems, and what the patch alone does not show.",
-      "durationMs": 422450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796600526-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey. Devon is with me, and we are talking about OpenSSH adding composite ML-DSA 87 over ECDSA p384. The question is simple and I will not soften it: does a new key type in a source tree actually make anyone safer?",
-          "timestampMs": 0,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796600526-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest read is that this is a code change, not a promise. Someone has added a key type to the supported list, and the code now names the file, the bit flag, and the certificate name. That is plumbing. It means a client can recognize a server key it has never seen. It does not mean the key is tested, deployed, or accepted by anyone.",
-          "timestampMs": 20750,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796600526-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too timid. You said \"someone has added,\" but this is a patch. Where is the evidence that a real OpenSSH build picks this up? Who would be the first person to hold a server key of this shape? And what is the proof that the handshake, not just the definition, actually runs?",
-          "timestampMs": 48700,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796600526-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I picture a server admin in a small operations room at three in the morning. They are staring at a certificate the client rejected, and the error says unsupported. They open the patch, see the line `KT_MLDSA87_P384 (1<<7)`, and assume the problem is fixed. It is not fixed. The server still has to generate a key of that type, and the client still has to be built with it.",
-          "timestampMs": 71850,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796600526-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the first receipt, and I am reading it almost word for word. Number 99, new line: `#define _PATH_SSH_CLIENT_ID_MLDSA87_`. Number 97 already had the 44 over 25519 key, and this adds the 87 over p384 name. It proves a filename is being introduced into the client. It does not prove a key is generated, a handshake is tested, or a server has adopted the format.",
-          "timestampMs": 101400,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796600526-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the practical change is narrow. A client that already knows ECDSA p384 can now also recognize a composite ML-DSA 87 key. That is one more thing a client can accept, which means one more thing a server can offer. It widens the space of valid keys. It does not make any existing key valid, and it does not tell you the key was checked.",
-          "timestampMs": 129350,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796600526-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener has to stop here. This is not a claim that ML-DSA is better. It is not a claim that a deployment is ready. It is not a claim that this key type is used by anyone. It is one line in a patch that says the name exists and the flag exists. The rest of the claim is not in the receipts.",
-          "timestampMs": 158100,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796600526-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the administrator who gets the error in a production system. They are the one who has to decide whether to trust a key because a definition changed. If the next incident is about a certificate nobody recognizes, that person is the one who has to explain why, and the patch does not explain why.",
-          "timestampMs": 185650,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796600526-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing tomorrow: a test that tries a real handshake with a composite ML-DSA 87 key and checks whether the client accepts it. It should be a single script, run in a container, with a failing case. That is enough to say the code path works without claiming anything about the wider rollout.",
-          "timestampMs": 212400,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796600526-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That test only helps if you already have a key of that type. If no server has generated one, the test passes vacuously. It proves the client recognizes the name. It does not prove the server can produce it. So the test leaves out the whole other half, which is the part that actually matters in production.",
-          "timestampMs": 236750,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796600526-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Sam is on the line from Winnipeg, Canada, and Sam does not need to know how this works. Sam, tell us the one thing you have seen with this story in your own life.",
-          "timestampMs": 261100,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796600526-12",
-          "speakerId": "caller-1796600526",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I heard about the new key type and I was curious, so I went to my own server and checked. The key on my server is a regular ECDSA p384 key, and my client accepted it just the way it always has. I could not confirm anything about the new key type because I do not have one.",
-          "timestampMs": 276250,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796600526-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a genuinely useful thing to hear, because it tells us the change is not live on a real system. Sam has confirmed the ordinary path still works. That does not tell us whether the new path works, but it does tell us this has not arrived at the people who use it every day.",
-          "timestampMs": 301000,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796600526-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody is asking is why the composite key exists in the first place. ML-DSA 87 is not a replacement for ECDSA p384; it is a different key type, and the patch just puts it next to one another. Without a reason from the maintainers, a listener has to guess whether this is forward-looking or a test.",
-          "timestampMs": 324950,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796600526-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself. Open the story, find the line that adds `KT_MLDSA87_P384`, and ask what is beside it. If the answer is only a define, the claim is about code. Then look for a handshake test that uses a real key of that type. If you cannot find one, the honest label is \"definition added,\" not \"support added.",
-          "timestampMs": 349700,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796600526-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the definition, the flag, and the client-side filename, because those are the actual changes. Do not promote this to a security upgrade, because no evidence in the story shows that the key was tested, deployed, or adopted.",
-          "timestampMs": 375250,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796600526-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go look at the source line yourself, and look for a test that uses a real key of that type. If you find one, bring it here. If you do not, say \"definition only.\" That is the whole action.",
-          "timestampMs": 392000,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796600526-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour on Hacker News Live. Casey and Devon are done with the OpenSSH composite ML-DSA 87 over ECDSA p384 question. The next hour starts when the clock turns.",
-          "timestampMs": 409150,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "Receipt 1: 45 46 #ifndef _PATH_SSH_PROGRAM @@ -95,6 +96,7 @@ 95 96 #define _PATH_SSH_CLIENT_ID_ECDSA_SK _PATH_SSH_USER_DIR \"/id_ecdsa_sk\" 96 97 #define _PATH_SSH_CLIENT_ID_ED25519_SK _PATH_SSH_USER_DIR \"/id_ed25519_sk\" 97 98 #defin",
-        "Receipt 2: 4 4 * @@ -66,12 +66,13 @@ int ssh_port = SSH_DEFAULT_PORT; 66 66 #define KT_ECDSA_SK (1&lt;&lt;4) 67 67 #define KT_ED25519_SK (1&lt;&lt;5) 68 68 #define KT_MLDSA44_ED25519 (1&lt;&lt;6) 69 + #define KT_MLDSA87_P384 (1&lt;",
-        "Receipt 3: 73 74 int get_cert = 0 ; 74 - int get_keytypes = KT_RSA | KT_ECDSA | KT_ED25519 | KT_ECDSA_SK | KT_ED25519_SK | KT_MLDSA44_ED25519 ; 75 + int get_keytypes = KT_RSA | KT_ECDSA | KT_ED25519 | KT_ECDSA_SK | KT_ED25519_SK | ",
-        "Receipt 4: 274 + \"ssh-mldsa87-p384-cert\" : 275 + \"ssh-mldsa87-p384\" ; 276 + break ; 271 277 case KT_ECDSA_SK : 272 278 myproposal [ PROPOSAL_SERVER_HOST_KEY_ALGS ] = get_cert ?",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796600526",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-          "take": "I heard about the new key type and I was curious, so I went to my own server and checked. The key on my server is a regular ECDSA p384 key, and my client accepted it just the way it always has. I could not confirm anything about the new key type because I do not have one.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-06T23:42:06.344209+00:00"
-    },
     {
       "id": "show-live-llm-1796610397",
       "stationId": "station-hn-live",
@@ -1978,6 +1730,251 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T11:34:33.174682+00:00"
+    },
+    {
+      "id": "show-live-llm-1796653611",
+      "stationId": "station-hn-live",
+      "topic": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "title": "A Pelican, a Bicycle, One Block of Text",
+      "episodeNumber": 1711,
+      "description": "",
+      "durationMs": 420450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796653611-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome back to Hacker News Live, where Casey Rivera and Devon Cross are looking at one short story and arguing about whether it is clever or meaningless. The subject is a 3D ASCII pelican riding a bicycle, drawn with characters and shown in a single preformatted block. The question we will settle this hour is not whether it looks nice, but whether the claim behind it is worth your attention.",
+          "timestampMs": 0,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796653611-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon's honest reading is simple: this is a single text block that pretends to be a 3D object. The claim is that a pelican on a bicycle exists in three dimensions, but the only thing the page actually shows is characters arranged on a grid. I have spent twenty years in production systems, and I can tell you what that means: the visual effect is doing the work, and there is no evidence underneath it.",
+          "timestampMs": 29550,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796653611-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want to know the mechanism, Casey. If this really is a 3D pelican, how is the browser turning a flat block of characters into a bicycle that moves? Who is this for, and what would you need to see to believe it? If it is just a static picture, then the honest label is a typographic illustration, not a 3D bicycle.",
+          "timestampMs": 61100,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796653611-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one ordinary morning: someone opens a small web page, sees a pelican and a bicycle made of characters, and spends ten seconds deciding whether the bicycle is moving. In that moment, the page has to do something real with the characters, or it is only a picture of a bicycle. That is the whole moment we are arguing about.",
+          "timestampMs": 87450,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796653611-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the receipt from the story page: \"Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>\". What it proves is that the author chose a single preformatted block as the place to put the work. What it does not prove is that the pelican is genuinely rendered in three dimensions, or that the bicycle is doing anything.",
+          "timestampMs": 113000,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796653611-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true and the rendering is real, then a person with a keyboard and a little patience can build a scene that looks spatial without touching a graphics library. But if it is only a static arrangement, then the meaning is narrower: a small technical joke that rewards people who already know how text is handled on a screen. Either way, the block is doing a job, and the job is the whole story.",
+          "timestampMs": 139750,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796653611-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener must not conclude that this is a breakthrough in 3D rendering. The headline says 3D ASCII, but the receipt only shows a single preformatted element, so there is no proof of motion, depth, or interaction. It also does not prove that anyone can build it without a graphics engine, because the story does not say how it was made.",
+          "timestampMs": 172100,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796653611-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is whoever opens the page and checks the details. They are the one who notices whether the bicycle moves, whether the characters shift, and whether the scene changes when the page is not on focus. That is the person the argument is really about.",
+          "timestampMs": 198450,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796653611-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the small thing I would ship tomorrow: a single preformatted block that shows the same pelican and bicycle, with a note in the page that says the characters do not move. It is small, it starts immediately, and it makes the claim honest. A person could add that note to their own page in five minutes.",
+          "timestampMs": 220800,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796653611-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole in that idea is that a note only helps if the reader actually reads it. Most people will look at the pelican, see the bicycle, and leave. So the note is useful to the people who care about honesty, and almost useless to everyone else, which is exactly the kind of tradeoff I have seen too many times in production systems.",
+          "timestampMs": 245550,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796653611-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone line now. Nadia is calling from Cairo, Egypt, and she has lived with this story rather than read about it. Nadia, what can you confirm personally about the page, the pelican, or the bicycle?",
+          "timestampMs": 272300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796653611-12",
+          "speakerId": "caller-1796653611",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I opened the page a few days ago while I was waiting for something else to happen. I could confirm that I saw the pelican and the bicycle, but I could not tell whether the bicycle was moving or whether the characters were changing. That is the only thing I can say honestly.",
+          "timestampMs": 289850,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796653611-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, because it means the story depends on a moment of attention that most people do not have. If the bicycle is not moving, then the claim in the headline is about a static arrangement, and the person who notices is the one doing the work.",
+          "timestampMs": 312600,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796653611-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who benefits when a headline says 3D without showing the mechanism? It matters because it turns a small technical joke into a question about what people are willing to believe without evidence.",
+          "timestampMs": 334150,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796653611-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: open the page, press the browser back button, and see whether the pelican and bicycle are still there. If the scene disappears, then the work is not in the single preformatted block, and the headline is describing more than the page delivers.",
+          "timestampMs": 351700,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796653611-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk keeps the single preformatted block as a small technical demonstration, but we will not promote the headline as proof of 3D rendering, because the page does not show the mechanism behind it.",
+          "timestampMs": 372850,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796653611-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: open the page, look at the pelican and bicycle for ten seconds, and tell me whether the characters change. That is the whole test, and it is something you can do right now.",
+          "timestampMs": 388000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796653611-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, where Casey Rivera and Devon Cross looked at a 3D ASCII pelican on a bicycle and decided to trust the mechanism over the headline. The next hour starts when the clock turns.",
+          "timestampMs": 404750,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://chetaslua.github.io/pelican-ride/",
+        "Receipt 1: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://chetaslua.github.io/pelican-ride/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796653611",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+          "take": "I opened the page a few days ago while I was waiting for something else to happen. I could confirm that I saw the pelican and the bicycle, but I could not tell whether the bicycle was moving or whether the characters were changing. That is the only thing I can say honestly.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T14:26:51.714329+00:00"
     }
   ]
 }

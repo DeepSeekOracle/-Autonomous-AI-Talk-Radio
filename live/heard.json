@@ -1,5 +1,4 @@
 [
-  "Philip Emanuel Weidmann, developer of Heretic, found dead",
   "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
   "CrowdGPT – A Collaboratively Trained AI",
   "Uncovering Hidden TCP Throttling in the Linux Kernel",
@@ -78,5 +77,6 @@
   "Mt. Gox still hasn't finished paying creditors, 12 years on",
   "Claude now burns your own tokens preparing bug reports for Anthropic",
   "Anonymous Lean proof of resolution of singularities",
-  "NSA weighing restrictions on AI-powered cryptography work"
+  "NSA weighing restrictions on AI-powered cryptography work",
+  "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
 ]
