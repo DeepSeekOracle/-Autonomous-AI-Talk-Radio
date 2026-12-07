@@ -1,6 +1,4 @@
 [
-  "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-  "CrowdGPT – A Collaboratively Trained AI",
   "Uncovering Hidden TCP Throttling in the Linux Kernel",
   "A Visual Guide to Agent Harnesses",
   "We Must Pace the Frontier, Part 2",
@@ -78,5 +76,7 @@
   "Claude now burns your own tokens preparing bug reports for Anthropic",
   "Anonymous Lean proof of resolution of singularities",
   "NSA weighing restrictions on AI-powered cryptography work",
-  "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
+  "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+  "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+  "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
 ]

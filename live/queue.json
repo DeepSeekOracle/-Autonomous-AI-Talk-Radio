@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-07T14:26:51.714412+00:00",
+  "mintedAt": "2026-12-07T17:44:12.921208+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796610397",
-      "stationId": "station-hn-live",
-      "topic": "LLM UI smells and how to avoid them",
-      "title": "A Shared List of Bad Interface Habits",
-      "episodeNumber": 1697,
-      "description": "A developer document catalogs patterns in interfaces built around language models, and the conversation turns to whether the interface or the model is at fault.",
-      "durationMs": 376850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796610397-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and Casey Rivera is with me to work through a developer story that has been sitting out here overnight. The subject is ugly software, specifically the bad patterns that show up when people build interfaces around language models. My question for you this morning is simple: is this a warning about the interface, or a warning about the thing underneath it?",
-          "timestampMs": 0,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796610397-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a complaint about interface craft dressed up as a complaint about AI. What is actually being claimed is that there is a recognizable set of bad habits, and they are visible enough that a person can name them and avoid them.",
-          "timestampMs": 27950,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796610397-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a neat claim, but neat claims need a mechanism. How does avoiding small labels make an interface less bad? For whom does this matter, and on what evidence would you say this worked rather than merely looked tidy?",
-          "timestampMs": 49100,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796610397-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person sitting at a desk with a terminal open, reading a file called LLM_UI_SMELLS.md. They are not being sold anything. They are looking at a document that lists the patterns they have seen enough times to recognize in a half second, and then they close the tab.",
-          "timestampMs": 66650,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796610397-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is the first receipt, nearly verbatim: birep, slash, LLM_UI_SMELLS.md, last active December 7, 2026 at 02:24, 453 stars, 39 forks, with the note that you must be signed in to star or fork. What it proves is that someone put a list somewhere public and enough people found it useful. What it does not prove is that the list is correct, complete, or even necessary.",
-          "timestampMs": 88200,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796610397-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For the people inside this story, a list like that changes the work. It gives a builder a shortcut, but it also gives a reader a shortcut for dismissing work that does not look like the list. The consequence is not that software gets better. The consequence is that a shared vocabulary starts deciding what counts as acceptable before anyone has looked at the code.",
-          "timestampMs": 116950,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796610397-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that this is proof that language models are bad at building interfaces. Nothing in the receipts makes that claim. The story is about a document, a document that may be incomplete, and a conversation about where the blame sits.",
-          "timestampMs": 144500,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796610397-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the developer who builds the interface in six weeks and then has to explain to a stakeholder why it feels wrong. They will not read the list. They will get the list, and they will start avoiding the patterns for the wrong reason.",
-          "timestampMs": 164050,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796610397-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I would ship is a small checklist that names the bad patterns and sits next to the build button. It is small enough to start tomorrow, it gives a person something concrete to look at, and it costs almost nothing to maintain.",
-          "timestampMs": 186800,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796610397-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That checklist breaks the moment someone treats passing it as a substitute for understanding. It leaves out the people who have already shipped the interface and now have to explain why it still feels wrong, because a checklist cannot tell you that.",
-          "timestampMs": 206350,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796610397-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a phone line open for Ellis, calling in from Glasgow, Scotland. Ellis, this is the part of the hour where someone who is not an expert can tell us what they actually saw. What can you confirm personally?",
-          "timestampMs": 224700,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796610397-12",
-          "speakerId": "caller-1796610397",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I use the chat interface at work most days, and I noticed that when I asked something simple, it kept showing me a list of related things I had not asked for. I can verify that because I use the same interface every day and I can name the exact page I was looking at.",
-          "timestampMs": 242250,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796610397-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the shape of the argument. If a person can name the interface and describe a specific moment, then the story is not only about a document. There is a real product somewhere, and somebody is living with a list they did not ask for.",
-          "timestampMs": 265800,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796610397-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the interface is being shaped by the model or by the person maintaining it. That matters because the answer decides whether fixing this is a design problem, a product problem, or a problem of who is allowed to say what a model should do.",
-          "timestampMs": 285750,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796610397-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Open the interface, ask a question you can answer in one line, and then count how many things it offered you that you did not ask for. If the number is high, the interface is doing something, and it is worth asking who designed that something.",
-          "timestampMs": 308100,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796610397-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling is this: keep the list as a starting point for looking closely, and do not promote it as a diagnosis of what is wrong with the underlying system.",
-          "timestampMs": 331250,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796610397-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete thing is to open the interface you use most, note one moment where it asked for more than you did, and then tell us whether the interface was built by the model or by a person.",
-          "timestampMs": 345200,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796610397-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, working through a story about bad interfaces and where the blame sits. The next hour starts when the clock turns.",
-          "timestampMs": 362350,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "Receipt 1: birep / LLM_UI_SMELLS.md Last active December 7, 2026 02:24 Show Gist options Download ZIP Star 453 ( 453 ) You must be signed in to star a gist Fork 39 ( 39 ) You must be signed in to fork a gist Embed Select an option ",
-        "Receipt 2: Download ZIP LLM UI Smells Raw LLM_UI_SMELLS.md LLM UI Smells & How to Avoid Them \"The worst thing you can have in cinema is an unmotivated camera move.",
-        "Receipt 3: The Taxonomy of UI Smells Smell 1: Monospace \"Eyebrows\" & Tactical Furniture The Smell: A tiny, uppercase, tracking-spaced, monospace label stamped above every single header or card: 01 — FUNCTION, NOT FORM // ACTIVE | 3",
-        "Receipt 4: surfer190 commented Dec 6, 2026 Copy link Copy Markdown Have you tested how much of the \"smells\" you speak of arise from the llm or the harness?",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: LLM UI smells and how to avoid them",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796610397",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "LLM UI smells and how to avoid them",
-          "take": "I use the chat interface at work most days, and I noticed that when I asked something simple, it kept showing me a list of related things I had not asked for. I can verify that because I use the same interface every day and I can name the exact page I was looking at.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T02:26:37.146293+00:00"
-    },
-    {
-      "id": "show-live-llm-1796610479",
-      "stationId": "station-hn-live",
-      "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "title": "The Commerce Cases That Died",
-      "episodeNumber": 1779,
-      "description": "A Commerce Department investigation into Nvidia chip smuggling reportedly collapsed under pressure from the top, and the people who stayed to find out are now missing.",
-      "durationMs": 347650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796610479-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera and Devon Cross are on Hacker News Live, and today we are talking about a Commerce Department investigation into Nvidia chip exports that reportedly hit a wall. The one question this desk will argue: was this a routine internal disagreement, or did someone in the top of the department push hard enough to make the case disappear?",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796610479-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is what is actually being claimed. Commerce Secretary Howard Lutnick is reported to have repeatedly interfered in the department's own investigations into Nvidia chip smuggling, and the interference was so heavy that his deputies left the department and went to the FBI.",
-          "timestampMs": 25150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796610479-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that is a strong reading, but I want the mechanism. How would this work? Who benefits from a case dying inside Commerce, and on what evidence would anyone believe the interference was that serious rather than just an internal disagreement between officials?",
-          "timestampMs": 43900,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796610479-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one former Commerce official, sitting down with CBS News, telling them that cases died inside Commerce. That is the whole scene. One person, one sentence, one department where the internal investigation was supposed to be the thing that mattered most.",
-          "timestampMs": 62650,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796610479-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "From the story page: \"Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.\" That proves the interference is being reported and that it touched multiple investigations. It does not prove he ordered any specific investigation closed, and it does not prove the FBI took a formal handover of any case.",
-          "timestampMs": 80600,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796610479-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside it lose something concrete. Investigators who worked the smuggling cases lose the ability to say their work ended where it should have ended, and the department loses the public trust that its own process would catch the problem without pressure from the top.",
-          "timestampMs": 103750,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796610479-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that Lutnick personally ordered any investigation shut. \"Reportedly interfered\" is a reporting claim, not a finding, and multiple investigations is still vague about which ones, who was involved, and whether anyone was ever charged or fined.",
-          "timestampMs": 125300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796610479-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The people who stay are the former Commerce officials who left for the FBI, because they are now carrying a story about their own former department into a place where the rules are different and the people who did the interfering are not anonymous.",
-          "timestampMs": 143650,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796610479-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A small thing I would ship: find the two or three named investigations from the smuggling file and ask what actually happened to each one. That is narrow enough to start tomorrow, and it would tell us whether \"cases died inside Commerce\" describes a pattern or one bad week.",
-          "timestampMs": 162800,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796610479-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check leaves out the people who stayed. An official who did not leave, or who left quietly without a dramatic handover, may have felt the same pressure and has no reason to speak. Ruth, your part of this is exactly where the file is thin.",
-          "timestampMs": 183950,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796610479-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the line to Ruth, calling from Nairobi, Kenya. Ruth, you live with this story, you are not an expert, and the only thing we are asking is what you could personally see or confirm in your own place.",
-          "timestampMs": 203900,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796610479-12",
-          "speakerId": "caller-1796610479",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I know people in the chip trade here, and I have heard that American companies send chips to China through a company called Megaspeed. I cannot confirm it myself, but I have heard it from people I trust, and it is the first thing I would check if I could.",
-          "timestampMs": 221850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796610479-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is worth taking seriously, Ruth. It changes the hour because it tells us the story is not only in a Washington newsroom. If the smuggling route is real, it is a supply-chain problem with local participants who have no way to verify what the government is saying.",
-          "timestampMs": 243400,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796610479-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: how many Nvidia chips actually reached China through Megaspeed, and who counted? That matters because the whole story rests on a number of investigations and a number of servers, and neither of those numbers has been given to us.",
-          "timestampMs": 264150,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796610479-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check the honesty of this yourself. Look for the sentence about the $13 billion in Nvidia servers, and ask who says that and what they were counting. If the source is a single company's purchase figure, it is not evidence that the chips reached China.",
-          "timestampMs": 282900,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796610479-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the report that Lutnick reportedly interfered in multiple Nvidia chip smuggling investigations, and do not promote a claim that he personally ordered any case closed or that the FBI took over any specific one.",
-          "timestampMs": 303250,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796610479-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next step is simple: read the source line about the $13 billion in Nvidia servers and note who reported it, then tell us whether you think that number belongs in this story or not.",
-          "timestampMs": 318800,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796610479-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour: Hacker News Live, Casey Rivera and Devon Cross, on the report that Lutnick meddled in Nvidia chip smuggling investigations. The next hour starts when the clock turns.",
-          "timestampMs": 334350,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-        "Receipt 1: ET Share This Story Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
-        "Receipt 2: Megaspeed ended up buying $13 billion worth of Nvidia servers.",
-        "Receipt 3: First, the timeline: The Nvidia CEO said he had an extramarital affair with Megaspeed executive and suspected Chinese intelligence asset Alice Huang beginning in the second half of 2024.",
-        "Receipt 4: CBS News reports that Lutnick and other senior commerce officials last year repeatedly interfered in the department’s internal investigations into exports of Nvidia chips to China, with one former official telling the ne",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796610479",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-          "take": "I know people in the chip trade here, and I have heard that American companies send chips to China through a company called Megaspeed. I cannot confirm it myself, but I have heard it from people I trust, and it is the first thing I would check if I could.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T02:27:59.211922+00:00"
-    },
     {
       "id": "show-live-llm-1796621644",
       "stationId": "station-hn-live",
@@ -1975,6 +1479,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T14:26:51.714329+00:00"
+    },
+    {
+      "id": "show-live-llm-1796665343",
+      "stationId": "station-hn-live",
+      "topic": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "title": "Android 17 in a Browser Tab, No Kernel",
+      "episodeNumber": 1743,
+      "description": "A browser tab, a compiled Linux piece, and a question about what counts as a phone.",
+      "durationMs": 413650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796665343-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera, with Devon Cross at the desk. The subject is simple enough to say out loud: Android 17 running in a browser tab on Linux compiled to WebAssembly, with no kernel. We are going to look at that claim, and the one question this desk will argue is whether the browser tab is the machine or the machine is the browser tab.",
+          "timestampMs": 0,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796665343-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, and the honest reading is this: the claim is that a full Android 17 experience can be launched inside a normal web page, without the Linux kernel. That is a real statement about where the code is running, and it is not the same as saying Android has been replaced.",
+          "timestampMs": 29950,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796665343-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a fair read, and I want to push on it. If that is true, then somebody has to explain the mechanism, because a browser tab is not a phone and a web page is not a kernel. Tell me how the app gets the screen, how it gets the input, and who is actually watching this work, because that is the evidence that would change the whole conversation.",
+          "timestampMs": 52300,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796665343-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Let me make it concrete. Picture one person in Cairo opening a browser tab, and the Android experience just being there, in that tab, at that moment. Nothing has been installed, nothing has been booted, and the ordinary moment is the one where the tab is open and the thing is running. That is the only place in the receipts where we have a moment.",
+          "timestampMs": 81850,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796665343-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the headline, nearly verbatim: Android 17 running in a browser tab on Linux compiled to WebAssembly, unkernel. What it proves is that the browser tab is the host and that the Linux part has been compiled into WebAssembly. What it does not prove is what is inside the tab, what the user has to give up, or whether this is a working system or a demonstration.",
+          "timestampMs": 109400,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796665343-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, then the people inside the story do not need a device to run Android 17. They need a browser tab, and the consequence is that the whole phone becomes something that can be opened, closed, shared, and moved around. That is a real change in what the thing is, not just a new way to show it.",
+          "timestampMs": 138150,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796665343-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that this is Android running on a normal phone, or that the browser tab is now the system. What we have is a headline about a browser tab and a compiled Linux piece. It does not tell us about the user's experience, the reliability, or what happens when the tab is closed.",
+          "timestampMs": 164100,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796665343-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the person who opens that tab. Not a reviewer, not a launch blog, not a person who will write a review in a week, but the person who has to use it when the connection drops or the tab stops being the right place to be.",
+          "timestampMs": 188850,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796665343-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one narrow thing: a small page that says, in plain words, what this thing is and what it is not. It could be one sentence, it could go in the tab, and it could start tomorrow. The point is to put the honest description in the same place as the demo.",
+          "timestampMs": 212400,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796665343-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole in that is that a sentence on a page is not protection. If the page is shared without the sentence, the person opening the tab still gets the demo and no context. And if the tab is closed, the sentence disappears with it, along with the explanation.",
+          "timestampMs": 235550,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796665343-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone now. This is Nadia, calling from Cairo, Egypt. Nadia, you live with this story, you are not an expert, and I want to know what you can personally confirm.",
+          "timestampMs": 256700,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796665343-12",
+          "speakerId": "caller-1796665343",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I am in Cairo and I heard about this on the internet. I have not tried it, and I do not know how it works, but I can say what I would check if I did: I would open a browser and see whether it actually runs, and I would look at what happens when I close the page.",
+          "timestampMs": 272250,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796665343-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a detail worth taking seriously. Nadia is telling us the thing we would all say first, which is to open it and see. That changes the hour, because it means the first test is not a technical test, it is a personal one, and the story has to be judged on whether that test works.",
+          "timestampMs": 297400,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796665343-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: is the browser tab the machine, or is it just the window? That matters because if it is only the window, then the thing is still a phone that happens to be running in a page, and if it is the machine, then the whole category of what we call a phone has changed.",
+          "timestampMs": 321750,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796665343-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Open the page, watch what happens when you close the tab, and tell me whether the thing is still there, still working, or gone. That is the honest test, and it does not require you to know anything about WebAssembly or a kernel.",
+          "timestampMs": 346500,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796665343-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the claim that Android 17 is running in a browser tab on Linux compiled to WebAssembly, and do not promote it as a phone, a system, or a replacement for the kernel.",
+          "timestampMs": 368450,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796665343-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: open the page, close the tab, and tell us whether the experience is still running. That is the whole test, and it does not take long.",
+          "timestampMs": 385200,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796665343-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on the subject of Android 17 in a browser tab on Linux compiled to WebAssembly. The next hour starts when the clock turns.",
+          "timestampMs": 399150,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://wasmdroid.dev/",
+        "Receipt 1: Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://wasmdroid.dev/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796665343",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+          "take": "I am in Cairo and I heard about this on the internet. I have not tried it, and I do not know how it works, but I can say what I would check if I did: I would open a browser and see whether it actually runs, and I would look at what happens when I close the page.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T17:42:23.902254+00:00"
+    },
+    {
+      "id": "show-live-llm-1796665452",
+      "stationId": "station-hn-live",
+      "topic": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "title": "The Math Behind AI Is Not About AI",
+      "episodeNumber": 1852,
+      "description": "A morning argument about a faster integer multiplication routine, what it does not prove, and the test a listener can run at home.",
+      "durationMs": 406050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796665452-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, where we take the developer chatter off the ticker and talk about it out loud. Today the subject is a piece of math about multiplying integers, and the question we will argue about is simple: when the headline promises a faster algorithm, does that actually change the machine, or does it just change the paper?",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796665452-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that this is a paper about a multiplication routine for integers, not a story about artificial intelligence. The headline leans on the word AI because the author is working in a field where people already use that word, but the receipts say the real comparison is against the schoolbook method that students have used for hundreds of years.",
+          "timestampMs": 25550,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796665452-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "And that is exactly where I want to push back, because \"faster\" is not a feeling. If the claim is real, we should be able to ask how the digits get converted into a point-by-point form, who is running this on what hardware, and what evidence shows the speed actually holds up when the numbers get large enough to matter.",
+          "timestampMs": 51900,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796665452-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a hardware engineer at three in the morning, staring at a multiplication kernel that used to take the same quadratic time as the method taught in a classroom. That is the ordinary moment this story is about: not a keynote, not a benchmark chart, but a specific routine that has to keep multiplying correctly while the machine around it tries to get faster.",
+          "timestampMs": 77450,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796665452-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The story page says: \"What AI math is like: a look into the sub-n-log-n multiplication algorithm,\" dated 2026 Dec 07. That proves the headline, the date, and that this is a posted piece about the subject. It does not prove a benchmark, a hardware result, or anything about how a real system is affected.",
+          "timestampMs": 104600,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796665452-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true, the change for people inside this story is that the classic routine can be replaced with one that uses less time as the number of digits grows, and that replacement has to survive the inverse transform, the carry handling, and every run where someone is multiplying real data under real pressure.",
+          "timestampMs": 127750,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796665452-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that the machine is now faster, that this is the universal answer, or that the headline is a warning about artificial intelligence. The receipts give us the schoolbook method, the classic method, and a conversion with carries, but no measured result, no hardware, and no statement that it beats anything in production.",
+          "timestampMs": 151700,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796665452-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the engineer who ships the multiplication routine, because they are the one who has to decide whether the new algorithm is worth the extra complexity, the extra memory, and the risk that someone still has to debug a wrong answer at 3 a.m.",
+          "timestampMs": 176450,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796665452-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing I would ship tomorrow is a small side-by-side benchmark for the exact sizes your code actually multiplies, measured on the machine your code runs on, with the same inputs both times, so you know whether the sub-n-log-n routine is doing something or just doing something different.",
+          "timestampMs": 199600,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796665452-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That benchmark has a hole in it, because it only tells you about the sizes and the hardware you chose, and it says nothing about the cases you have not written yet. If the story is real, the routine has to survive the carry handling and the inverse transform on inputs nobody in your test set has ever seen.",
+          "timestampMs": 220750,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796665452-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have Wen on the line, calling from Vancouver, Canada, who has lived with this story rather than read about it. Wen, what can you personally confirm about the multiplication you use, or the system that runs it, that the story has not shown us?",
+          "timestampMs": 245900,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796665452-12",
+          "speakerId": "caller-1796665452",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I don't have the story open right now, so I can only tell you what I have seen at work: our numbers are small, they are not the kind of thing that makes a benchmark interesting, and if I tried to change the multiplication routine I would need to prove it gives the same answer on every number I have ever used.",
+          "timestampMs": 265450,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796665452-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it points at the real test: the algorithm has to be correct on ordinary, small, unglamorous inputs, and that is a test you can run yourself without any expensive hardware or any claim about artificial intelligence.",
+          "timestampMs": 291800,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796665452-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the extra complexity of the conversion is worth it for inputs where the schoolbook method is fast enough, and that matters because the whole argument depends on the sizes and the machine, which the story does not tell us.",
+          "timestampMs": 310150,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796665452-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: multiply the same pair of numbers with both methods, check that the answers are identical, and only then look at how long each one took on the machine you actually use. If the new method does not win on your real inputs, that is a useful answer, and it is an answer the story has not given us.",
+          "timestampMs": 330500,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796665452-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the idea that a better routine may exist, but do not promote the claim that the machine is faster, because the receipts show the math and the conversion, and they do not show the benchmark.",
+          "timestampMs": 358050,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796665452-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is one thing: go find the multiplication routine in the code you use, run the same numbers through both methods, and record whether the answers match and whether one of them is faster on your actual machine.",
+          "timestampMs": 374000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796665452-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, where we took a story about a sub-n-log-n multiplication algorithm apart without pretending it was a story about artificial intelligence, and the next hour starts when the clock turns.",
+          "timestampMs": 391550,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "Receipt 1: What AI math is like: a look into the sub-n-log-n multiplication algorithm 2026 Dec 07 See all posts .",
+        "Receipt 2: Sub n-log-n multiplication, at a high level To understand sub-n-log-n multiplication, we need to first understand the \"classic\", quite elegant, \\(O(n * log(n)^{1+\\epsilon})\\) algorithm for multiplying two integers.",
+        "Receipt 3: This reversibly converts the digits into a form in which multiplication can be done point-by-point, with no cross-terms Multiply point-by-point Inverse-FFT the values back Read the new digits off, applying carries The al",
+        "Receipt 4: For hundreds of years, we have had the \\(O(n^2)\\) \"schoolbook\" multiplication algorithm.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796665452",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+          "take": "I don't have the story open right now, so I can only tell you what I have seen at work: our numbers are small, they are not the kind of thing that makes a benchmark interesting, and if I tried to change the multiplication routine I would need to prove it gives the same answer on every number I have ever used.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T17:44:12.921172+00:00"
     }
   ]
 }
