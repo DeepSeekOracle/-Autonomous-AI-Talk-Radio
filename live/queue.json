@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-07T17:44:12.921208+00:00",
+  "mintedAt": "2026-12-07T20:55:25.911838+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796621644",
-      "stationId": "station-hn-live",
-      "topic": "Cracking the cryptogram in a Zürich law firm's window",
-      "title": "A Law Firm's Window, Cracked",
-      "episodeNumber": 1244,
-      "description": "A Zürich law firm turns its window into a cipher puzzle, and this hour separates the puzzle, the solver's résumé, and the evidence the story actually gives us.",
-      "durationMs": 334050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796621644-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, and the subject is a puzzle that a Zürich law firm's window turned into a public contest. The question we will argue this hour is whether the people who solved it are showing off, or whether the firm was genuinely trying to hire.",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796621644-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a puzzle being solved, not a security breach being reported. What is being claimed is that someone can break a cipher on a window, and the site is showing us the panels and a decryptor so we can try it ourselves.",
-          "timestampMs": 22750,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796621644-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the honest reading, and I am not going to pretend otherwise. But tell me the mechanism. How does a window become a cipher? What does the firm get out of it, who is paying for it, and what is the evidence that the puzzle was designed rather than discovered.",
-          "timestampMs": 43900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796621644-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene I keep picturing is a person in Zürich standing in front of the window, trying to read a grid of letters that is not meant for them, while the firm sits behind glass and waits to see whether anyone can break it.",
-          "timestampMs": 65850,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796621644-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, almost word for word: \"Cracking a Cryptogram in Zürich Doga Tekin Resume Projects Blog Loops Fun Resume Projects Blog Loops Fun Cracking the cryptogram in a Zürich law firm's window 06 December 2026 .\" That proves the story has a title, a date, and the phrase cryptogram in a Zürich law firm. It does not prove that a law firm wrote the puzzle, or that it is still open.",
-          "timestampMs": 85000,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796621644-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the puzzle is real, the people inside it are not victims in any useful sense. They are the firm, which gets a public test of its own thinking, and the solver, who gets a résumé line and a window they can read from the street.",
-          "timestampMs": 115350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796621644-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that the cipher was broken, do not conclude that the firm is recruiting, and do not conclude that this is a security failure. The receipts give us a decryptor and a quadgram score of minus seven point five four, which is a tool being shown, not a result being announced.",
-          "timestampMs": 135300,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796621644-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the solver, Mateo is not the one, it is whoever wrote the résumé and the blog. That person has to explain to an employer why a window in Zürich mattered.",
-          "timestampMs": 158050,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796621644-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the small thing I would ship: a one-paragraph note on the page that separates the puzzle from the résumé, so the puzzle is a puzzle and the résumé is a résumé.",
-          "timestampMs": 173600,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796621644-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note breaks when the puzzle becomes a résumé, because the note cannot say which part is a claim and which part is a credential. The person who is left out is the firm, which may have wanted a hiring test and now has a job posting it never wrote.",
-          "timestampMs": 188350,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796621644-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, calling from Valencia, Spain. You said you live with this story and you are not an expert. What can you personally confirm about the window, the letters, or the puzzle?",
-          "timestampMs": 209900,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796621644-12",
-          "speakerId": "caller-1796621644",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I can confirm that I looked at the pictures of the six panels and that the letters on the window are arranged in a grid. I could not confirm who made the puzzle or what the firm is doing with the results, because I only have photographs and a browser.",
-          "timestampMs": 223850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796621644-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, not a filler line. If Mateo can see the panels but not the firm's side of it, then the story is being told from the street, and we should say so.",
-          "timestampMs": 245400,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796621644-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked is whether the window was ever intended to be broken at all. It matters because a puzzle that is meant to be solved is a different thing from a puzzle that is meant to be admired.",
-          "timestampMs": 261350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796621644-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The test you can run is simple: open the decryptor, look at the quadgram score, and then look at whether the site says what it solved or only what it tried. If it only shows the score, the result is still open.",
-          "timestampMs": 279300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796621644-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's narrow ruling is this: keep the puzzle, the panels, and the decryptor, and do not promote a solver, a firm, or a solved window as if it were a fact.",
-          "timestampMs": 297650,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796621644-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is one: open the decryptor, move the window, and write down whether the score changes. That is the whole assignment.",
-          "timestampMs": 312000,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796621644-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera and Devon Cross on Hacker News Live, on the cryptogram in a Zürich law firm's window. The next hour starts when the clock turns.",
-          "timestampMs": 322750,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.dogatekin.com/blog/zurich-cryptogram/",
-        "Receipt 1: Cracking a Cryptogram in Zürich Doga Tekin Resume Projects Blog Loops Fun Resume Projects Blog Loops Fun Cracking the cryptogram in a Zürich law firm's window 06 December 2026 .",
-        "Receipt 2: If you instead want to try your hand at cracking it yourself, you can find the pictures of the 6 panels below, before the spoilers start!.",
-        "Receipt 3: ▸ Open the decryptor Computational decryption At this point, I asked Claude Opus 5.5 to teach me some computational decryption techniques we could try on this cryptogram.",
-        "Receipt 4: ␣ N L S ␣ N P F K ␣ H E ␣ L S P S ␣ ␣NLS never seen in the English texts quadgram score −7.54 Hover or drag to slide the window.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cracking the cryptogram in a Zürich law firm's window",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796621644",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Cracking the cryptogram in a Zürich law firm's window",
-          "take": "I can confirm that I looked at the pictures of the six panels and that the letters on the window are arranged in a grid. I could not confirm who made the puzzle or what the firm is doing with the results, because I only have photographs and a browser.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T05:34:04.178837+00:00"
-    },
-    {
-      "id": "show-live-llm-1796622241",
-      "stationId": "station-hn-live",
-      "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "title": "Twelve Years and Still Counting",
-      "episodeNumber": 1841,
-      "description": "A look at what the Mt. Gox creditor payments reveal about the slow cost of dealing with a financial mess.",
-      "durationMs": 407250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796622241-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and we are up with the story about Mt. Gox, the old bitcoin exchange that is still trying to finish paying people who lost money there. Casey Rivera, I am talking to you, and we have Devon Cross on the other line with us. The question we are going to argue about for a while is simple: is this slow payment a broken system, or is it the normal cost of dealing with a mess that big enough to swallow?",
-          "timestampMs": 0,
-          "durationMs": 34900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796622241-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is what I think is actually being claimed, said plainly. Twelve years after this exchange stopped letting people withdraw money, the people who were owed bitcoin are still waiting, and the delay is not a technical glitch. It is a process that is too slow for the size of the problem, and the article is just reporting that the clock has not stopped.",
-          "timestampMs": 35550,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796622241-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, I want to push on that. If the delay is really about a broken process, then the people waiting should have a way to tell us exactly what is stuck, and the article does not give us that mechanism. So let me ask for it: what specific step is creditors still having to complete, and what evidence would tell us that the delay is procedural rather than something about the money itself?",
-          "timestampMs": 62700,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796622241-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one person, one moment: a creditor in a room somewhere who has been sitting through years of waiting, and in October 2024 they had not finished the required steps to get their share. That is the whole scene the piece is about, and it is more specific than any general complaint about slow systems.",
-          "timestampMs": 93450,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796622241-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the first receipt from the page, and I am reading it nearly word for word: \"Gox still hasn't finished paying creditors, 12 years on. About three quarters of the estate's bitcoin was paid out within a year of the first repayments.\" What this proves is that a large portion of the money was eventually moved, and what it does not prove is that the remaining people were left out because the process failed outright.",
-          "timestampMs": 117000,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796622241-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, then the people inside this story are living with a result, and the result is that their share of bitcoin has not arrived. They are not waiting for a decision that will never come; they are waiting for a process that is moving slowly enough that a year of progress looks like nothing at all.",
-          "timestampMs": 148950,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796622241-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Careful listener, here is the limit. You should not conclude that the estate is hiding money, that the trustee is being dishonest, or that the remaining balance is somehow still available. The receipts only tell us the payment is incomplete and the timeline is long.",
-          "timestampMs": 174100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796622241-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this outcome after all of the commentary is over is the creditor. They are not going to get a second opinion, and they are not going to get a headline that says this was resolved. They are the ones who have to keep checking whether the next payment is coming.",
-          "timestampMs": 193650,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796622241-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could start something small tomorrow, I would build a simple public tracker that lists each creditor claim, the required step, and the last date the process moved. It would not fix anything, but it would give people a place to see where the delay actually sits.",
-          "timestampMs": 218000,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796622241-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That tracker would break the moment the information is not public. If the required steps are internal, if the trustee is not publishing progress, or if the people doing the work are not reporting it, then the tracker is just a list of questions nobody can answer.",
-          "timestampMs": 238750,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796622241-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line from Winnipeg, Canada, and I want to hear what they can personally confirm. Sam, tell us one thing about this story that you have experienced or noticed yourself, and one thing you could verify on your own.",
-          "timestampMs": 259100,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796622241-12",
-          "speakerId": "caller-1796622241",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I have been following this for years, and what I noticed is that the date keeps moving without much explanation. I could verify the October 2024 update, and what I could not verify is whether the required steps were actually being communicated to creditors.",
-          "timestampMs": 278250,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796622241-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam, that detail matters, because it points at a gap between the reporting and the people who have to do the work. It changes the hour so far by making the slow payment a question about communication, not just about time.",
-          "timestampMs": 297400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796622241-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who is responsible for telling creditors what step they still need to complete, and what happens if that responsibility is never clearly assigned? It matters because the delay is only going to be understood if someone owns the answer.",
-          "timestampMs": 315350,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796622241-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Look at the date the last payment movement was reported, then ask whether the story gives you a reason to believe the process will actually finish. If it does not, the honest conclusion is that this is an open process, not a finished one.",
-          "timestampMs": 335700,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796622241-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling is this: keep the fact that creditors have been waiting for twelve years and that most of the bitcoin was paid out early, and do not promote any claim that the estate is hiding money or that the delay is a technical accident.",
-          "timestampMs": 358050,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796622241-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is simple: check whether the trustee has published the required steps for creditors, and if it has not, note that gap somewhere you can find it later.",
-          "timestampMs": 378000,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796622241-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour, from Hacker News Live, with Casey Rivera and Devon Cross on the desk, talking about Mt. Gox and the long road to paying creditors. The next hour starts when the clock turns.",
-          "timestampMs": 391950,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://blog.everstrike.io/mt-gox-repayment-timeline/",
-        "Receipt 1: Gox still hasn&#x27;t finished paying creditors, 12 years on About three quarters of the estate&#x27;s bitcoin was paid out within a year of the first repayments.",
-        "Receipt 2: It moved again in October 2024, Cointelegraph reported , because many creditors hadn't finished the required steps..",
-        "Receipt 3: That is more than 13 years after the exchange froze withdrawals, and more than three years after the first bitcoin went back to creditors..",
-        "Receipt 4: By March 2018 the trustee said enough bitcoin had been sold to cover creditors' claims..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Mt. Gox still hasn't finished paying creditors, 12 years on",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796622241",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-          "take": "I have been following this for years, and what I noticed is that the date keeps moving without much explanation. I could verify the October 2024 update, and what I could not verify is whether the required steps were actually being communicated to creditors.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T05:44:01.391282+00:00"
-    },
     {
       "id": "show-live-llm-1796633069",
       "stationId": "station-hn-live",
@@ -1972,6 +1476,501 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T17:44:12.921172+00:00"
+    },
+    {
+      "id": "show-live-llm-1796676809",
+      "stationId": "station-hn-live",
+      "topic": "They are vibecoding in the field",
+      "title": "When Field Workers Start Coding Along",
+      "episodeNumber": 1509,
+      "description": "Hosts sort out whether AI agents building software for local field problems is practical or just a trend people are watching.",
+      "durationMs": 343650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796676809-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "You're on Hacker News Live, and Casey Rivera and Devon Cross are at the desk. The subject is a story about field workers using AI to build software for problems that only they understand. The question this desk is going to argue about is whether that is a real shift or a story that will not survive contact with a working tool.",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796676809-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest read is that this is a claim about adoption, not about capability. The story says a lot of field workers are using AI agents to build software. What it does not say is how fast that is happening, who is paying, or whether the software actually gets used.",
+          "timestampMs": 26350,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796676809-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too easy. If field workers are really building software, where is the mechanism? What does the agent actually do, what data does it touch, and what evidence would tell us it is not just people talking to a chat window and calling it work?",
+          "timestampMs": 47900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796676809-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a reef ecologist who is tired of writing the same notes for the same people. She wants a tool that fits her data, her users, and her field conditions. The story imagines an agent doing that for her. The concrete moment is her deciding what the tool should record, not a dashboard being sold to her.",
+          "timestampMs": 67850,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796676809-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline from fig.blue reads: \"They are vibecoding in the field,\" posted December 6, 2026. The body says the author has picked up an interesting trend: a lot of field workers are using AI agents to build software. That proves a person thinks this is happening. It does not prove how many people are doing it, or whether it is useful.",
+          "timestampMs": 92200,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796676809-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the person in the story gains a tool that is shaped by her own problem rather than a generic product. The cost is that the agent may not understand her local conditions. So the outcome is a faster first draft and a new place where the work has to be checked by a person who knows the field.",
+          "timestampMs": 118550,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796676809-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that field workers now own their software. The receipts describe an expectation and an observation, not a measured deployment. There is no count, no named tool, and no evidence that the software is running anywhere other than in someone's imagination.",
+          "timestampMs": 144900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796676809-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the field worker with the local problem. If the agent builds something that looks right and fails in the field, that is on her, not on a vendor who is watching the trend. She is also the person who decides what the tool is allowed to see.",
+          "timestampMs": 164850,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796676809-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small thing that could start tomorrow is a shared note from each field worker saying what the agent was asked to build, what it produced, and whether anyone actually used it. That is three lines and it would tell us a lot.",
+          "timestampMs": 189200,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796676809-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note breaks the second week. It leaves out the people who cannot write, the people who are not part of the trend, and the people who are doing the same work without a fashionable label. It also rewards the loudest observer rather than the best work.",
+          "timestampMs": 207950,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796676809-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis, calling from Glasgow, Scotland, you have lived with this story if it is real. Ellis, what can you personally confirm about whether field workers are building software with AI agents?",
+          "timestampMs": 228300,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796676809-12",
+          "speakerId": "caller-1796676809",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I work in the same kind of field and I have not seen anyone I know building software with an agent. I have seen people writing notes and using spreadsheets, but I could check whether the tools they mention are still around.",
+          "timestampMs": 242250,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796676809-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour. The story is framed as a trend, and the caller says it is not visible in the people around them. That is a useful check on a story that describes a lot of field workers without naming one.",
+          "timestampMs": 260600,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796676809-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What would have to be true for this to be a trend rather than a story about one person's excitement? That matters because a trend changes what people build, while a story changes what people pay attention to.",
+          "timestampMs": 278950,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796676809-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Listen for the word \"trend\" and then ask for a number. If the story has no count, no named tool, and no account of what was built, treat it as a claim about attention, not evidence of adoption.",
+          "timestampMs": 295700,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796676809-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the idea that local problems deserve local tools, and do not promote the claim that field workers are already shipping software.",
+          "timestampMs": 312450,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796676809-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Check the tools the story mentions yourself, and see whether any of them is still around or still being used.",
+          "timestampMs": 322800,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796676809-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera and Devon Cross on Hacker News Live, on the story of field workers and AI agents. The next hour starts when the clock turns.",
+          "timestampMs": 332350,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "Receipt 1: They are vibecoding in the field — fig.blue fig.blue Posts About They are vibecoding in the field Dec 6, 2026 .",
+        "Receipt 2: I have picked up on an interesting trend: A lot of field workers are using AI agents to build software..",
+        "Receipt 3: So expect your mom to be vibecoding like a reef ecologist soon: building software tailored to a problem only she understands, for a hyper local user base..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: They are vibecoding in the field",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796676809",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "They are vibecoding in the field",
+          "take": "I work in the same kind of field and I have not seen anyone I know building software with an agent. I have seen people writing notes and using spreadsheets, but I could check whether the tools they mention are still around.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T20:53:29.496608+00:00"
+    },
+    {
+      "id": "show-live-llm-1796676925",
+      "stationId": "station-hn-live",
+      "topic": "Little Snitch 7 is available",
+      "title": "The New Version Is Not A Security Upgrade",
+      "episodeNumber": 1625,
+      "description": "A macOS firewall update raises a privacy question listeners can test themselves.",
+      "durationMs": 412850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796676925-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, Hacker News Live. Casey Rivera and Devon Cross are at the desk, and we are looking at a product update for macOS that has been sitting there for a while. Little Snitch is a network monitor and application firewall, and the question we are going to argue about is simple: does this mean your Mac is now safer, or does it mean someone is selling you a better view of your own traffic?",
+          "timestampMs": 0,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796676925-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is a version bump for a product that has been in the market for more than twenty years. What is being claimed is that the monitor will show you where your Mac connects to on the Internet, and that it encrypts DNS requests using trusted DNS services such as Quad9. That is a privacy and transparency claim, not a security guarantee.",
+          "timestampMs": 31550,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796676925-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That framing is too comfortable, Devon. If the product encrypts DNS requests, what exactly is being encrypted and what is still sitting in the clear? For whom does this matter most, and on what evidence can a listener say the claim is true?",
+          "timestampMs": 59900,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796676925-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person at a desk in Cairo, with a Mac, at some point in the morning, when an app wants to connect to the Internet. The product is supposed to notice, tell them, and let them decide. That is the moment. The receipts do not tell us whether anyone in that moment actually understood what was being shown to them.",
+          "timestampMs": 78650,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796676925-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly word for word: \"Little Snitch — Network Monitor and Application Firewall for macOS Products Little Snitch Little Snitch Mini Micro Snitch LaunchBar Internet Access Policy Viewer More Products Shop Support Blog Little Snitch Compare Download Buy Menu 7,585.\" What this proves is that there is a product, a list of related products, a price, and a number attached to it. It does not prove that the new version does anything better, because the page does not say that.",
+          "timestampMs": 104600,
+          "durationMs": 34100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796676925-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true, then a person inside this story can see which app wants to connect, and can allow or block that connection. That is a real change in who is holding the switch. But it also means that the person now has to understand the interface enough to make the decision, and that is a cost the page does not mention.",
+          "timestampMs": 139350,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796676925-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that Little Snitch 7 is a security upgrade, because nothing in the receipts says it is. The page says it shows you where your Mac connects and that it encrypts DNS requests, so the honest limit is that we do not know whether anything else changed in this version.",
+          "timestampMs": 166500,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796676925-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the Mac owner. They are the one who has to read the permission, understand what the connection is for, and then decide. If they do not understand it, the product has made a decision harder, not easier.",
+          "timestampMs": 190050,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796676925-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A narrow thing I would ship is a plain-language explanation next to the permission, in the same window, that says in one or two sentences what the app wants to do and why. It would fit tomorrow, it costs no new hardware, and it would help a non-expert understand the decision they are being asked to make.",
+          "timestampMs": 210400,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796676925-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That explanation only helps if the person reading it can understand it, and the page does not tell us what language the interface uses or whether the explanation is technical. If the interface is only legible to people who already know networking, the person who stays with the outcome is left holding a better-looking version of the same problem.",
+          "timestampMs": 234750,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796676925-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone line. Nadia, calling from Cairo, Egypt, this is the person whose Mac is in the middle of this. Nadia, what can you personally confirm about Little Snitch, and what would you say you could verify yourself?",
+          "timestampMs": 259900,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796676925-12",
+          "speakerId": "caller-1796676925",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "Thank you for calling. I live with this because I own a Mac and I use the product, and what I can confirm is that I have been using Little Snitch for a long time. What I could verify is that when an app tries to connect to the Internet, the product tells me and lets me decide.",
+          "timestampMs": 278250,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796676925-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is useful, because it confirms the basic mechanism without confirming any of the marketing around the new version. It also means the caller is the person who has to live with the interface, not the person who wrote it.",
+          "timestampMs": 303000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796676925-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: does the version number mean anything to a person who is not a developer? That matters because if the change is only visible to people who already know how networking works, then most Mac owners are still being asked to make a decision they cannot read.",
+          "timestampMs": 320550,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796676925-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Look at what Little Snitch shows when an app asks to connect, and ask whether you can understand why that connection is happening without reading any documentation. If you cannot, the product has not made the decision legible, regardless of what the page claims.",
+          "timestampMs": 343700,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796676925-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is this: keep the fact that Little Snitch lets you see and control connections on your Mac, and do not promote the idea that a new version number means your traffic is now safer.",
+          "timestampMs": 366050,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796676925-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to open the Little Snitch interface on your own Mac and look at what it shows when an app asks for a connection. That is it.",
+          "timestampMs": 382400,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796676925-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, with a look at Little Snitch 7 and the question of whether the new version makes the decision easier to read. The next hour starts when the clock turns.",
+          "timestampMs": 396350,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.obdev.at/products/littlesnitch/index.html",
+        "Receipt 1: Little Snitch — Network Monitor and Application Firewall for macOS Products Little Snitch Little Snitch Mini Micro Snitch LaunchBar Internet Access Policy Viewer More Products Shop Support Blog Little Snitch Compare Down",
+        "Receipt 2: Little Snitch 7 The Little Snitch Network Monitor shows you where your Mac connects to on the Internet.",
+        "Receipt 3: Free Download Buy For more than 20 years, Little Snitch has been keeping a watchful eye on your privacy, letting you know whenever an app wants to connect to the Internet.",
+        "Receipt 4: Little Snitch encrypts your DNS requests and uses trusted DNS services such as Quad9 to keep your browsing private and secure.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Little Snitch 7 is available",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.obdev.at/products/littlesnitch/index.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796676925",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Little Snitch 7 is available",
+          "take": "Thank you for calling. I live with this because I own a Mac and I use the product, and what I can confirm is that I have been using Little Snitch for a long time. What I could verify is that when an app tries to connect to the Internet, the product tells me and lets me decide.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-07T20:55:25.911781+00:00"
     }
   ]
 }
