@@ -1,496 +1,6 @@
 {
-  "mintedAt": "2026-12-07T23:31:06.145106+00:00",
+  "mintedAt": "2026-12-08T02:39:03.932915+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796643273",
-      "stationId": "station-hn-live",
-      "topic": "NSA weighing restrictions on AI-powered cryptography work",
-      "title": "The Rules Are Being Weighed, Not Written Yet",
-      "episodeNumber": 1273,
-      "description": "",
-      "durationMs": 403650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796643273-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, the morning hour where we take the stories developers are arguing about and take them apart at the desk. Today the subject is the United States agency that sets cryptography rules weighing restrictions on AI-powered cryptography work. The question we are going to argue about all hour: does this protect people, or does it quietly change who gets to build the tools people rely on?",
-          "timestampMs": 0,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796643273-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that this is an agency deciding whether it can still issue the rules it currently issues. The claim in the headline is not that the work has been found harmful. It is that restrictions are being considered. That is a real statement, but it is a statement about a process, not a verdict on cryptography.",
-          "timestampMs": 29550,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796643273-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the problem with stopping there. A restriction sounds like a rule, but rules require a mechanism. Which agencies are affected? Which people would have to stop shipping something? And on what evidence would anyone have to act on it? The headline gives us none of that, so the mechanism is the thing we owe ourselves to find out.",
-          "timestampMs": 54700,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796643273-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small company in a small city. A developer opens a ticket on a Tuesday, writes a few lines, and gets a package back saying it cannot be built. That is the ordinary moment. It is not a courtroom, it is not a warning, and it is not a technical review. It is a form, a delay, and a person deciding whether the work can continue.",
-          "timestampMs": 80250,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796643273-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is what the source says nearly verbatim: \"NSA weighing restrictions on AI-powered cryptography work.\" That sentence proves an agency is considering a policy. It does not prove that the work is bad, that anyone has been harmed, or that a decision has already been made. It is a picture of a decision in progress, and that is all we have.",
-          "timestampMs": 108600,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796643273-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the developers who would have to wait to know whether a package could be published. They are not the ones setting the rules. The consequence is not a dramatic shutdown. It is a queue, a second round of review, and a change in who is fast enough to ship.",
-          "timestampMs": 134550,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796643273-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that AI cryptography has been banned, that cryptography is unsafe, or that the agency has already decided anything. The word weighing means the outcome is open. The only thing the story supports is that a conversation is happening and that the conversation has not been finished.",
-          "timestampMs": 159700,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796643273-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the developer who wrote the code and the customer who needed it. They are the ones who will get a message, a delay, or a different version. After the cameras leave, they are the ones who have to build around whatever the answer turns out to be.",
-          "timestampMs": 182050,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796643273-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One small thing that could help: a plain-language checklist attached to the policy itself, saying who the rules apply to, what evidence is required, and how long a review takes. It is small enough to start tomorrow, and it turns a vague concern into something a developer can plan around.",
-          "timestampMs": 206400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796643273-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That checklist breaks the moment someone is not in the category the checklist names. It leaves out the developer who is building for a different industry, for a smaller company, or for a country where the same tool has already been restricted. The checklist is clear for the people it covers and silent for everyone it does not.",
-          "timestampMs": 227950,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796643273-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Sam, who is calling in from Winnipeg, Canada. Sam, this is your story if it touches your work, so tell us what you can actually confirm. What have you personally seen, or what can you verify right now?",
-          "timestampMs": 252700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796643273-12",
-          "speakerId": "caller-1796643273",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I do not work in cryptography, but I have heard people say that things are being watched. I can confirm that I have seen a few of my coworkers talk about delays on a project, and I have not been told exactly what is being looked at or who is deciding.",
-          "timestampMs": 272250,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796643273-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam, that is the detail that matters most, because it is the one nobody has been told. You have not been given the mechanism. That means the hour so far has been about a process that has not yet been explained to the people who live inside it, and the delay your coworkers feel is the only real evidence we have.",
-          "timestampMs": 294200,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796643273-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: if restrictions are being considered, who is allowed to decide what counts as AI-powered cryptography? That matters because the answer decides whether the rules apply to a person building a small tool or only to a person building a large one.",
-          "timestampMs": 320150,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796643273-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Look at the policy and find the sentence that says who it applies to. If that sentence is missing, vague, or written in language only insiders understand, then the story is being handled honestly only up to the point where it stops.",
-          "timestampMs": 341300,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796643273-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling is this: keep the fact that restrictions are being considered, and do not promote the idea that AI cryptography has been stopped or that it is unsafe.",
-          "timestampMs": 362850,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796643273-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: look for the policy and read the section that names who it applies to, then tell us whether the answer is clear or missing.",
-          "timestampMs": 376400,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796643273-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross at Hacker News Live, on the story about the agency weighing restrictions on AI-powered cryptography work. The next hour starts when the clock turns.",
-          "timestampMs": 389550,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "Receipt 1: NSA weighing restrictions on AI-powered cryptography work",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: NSA weighing restrictions on AI-powered cryptography work",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796643273",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "NSA weighing restrictions on AI-powered cryptography work",
-          "take": "I do not work in cryptography, but I have heard people say that things are being watched. I can confirm that I have seen a few of my coworkers talk about delays on a project, and I have not been told exactly what is being looked at or who is deciding.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T11:34:33.174682+00:00"
-    },
-    {
-      "id": "show-live-llm-1796653611",
-      "stationId": "station-hn-live",
-      "topic": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "title": "A Pelican, a Bicycle, One Block of Text",
-      "episodeNumber": 1711,
-      "description": "",
-      "durationMs": 420450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796653611-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome back to Hacker News Live, where Casey Rivera and Devon Cross are looking at one short story and arguing about whether it is clever or meaningless. The subject is a 3D ASCII pelican riding a bicycle, drawn with characters and shown in a single preformatted block. The question we will settle this hour is not whether it looks nice, but whether the claim behind it is worth your attention.",
-          "timestampMs": 0,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796653611-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon's honest reading is simple: this is a single text block that pretends to be a 3D object. The claim is that a pelican on a bicycle exists in three dimensions, but the only thing the page actually shows is characters arranged on a grid. I have spent twenty years in production systems, and I can tell you what that means: the visual effect is doing the work, and there is no evidence underneath it.",
-          "timestampMs": 29550,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796653611-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want to know the mechanism, Casey. If this really is a 3D pelican, how is the browser turning a flat block of characters into a bicycle that moves? Who is this for, and what would you need to see to believe it? If it is just a static picture, then the honest label is a typographic illustration, not a 3D bicycle.",
-          "timestampMs": 61100,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796653611-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one ordinary morning: someone opens a small web page, sees a pelican and a bicycle made of characters, and spends ten seconds deciding whether the bicycle is moving. In that moment, the page has to do something real with the characters, or it is only a picture of a bicycle. That is the whole moment we are arguing about.",
-          "timestampMs": 87450,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796653611-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the receipt from the story page: \"Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>\". What it proves is that the author chose a single preformatted block as the place to put the work. What it does not prove is that the pelican is genuinely rendered in three dimensions, or that the bicycle is doing anything.",
-          "timestampMs": 113000,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796653611-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim is true and the rendering is real, then a person with a keyboard and a little patience can build a scene that looks spatial without touching a graphics library. But if it is only a static arrangement, then the meaning is narrower: a small technical joke that rewards people who already know how text is handled on a screen. Either way, the block is doing a job, and the job is the whole story.",
-          "timestampMs": 139750,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796653611-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener must not conclude that this is a breakthrough in 3D rendering. The headline says 3D ASCII, but the receipt only shows a single preformatted element, so there is no proof of motion, depth, or interaction. It also does not prove that anyone can build it without a graphics engine, because the story does not say how it was made.",
-          "timestampMs": 172100,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796653611-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is whoever opens the page and checks the details. They are the one who notices whether the bicycle moves, whether the characters shift, and whether the scene changes when the page is not on focus. That is the person the argument is really about.",
-          "timestampMs": 198450,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796653611-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the small thing I would ship tomorrow: a single preformatted block that shows the same pelican and bicycle, with a note in the page that says the characters do not move. It is small, it starts immediately, and it makes the claim honest. A person could add that note to their own page in five minutes.",
-          "timestampMs": 220800,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796653611-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that idea is that a note only helps if the reader actually reads it. Most people will look at the pelican, see the bicycle, and leave. So the note is useful to the people who care about honesty, and almost useless to everyone else, which is exactly the kind of tradeoff I have seen too many times in production systems.",
-          "timestampMs": 245550,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796653611-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone line now. Nadia is calling from Cairo, Egypt, and she has lived with this story rather than read about it. Nadia, what can you confirm personally about the page, the pelican, or the bicycle?",
-          "timestampMs": 272300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796653611-12",
-          "speakerId": "caller-1796653611",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I opened the page a few days ago while I was waiting for something else to happen. I could confirm that I saw the pelican and the bicycle, but I could not tell whether the bicycle was moving or whether the characters were changing. That is the only thing I can say honestly.",
-          "timestampMs": 289850,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796653611-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, because it means the story depends on a moment of attention that most people do not have. If the bicycle is not moving, then the claim in the headline is about a static arrangement, and the person who notices is the one doing the work.",
-          "timestampMs": 312600,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796653611-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who benefits when a headline says 3D without showing the mechanism? It matters because it turns a small technical joke into a question about what people are willing to believe without evidence.",
-          "timestampMs": 334150,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796653611-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: open the page, press the browser back button, and see whether the pelican and bicycle are still there. If the scene disappears, then the work is not in the single preformatted block, and the headline is describing more than the page delivers.",
-          "timestampMs": 351700,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796653611-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk keeps the single preformatted block as a small technical demonstration, but we will not promote the headline as proof of 3D rendering, because the page does not show the mechanism behind it.",
-          "timestampMs": 372850,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796653611-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: open the page, look at the pelican and bicycle for ten seconds, and tell me whether the characters change. That is the whole test, and it is something you can do right now.",
-          "timestampMs": 388000,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796653611-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, where Casey Rivera and Devon Cross looked at a 3D ASCII pelican on a bicycle and decided to trust the mechanism over the headline. The next hour starts when the clock turns.",
-          "timestampMs": 404750,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://chetaslua.github.io/pelican-ride/",
-        "Receipt 1: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://chetaslua.github.io/pelican-ride/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796653611",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "take": "I opened the page a few days ago while I was waiting for something else to happen. I could confirm that I saw the pelican and the bicycle, but I could not tell whether the bicycle was moving or whether the characters were changing. That is the only thing I can say honestly.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T14:26:51.714329+00:00"
-    },
     {
       "id": "show-live-llm-1796665343",
       "stationId": "station-hn-live",
@@ -1971,6 +1481,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-07T23:31:06.145071+00:00"
+    },
+    {
+      "id": "show-live-llm-1796696831",
+      "stationId": "station-hn-live",
+      "topic": "Critical Vulnerability Chain in TeamViewer Clients",
+      "title": "Code Over the Network, Fixed in Legacy Clients",
+      "episodeNumber": 1731,
+      "description": "A TeamViewer client vulnerability chain lets an attacker run code remotely, and the fix targets older Windows versions.",
+      "durationMs": 353650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796696831-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey Rivera, and Devon Cross is joining me from the other side of the desk. We're talking about a serious flaw in TeamViewer clients that lets an attacker run code over a network. The one question this desk will argue about: how much should this scare you, and who actually has to live with the answer.",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796696831-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that a chain of flaws in TeamViewer clients can be used to execute code remotely. The company says it's fixed, and the fix is pointed at TeamViewer Full Client v15.64 on Windows 7 and 8. So the claim is narrow and specific, not a claim about the whole product.",
+          "timestampMs": 26350,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796696831-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But let me push on that, because the word chain matters. A chain means more than one thing than one hole. How exactly does the attacker get in, who is the target, and what evidence would convince you the fix is actually complete?",
+          "timestampMs": 49500,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796696831-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small company in an older office, running TeamViewer Full Client v15.64 on a Windows 7 machine. That machine is still supported, that version is still the one in use, and now an attacker has a documented way to run code over the network.",
+          "timestampMs": 68250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796696831-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the headline from the security bulletins: \"TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clients.\" The summary says a vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network. That proves a chain was found and fixed. It does not prove how widespread the exposure was, and it does not prove the fix reached every affected system.",
+          "timestampMs": 88200,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796696831-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones on older clients. They get told to update, and until they do, they are the exposure. The consequence is not vague: it's a machine that can be used to run code without anyone on the endpoint knowing it happened.",
+          "timestampMs": 114550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796696831-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What this does not prove is that your machine is infected, or that the fix is complete, or that the same flaw exists on current clients. It proves a chain was fixed in a specific legacy client. Those are three different things, and the story does not blur them.",
+          "timestampMs": 136500,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796696831-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the IT person at the affected company. They are the one who has to check the version, confirm the update landed, and decide what happens if a machine can't get patched.",
+          "timestampMs": 157650,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796696831-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I'd ship tomorrow is a simple check: look at the version of TeamViewer Full Client on every machine you manage, and make sure it's past v15.64. That's small enough to do now, and it closes the specific gap the fix targets.",
+          "timestampMs": 175600,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796696831-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw in that is that the version check assumes you can actually patch. If a machine is locked down, off the network, or owned by someone who never gets the notice, the update never reaches it. Checking a version is only useful if the update can get in.",
+          "timestampMs": 195150,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796696831-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're going to the phone now. Wen is calling us from Vancouver, Canada, and Wen lives with this story. Wen, what can you personally confirm about your own setup?",
+          "timestampMs": 216300,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796696831-12",
+          "speakerId": "caller-1796696831",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I have an old laptop at home, and I'm not a technical person at all. I did check the version and it is v15.64. I also updated it as soon as I saw the notice, and I'm trying to work out what that changes for me.",
+          "timestampMs": 229450,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796696831-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a useful detail, because it puts the version question on the table rather than in the abstract. It also shows that updating is a real action with a real deadline, and that the person who has to do it may not be the person who knows the vulnerability exists.",
+          "timestampMs": 249800,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796696831-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: what happens to the machines that can't be updated? That matters because the fix assumes the patch can reach every affected client, and a chain in a legacy client is exactly the case where that assumption is hardest to hold.",
+          "timestampMs": 271350,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796696831-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a test you can run yourself: go to the security bulletins page, find the fix, and confirm on your own machine that the client version is past v15.64. If it isn't, then you're in the group this story describes, and you should treat that as the whole of the action.",
+          "timestampMs": 291700,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796696831-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the fact that a chain in TeamViewer legacy clients was fixed, and don't promote it as a warning about every machine you own.",
+          "timestampMs": 314050,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796696831-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete next action is to check your TeamViewer Full Client version now, and if it's still v15.64, update it before you go back to whatever you were doing.",
+          "timestampMs": 327200,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796696831-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour from Hacker News Live. Casey Rivera and Devon Cross, with a story about a TeamViewer client vulnerability chain, and the next hour starts when the clock turns.",
+          "timestampMs": 340750,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "Receipt 1: Contact Sales Sign In Trust Center Trust Center Overview Security posture Data protection Misuse prevention Security bulletins Compliance Security Bulletins TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clients",
+        "Receipt 2: A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed.",
+        "Receipt 3: Summary A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network.",
+        "Receipt 4: Legacy Clients Platforms Fixed version Info TeamViewer Full Client v15.64 (Windows 7 & 8).",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Critical Vulnerability Chain in TeamViewer Clients",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796696831",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Critical Vulnerability Chain in TeamViewer Clients",
+          "take": "I have an old laptop at home, and I'm not a technical person at all. I did check the version and it is v15.64. I also updated it as soon as I saw the notice, and I'm trying to work out what that changes for me.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T02:27:11.942860+00:00"
+    },
+    {
+      "id": "show-live-llm-1796697543",
+      "stationId": "station-hn-live",
+      "topic": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "title": "The Default Curve Retires at 29",
+      "episodeNumber": 1543,
+      "description": "",
+      "durationMs": 340850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796697543-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera and Devon Cross are at the desk for Hacker News Live. Today we are talking about the elliptic curve that signed a large share of the world's TLS handshakes, passkeys, and software updates. The question we will argue about is simple: does a curve retiring mean the systems around it are failing, or does it mean something else entirely?",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796697543-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest read is that this is a retirement notice, not a collapse. P-256 was the default curve for a long time, but in 2013 SafeCurves examined it in public and failed it on four counts. The story says it died on December 07, 2026.",
+          "timestampMs": 25950,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796697543-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that framing is too comfortable. If P-256 really died, then every handshake it ever signed is now in the past, and the people who trusted it need to know what replaced it. Tell me the mechanism. What would make a curve die? Who decides?",
+          "timestampMs": 45500,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796697543-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I want to picture this at 2:17 in the morning. Someone in a small operations room is looking at a handshake that fails because the curve it was using is no longer available. The machine tells them the name is retired. That is the ordinary moment.",
+          "timestampMs": 65050,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796697543-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the opening from the story: \"P-256, Workhorse Elliptic Curve, Dies at 29 - int08h int08h About Github Blog P-256, Workhorse Elliptic Curve, Dies at 29 December 07, 2026.\" It proves that this curve was the default and that it retired. It does not tell me which curve replaced it, and it does not tell me how many systems are still running on it.",
+          "timestampMs": 85400,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796697543-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside this story are the ones who have to act. That is the engineer who wrote the handshake code, the server administrator who approved the default, and the person who signed a passkey. They cannot just wait for the story to explain the next step.",
+          "timestampMs": 112550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796697543-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that the world's security broke today. The story says P-256 was used widely, and it says it died. It does not say that a replacement failed, that a migration is incomplete, or that anyone was harmed. That is a much bigger claim than the page supports.",
+          "timestampMs": 134500,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796697543-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this after the cameras leave is the developer who had to do the migration. They are the one who knows whether their code still trusts the old curve and whether anyone else is still using it.",
+          "timestampMs": 155650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796697543-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one thing: a small audit script that lists every P-256 handshake in your system, counts them, and prints the date each one last ran. It takes an afternoon, it is narrow, and it gives you a number you can act on.",
+          "timestampMs": 174400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796697543-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That script breaks the moment it assumes the person running it knows what to do with the output. It also leaves out the systems nobody runs themselves, the ones in a vendor's box or a cloud account someone else manages.",
+          "timestampMs": 193550,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796697543-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, you are on the line from Valencia, Spain. You live with this story. Tell me what you can personally confirm, and what you could check yourself.",
+          "timestampMs": 211100,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796697543-12",
+          "speakerId": "caller-1796697543",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I run a small service that uses TLS for our customers. I could confirm that our server still advertises P-256 in its handshake configuration, and I could check the date the last handshake using it was recorded. I am not an expert, but I know what the log says.",
+          "timestampMs": 223450,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796697543-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters more than it looks. If the log shows the last P-256 handshake is recent, then the retirement is a future problem for your customers. If it is old, then the work is already done and the story is about the past.",
+          "timestampMs": 244600,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796697543-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: when a curve retires, who is responsible for the people who did not read the notice? That matters because the migration is not a single event. It is a chain of decisions made by people who never saw this page.",
+          "timestampMs": 263750,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796697543-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test. Find one system you control. Run your handshake audit script. Then tell me whether the last P-256 handshake is still in the last thirty days. That is the only question that separates a story from a problem.",
+          "timestampMs": 282900,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796697543-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the fact that P-256 was the default and that it retired. Do not promote the idea that the world's security failed today.",
+          "timestampMs": 300850,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796697543-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: run the audit script on one system you control and write down the date of the last P-256 handshake. Then bring that date back to this desk.",
+          "timestampMs": 311600,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796697543-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live from Casey Rivera and Devon Cross. We talked about the elliptic curve that authenticated a large share of the world's TLS handshakes. The next hour starts when the clock turns.",
+          "timestampMs": 325950,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.int08h.com/post/p-256-obituary/",
+        "Receipt 1: P-256, Workhorse Elliptic Curve, Dies at 29 - int08h int08h About Github Blog P-256, Workhorse Elliptic Curve, Dies at 29 December 07, 2026 CONTENTS Early Life Career Reputation Later Years Survivors P-256 , the elliptic",
+        "Receipt 2: Reputation In 2013 SafeCurves examined it in public and failed it on four counts.",
+        "Receipt 3: P-256 bore this with the composure of a curve whose cofactor is 1..",
+        "Receipt 4: Curve25519 and Ed25519 had constants anyone could derive; OpenSSH made Ed25519 its default in 2023, and in the same year even NIST approved Ed25519.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: P-256, Workhorse Elliptic Curve, Dies at 29",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.int08h.com/post/p-256-obituary/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796697543",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "P-256, Workhorse Elliptic Curve, Dies at 29",
+          "take": "I run a small service that uses TLS for our customers. I could confirm that our server still advertises P-256 in its handshake configuration, and I could check the date the last handshake using it was recorded. I am not an expert, but I know what the log says.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T02:39:03.932646+00:00"
     }
   ]
 }
