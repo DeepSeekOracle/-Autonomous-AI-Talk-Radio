@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-08T11:30:27.549222+00:00",
+  "mintedAt": "2026-12-08T14:54:09.140692+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796696831",
-      "stationId": "station-hn-live",
-      "topic": "Critical Vulnerability Chain in TeamViewer Clients",
-      "title": "Code Over the Network, Fixed in Legacy Clients",
-      "episodeNumber": 1731,
-      "description": "A TeamViewer client vulnerability chain lets an attacker run code remotely, and the fix targets older Windows versions.",
-      "durationMs": 353650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796696831-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I'm Casey Rivera, and Devon Cross is joining me from the other side of the desk. We're talking about a serious flaw in TeamViewer clients that lets an attacker run code over a network. The one question this desk will argue about: how much should this scare you, and who actually has to live with the answer.",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796696831-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that a chain of flaws in TeamViewer clients can be used to execute code remotely. The company says it's fixed, and the fix is pointed at TeamViewer Full Client v15.64 on Windows 7 and 8. So the claim is narrow and specific, not a claim about the whole product.",
-          "timestampMs": 26350,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796696831-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But let me push on that, because the word chain matters. A chain means more than one thing than one hole. How exactly does the attacker get in, who is the target, and what evidence would convince you the fix is actually complete?",
-          "timestampMs": 49500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796696831-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small company in an older office, running TeamViewer Full Client v15.64 on a Windows 7 machine. That machine is still supported, that version is still the one in use, and now an attacker has a documented way to run code over the network.",
-          "timestampMs": 68250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796696831-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the headline from the security bulletins: \"TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clients.\" The summary says a vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network. That proves a chain was found and fixed. It does not prove how widespread the exposure was, and it does not prove the fix reached every affected system.",
-          "timestampMs": 88200,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796696831-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the ones on older clients. They get told to update, and until they do, they are the exposure. The consequence is not vague: it's a machine that can be used to run code without anyone on the endpoint knowing it happened.",
-          "timestampMs": 114550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796696831-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What this does not prove is that your machine is infected, or that the fix is complete, or that the same flaw exists on current clients. It proves a chain was fixed in a specific legacy client. Those are three different things, and the story does not blur them.",
-          "timestampMs": 136500,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796696831-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the IT person at the affected company. They are the one who has to check the version, confirm the update landed, and decide what happens if a machine can't get patched.",
-          "timestampMs": 157650,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796696831-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing I'd ship tomorrow is a simple check: look at the version of TeamViewer Full Client on every machine you manage, and make sure it's past v15.64. That's small enough to do now, and it closes the specific gap the fix targets.",
-          "timestampMs": 175600,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796696831-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw in that is that the version check assumes you can actually patch. If a machine is locked down, off the network, or owned by someone who never gets the notice, the update never reaches it. Checking a version is only useful if the update can get in.",
-          "timestampMs": 195150,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796696831-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're going to the phone now. Wen is calling us from Vancouver, Canada, and Wen lives with this story. Wen, what can you personally confirm about your own setup?",
-          "timestampMs": 216300,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796696831-12",
-          "speakerId": "caller-1796696831",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I have an old laptop at home, and I'm not a technical person at all. I did check the version and it is v15.64. I also updated it as soon as I saw the notice, and I'm trying to work out what that changes for me.",
-          "timestampMs": 229450,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796696831-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a useful detail, because it puts the version question on the table rather than in the abstract. It also shows that updating is a real action with a real deadline, and that the person who has to do it may not be the person who knows the vulnerability exists.",
-          "timestampMs": 249800,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796696831-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: what happens to the machines that can't be updated? That matters because the fix assumes the patch can reach every affected client, and a chain in a legacy client is exactly the case where that assumption is hardest to hold.",
-          "timestampMs": 271350,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796696831-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run yourself: go to the security bulletins page, find the fix, and confirm on your own machine that the client version is past v15.64. If it isn't, then you're in the group this story describes, and you should treat that as the whole of the action.",
-          "timestampMs": 291700,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796696831-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the fact that a chain in TeamViewer legacy clients was fixed, and don't promote it as a warning about every machine you own.",
-          "timestampMs": 314050,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796696831-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The concrete next action is to check your TeamViewer Full Client version now, and if it's still v15.64, update it before you go back to whatever you were doing.",
-          "timestampMs": 327200,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796696831-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour from Hacker News Live. Casey Rivera and Devon Cross, with a story about a TeamViewer client vulnerability chain, and the next hour starts when the clock turns.",
-          "timestampMs": 340750,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-        "Receipt 1: Contact Sales Sign In Trust Center Trust Center Overview Security posture Data protection Misuse prevention Security bulletins Compliance Security Bulletins TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clients",
-        "Receipt 2: A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed.",
-        "Receipt 3: Summary A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network.",
-        "Receipt 4: Legacy Clients Platforms Fixed version Info TeamViewer Full Client v15.64 (Windows 7 & 8).",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Critical Vulnerability Chain in TeamViewer Clients",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796696831",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Critical Vulnerability Chain in TeamViewer Clients",
-          "take": "I have an old laptop at home, and I'm not a technical person at all. I did check the version and it is v15.64. I also updated it as soon as I saw the notice, and I'm trying to work out what that changes for me.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T02:27:11.942860+00:00"
-    },
     {
       "id": "show-live-llm-1796697543",
       "stationId": "station-hn-live",
@@ -1981,6 +1733,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-08T11:30:27.549186+00:00"
+    },
+    {
+      "id": "show-live-llm-1796741649",
+      "stationId": "station-hn-live",
+      "topic": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "title": "The Outage Was the Story",
+      "episodeNumber": 1549,
+      "description": "An insurance CEO says a multiweek outage was intentional and necessary, and the desk separates the sentence from the outage.",
+      "durationMs": 371250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796741649-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, on a story about an insurance company saying its own multiweek technology outage was necessary and done on purpose. The question we will argue about this hour is simple: can a company that loses thousands of customers call its own failure a deliberate choice, and can you take that as an answer?",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796741649-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What is actually being claimed is that the outage was intentional, which is a strange word for a systems failure, and that calling it necessary is a statement about what management decided to protect rather than a description of what broke.",
+          "timestampMs": 26350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796741649-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But tell me the mechanism. How would you make a multiweek outage of a claims and customer system a decision instead of a consequence, and who benefits from that outage, and what evidence would make you believe the sentence over the outage?",
+          "timestampMs": 44300,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796741649-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete version is the reporter opening the program last week, saying the outages were technology outages, operational outages, and that they began November 23, right before Thanksgiving, which is when a person actually needs a car insurance claim.",
+          "timestampMs": 62650,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796741649-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline says the Allstate CEO says a widespread tech outage was necessary and done intentionally, and the article body says Wilson said near the start of the program that he was addressing last week's outages, the multiweek outage that began November 23 before the busy Thanksgiving holiday in the United States. What it proves is that the CEO used those words. What it does not prove is why, how, or whether anyone else agreed.",
+          "timestampMs": 79800,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796741649-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, the people inside this story are the customers who called in during a multiweek outage and were told their car was not covered, or were told it was covered, and the management team is now the person explaining it. The consequence is that the company's reputation is now attached to a sentence, and the outage is the evidence they have to live with.",
+          "timestampMs": 111350,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796741649-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the outage was a plan to hurt customers, that it was a security breach, or that anyone at the company is admitting to a crime. Intentional and necessary are management words for prioritisation, and this desk has never seen the internal decision that would be needed to prove that claim.",
+          "timestampMs": 139700,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796741649-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the customer who filed a claim on Thanksgiving and found out the system was down, because the company is the one that has to explain what happened and pay for it.",
+          "timestampMs": 164050,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796741649-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A narrow thing worth doing is a public status page that says what is down, what is restored, and what is still being investigated, because the outage was multiweek and a customer with no status page has nothing to check.",
+          "timestampMs": 183600,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796741649-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That page helps the customers who can read it and who have a device to check it, and it does not help the person who called a number they did not have and got a dead end for six weeks. The outage was operational, so the failure is distributed across people, not just screens.",
+          "timestampMs": 201150,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796741649-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're opening the phone line to Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about the outage, and what could you verify yourself?",
+          "timestampMs": 224300,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796741649-12",
+          "speakerId": "caller-1796741649",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in Glasgow, I have never worked in insurance technology, and I can tell you that when the outage started, my brother was trying to sort out a car insurance thing and I could see the same things the news said. I can also confirm that the outage lasted for weeks and that I did not have to be an expert to notice that.",
+          "timestampMs": 236250,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796741649-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour because it tells us this is not only a management sentence, it is a lived experience for people who did not choose to have a car insurance problem, and it means the outage is measured in real weeks rather than in a headline.",
+          "timestampMs": 263800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796741649-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the people who were hurt during that outage were told, at the time, that the company knew the system was failing, and why that matters is that a multiweek outage is not a surprise to the people running the system.",
+          "timestampMs": 284150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796741649-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A listener can run this test themselves: find out what Allstate said before the CEO said it, and if the company has already been transparent about the outage, then the word intentional is doing more work than the outage is doing. If the company has been vague, then the word is doing all the work.",
+          "timestampMs": 304900,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796741649-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the sentence as what a CEO said, do not promote it as an explanation, and take the outage itself, the multiweek operational failure before Thanksgiving, as the fact worth arguing about.",
+          "timestampMs": 328450,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796741649-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to look at what Allstate has already published about the outage, and if you can find that, compare it with what the CEO said, and that is the whole check.",
+          "timestampMs": 342800,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796741649-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, on the Allstate CEO saying the outage was necessary and intentional. The next hour starts when the clock turns.",
+          "timestampMs": 358350,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "Receipt 1: Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch TechCrunch Desktop Logo TechCrunch Mobile Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newslet",
+        "Receipt 2: Register Now Most Popular Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ .",
+        "Receipt 3: If you have more information to share about Allstate’s outage, you can reach this reporter at [email&#160;protected] or on Signal at @sarahperez.01..",
+        "Receipt 4: &#8220;Let me address last week&#8217;s outages, technology outages, operational outages,&#8221; Wilson said near the start of the program, referring to the multiweek outage that began on November 23 , before the busy Th",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796741649",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "take": "I live in Glasgow, I have never worked in insurance technology, and I can tell you that when the outage started, my brother was trying to sort out a car insurance thing and I could see the same things the news said. I can also confirm that the outage lasted for weeks and that I did not have to be an expert to notice that.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T14:54:09.134987+00:00"
     }
   ]
 }
