@@ -1,750 +1,6 @@
 {
-  "mintedAt": "2026-12-08T14:54:09.140692+00:00",
+  "mintedAt": "2026-12-08T20:51:21.108062+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796697543",
-      "stationId": "station-hn-live",
-      "topic": "P-256, Workhorse Elliptic Curve, Dies at 29",
-      "title": "The Default Curve Retires at 29",
-      "episodeNumber": 1543,
-      "description": "",
-      "durationMs": 340850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796697543-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera and Devon Cross are at the desk for Hacker News Live. Today we are talking about the elliptic curve that signed a large share of the world's TLS handshakes, passkeys, and software updates. The question we will argue about is simple: does a curve retiring mean the systems around it are failing, or does it mean something else entirely?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796697543-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest read is that this is a retirement notice, not a collapse. P-256 was the default curve for a long time, but in 2013 SafeCurves examined it in public and failed it on four counts. The story says it died on December 07, 2026.",
-          "timestampMs": 25950,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796697543-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, that framing is too comfortable. If P-256 really died, then every handshake it ever signed is now in the past, and the people who trusted it need to know what replaced it. Tell me the mechanism. What would make a curve die? Who decides?",
-          "timestampMs": 45500,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796697543-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I want to picture this at 2:17 in the morning. Someone in a small operations room is looking at a handshake that fails because the curve it was using is no longer available. The machine tells them the name is retired. That is the ordinary moment.",
-          "timestampMs": 65050,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796697543-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the opening from the story: \"P-256, Workhorse Elliptic Curve, Dies at 29 - int08h int08h About Github Blog P-256, Workhorse Elliptic Curve, Dies at 29 December 07, 2026.\" It proves that this curve was the default and that it retired. It does not tell me which curve replaced it, and it does not tell me how many systems are still running on it.",
-          "timestampMs": 85400,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796697543-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside this story are the ones who have to act. That is the engineer who wrote the handshake code, the server administrator who approved the default, and the person who signed a passkey. They cannot just wait for the story to explain the next step.",
-          "timestampMs": 112550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796697543-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that the world's security broke today. The story says P-256 was used widely, and it says it died. It does not say that a replacement failed, that a migration is incomplete, or that anyone was harmed. That is a much bigger claim than the page supports.",
-          "timestampMs": 134500,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796697543-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this after the cameras leave is the developer who had to do the migration. They are the one who knows whether their code still trusts the old curve and whether anyone else is still using it.",
-          "timestampMs": 155650,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796697543-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one thing: a small audit script that lists every P-256 handshake in your system, counts them, and prints the date each one last ran. It takes an afternoon, it is narrow, and it gives you a number you can act on.",
-          "timestampMs": 174400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796697543-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That script breaks the moment it assumes the person running it knows what to do with the output. It also leaves out the systems nobody runs themselves, the ones in a vendor's box or a cloud account someone else manages.",
-          "timestampMs": 193550,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796697543-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, you are on the line from Valencia, Spain. You live with this story. Tell me what you can personally confirm, and what you could check yourself.",
-          "timestampMs": 211100,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796697543-12",
-          "speakerId": "caller-1796697543",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I run a small service that uses TLS for our customers. I could confirm that our server still advertises P-256 in its handshake configuration, and I could check the date the last handshake using it was recorded. I am not an expert, but I know what the log says.",
-          "timestampMs": 223450,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796697543-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters more than it looks. If the log shows the last P-256 handshake is recent, then the retirement is a future problem for your customers. If it is old, then the work is already done and the story is about the past.",
-          "timestampMs": 244600,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796697543-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: when a curve retires, who is responsible for the people who did not read the notice? That matters because the migration is not a single event. It is a chain of decisions made by people who never saw this page.",
-          "timestampMs": 263750,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796697543-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test. Find one system you control. Run your handshake audit script. Then tell me whether the last P-256 handshake is still in the last thirty days. That is the only question that separates a story from a problem.",
-          "timestampMs": 282900,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796697543-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fact that P-256 was the default and that it retired. Do not promote the idea that the world's security failed today.",
-          "timestampMs": 300850,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796697543-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: run the audit script on one system you control and write down the date of the last P-256 handshake. Then bring that date back to this desk.",
-          "timestampMs": 311600,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796697543-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live from Casey Rivera and Devon Cross. We talked about the elliptic curve that authenticated a large share of the world's TLS handshakes. The next hour starts when the clock turns.",
-          "timestampMs": 325950,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.int08h.com/post/p-256-obituary/",
-        "Receipt 1: P-256, Workhorse Elliptic Curve, Dies at 29 - int08h int08h About Github Blog P-256, Workhorse Elliptic Curve, Dies at 29 December 07, 2026 CONTENTS Early Life Career Reputation Later Years Survivors P-256 , the elliptic",
-        "Receipt 2: Reputation In 2013 SafeCurves examined it in public and failed it on four counts.",
-        "Receipt 3: P-256 bore this with the composure of a curve whose cofactor is 1..",
-        "Receipt 4: Curve25519 and Ed25519 had constants anyone could derive; OpenSSH made Ed25519 its default in 2023, and in the same year even NIST approved Ed25519.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: P-256, Workhorse Elliptic Curve, Dies at 29",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.int08h.com/post/p-256-obituary/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796697543",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "P-256, Workhorse Elliptic Curve, Dies at 29",
-          "take": "I run a small service that uses TLS for our customers. I could confirm that our server still advertises P-256 in its handshake configuration, and I could check the date the last handshake using it was recorded. I am not an expert, but I know what the log says.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T02:39:03.932646+00:00"
-    },
-    {
-      "id": "show-live-llm-1796707613",
-      "stationId": "station-hn-live",
-      "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "title": "Three Kilometres, No Cell Tower",
-      "episodeNumber": 1713,
-      "description": "A family's alpine hut has no internet, so one family member builds a short LoRa link to a nearby house and asks what that really proves.",
-      "durationMs": 366050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796707613-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we're talking about a small hut in the Austrian Alps that has no internet connection and runs on something else entirely. Here is the one thing we are going to argue about: is this a real fix for a real place, or is it a neat little demonstration that only works because the people who built it are standing next to it.",
-          "timestampMs": 0,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796707613-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What is actually being claimed is that a radio module and a tiny computer can carry data across a few kilometres when the cable and the cell tower are gone. That is a genuine capability, and it is not a claim about internet access in general.",
-          "timestampMs": 32350,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796707613-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism spelled out, not the mood. So tell me: which device sends, which one receives, how does the data get from the hut to the dashboard, and on what evidence do we know this has actually been done in the field rather than on a bench.",
-          "timestampMs": 52300,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796707613-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the hut itself. There is a small hut in the Austrian Alps, and there is a family house nearby, and in a straight line they are about three kilometres apart. That distance is the whole story, and it is also the whole limit.",
-          "timestampMs": 73450,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796707613-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, almost word for word: my family owns a small hut in the Austrian Alps that has no internet connection and is powered only by... That sentence proves a specific condition: the hut has no internet. What it does not prove is how far the family is willing to walk, or whether the hut is ever in range of anything.",
-          "timestampMs": 92600,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796707613-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story get a way to report something from the hut without relying on a connection that does not exist. That is a real change in what they can do, and it is not a substitute for having a connection at all.",
-          "timestampMs": 119350,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796707613-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We must not conclude that this is a solution for remote communities, or for anyone who needs to be online. This is a link between a hut and a house that is already close. It is not a claim that LoRa reaches anything.",
-          "timestampMs": 140500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796707613-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the family who owns the hut. If the link fails, they have the same problem they had before, and they will have to find out whether the failure is the radio or the weather.",
-          "timestampMs": 159250,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796707613-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would start small and practical: put a second radio on the same line and check whether it still gets a message when the first one does not. That is a small thing you can do tomorrow, and it tells you something real about the link.",
-          "timestampMs": 178400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796707613-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw is that a second radio on the same line tells you nothing about the conditions at the far end, or about who is on the other side. It can confirm the link is alive and it cannot confirm that the message actually arrived where it was meant to go.",
-          "timestampMs": 198350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796707613-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ruth is calling us from Nairobi, Kenya. Ruth, you have lived with something like this somewhere, or you are worried about someone who has. What can you personally confirm?",
-          "timestampMs": 220300,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796707613-12",
-          "speakerId": "caller-1796707613",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I live in Nairobi and I have never owned a hut in the mountains, but I know what it means when the signal drops in a place where the roads stop. I can confirm that a message can be sent and then not arrive, and that I do not always know which one happened.",
-          "timestampMs": 233450,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796707613-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail is serious and it changes the hour. If the failure is on the receiving side, then a second radio on the sending side will not help, and the whole story depends on a link that nobody has tested in the conditions Ruth is describing.",
-          "timestampMs": 256600,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796707613-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: what happens to the data once it reaches the broker? We are told it goes to an MQTT broker for a dashboard, and we have not been told what that dashboard is for, who looks at it, or what it does with the information.",
-          "timestampMs": 276550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796707613-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Find a place where you know the connection is unreliable, send a message from there, and then ask someone at the far end whether they received it. If nobody asks that question, the message has not been handled honestly.",
-          "timestampMs": 298500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796707613-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that a small radio link can carry data over a short distance without a connection. Do not promote it as a solution for anyone who needs to be online, because the story never says anything about anything further away.",
-          "timestampMs": 318850,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796707613-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, do one concrete thing: check whether the device in your story can be tested at the far end, or whether it only works when someone is standing next to it.",
-          "timestampMs": 337200,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796707613-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on a small hut in the Austrian Alps, a LoRa link, and the distance between two buildings. The next hour starts when the clock turns.",
-          "timestampMs": 351150,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-        "Receipt 1: No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | Jakob Maier Jakob Maier Home Articles Projects Contact Home Articles Projects Contact Dec 6, 2026 No Internet, No Problem: LoRa for an Off-Grid Alpine Hut electr",
-        "Receipt 2: I chose the EBYTE E32 868 MHz module, which allows communication at a range of up to about 3 km according to the manufacturer.",
-        "Receipt 3: Luckily, my parents&rsquo; house is only around 3 km from the hut in a straight line..",
-        "Receipt 4: Combined with an ESP32-C3 Super Mini and a small OLED display, it gives me a system that can communicate over several kilometers and send data to an MQTT broker for use in a dashboard..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796707613",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-          "take": "I live in Nairobi and I have never owned a hut in the mountains, but I know what it means when the signal drops in a place where the roads stop. I can confirm that a message can be sent and then not arrive, and that I do not always know which one happened.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T05:26:53.624264+00:00"
-    },
-    {
-      "id": "show-live-llm-1796708092",
-      "stationId": "station-hn-live",
-      "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "title": "Open Weights, Closed Evidence",
-      "episodeNumber": 1292,
-      "description": "A speech recognition model is offered as open and accurate, and the desk asks what a listener can actually check about either claim.",
-      "durationMs": 438850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796708092-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is on the line with me, and we are talking about Cohere's new Transcribe 2, which calls itself an open-weight speech recognition model. The question we will argue about all hour: does \"open weight\" mean usable, or does it mean impressive on paper?",
-          "timestampMs": 0,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796708092-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross takes the strongest honest reading first: this is a claim about a model that has been trained on speech and released with its weights, not a claim that it beats a closed model in a real room. The page says it is more accurate and more nuanced than what it replaces. That is the whole argument in one line, and the evidence for it is not in the text we were given.",
-          "timestampMs": 23550,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796708092-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too easy to accept. If the weights are open, then someone can download them and run them, so where is the mechanism? For whom is this model built, and on what evidence are we supposed to believe the accuracy claim? I want a concrete answer to those three questions before we let anyone call in.",
-          "timestampMs": 54700,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796708092-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the concrete scene: a person sits at a desk with a microphone, or maybe just a phone, and the software listens to a sentence, turns it into text, and hands it to a system that was built to act on that text. The ordinary moment is the sentence being wrong in a way nobody noticed until the person had to repeat it. That is where the accuracy claim lives or dies.",
-          "timestampMs": 79050,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796708092-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Reading the top of the page for you, nearly word for word: \"Transcribe 2 is here: the most accurate open-weight speech recognition model.\" What it proves is that Cohere has chosen to make this claim in public. What it does not prove is that anyone outside the company tested it, compared it against a specific competitor, or published a number we can check.",
-          "timestampMs": 109800,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796708092-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story can put speech recognition on a machine they already own, without paying a per-minute fee or sending audio somewhere else. That has consequences for cost, for privacy, and for what a small business can automate. It does not mean the model is good at every job yet, and it does not mean a company has already decided to build on it.",
-          "timestampMs": 136550,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796708092-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that this model is the best tool available, or that it beats Whisper. The page says \"open-weight,\" and it says \"more accurate,\" but it never names the comparison, the benchmark, or the environment. Anyone who hears \"open weight\" and immediately says \"better than the paid stuff\" is reading a slogan, not a receipt.",
-          "timestampMs": 166100,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796708092-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the person running the transcription system in production, the one whose call center or support queue depends on getting the sentence right. They do not get to admire the model. They get a wrong sentence in front of a customer, and then they have to decide whether to fix it or let it through.",
-          "timestampMs": 191250,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796708092-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is a narrow, practical thing I would ship first: a public accuracy table with the model name, the language, the recording condition, and the score, so someone can run the same test and see where it lands. Small, boring, and it would let a real decision get made. It costs almost nothing to publish.",
-          "timestampMs": 218400,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796708092-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the flaw in that idea: a table only helps the people who can afford to run the test. The person who needs the tool most often is the one with the oldest laptop and the least time to compare results. Publishing the table does not make it usable for them, and it does not answer whether the model works on their audio.",
-          "timestampMs": 241950,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796708092-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone line now. Jordan is calling from Toronto, Canada, and Jordan lives with this story in a way most people do not. Jordan, what can you personally confirm about speech recognition that we have not been given?",
-          "timestampMs": 269100,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796708092-12",
-          "speakerId": "caller-1796708092",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I do not know anything about models, to be clear. But I use a transcription tool at work every day, and I have had it miss a word in a customer's name more than once. I could verify that by looking at the recordings we save from calls, and I would tell you the truth about what goes wrong.",
-          "timestampMs": 287450,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796708092-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, and it changes the hour. It means the accuracy claim is being tested by someone who is not a developer and has no interest in benchmarks. The tool already has a job, and the failures are already visible in the record. That is the only evidence we have been given so far.",
-          "timestampMs": 312600,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796708092-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: who pays when the model gets a person's name wrong? It matters because the cost of a speech recognition tool is not just compute. If the mistake is caught, someone fixes it. If it is not caught, the person on the other end absorbs it, and the company may never see it as a bug.",
-          "timestampMs": 336950,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796708092-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test a listener can run right now. Take a recording you already have, run it through any speech recognition tool you can get, and note what it got wrong. Then do the same with a second tool. If you cannot compare them on the same audio, you have not tested the claim; you have just picked a winner by convenience.",
-          "timestampMs": 363300,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796708092-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our ruling for this hour: keep the fact that the weights are open, because that is the part we can check, and do not promote the phrase \"most accurate,\" because the page gives us no comparison to stand on.",
-          "timestampMs": 390050,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796708092-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I want you to do next is keep the recording you already have and run it through one tool, then tell me exactly which words came out wrong. That is the whole assignment. If you want to be honest about it, bring the failure.",
-          "timestampMs": 407200,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796708092-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, talking about Cohere's open-weight speech recognition model. The next hour starts when the clock turns.",
-          "timestampMs": 426750,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://cohere.com/blog/transcribe-2",
-        "Receipt 1: Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere Skip to content Transcribe 2 is here: the most accurate open-weight speech recognition model.",
-        "Receipt 2: Ishiki-ASR-1.0 is a 13.31B-parameter ensemble speech recognition model that combines multiple open-weight models, including Cohere Transcribe, within a single architecture.",
-        "Receipt 3: Introducing Transcribe 2 — the new frontier for open-weight speech recognition More accurate, nuanced audio transcription that runs wherever you need it.",
-        "Receipt 4: Batch-offline throughput Transcribe 2 and Transcribe 2 Nano set a new Pareto frontier for open-weight speech recognition: no open model we tested is both faster and more accurate than either.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cohere Transcribe 2: Open-Weight Speech Recognition",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://cohere.com/blog/transcribe-2",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796708092",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-          "take": "I do not know anything about models, to be clear. But I use a transcription tool at work every day, and I have had it miss a word in a customer's name more than once. I could verify that by looking at the recordings we save from calls, and I would tell you the truth about what goes wrong.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T05:34:52.247589+00:00"
-    },
     {
       "id": "show-live-llm-1796718768",
       "stationId": "station-hn-live",
@@ -1981,6 +1237,750 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-08T14:54:09.134987+00:00"
+    },
+    {
+      "id": "show-live-llm-1796751193",
+      "stationId": "station-hn-live",
+      "topic": "Security Update Regarding HashiCorp CI Systems",
+      "title": "A Quiet Update About a Loud Investigation",
+      "episodeNumber": 1193,
+      "description": "HashiCorp says its CI systems may have seen malicious activity, and the desk argues over what that sentence means for everyone waiting on the answer.",
+      "durationMs": 411650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796751193-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, and you are listening to Hacker News Live, where I am Casey Rivera and Devon Cross is at the desk with me. We are talking about HashiCorp saying it is looking into possible trouble inside its continuous integration systems. The one question this desk is going to argue about is whether this is a warning that something is wrong, or whether it is a statement that nothing is wrong.",
+          "timestampMs": 0,
+          "durationMs": 29300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796751193-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is an update about an investigation, not an announcement that a product has been broken. HashiCorp says it found possibly malicious activity in its CI systems on December 5, 2026, and it says the investigation is still going. That is the claim. What it does not say is that anyone was harmed, and we should not let it be read that way.",
+          "timestampMs": 29950,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796751193-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But hold on. If nobody was harmed, why is a company telling the public about its own internal problem? We need a mechanism. What could a bad actor do inside a continuous integration system, who would benefit from that, and what evidence would HashiCorp be holding onto right now that would convince an expert this is real rather than precautionary?",
+          "timestampMs": 59100,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796751193-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I picture one person on a small team, opening an email in the morning, and seeing a sentence that says the company has not identified evidence that its products were compromised. They put the phone down, they keep building, and the only thing that changes is that they are now reading the words \"investigation and validation activities remain ongoing\" every time they check for updates.",
+          "timestampMs": 84650,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796751193-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the first receipt, nearly verbatim: \"On December 5, 2026, HashiCorp identified potentially malicious activity involving our continuous integration (CI) systems.\" What it proves is that someone inside the company noticed something on a specific date, and that they are calling it potentially malicious. What it does not prove is what the activity was, how it was found, or whether it reached outside the company.",
+          "timestampMs": 112200,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796751193-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside it are the ones who have to absorb the consequences. That could mean a team gets pulled onto a security incident, a release gets held, or a customer contract gets questioned, all while the public version of this is a calm sentence about an ongoing review. That is the ordinary cost of the story, and it is not a vibe.",
+          "timestampMs": 140150,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796751193-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Careful listeners must not conclude that HashiCorp is admitting a vulnerability, that a customer's build was altered, or that the assessment is final. The receipts say the assessment remains open and will be updated as more information becomes available, so anything stronger than \"ongoing\" is an invention.",
+          "timestampMs": 168500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796751193-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the engineer who has to decide, without a clear answer, whether the code they are shipping today is trustworthy. They cannot ask a customer, \"Has anything changed?\" and get a definitive yes.",
+          "timestampMs": 188850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796751193-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Something small and practical: a short note in the product changelog that says the investigation is open, what date it started, and where the full statement can be read. It costs almost nothing and it gives people a place to check back instead of guessing from headlines.",
+          "timestampMs": 208800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796751193-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw in that is that a changelog note is the kind of thing that gets written, published, and then quietly deleted once the investigation is over. It also leaves out the customer who never reads a changelog and only knows what they hear secondhand, which means the thing that would have been most useful to them is the thing least likely to reach them.",
+          "timestampMs": 229150,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796751193-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line from Glasgow, Scotland. Ellis, tell us what you can personally confirm. You do not need to be an expert here, and I want to know what is in your day.",
+          "timestampMs": 256700,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796751193-12",
+          "speakerId": "caller-1796751193",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I work with CI systems at a small company in Glasgow, and what I can personally confirm is that we have not had a security incident and we do not know anyone who has. What I could verify is that HashiCorp's statement is on our front page, and I have not been able to find out what specifically the activity was.",
+          "timestampMs": 273050,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796751193-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail and it is worth taking seriously. It tells us the public version of this story is doing something specific to people like Ellis: it confirms that a notice exists without telling them whether they are in it, and it leaves the important part unanswered.",
+          "timestampMs": 299000,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796751193-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether HashiCorp has told the customers whose builds it could affect, and that matters because the statement we have says nothing about customers at all.",
+          "timestampMs": 320150,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796751193-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Go back to the statement and look for one sentence that tells you what the malicious activity was, what the evidence looks like, and what you would do if a new piece of information arrives. If all three are missing, the honest conclusion is that the story is still open, not that it is being handled well.",
+          "timestampMs": 334500,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796751193-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's narrow ruling is this: keep the fact that the investigation is ongoing and that HashiCorp has said it will update its assessment, and do not promote any claim that a product has been compromised or that a customer was affected.",
+          "timestampMs": 361650,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796751193-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "So what do you actually do next? Go read the statement once more, and if you are on a team that builds with HashiCorp, check your own release notes and your own access before you decide that nothing has changed.",
+          "timestampMs": 380000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796751193-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, talking about a HashiCorp security update and what it does and does not prove. The next hour starts when the clock turns.",
+          "timestampMs": 397550,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "Receipt 1: On December 5, 2026, HashiCorp identified potentially malicious activity involving our continuous integration (CI) systems.",
+        "Receipt 2: We recognize the importance of the security and integrity of HashiCorp products and the trust our customers and community place in us..",
+        "Receipt 3: Based on our investigation to date, we have not identified evidence that published community or enterprise releases of HashiCorp products have been compromised.",
+        "Receipt 4: Our investigation and validation activities remain ongoing, and we will update this assessment as additional information becomes available..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Security Update Regarding HashiCorp CI Systems",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796751193",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Security Update Regarding HashiCorp CI Systems",
+          "take": "I work with CI systems at a small company in Glasgow, and what I can personally confirm is that we have not had a security incident and we do not know anyone who has. What I could verify is that HashiCorp's statement is on our front page, and I have not been able to find out what specifically the activity was.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T17:33:13.427256+00:00"
+    },
+    {
+      "id": "show-live-llm-1796762814",
+      "stationId": "station-hn-live",
+      "topic": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "title": "A Lecture Title Does the Heavy Lifting",
+      "episodeNumber": 1114,
+      "description": "A look at what a famous name and a short title can do before anyone reads the work.",
+      "durationMs": 302450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796762814-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera. Devon is with me, and we are talking about Donald Knuth giving his Christmas lecture, titled Claude and The Art of Computer Programming. The question we will fight over: does this lecture make Knuth look like a prophet about AI, or does it show how old the whole question already is?",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796762814-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that nobody is claiming Knuth predicted anything. The story says he gave a lecture, gives its title, and then says people have been thinking about Knuth for years. That is a description of an event, not a forecast.",
+          "timestampMs": 25950,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796762814-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But how does a lecture title do work if the lecture is not the point? You tell me the mechanism. What audience walks away believing something they did not believe before? What evidence would move them, and where would you expect to see that evidence?",
+          "timestampMs": 44300,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796762814-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the church. A Laotian refugee gets an outfit, sponsors him, and Knuth wears it. His wife once overheard him describing it as the one that makes him look like computer programming's high priest. That is a private joke, told in a kitchen, and it does more work than the lecture title.",
+          "timestampMs": 63850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796762814-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly word for word: \"Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled 'Claude and The Art of Computer Programming.'\" It proves a lecture happened, with a title. It does not prove the lecture said anything about Claude, and it does not prove anyone believed it.",
+          "timestampMs": 86200,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796762814-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true for the people inside it, then the title is the whole product. A person who does not read the lecture can still join the conversation, and the conversation becomes about a name, not a method.",
+          "timestampMs": 110950,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796762814-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that Knuth endorsed Claude. The receipts never say he did. And they must not conclude that the lecture contains a plan, because the story gives us no content from inside the room.",
+          "timestampMs": 128100,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796762814-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the one who reads the title and then treats the name as an endorsement. That person is not in a room, not in Leeds, not in front of a camera, and they will still be deciding what this means.",
+          "timestampMs": 144850,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796762814-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would start a small thing tomorrow: when you see a headline with a name and a title, ask what the title is doing. If the name is doing more work than the title, write it down. That is it.",
+          "timestampMs": 166000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796762814-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That habit breaks the moment the name is someone you trust. Trust skips the step, and then the title is just a label, which is exactly the failure mode we are arguing about.",
+          "timestampMs": 183550,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796762814-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a phone line open. Priya, calling from Leeds, England. Priya, you said you live with this story and you are not an expert. What can you personally confirm?",
+          "timestampMs": 198300,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796762814-12",
+          "speakerId": "caller-1796762814",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I live in Leeds, and I saw the headline. I did not read the lecture, but I can confirm that the name is the first thing people in my street ask about, before they ask about the lecture itself.",
+          "timestampMs": 211850,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796762814-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour. It means the title is doing work in a real place, which is the part the receipts do not say out loud.",
+          "timestampMs": 229000,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796762814-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked: who is paying for the attention this name collects? That matters because a name that gathers attention is a resource, and the receipts do not tell us who is buying it.",
+          "timestampMs": 240950,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796762814-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Take the headline. Remove the name. If the story still makes sense, the name is decoration. If it collapses, the name is the claim, and you should not treat that as a forecast.",
+          "timestampMs": 256100,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796762814-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the lecture as an event, and do not promote the name as a prophecy of Claude.",
+          "timestampMs": 273650,
+          "durationMs": 7700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796762814-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go and read the lecture if it exists, and tell us what it says, because a title is not evidence.",
+          "timestampMs": 282000,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796762814-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey and Devon on Donald Knuth's lecture and the title around it. The next hour starts when the clock turns.",
+          "timestampMs": 291550,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "Receipt 1: Donald Knuth , the gnomic craftsman of the Art of Programming , gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming” .",
+        "Receipt 2: Knuth smiled in that Christmas outfit of his, the one he&#x27;d been given by a Laotian refugee sponsored by his church, the one (his wife once overheard) that makes him look like computer programming&#x27;s high priest.",
+        "Receipt 3: Donald Knuth, Near The End — LessWrong x LESSWRONG LW Login Frontpage 2026 Top Fifty: 13 % 182 Donald Knuth, Near The End by hiblick 4th Dec 2026 5 min read 10 182 Cross-posted from Oblomovka .",
+        "Receipt 4: I was left wondering how the lecture ends, which is how everyone in computer science has been thinking about Knuth for years.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796762814",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "take": "I live in Leeds, and I saw the headline. I did not read the lecture, but I can confirm that the name is the first thing people in my street ask about, before they ask about the lecture itself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T20:46:54.959709+00:00"
+    },
+    {
+      "id": "show-live-llm-1796763081",
+      "stationId": "station-hn-live",
+      "topic": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "title": "A Standing Scan, Pushed as Law",
+      "episodeNumber": 1381,
+      "description": "The desk unpacks the EU's Chat Control push, the 2023 legal finding, and what a listener can verify themselves.",
+      "durationMs": 384850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796763081-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera, with Devon Cross on the desk. The subject is simple: the EU is trying to make a tool called Chat Control permanent law, and that tool scans private communications at scale. The question we will argue all hour is this: is that a scandal about surveillance, or a story about process?",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796763081-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross: the honest reading is narrower than the headline. The claim is that a mechanism for mass-scanning citizens' private communications is being pushed for permanent law, and that a 2023 Council Legal Service analysis already called orders aimed at all users of a service indiscriminate surveillance. That is the claim. It is not proof that scanning has happened.",
+          "timestampMs": 25550,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796763081-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism on the table. Who runs the scan? Which service is scanned, and on what evidence does a scan happen? If it is aimed at every user of a service, who decides that a user is relevant? Until someone answers those, the story is about direction of travel, not about a database that exists.",
+          "timestampMs": 50700,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796763081-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person in Dublin in 2023. The Council's own legal team looked at orders aimed at all users of a service and concluded those would amount to indiscriminate surveillance. The ordinary moment is the same one now: someone opens a chat, and the system is designed to look at it as part of a mass scan. The receipts don't tell us whose phone that was.",
+          "timestampMs": 75050,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796763081-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens' private communications, permanently signed into law.\" That proves intent and a description of the tool. It does not prove a scan has run, that a list exists, or who has access to it.",
+          "timestampMs": 103000,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796763081-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the change is not that one person gets watched. It is that the scanning becomes available to national delegations and to whoever asks, under a permanent rule. The consequence is a standing capability, and the ordinary person is the one who has to answer to it later.",
+          "timestampMs": 123750,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796763081-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that Chat Control is signed into law. Do not conclude that a scan has been run. The receipts describe a push and a briefing to national delegations. They do not describe a system in operation, a count of messages, or a name attached to a result.",
+          "timestampMs": 145700,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796763081-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the user of a service who is scanned as part of an all-users order. They are not the minister who signed it. They are the person whose private messages are treated as a searchable population, and they get no say in the scan.",
+          "timestampMs": 166850,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796763081-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is a small thing I would ship: publish the legal test the Council's own team used, as a short public document, with the 2023 conclusion attached, so anyone can see what \"indiscriminate\" was meant to cover.",
+          "timestampMs": 187600,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796763081-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that the document describes a test, not a control. If the test exists but the scan still runs under a general all-users order, publishing the test changes the argument without changing who gets scanned. It also assumes the reader can read a legal analysis, which most people cannot.",
+          "timestampMs": 203950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796763081-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a line from Wen, calling from Vancouver, Canada. Wen has lived with this story, is not an expert, and wants to know what they can personally confirm. Wen, what have you seen for yourself?",
+          "timestampMs": 225900,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796763081-12",
+          "speakerId": "caller-1796763081",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I don't know any of the names or the legal details, but I use the same messaging apps every day, and I know that when something changes like this, it usually shows up first as the app asking for permissions or showing new terms I don't understand. That's the only thing I can actually confirm.",
+          "timestampMs": 241850,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796763081-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour because it points us at the surface, not the mechanism. You can confirm a prompt or a term; you cannot confirm a scan from the outside. I'll take it seriously as a lived detail, but I won't treat it as evidence that Chat Control is operating.",
+          "timestampMs": 265400,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796763081-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: what happens to the people who are scanned as part of an all-users order, and who do they tell? It matters because the story is about a tool, but the real consequence lands on the person who has no way to find out.",
+          "timestampMs": 286950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796763081-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Look for the 2023 Council Legal Service analysis and read the conclusion about orders aimed at all users of a service. If you can find that document and see whether it was cited in the briefing to national delegations, you will know whether the process is being handled honestly.",
+          "timestampMs": 308900,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796763081-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that Brussels is pushing to make Chat Control permanent law, and keep the 2023 finding about indiscriminate surveillance. Do not promote any claim about a working system, a count of messages, or a named person being caught in the scan.",
+          "timestampMs": 333250,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796763081-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete action is simple: find the Council's legal analysis on indiscriminate surveillance, read the sentence about all users of a service, and check whether it appears in the briefing material. That is the whole task.",
+          "timestampMs": 352000,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796763081-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour from Casey Rivera and Devon Cross on Hacker News Live. The subject is the EU's push to make Chat Control permanent law and the mass-scan tool behind it. The next hour starts when the clock turns.",
+          "timestampMs": 368350,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "Receipt 1: The EU is sneaking mass surveillance through the backdoor Subscribe Sign in The EU is sneaking mass surveillance through the backdoor Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citi",
+        "Receipt 2: Indeed, in 2023 the Council’s own Legal Service analysis concluded that detection orders aimed at all users of a service would amount to indiscriminate surveillance.",
+        "Receipt 3: But now, according to a recent briefing circulated to national delegations by the Irish presidency of the EU Council, the EU seems set on making Chat Control permanent — and potentially even more intrusive.",
+        "Receipt 4: And yet the real powerbrokers in Brussels — the Commission and the Council — remain undeterred in their goal of getting Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The EU is sneaking Chat Control mass surveillance through the backdoor",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796763081",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+          "take": "I don't know any of the names or the legal details, but I use the same messaging apps every day, and I know that when something changes like this, it usually shows up first as the app asking for permissions or showing new terms I don't understand. That's the only thing I can actually confirm.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T20:51:21.107979+00:00"
     }
   ]
 }
