@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-08T08:35:12.677360+00:00",
+  "mintedAt": "2026-12-08T11:30:27.549222+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796686203",
-      "stationId": "station-hn-live",
-      "topic": "Materia-UI: A Final Fantasy VII UI component library",
-      "title": "A Final Fantasy UI for React",
-      "episodeNumber": 1003,
-      "description": "What a Final Fantasy VII-themed React library actually promises, and what listeners should look for before copying it.",
-      "durationMs": 318850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796686203-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I'm Casey Rivera, and this is Devon Cross. We are opening the hour on a React component library named Materia-UI, built around the look of Final Fantasy VII. The question we will argue about is whether this is useful software or a costume.",
-          "timestampMs": 0,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796686203-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest reading is that this is a theme with a licence. Somebody has gathered interface parts that imitate Final Fantasy VII and wrapped them in React. The claim is about appearance, not about how the application underneath works.",
-          "timestampMs": 20750,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796686203-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That reading is comfortable, so let me ask for the mechanism. How does a component library help someone build a game interface, and who is the person buying that help? What evidence would show it actually works?",
-          "timestampMs": 37900,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796686203-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the page itself: a repository named materia-ui, with the line under it reading Final Fantasy VII UI Library for React. That is the whole setting. One page, one description, and a person who has to decide whether to copy it.",
-          "timestampMs": 54250,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796686203-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, read almost as written: materia-ui · Final Fantasy VII UI Library for React. It proves there is a project with that name and that description. It does not prove that anyone tested it, that it works, or that anyone uses it.",
-          "timestampMs": 72200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796686203-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the person inside the story is a maintainer or contributor who has decided to build and maintain a themed library. That means there is work behind the name, whether or not the work is finished.",
-          "timestampMs": 91350,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796686203-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that the library is complete, secure, or compatible with anything. The description says what it looks like. It says nothing about versions, tests, or support.",
-          "timestampMs": 108500,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796686203-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who lives with the outcome is whoever maintains this repository after we stop talking about it. If nobody else picks that up, the theme outlives the project, or the project outlives the theme, and the maintainer carries the bill either way.",
-          "timestampMs": 122450,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796686203-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One small thing I would ship tomorrow is a plain compatibility note on the repository page: which React version it targets and which browser it runs in. It costs a paragraph and it tells someone whether their app can use it at all.",
-          "timestampMs": 141200,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796686203-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note breaks the moment the library changes its React target without updating the note. And it leaves out the person on the other end: if they are using a different React version or a different build system, the note still doesn't tell them what they need.",
-          "timestampMs": 159950,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796686203-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ellis, calling from Glasgow in Scotland. You have been living with this story. Tell us the one thing about it you can personally confirm, and tell us the one thing you cannot.",
-          "timestampMs": 180300,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796686203-12",
-          "speakerId": "caller-1796686203",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I don't write React, so I can't say whether the library is any good. I can confirm I saw the page with that exact description and I could tell you the name is spelled materia-ui.",
-          "timestampMs": 194650,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796686203-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters more than it sounds, because it tells us what a non-expert can actually do with a story like this: read the name, read the description, and check the spelling. It also tells us what the story has not given us, because Ellis cannot speak to whether the components work.",
-          "timestampMs": 210200,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796686203-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked is who paid for this, and that matters because a themed library only survives if somebody is maintaining it. Without a maintainer, the theme becomes a snapshot rather than software.",
-          "timestampMs": 232550,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796686203-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: go to the repository, look at the description, then look for a React version, a test count, or a date on the last change. If you find none of those three, treat the library as a theme rather than as a tool.",
-          "timestampMs": 248100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796686203-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the name, Materia-UI, and the fact that it is Final Fantasy VII themed. Do not promote it as a working library until you have seen evidence of tests, versions, and an active maintainer.",
-          "timestampMs": 269250,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796686203-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete action is not homework. Open the repository page, read the description, and decide whether the theme is worth copying. Then tell us on air what you found and whether the page showed you tests, versions, or a maintainer.",
-          "timestampMs": 284400,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796686203-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, on a React component library called Materia-UI. The next hour starts when the clock turns, and we will be here to check what you found.",
-          "timestampMs": 302350,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.materia-ui.com/",
-        "Receipt 1: materia-ui · Final Fantasy VII UI Library for React",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Materia-UI: A Final Fantasy VII UI component library",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.materia-ui.com/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796686203",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Materia-UI: A Final Fantasy VII UI component library",
-          "take": "I don't write React, so I can't say whether the library is any good. I can confirm I saw the page with that exact description and I could tell you the name is spelled materia-ui.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T23:30:03.149950+00:00"
-    },
-    {
-      "id": "show-live-llm-1796686266",
-      "stationId": "station-hn-live",
-      "topic": "Thank You HN: Six Years of Mathematics",
-      "title": "Six Years, One Comment, No Receipts",
-      "episodeNumber": 1066,
-      "description": "A Hacker News post thanks the site for a six-year mathematics degree, and the desk asks what the story actually shows.",
-      "durationMs": 343650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796686266-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross, and we are talking about a Hacker News post where someone says a comment on this site made them sign up for a mathematics degree. The desk is arguing one question: is a single comment enough to explain a six-year change in someone's life, or is that story being dressed up as proof?",
-          "timestampMs": 0,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796686266-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is a thank-you note with a number attached. The person is saying a comment led them to sign up, and then they spent six years on it. The claim is about the start, not a model of how it works.",
-          "timestampMs": 26750,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796686266-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "So what is the mechanism you are actually asking for? Who reads a comment on Hacker News, what made them sign up, and what evidence would show that chain? One comment is a starting point, but it is not a mechanism.",
-          "timestampMs": 47100,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796686266-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one person in one room, with a laptop. They read a comment. They sign up for a mathematics degree. That is the whole scene in the post, and it is an ordinary moment: someone deciding that a hobby is going to take six years.",
-          "timestampMs": 65050,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796686266-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The post is titled Thank You HN: Six Years of Mathematics, it has 531 points, 72 comments, and was posted by susam four hours ago. It proves a person named Susam is thanking Hacker News for a six-year mathematics project. It does not prove that the comment was the only reason, and it does not tell us what the six years were actually about.",
-          "timestampMs": 84600,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796686266-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the person has a BS in pure mathematics and is living with the consequences of that degree. That means work, study, and a body of knowledge that did not come from one comment. It means the decision is now expensive, and the comment is just the entry point.",
-          "timestampMs": 111750,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796686266-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove that Hacker News produced a mathematician, or that the mathematics was a good fit. It does not prove that the six years were the right length. And it definitely does not prove that a comment on a news site is a reliable way to choose a career.",
-          "timestampMs": 134100,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796686266-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is Susam. The comment is gone, the points are gone, the thread is not going to change anything. What stays is the degree, the six years, and whatever Susam does with that now.",
-          "timestampMs": 156050,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796686266-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small blog post where someone writes down exactly when they signed up, what they studied, and what they did with it afterward. Small enough to start tomorrow, because it turns a thank-you note into a record you can actually check.",
-          "timestampMs": 174400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796686266-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That breaks the moment someone writes only the start and nothing after. The comment is still the headline, and the six years are still invisible. It also leaves out the people who read it and decided not to do it, which is most of them.",
-          "timestampMs": 193550,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796686266-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line: Nadia, calling from Cairo, Egypt. Nadia, you said you live with this story. What can you personally confirm about the post?",
-          "timestampMs": 213100,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796686266-12",
-          "speakerId": "caller-1796686266",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I saw the post and I read the part where he says he signed up because of a comment. I could verify that the post is here and that he says six years, but I do not know how long he actually studied or what he did with the degree.",
-          "timestampMs": 225850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796686266-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is worth taking seriously. You can check the post exists and the six-year claim, which means the story is at least partly real. It also means the details after the sign-up are not available to you, and you should not treat the post as a full account of his life.",
-          "timestampMs": 247400,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796686266-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: what happened in those six years, and was the mathematics worth it? It matters because the post makes the beginning look like the whole story.",
-          "timestampMs": 269350,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796686266-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Find the post, read the link to the blog, and check whether the blog actually describes what was studied. If it does, the post is more useful than it looks. If it does not, it is a thank-you note with a number attached.",
-          "timestampMs": 284100,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796686266-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the sign-up as a personal turning point, and do not promote it as proof that Hacker News creates mathematicians.",
-          "timestampMs": 305650,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796686266-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go look at the link in the post and read the overview of topics he studied. That is the one thing you can do, and it will tell you more than the post itself.",
-          "timestampMs": 315200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796686266-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, talking about a post that thanks Hacker News for six years of mathematics. The next hour starts when the clock turns.",
-          "timestampMs": 330350,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://news.ycombinator.com/item?id=50798828",
-        "Receipt 1: Thank You HN: Six Years of Mathematics | Hacker News Hacker News new | past | comments | ask | show | jobs | submit login Thank You HN: Six Years of Mathematics 531 points by susam 4 hours ago | past | favorite | 72 comm",
-        "Receipt 2: I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied: https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html Thank you, HN, and in particular @EliR",
-        "Receipt 3: I have a BS in pure mathematics, but I haven&#x27;t done \"real\" math in over 10 years...",
-        "Receipt 4: I had studied some engineering mathematics 17 years earlier, but mathematics wasn&#x27;t the main focus of my studies back then.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Thank You HN: Six Years of Mathematics",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50798828",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796686266",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Thank You HN: Six Years of Mathematics",
-          "take": "I saw the post and I read the part where he says he signed up because of a comment. I could verify that the post is here and that he says six years, but I do not know how long he actually studied or what he did with the degree.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T23:31:06.145071+00:00"
-    },
     {
       "id": "show-live-llm-1796696831",
       "stationId": "station-hn-live",
@@ -1978,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-08T08:35:12.677120+00:00"
+    },
+    {
+      "id": "show-live-llm-1796729349",
+      "stationId": "station-hn-live",
+      "topic": "So all software is free as in money now?",
+      "title": "Free Download, Uneven Promise",
+      "episodeNumber": 1849,
+      "description": "",
+      "durationMs": 312850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796729349-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, where Casey Rivera and Devon Cross argue about the internet at the top of the hour. The story on the table is a claim about money and software, and the question this desk will settle is simple: when a program costs nothing to download, what did you actually buy?",
+          "timestampMs": 0,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796729349-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that the claim is about the price of the binary, not the price of the work behind it. A developer can take aim at a company selling tools and point at open-source copies, but the claim is a marketing move, not an accounting result.",
+          "timestampMs": 23150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796729349-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That feels too comfortable, though. How would this actually work for a person? What does the developer sell, to whom, and what evidence would make you believe the free version is the same product?",
+          "timestampMs": 43900,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796729349-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a contractor walking from skyscraper to skyscraper with a Messenger bag that cost way too much money. The bag was heavy, it hurt his shoulder, and he was carrying all the tools and spare 3.5-inch hard drives he needed to get the job done.",
+          "timestampMs": 59050,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796729349-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "From the story page: \"I was a corporate Mac IT contractor who wandered from skyscraper to skyscraper with my Manhattan Portage Messenger bag that had cost way too much money and hurt my shoulder with all the tools and spare 3.5 in hard drives I had to carry.\" That proves the writer had a real physical job. It does not prove anything about software prices.",
+          "timestampMs": 79000,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796729349-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true, a person who needs the software now can stop paying a licence and start paying for whatever else the product actually required. The consequence is that the seller keeps the price of the underlying work while the buyer keeps the price of the licence.",
+          "timestampMs": 106950,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796729349-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Careful listeners should not conclude that software is now free in the ordinary sense. A free copy is a different artifact with different support, different guarantees, and different ownership, and none of that is measured by the download button.",
+          "timestampMs": 128100,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796729349-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person left holding the outcome is the person who had to buy the tools, the drives, and the training to use the original product in the first place. That is the bill that does not disappear when the download is free.",
+          "timestampMs": 145250,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796729349-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The smallest useful thing would be a plain-language side-by-side: what you get for free, what you lose, and who is accountable when something breaks. It does not need a team, and it can be done tomorrow.",
+          "timestampMs": 163600,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796729349-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That comparison breaks the moment someone cannot read it, cannot compare it, or lives in a place with no reliable internet. The person who benefits most from a free download is not always the person who is free.",
+          "timestampMs": 179550,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796729349-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya, calling from Leeds, England. You are not an expert, so tell us what you can personally confirm, and what you have watched happen in your own life.",
+          "timestampMs": 196300,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796729349-12",
+          "speakerId": "caller-1796729349",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I do not know what open source means, but I have had to buy a replacement for a program that stopped working, and I checked the small print before I paid for it. That is the only part of this that I can verify.",
+          "timestampMs": 209050,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796729349-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a serious detail because it moves the argument off software and onto support. If a program stops working, the person paying is the person who has to live with the change.",
+          "timestampMs": 228200,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796729349-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked whether a free copy is the same product when nobody is required to keep it up to date. That matters because the claim sounds like a promise about the future, but it only describes a present that is uneven.",
+          "timestampMs": 242950,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796729349-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can run this yourself: find something you use, read the small print, and ask whether the free version has the same support, the same updates, and the same person to blame when it fails.",
+          "timestampMs": 261300,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796729349-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the idea that free does not mean the work behind the software is free, and do not promote the idea that the download is the whole product.",
+          "timestampMs": 276850,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796729349-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, look at one program you use daily and check the small print on the version you are actually running.",
+          "timestampMs": 289600,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796729349-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour: Hacker News Live, with Casey Rivera and Devon Cross on the question of whether software is free as in money. The next hour starts when the clock turns.",
+          "timestampMs": 299150,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+        "Receipt 1: about me blogroll RSS Feed So all software is free as in money now?",
+        "Receipt 2: I was a corporate Mac IT contractor who wandered from skyscraper to skyscraper with my Manhattan Portage Messenger bag that had cost way too much money and hurt my shoulder with all the tools and spare 3.5 in hard drives",
+        "Receipt 3: https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/ .",
+        "Receipt 4: You can 3D print software but you cannot really clean-room generate trust.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: So all software is free as in money now?",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796729349",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "So all software is free as in money now?",
+          "take": "I do not know what open source means, but I have had to buy a replacement for a program that stopped working, and I checked the small print before I paid for it. That is the only part of this that I can verify.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T11:29:09.830076+00:00"
+    },
+    {
+      "id": "show-live-llm-1796729427",
+      "stationId": "station-hn-live",
+      "topic": "Ten years ago I asked HN for help",
+      "title": "Ten Years, One Thread, No Answers",
+      "episodeNumber": 1027,
+      "description": "A ten-year-old HN thread and the stranger whose job search the thread did not know.",
+      "durationMs": 330850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796729427-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live. I am Casey Rivera. Devon Cross is with me, and we are talking about a ten-year-old HN thread, a job search that did not go well, and the question we will argue about: does a public forum have a duty to tell a stranger the honest answer?",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796729427-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. The writer asked for help in a thread, got advice that pointed toward experience he did not have, and then posted again six years later to say the search still had not worked. That is a claim about a process, and it is a claim about other people.",
+          "timestampMs": 22350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796729427-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism before I let that stand. How did this actually work? What did the writer do, who was he applying to, and what evidence would prove the forum hurt him? Without those details, the honest answer is that we do not know.",
+          "timestampMs": 45100,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796729427-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Six years down the line, still barely any luck. That is the line I keep coming back to, because it is one person, one sentence, sitting in a thread, looking at a job market that did not open for him.",
+          "timestampMs": 64650,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796729427-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "From the thread: someone in my 2018 thread pointed out that a lot of companies didn't have the bandwidth to train new grads and would rather hire someone with four years of experience. That proves that other people said this. It does not prove that this was true, true for the writer, true everywhere, or true now.",
+          "timestampMs": 82200,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796729427-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the writer is right, then the advice he got was not just wrong, it was wrong for him. He may have spent six years following a road that no one warned him about, and the people who warned him were in a thread he had already decided to trust.",
+          "timestampMs": 106550,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796729427-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that companies never train new graduates. That would be a conclusion about the world that no sentence in this thread supports. The story is about one person, one thread, and one unverified outcome.",
+          "timestampMs": 128100,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796729427-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the one who asked for help. He is the one who applied, who waited, and who decided to come back six years later and say the search was still barely any luck.",
+          "timestampMs": 145250,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796729427-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I could ship something, I would start with a very small one: ask the people who gave the advice what they actually meant. Not a lawyer, not a demand, just a note that says your guidance did not fit what I was trying to do.",
+          "timestampMs": 163600,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796729427-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note hits whoever is reading it, and nobody is reading it. The writer may be long gone, the companies may have changed, and the person who gave the advice has no way to know what happened to him. The practical thing is aimed at the wrong room.",
+          "timestampMs": 183550,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796729427-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Ellis, calling from Glasgow, Scotland. Ellis, you live with this story. What can you personally confirm?",
+          "timestampMs": 204300,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796729427-12",
+          "speakerId": "caller-1796729427",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I did not apply for that job. I am not an expert on job searches. What I can confirm is that my own people warned me that I should not waste six years, and I still ended up in the same place I was in.",
+          "timestampMs": 215050,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796729427-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the shape of the hour. If Ellis can confirm that the warning was given by people in his own community, then the thread is not only about HN. It is about who warns whom, and the answer may not always be the internet.",
+          "timestampMs": 234600,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796729427-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether advice that is wrong for a stranger can be correct for anyone at all. It matters because the writer trusted the thread, and the thread did not know him.",
+          "timestampMs": 254150,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796729427-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Ask one person who gave you advice what they were trying to fix, and ask what they would do differently if they knew the outcome. If you cannot answer both, you had the wrong kind of information.",
+          "timestampMs": 270500,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796729427-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the writer's account of what he was told, and do not promote it as a fact about hiring, about new graduates, or about anyone other than the person who asked for help.",
+          "timestampMs": 289650,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796729427-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Before you go, ask one person in your life to name what they are actually trying to help you with, and tell me what you found out.",
+          "timestampMs": 304400,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796729427-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, the story is a stranger's job search and a thread that did not know him. The next hour starts when the clock turns.",
+          "timestampMs": 316750,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://news.ycombinator.com/item?id=50805617",
+        "Receipt 1: Someone in my 2018 thread pointed out that a lot of companies didn&#x27;t have the bandwidth to train new grads and would rather hire someone with four years of experience.",
+        "Receipt 2: Some of them stayed with me for 10 years.",
+        "Receipt 3: 6 years down the line, still barely any luck.",
+        "Receipt 4: would love to see this comment 5 years from now reply arionmiles 1 hour ago | prev | next [–] .",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Ten years ago I asked HN for help",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796729427",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "Ten years ago I asked HN for help",
+          "take": "I did not apply for that job. I am not an expert on job searches. What I can confirm is that my own people warned me that I should not waste six years, and I still ended up in the same place I was in.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T11:30:27.549186+00:00"
     }
   ]
 }
