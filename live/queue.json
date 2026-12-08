@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-08T02:39:03.932915+00:00",
+  "mintedAt": "2026-12-08T05:34:52.247624+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796665343",
-      "stationId": "station-hn-live",
-      "topic": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "title": "Android 17 in a Browser Tab, No Kernel",
-      "episodeNumber": 1743,
-      "description": "A browser tab, a compiled Linux piece, and a question about what counts as a phone.",
-      "durationMs": 413650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796665343-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera, with Devon Cross at the desk. The subject is simple enough to say out loud: Android 17 running in a browser tab on Linux compiled to WebAssembly, with no kernel. We are going to look at that claim, and the one question this desk will argue is whether the browser tab is the machine or the machine is the browser tab.",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796665343-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, and the honest reading is this: the claim is that a full Android 17 experience can be launched inside a normal web page, without the Linux kernel. That is a real statement about where the code is running, and it is not the same as saying Android has been replaced.",
-          "timestampMs": 29950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796665343-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a fair read, and I want to push on it. If that is true, then somebody has to explain the mechanism, because a browser tab is not a phone and a web page is not a kernel. Tell me how the app gets the screen, how it gets the input, and who is actually watching this work, because that is the evidence that would change the whole conversation.",
-          "timestampMs": 52300,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796665343-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Let me make it concrete. Picture one person in Cairo opening a browser tab, and the Android experience just being there, in that tab, at that moment. Nothing has been installed, nothing has been booted, and the ordinary moment is the one where the tab is open and the thing is running. That is the only place in the receipts where we have a moment.",
-          "timestampMs": 81850,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796665343-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the headline, nearly verbatim: Android 17 running in a browser tab on Linux compiled to WebAssembly, unkernel. What it proves is that the browser tab is the host and that the Linux part has been compiled into WebAssembly. What it does not prove is what is inside the tab, what the user has to give up, or whether this is a working system or a demonstration.",
-          "timestampMs": 109400,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796665343-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, then the people inside the story do not need a device to run Android 17. They need a browser tab, and the consequence is that the whole phone becomes something that can be opened, closed, shared, and moved around. That is a real change in what the thing is, not just a new way to show it.",
-          "timestampMs": 138150,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796665343-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that this is Android running on a normal phone, or that the browser tab is now the system. What we have is a headline about a browser tab and a compiled Linux piece. It does not tell us about the user's experience, the reliability, or what happens when the tab is closed.",
-          "timestampMs": 164100,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796665343-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the person who opens that tab. Not a reviewer, not a launch blog, not a person who will write a review in a week, but the person who has to use it when the connection drops or the tab stops being the right place to be.",
-          "timestampMs": 188850,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796665343-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one narrow thing: a small page that says, in plain words, what this thing is and what it is not. It could be one sentence, it could go in the tab, and it could start tomorrow. The point is to put the honest description in the same place as the demo.",
-          "timestampMs": 212400,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796665343-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that is that a sentence on a page is not protection. If the page is shared without the sentence, the person opening the tab still gets the demo and no context. And if the tab is closed, the sentence disappears with it, along with the explanation.",
-          "timestampMs": 235550,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796665343-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone now. This is Nadia, calling from Cairo, Egypt. Nadia, you live with this story, you are not an expert, and I want to know what you can personally confirm.",
-          "timestampMs": 256700,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796665343-12",
-          "speakerId": "caller-1796665343",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I am in Cairo and I heard about this on the internet. I have not tried it, and I do not know how it works, but I can say what I would check if I did: I would open a browser and see whether it actually runs, and I would look at what happens when I close the page.",
-          "timestampMs": 272250,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796665343-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a detail worth taking seriously. Nadia is telling us the thing we would all say first, which is to open it and see. That changes the hour, because it means the first test is not a technical test, it is a personal one, and the story has to be judged on whether that test works.",
-          "timestampMs": 297400,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796665343-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: is the browser tab the machine, or is it just the window? That matters because if it is only the window, then the thing is still a phone that happens to be running in a page, and if it is the machine, then the whole category of what we call a phone has changed.",
-          "timestampMs": 321750,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796665343-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Open the page, watch what happens when you close the tab, and tell me whether the thing is still there, still working, or gone. That is the honest test, and it does not require you to know anything about WebAssembly or a kernel.",
-          "timestampMs": 346500,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796665343-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the claim that Android 17 is running in a browser tab on Linux compiled to WebAssembly, and do not promote it as a phone, a system, or a replacement for the kernel.",
-          "timestampMs": 368450,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796665343-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: open the page, close the tab, and tell us whether the experience is still running. That is the whole test, and it does not take long.",
-          "timestampMs": 385200,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796665343-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on the subject of Android 17 in a browser tab on Linux compiled to WebAssembly. The next hour starts when the clock turns.",
-          "timestampMs": 399150,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://wasmdroid.dev/",
-        "Receipt 1: Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://wasmdroid.dev/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796665343",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-          "take": "I am in Cairo and I heard about this on the internet. I have not tried it, and I do not know how it works, but I can say what I would check if I did: I would open a browser and see whether it actually runs, and I would look at what happens when I close the page.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T17:42:23.902254+00:00"
-    },
-    {
-      "id": "show-live-llm-1796665452",
-      "stationId": "station-hn-live",
-      "topic": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "title": "The Math Behind AI Is Not About AI",
-      "episodeNumber": 1852,
-      "description": "A morning argument about a faster integer multiplication routine, what it does not prove, and the test a listener can run at home.",
-      "durationMs": 406050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796665452-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, where we take the developer chatter off the ticker and talk about it out loud. Today the subject is a piece of math about multiplying integers, and the question we will argue about is simple: when the headline promises a faster algorithm, does that actually change the machine, or does it just change the paper?",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796665452-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that this is a paper about a multiplication routine for integers, not a story about artificial intelligence. The headline leans on the word AI because the author is working in a field where people already use that word, but the receipts say the real comparison is against the schoolbook method that students have used for hundreds of years.",
-          "timestampMs": 25550,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796665452-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "And that is exactly where I want to push back, because \"faster\" is not a feeling. If the claim is real, we should be able to ask how the digits get converted into a point-by-point form, who is running this on what hardware, and what evidence shows the speed actually holds up when the numbers get large enough to matter.",
-          "timestampMs": 51900,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796665452-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a hardware engineer at three in the morning, staring at a multiplication kernel that used to take the same quadratic time as the method taught in a classroom. That is the ordinary moment this story is about: not a keynote, not a benchmark chart, but a specific routine that has to keep multiplying correctly while the machine around it tries to get faster.",
-          "timestampMs": 77450,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796665452-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The story page says: \"What AI math is like: a look into the sub-n-log-n multiplication algorithm,\" dated 2026 Dec 07. That proves the headline, the date, and that this is a posted piece about the subject. It does not prove a benchmark, a hardware result, or anything about how a real system is affected.",
-          "timestampMs": 104600,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796665452-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim is true, the change for people inside this story is that the classic routine can be replaced with one that uses less time as the number of digits grows, and that replacement has to survive the inverse transform, the carry handling, and every run where someone is multiplying real data under real pressure.",
-          "timestampMs": 127750,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796665452-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that the machine is now faster, that this is the universal answer, or that the headline is a warning about artificial intelligence. The receipts give us the schoolbook method, the classic method, and a conversion with carries, but no measured result, no hardware, and no statement that it beats anything in production.",
-          "timestampMs": 151700,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796665452-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the engineer who ships the multiplication routine, because they are the one who has to decide whether the new algorithm is worth the extra complexity, the extra memory, and the risk that someone still has to debug a wrong answer at 3 a.m.",
-          "timestampMs": 176450,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796665452-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I would ship tomorrow is a small side-by-side benchmark for the exact sizes your code actually multiplies, measured on the machine your code runs on, with the same inputs both times, so you know whether the sub-n-log-n routine is doing something or just doing something different.",
-          "timestampMs": 199600,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796665452-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That benchmark has a hole in it, because it only tells you about the sizes and the hardware you chose, and it says nothing about the cases you have not written yet. If the story is real, the routine has to survive the carry handling and the inverse transform on inputs nobody in your test set has ever seen.",
-          "timestampMs": 220750,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796665452-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have Wen on the line, calling from Vancouver, Canada, who has lived with this story rather than read about it. Wen, what can you personally confirm about the multiplication you use, or the system that runs it, that the story has not shown us?",
-          "timestampMs": 245900,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796665452-12",
-          "speakerId": "caller-1796665452",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I don't have the story open right now, so I can only tell you what I have seen at work: our numbers are small, they are not the kind of thing that makes a benchmark interesting, and if I tried to change the multiplication routine I would need to prove it gives the same answer on every number I have ever used.",
-          "timestampMs": 265450,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796665452-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it points at the real test: the algorithm has to be correct on ordinary, small, unglamorous inputs, and that is a test you can run yourself without any expensive hardware or any claim about artificial intelligence.",
-          "timestampMs": 291800,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796665452-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the extra complexity of the conversion is worth it for inputs where the schoolbook method is fast enough, and that matters because the whole argument depends on the sizes and the machine, which the story does not tell us.",
-          "timestampMs": 310150,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796665452-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: multiply the same pair of numbers with both methods, check that the answers are identical, and only then look at how long each one took on the machine you actually use. If the new method does not win on your real inputs, that is a useful answer, and it is an answer the story has not given us.",
-          "timestampMs": 330500,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796665452-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the idea that a better routine may exist, but do not promote the claim that the machine is faster, because the receipts show the math and the conversion, and they do not show the benchmark.",
-          "timestampMs": 358050,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796665452-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is one thing: go find the multiplication routine in the code you use, run the same numbers through both methods, and record whether the answers match and whether one of them is faster on your actual machine.",
-          "timestampMs": 374000,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796665452-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, where we took a story about a sub-n-log-n multiplication algorithm apart without pretending it was a story about artificial intelligence, and the next hour starts when the clock turns.",
-          "timestampMs": 391550,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "Receipt 1: What AI math is like: a look into the sub-n-log-n multiplication algorithm 2026 Dec 07 See all posts .",
-        "Receipt 2: Sub n-log-n multiplication, at a high level To understand sub-n-log-n multiplication, we need to first understand the \"classic\", quite elegant, \\(O(n * log(n)^{1+\\epsilon})\\) algorithm for multiplying two integers.",
-        "Receipt 3: This reversibly converts the digits into a form in which multiplication can be done point-by-point, with no cross-terms Multiply point-by-point Inverse-FFT the values back Read the new digits off, applying carries The al",
-        "Receipt 4: For hundreds of years, we have had the \\(O(n^2)\\) \"schoolbook\" multiplication algorithm.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796665452",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "take": "I don't have the story open right now, so I can only tell you what I have seen at work: our numbers are small, they are not the kind of thing that makes a benchmark interesting, and if I tried to change the multiplication routine I would need to prove it gives the same answer on every number I have ever used.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-07T17:44:12.921172+00:00"
-    },
     {
       "id": "show-live-llm-1796676809",
       "stationId": "station-hn-live",
@@ -1977,6 +1484,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-08T02:39:03.932646+00:00"
+    },
+    {
+      "id": "show-live-llm-1796707613",
+      "stationId": "station-hn-live",
+      "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "title": "Three Kilometres, No Cell Tower",
+      "episodeNumber": 1713,
+      "description": "A family's alpine hut has no internet, so one family member builds a short LoRa link to a nearby house and asks what that really proves.",
+      "durationMs": 366050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796707613-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera. Devon Cross is with me, and we're talking about a small hut in the Austrian Alps that has no internet connection and runs on something else entirely. Here is the one thing we are going to argue about: is this a real fix for a real place, or is it a neat little demonstration that only works because the people who built it are standing next to it.",
+          "timestampMs": 0,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796707613-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What is actually being claimed is that a radio module and a tiny computer can carry data across a few kilometres when the cable and the cell tower are gone. That is a genuine capability, and it is not a claim about internet access in general.",
+          "timestampMs": 32350,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796707613-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want the mechanism spelled out, not the mood. So tell me: which device sends, which one receives, how does the data get from the hut to the dashboard, and on what evidence do we know this has actually been done in the field rather than on a bench.",
+          "timestampMs": 52300,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796707613-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the hut itself. There is a small hut in the Austrian Alps, and there is a family house nearby, and in a straight line they are about three kilometres apart. That distance is the whole story, and it is also the whole limit.",
+          "timestampMs": 73450,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796707613-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, almost word for word: my family owns a small hut in the Austrian Alps that has no internet connection and is powered only by... That sentence proves a specific condition: the hut has no internet. What it does not prove is how far the family is willing to walk, or whether the hut is ever in range of anything.",
+          "timestampMs": 92600,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796707613-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story get a way to report something from the hut without relying on a connection that does not exist. That is a real change in what they can do, and it is not a substitute for having a connection at all.",
+          "timestampMs": 119350,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796707613-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We must not conclude that this is a solution for remote communities, or for anyone who needs to be online. This is a link between a hut and a house that is already close. It is not a claim that LoRa reaches anything.",
+          "timestampMs": 140500,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796707613-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the family who owns the hut. If the link fails, they have the same problem they had before, and they will have to find out whether the failure is the radio or the weather.",
+          "timestampMs": 159250,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796707613-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would start small and practical: put a second radio on the same line and check whether it still gets a message when the first one does not. That is a small thing you can do tomorrow, and it tells you something real about the link.",
+          "timestampMs": 178400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796707613-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw is that a second radio on the same line tells you nothing about the conditions at the far end, or about who is on the other side. It can confirm the link is alive and it cannot confirm that the message actually arrived where it was meant to go.",
+          "timestampMs": 198350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796707613-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ruth is calling us from Nairobi, Kenya. Ruth, you have lived with something like this somewhere, or you are worried about someone who has. What can you personally confirm?",
+          "timestampMs": 220300,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796707613-12",
+          "speakerId": "caller-1796707613",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I live in Nairobi and I have never owned a hut in the mountains, but I know what it means when the signal drops in a place where the roads stop. I can confirm that a message can be sent and then not arrive, and that I do not always know which one happened.",
+          "timestampMs": 233450,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796707613-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail is serious and it changes the hour. If the failure is on the receiving side, then a second radio on the sending side will not help, and the whole story depends on a link that nobody has tested in the conditions Ruth is describing.",
+          "timestampMs": 256600,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796707613-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: what happens to the data once it reaches the broker? We are told it goes to an MQTT broker for a dashboard, and we have not been told what that dashboard is for, who looks at it, or what it does with the information.",
+          "timestampMs": 276550,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796707613-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Find a place where you know the connection is unreliable, send a message from there, and then ask someone at the far end whether they received it. If nobody asks that question, the message has not been handled honestly.",
+          "timestampMs": 298500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796707613-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that a small radio link can carry data over a short distance without a connection. Do not promote it as a solution for anyone who needs to be online, because the story never says anything about anything further away.",
+          "timestampMs": 318850,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796707613-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, do one concrete thing: check whether the device in your story can be tested at the far end, or whether it only works when someone is standing next to it.",
+          "timestampMs": 337200,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796707613-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross, on a small hut in the Austrian Alps, a LoRa link, and the distance between two buildings. The next hour starts when the clock turns.",
+          "timestampMs": 351150,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+        "Receipt 1: No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | Jakob Maier Jakob Maier Home Articles Projects Contact Home Articles Projects Contact Dec 6, 2026 No Internet, No Problem: LoRa for an Off-Grid Alpine Hut electr",
+        "Receipt 2: I chose the EBYTE E32 868 MHz module, which allows communication at a range of up to about 3 km according to the manufacturer.",
+        "Receipt 3: Luckily, my parents&rsquo; house is only around 3 km from the hut in a straight line..",
+        "Receipt 4: Combined with an ESP32-C3 Super Mini and a small OLED display, it gives me a system that can communicate over several kilometers and send data to an MQTT broker for use in a dashboard..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796707613",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+          "take": "I live in Nairobi and I have never owned a hut in the mountains, but I know what it means when the signal drops in a place where the roads stop. I can confirm that a message can be sent and then not arrive, and that I do not always know which one happened.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T05:26:53.624264+00:00"
+    },
+    {
+      "id": "show-live-llm-1796708092",
+      "stationId": "station-hn-live",
+      "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "title": "Open Weights, Closed Evidence",
+      "episodeNumber": 1292,
+      "description": "A speech recognition model is offered as open and accurate, and the desk asks what a listener can actually check about either claim.",
+      "durationMs": 438850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796708092-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is on the line with me, and we are talking about Cohere's new Transcribe 2, which calls itself an open-weight speech recognition model. The question we will argue about all hour: does \"open weight\" mean usable, or does it mean impressive on paper?",
+          "timestampMs": 0,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796708092-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross takes the strongest honest reading first: this is a claim about a model that has been trained on speech and released with its weights, not a claim that it beats a closed model in a real room. The page says it is more accurate and more nuanced than what it replaces. That is the whole argument in one line, and the evidence for it is not in the text we were given.",
+          "timestampMs": 23550,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796708092-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too easy to accept. If the weights are open, then someone can download them and run them, so where is the mechanism? For whom is this model built, and on what evidence are we supposed to believe the accuracy claim? I want a concrete answer to those three questions before we let anyone call in.",
+          "timestampMs": 54700,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796708092-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the concrete scene: a person sits at a desk with a microphone, or maybe just a phone, and the software listens to a sentence, turns it into text, and hands it to a system that was built to act on that text. The ordinary moment is the sentence being wrong in a way nobody noticed until the person had to repeat it. That is where the accuracy claim lives or dies.",
+          "timestampMs": 79050,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796708092-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Reading the top of the page for you, nearly word for word: \"Transcribe 2 is here: the most accurate open-weight speech recognition model.\" What it proves is that Cohere has chosen to make this claim in public. What it does not prove is that anyone outside the company tested it, compared it against a specific competitor, or published a number we can check.",
+          "timestampMs": 109800,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796708092-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story can put speech recognition on a machine they already own, without paying a per-minute fee or sending audio somewhere else. That has consequences for cost, for privacy, and for what a small business can automate. It does not mean the model is good at every job yet, and it does not mean a company has already decided to build on it.",
+          "timestampMs": 136550,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796708092-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that this model is the best tool available, or that it beats Whisper. The page says \"open-weight,\" and it says \"more accurate,\" but it never names the comparison, the benchmark, or the environment. Anyone who hears \"open weight\" and immediately says \"better than the paid stuff\" is reading a slogan, not a receipt.",
+          "timestampMs": 166100,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796708092-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the person running the transcription system in production, the one whose call center or support queue depends on getting the sentence right. They do not get to admire the model. They get a wrong sentence in front of a customer, and then they have to decide whether to fix it or let it through.",
+          "timestampMs": 191250,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796708092-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is a narrow, practical thing I would ship first: a public accuracy table with the model name, the language, the recording condition, and the score, so someone can run the same test and see where it lands. Small, boring, and it would let a real decision get made. It costs almost nothing to publish.",
+          "timestampMs": 218400,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796708092-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the flaw in that idea: a table only helps the people who can afford to run the test. The person who needs the tool most often is the one with the oldest laptop and the least time to compare results. Publishing the table does not make it usable for them, and it does not answer whether the model works on their audio.",
+          "timestampMs": 241950,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796708092-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone line now. Jordan is calling from Toronto, Canada, and Jordan lives with this story in a way most people do not. Jordan, what can you personally confirm about speech recognition that we have not been given?",
+          "timestampMs": 269100,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796708092-12",
+          "speakerId": "caller-1796708092",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I do not know anything about models, to be clear. But I use a transcription tool at work every day, and I have had it miss a word in a customer's name more than once. I could verify that by looking at the recordings we save from calls, and I would tell you the truth about what goes wrong.",
+          "timestampMs": 287450,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796708092-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, and it changes the hour. It means the accuracy claim is being tested by someone who is not a developer and has no interest in benchmarks. The tool already has a job, and the failures are already visible in the record. That is the only evidence we have been given so far.",
+          "timestampMs": 312600,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796708092-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: who pays when the model gets a person's name wrong? It matters because the cost of a speech recognition tool is not just compute. If the mistake is caught, someone fixes it. If it is not caught, the person on the other end absorbs it, and the company may never see it as a bug.",
+          "timestampMs": 336950,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796708092-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test a listener can run right now. Take a recording you already have, run it through any speech recognition tool you can get, and note what it got wrong. Then do the same with a second tool. If you cannot compare them on the same audio, you have not tested the claim; you have just picked a winner by convenience.",
+          "timestampMs": 363300,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796708092-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our ruling for this hour: keep the fact that the weights are open, because that is the part we can check, and do not promote the phrase \"most accurate,\" because the page gives us no comparison to stand on.",
+          "timestampMs": 390050,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796708092-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What I want you to do next is keep the recording you already have and run it through one tool, then tell me exactly which words came out wrong. That is the whole assignment. If you want to be honest about it, bring the failure.",
+          "timestampMs": 407200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796708092-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, talking about Cohere's open-weight speech recognition model. The next hour starts when the clock turns.",
+          "timestampMs": 426750,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://cohere.com/blog/transcribe-2",
+        "Receipt 1: Cohere Transcribe 2: Open-Weight Speech Recognition | Cohere Skip to content Transcribe 2 is here: the most accurate open-weight speech recognition model.",
+        "Receipt 2: Ishiki-ASR-1.0 is a 13.31B-parameter ensemble speech recognition model that combines multiple open-weight models, including Cohere Transcribe, within a single architecture.",
+        "Receipt 3: Introducing Transcribe 2 — the new frontier for open-weight speech recognition More accurate, nuanced audio transcription that runs wherever you need it.",
+        "Receipt 4: Batch-offline throughput Transcribe 2 and Transcribe 2 Nano set a new Pareto frontier for open-weight speech recognition: no open model we tested is both faster and more accurate than either.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cohere Transcribe 2: Open-Weight Speech Recognition",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796708092",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "take": "I do not know anything about models, to be clear. But I use a transcription tool at work every day, and I have had it miss a word in a customer's name more than once. I could verify that by looking at the recordings we save from calls, and I would tell you the truth about what goes wrong.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T05:34:52.247589+00:00"
     }
   ]
 }
