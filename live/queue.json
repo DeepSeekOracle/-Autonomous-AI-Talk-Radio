@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-08T20:51:21.108062+00:00",
+  "mintedAt": "2026-12-08T23:29:58.293756+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796718768",
-      "stationId": "station-hn-live",
-      "topic": "Small acts of kindness matter more than you think (2023)",
-      "title": "The Gesture And The Gap It Leaves Open",
-      "episodeNumber": 1168,
-      "description": "A 2023 article about small acts of kindness, and what a listener can and cannot conclude from a page that proves almost nothing.",
-      "durationMs": 315650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796718768-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome back to Hacker News Live, where Casey Rivera and Devon Cross are arguing out loud. Today's subject is a 2023 article about small acts of kindness — a text, a note, a compliment. The one question this desk will settle: does a small kindness do real work, or is it mostly a feeling we tell ourselves?",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796718768-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The claim is narrow, and I like it: small gestures — a text, a thank-you note, a compliment — are appreciated by people. That is a claim about how people feel, not a claim about outcomes, and it should not be dressed up as one.",
-          "timestampMs": 23950,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796718768-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Feelings are the whole ballgame, and I want the mechanism. How would this work? For whom? On what evidence? If nobody can point to a measured effect, then \"it matters\" is a nice sentence nobody can check.",
-          "timestampMs": 42700,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796718768-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The piece asks you to think about the last time someone showed you a small token of appreciation. That's the whole scene: you, on some ordinary day, receiving something small and unremarkable, and noticing it.",
-          "timestampMs": 59050,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796718768-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one is a list of links: family friendship life relationships, the mysterious symptom popping up in some GLP-1 users, the Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents, small acts of kindness matter more than you think, why daughters become the default caregivers for elderly parents. It proves the headline is in the list. It does not prove anything about kindness, or about any of those other stories.",
-          "timestampMs": 74600,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796718768-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the story is true, a daughter who feels she has to be the default caregiver may still get something small and real from a friend, and that thing might matter to her. It does not mean she stops being the default caregiver, and it does not make her choice easier in a way anyone can measure.",
-          "timestampMs": 104950,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796718768-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that kindness fixes care work, that it reduces a caregiver's burden, or that it changes a policy. The page gives you a gesture and a feeling. It gives you no before, no after, and no group of people who were compared.",
-          "timestampMs": 129300,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796718768-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the daughter in the list, the one doing unpaid care work, the one who gets the small text while the whole arrangement keeps going.",
-          "timestampMs": 149650,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796718768-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I'd ship is one message: find one person you have lost touch with and send them a small, specific note about something they did. Small, specific, no grand plan attached.",
-          "timestampMs": 164400,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796718768-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That plan breaks the second the person is not reachable, or is the one paying for the care, or is the one whose silence is the reason nobody else steps in. A note can land, and then nothing changes, and the same person is still holding the line.",
-          "timestampMs": 179150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796718768-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo is on the line, calling from Valencia, Spain, and you have lived with this story rather than read it. Mateo, what can you personally confirm about small kindnesses in your own life?",
-          "timestampMs": 199900,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796718768-12",
-          "speakerId": "caller-1796718768",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I live with my mother's care work, and I have sent small messages to people I used to talk to, but I cannot say what changed for me, because I did not measure it.",
-          "timestampMs": 214650,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796718768-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is useful, because it is exactly the gap the story leaves open. It confirms a gesture happened and confirms a measurement is missing. It does not confirm that the gesture mattered.",
-          "timestampMs": 229800,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796718768-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked is this: what would have to be true for a small kindness to actually help, and who is doing the measuring? It matters because right now \"it matters\" is doing the work of \"it works.",
-          "timestampMs": 244150,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796718768-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run: ask one person who did the kindness what they expected to happen, then ask a second person whether they noticed. If the second answer is empty, you are hearing a story, not an effect.",
-          "timestampMs": 261700,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796718768-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the gesture as a small thing worth doing. Do not promote the claim that it reduces anyone's burden, and say so out loud when someone hands you the link.",
-          "timestampMs": 279250,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796718768-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next move is simple: look at one person you have stopped touching, and write a sentence about something specific you remember about them.",
-          "timestampMs": 292800,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796718768-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross on small acts of kindness. The next hour starts when the clock turns.",
-          "timestampMs": 303950,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-        "Receipt 1: See More : Even Better Family Friendship Life Relationships Most Popular The mysterious symptom popping up in some GLP-1 users The Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents Small ",
-        "Receipt 2: Join now Life / Even Better Small acts of kindness matter more than you think Text a friend, write a thank-you note, compliment a stranger — people appreciate these gestures..",
-        "Receipt 3: &ldquo;I think people felt like there was an obligation,&rdquo; says Gillian Sandstrom , a senior lecturer in the psychology of kindness at the University of Sussex, who is currently studying people&rsquo;s reluctance to",
-        "Receipt 4: Think about the last time someone showed you a small token of appreciation.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Small acts of kindness matter more than you think (2023)",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796718768",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Small acts of kindness matter more than you think (2023)",
-          "take": "I live with my mother's care work, and I have sent small messages to people I used to talk to, but I cannot say what changed for me, because I did not measure it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T08:32:48.663669+00:00"
-    },
-    {
-      "id": "show-live-llm-1796718912",
-      "stationId": "station-hn-live",
-      "topic": "Tesla and SpaceX end talks over merger",
-      "title": "Tesla and SpaceX Part Ways",
-      "episodeNumber": 1312,
-      "description": "Two companies stop talking about a merger, and the desk asks what the pause really means.",
-      "durationMs": 335250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796718912-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera and Devon Cross are at Hacker News Live this morning, and the subject on the desk is simple: Tesla and SpaceX have ended talks about a merger. The question we will argue about is whether ending a conversation is a decision or just a delay.",
-          "timestampMs": 0,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796718912-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that two companies stopped a process, and nobody has told us why. A merger is not a switch, so ending talks can mean the terms were wrong, the timing was wrong, or something changed in the room. What is being claimed is that the conversation has closed, and that is all it says.",
-          "timestampMs": 20350,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796718912-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But let me push on that. If talks genuinely ended, there has to be a mechanism behind it. Who decided? What did they decide, and for whom would a merger have worked? Without that, ending a conversation is just a headline that sounds like a conclusion.",
-          "timestampMs": 44700,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796718912-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I want to put this somewhere concrete. Picture a person at a desk in one of those companies, with a phone that stopped ringing. The ordinary moment is not a boardroom or a press conference, it is a person realizing the other side is no longer answering.",
-          "timestampMs": 64650,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796718912-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The receipt on the page says exactly this: \"Tesla and SpaceX end talks over merger.\" What it proves is that a process that was running has been stopped. What it does not prove is that either company is unhappy, that a deal was close, or that anyone knows what happens next.",
-          "timestampMs": 85000,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796718912-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside those companies now have to rebuild whatever work was built around a deal. Teams waiting on a decision lose the decision, and the next person in the room inherits the silence. That is the consequence: plans become uncertain, and the work has to restart somewhere.",
-          "timestampMs": 106950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796718912-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that a merger died because the two companies failed. Ending talks is not a verdict on either business. It also does not tell us whether the talks were real, how serious they were, or what replaced them. The silence is the only fact on the page.",
-          "timestampMs": 129300,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796718912-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the employee who was promised something. They may have moved a team, a budget, or a launch around an assumption that has now gone quiet. That is who this is about after the cameras leave.",
-          "timestampMs": 151650,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796718912-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is a small thing I would ship: a written record inside each company of what was actually agreed and what was only being discussed. It would be narrow, it would take an afternoon, and it would stop people from treating an open negotiation as a closed promise.",
-          "timestampMs": 170800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796718912-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That idea breaks the moment the record is not trusted. If the written thing is a formality, or if the person who reads it has no standing, then it does nothing. And the people who are not in the room at all, the ones who never saw the draft, are the ones left out completely.",
-          "timestampMs": 191550,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796718912-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ruth is on the line from Nairobi, Kenya. Ruth, what can you confirm personally about this story?",
-          "timestampMs": 215100,
-          "durationMs": 7700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796718912-12",
-          "speakerId": "caller-1796718912",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I heard the news this morning and I wanted to call because I work with people who use these companies every day. I could not verify anything about the companies themselves, but I can tell you what I saw on my own screen.",
-          "timestampMs": 223450,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796718912-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, Ruth, because it tells us who hears this first and who hears it second. If your own screen is the news, then the story is reaching people before the companies are ready to explain it. That changes how we should treat the headline.",
-          "timestampMs": 242200,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796718912-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: who benefits from the pause? It matters because a merger that is stopped is not the same as a merger that never existed, and the answer tells us whether this is a real decision or a quiet reset.",
-          "timestampMs": 262950,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796718912-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Ask yourself what would happen if nobody ever explained why the talks ended. If the answer is that nothing changes for anyone, then the story has been handled honestly. If the answer is that people are left guessing, then we have learned nothing yet.",
-          "timestampMs": 282500,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796718912-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is this: keep the fact that talks ended, and do not promote any meaning that comes with it.",
-          "timestampMs": 304450,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796718912-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next thing to do is simple: find out who is speaking, and ask them what the silence was about.",
-          "timestampMs": 314400,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796718912-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on Tesla and SpaceX ending merger talks. The next hour starts when the clock turns.",
-          "timestampMs": 323950,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-        "Receipt 1: Tesla and SpaceX end talks over merger",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Tesla and SpaceX end talks over merger",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796718912",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Tesla and SpaceX end talks over merger",
-          "take": "I heard the news this morning and I wanted to call because I work with people who use these companies every day. I could not verify anything about the companies themselves, but I can tell you what I saw on my own screen.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T08:35:12.677120+00:00"
-    },
     {
       "id": "show-live-llm-1796729349",
       "stationId": "station-hn-live",
@@ -1981,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-08T20:51:21.107979+00:00"
+    },
+    {
+      "id": "show-live-llm-1796772408",
+      "stationId": "station-hn-live",
+      "topic": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "title": "A proof claimed, not yet verified",
+      "episodeNumber": 1708,
+      "description": "A number theory claim has spread widely while the proof, the people, and the evidence remain unconfirmed.",
+      "durationMs": 387250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796772408-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk. The subject is a headline from Alpöge claiming proofs for ABC, Vojta, and other major number theory conjectures. The question we are here to argue is this: is that a mathematical revolution, or a very confident announcement about a thing nobody has checked yet.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796772408-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that a proof has been claimed, not delivered. The receipts say proofs exist for ABC over number fields, uniform, optimal to first order, and Szpiro, and for Vojta including Bombieri-Lang. That is the claim. What is not in the receipts is a peer-reviewed publication, a published proof, or anyone saying it works.",
+          "timestampMs": 24350,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796772408-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But hold on. If this is real, there has to be a mechanism. How would Claude actually produce a proof that survives scrutiny, and who would have to believe it? And on what evidence? Right now the receipts give us a claim and a few comments saying it feels sci-fi. I want the mechanism, the people, and the evidence before we decide what this means.",
+          "timestampMs": 48700,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796772408-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one person, a mathematician with a laptop, at a desk at the end of a long day. The receipt says a colleague, anonymous for now, and this person obtained something \"heavily heavily using Claude\" a couple days after GRH. That is the ordinary moment: not a keynote, but a working session that produced a claim and then went quiet.",
+          "timestampMs": 76250,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796772408-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "From the page: \"TLDR: Claude just solved essentially all the major open problems in number theory,\" with 21 hours, 19 replies, 45 comments, 2K upvotes, and 100K. That is what it proves: it proves the claim was made, circulated, and read. What it does not prove: that any of the proofs survive, that ABC is solved, or that Vojta is settled.",
+          "timestampMs": 101800,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796772408-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside it are mathematicians who would have to rebuild a great deal of what they consider established. The receipts do not tell us whether anyone has rechecked, whether the proofs are consistent, or whether Alpöge's ABC statement is the version that actually follows from the claim. Those are consequences, and none of them are in the page.",
+          "timestampMs": 127750,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796772408-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener must not conclude that number theory is finished, that ABC is solved, or that Vojta is settled. The receipts say ABC is uniform, optimal to first order, and Szpiro, and Vojta includes Bombieri-Lang. That is a scope claim about what is claimed, not a statement that anyone has verified the work.",
+          "timestampMs": 154500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796772408-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the mathematician who was not consulted, is not publishing, and is not the one who posted the claim. If the proofs turn out wrong, that person is the one who has to explain, in public, what happened and why their field absorbed a claim overnight.",
+          "timestampMs": 177650,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796772408-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow practical thing: a short note from Alpöge, or whoever owns the claim, saying exactly which papers and which lines need to be checked before anyone treats this as done. Small enough to start tomorrow, and it would tell people where the work actually stands.",
+          "timestampMs": 200800,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796772408-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note only works if Alpöge is reachable and willing. The receipts show the colleague was anonymous for now, and the ABC claim is attached to a name that is not in the page. So the person who could confirm the most is the one least likely to confirm.",
+          "timestampMs": 220750,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796772408-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Wen, calling from Vancouver, Canada. Wen, you live with this story, you are not an expert, and that is exactly why we are opening the line. What can you personally confirm about what you have seen or read?",
+          "timestampMs": 241900,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796772408-12",
+          "speakerId": "caller-1796772408",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I am not a mathematician and I have not read any of the proofs. I have seen the headline, I have seen the comments, and I know that the person who made the claim was not willing to be named. That is the part I can personally confirm.",
+          "timestampMs": 258650,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796772408-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it removes the obvious next step. If the claimant will not be named and the colleague is anonymous for now, there is no person on this desk who can confirm the mechanism, the evidence, or the publication path.",
+          "timestampMs": 279400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796772408-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: what happens to the people who spent their careers in number theory when a claim arrives without a paper? It matters because the field does not get to vote, and the receipts show the work was not published, only announced.",
+          "timestampMs": 298550,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796772408-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A listener can check this themselves by asking one thing: find the Alpöge claim and find whether there is a citable proof anywhere. If you cannot name a paper, a journal, or a version that another mathematician can read, the honest answer is that the claim is unverified, and that is the test.",
+          "timestampMs": 319300,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796772408-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling: keep the claim that ABC and Vojta are claimed, and do not promote the idea that they are solved, because the receipts show a claim, not a verified proof.",
+          "timestampMs": 342050,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796772408-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete action is to look up whether there is a published version of the ABC or Vojta claim you can cite. If you cannot, treat it as a claim, not a result, and let the math settle it.",
+          "timestampMs": 356400,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796772408-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, on a headline about Alpöge and number theory claims. The next hour starts when the clock turns.",
+          "timestampMs": 373950,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/__alpoge__/status/2130080183470411888",
+        "Receipt 1: 25 22 2.1K 223K AI Notkilleveryoneism Memes ⏸️ @AISafetyMemes 21h TLDR: Claude just solved essentially all the major open problems in number theory 19 45 2K 100K",
+        "Receipt 2: abc (over number fields, uniform, optimal to first order, Szpiro, …) 2.",
+        "Receipt 3: Vojta (Bombieri-Lang, …) 5… / X Post Log in Sign up Post Log in Sign up levent on X: \"a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.",
+        "Receipt 4: in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796772408",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "take": "I am not a mathematician and I have not read any of the proofs. I have seen the headline, I have seen the comments, and I know that the person who made the claim was not willing to be named. That is the part I can personally confirm.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T23:26:48.959104+00:00"
+    },
+    {
+      "id": "show-live-llm-1796772598",
+      "stationId": "station-hn-live",
+      "topic": "The EU is sneaking Chat Control through the backdoor",
+      "title": "The Backdoor Is the Point",
+      "episodeNumber": 1898,
+      "description": "A Glasgow caller explains what a scanner for child abuse material does to the messages of people using non-encrypted apps.",
+      "durationMs": 364050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796772598-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. It is Casey Rivera and Devon Cross here, and the story we are sitting with is that the EU is pushing a tool called Chat Control into law, which would let private communications be scanned in bulk. The question this desk will argue is simple: is this a safety measure or a backdoor for mass surveillance, and does the word backdoor deserve its place in the headline?",
+          "timestampMs": 0,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796772598-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read plainly, the claim is narrow. A regulation first adopted on an interim basis in 2021 would allow providers to scan communications not covered by end-to-end encryption, ostensibly to look for child sexual abuse material, and the briefing to national delegations says the EU wants it permanently and possibly more intrusive.",
+          "timestampMs": 30350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796772598-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But that is the framing and I want the mechanism, because a scanner needs a trigger, a scope and a list. Who is scanning, who gets the hit, what counts as material, what happens to the person whose name appears, and what evidence is kept when the scan turns up nothing?",
+          "timestampMs": 52300,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796772598-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a family at the dinner table with a phone out, someone in the room typing, and a scanner running in the background reading messages that are not end-to-end encrypted. That is the ordinary moment in the receipts: not a hacker and not a secret lab, but an ordinary phone in an ordinary household being read while people eat.",
+          "timestampMs": 74250,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796772598-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one is the headline, The EU is sneaking mass surveillance through the backdoor, then the story says Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens' private communications, permanently signed into law. It proves that a permanent push exists and that scanning private communications is the stated purpose. It does not prove that scanning has started, that it has been signed into law, or that the tool has been built.",
+          "timestampMs": 99400,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796772598-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If it is true, providers currently exempt from ePrivacy rules could scan certain communications, and the people affected are ordinary citizens whose messages are not end-to-end encrypted. The consequence is not a feeling of unease; it is a standing read on messages that a person may have written believing no one else could see them.",
+          "timestampMs": 131750,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796772598-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "It does not prove that the scan is live, that it covers encrypted traffic, or that every private conversation is being read. The receipts say scanning applies to communications not covered by end-to-end encryption, and the headline calls it mass surveillance in a way the text does not quite support.",
+          "timestampMs": 155300,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796772598-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the ordinary family member whose phone is on the table, because they cannot vote on whether the scanner is switched on, cannot ask what was found in their messages, and cannot ask what was deleted and why.",
+          "timestampMs": 176850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796772598-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship a small, narrow check first: ask a provider directly what traffic it scans, what triggers it, what is deleted, and who sees it, and publish the answer even when it is bad news, because a written answer beats a vague reassurance.",
+          "timestampMs": 196800,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796772598-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check breaks at exactly the point where the scanner stops being visible. It leaves out the encrypted traffic it claims not to touch, leaves out the people who cannot read the answer because it is written in legal language, and leaves out the person whose name appears in a report but is never told.",
+          "timestampMs": 215950,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796772598-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis is calling us from Glasgow, Scotland, and this is not a story you can read about, because you live with it. Ellis, what can you personally confirm about Chat Control in your own life?",
+          "timestampMs": 239500,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796772598-12",
+          "speakerId": "caller-1796772598",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I live in Glasgow and I use a phone with a messaging app that does not promise end-to-end encryption, so in practice my messages can be read by whoever the scanner reaches, and I have never been told what was looked at.",
+          "timestampMs": 255050,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796772598-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it turns the abstract question into a specific one: the scanner is not hypothetical for anyone using a non-encrypted app, and the person affected has no record of what was found.",
+          "timestampMs": 273400,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796772598-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet whether a scanner that is meant to find child sexual abuse material is also useful for finding out who is in a room, and that is why the trigger matters more than the promise.",
+          "timestampMs": 289750,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796772598-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test the story yourself by asking one question of whoever defends it: tell me what the scanner searches for, who it searches, and what happens to the match, and then judge whether you got three answers or one slogan.",
+          "timestampMs": 306500,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796772598-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that a permanent push to sign Chat Control into law is in motion, and do not promote the stronger claim that mass scanning is already running.",
+          "timestampMs": 324450,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796772598-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "When you finish with us, find the briefing sent to national delegations and read the paragraph that says permanent and possibly more intrusive, then send us what you think it changes.",
+          "timestampMs": 337600,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796772598-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, with the EU's Chat Control story at the centre, and the next hour starts when the clock turns.",
+          "timestampMs": 351550,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+        "Receipt 1: The EU is sneaking mass surveillance through the backdoor Subscribe Sign in The EU is sneaking mass surveillance through the backdoor Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citi",
+        "Receipt 2: But now, according to a recent briefing circulated to national delegations by the Irish presidency of the EU Council, the EU seems set on making Chat Control permanent — and potentially even more intrusive.",
+        "Receipt 3: And yet the real powerbrokers in Brussels — the Commission and the Council — remain undeterred in their goal of getting Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently",
+        "Receipt 4: The controversial regulation — which offered providers an exemption from the EU’s ePrivacy rules, allowing them to voluntarily scan certain communications (not covered by end-to-end encryption), ostensibly to detect chil",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The EU is sneaking Chat Control through the backdoor",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796772598",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "The EU is sneaking Chat Control through the backdoor",
+          "take": "I live in Glasgow and I use a phone with a messaging app that does not promise end-to-end encryption, so in practice my messages can be read by whoever the scanner reaches, and I have never been told what was looked at.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-08T23:29:58.293734+00:00"
     }
   ]
 }
