@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-09T20:26:59.501988+00:00",
+  "mintedAt": "2026-12-09T23:38:04.921332+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796805079",
-      "stationId": "station-hn-live",
-      "topic": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "title": "A Version Number, Not a Performance Story",
-      "episodeNumber": 1079,
-      "description": "A developer tool crosses a release line, and the desk separates what that means from what it does not prove.",
-      "durationMs": 281650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796805079-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera, with Devon Cross. We're opening the hour on a tool that just crossed the line from beta into general availability: the Cloudflare command-line tool, version one point zero. The question I want this desk to argue about is whether a number like that is a promise or just a label.",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796805079-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here, and the honest reading is that this is a packaging milestone, not a capability announcement. The command-line tool now ships as a stable version. That means it can be depended on, but it says nothing about how fast it works or whether anything has been tested properly.",
-          "timestampMs": 25150,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796805079-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's a tidy reading, but it leaves the whole product out. A command-line tool with a version number is only meaningful if you can say what it runs on, what it does, and what evidence backs it up. Where are those three answers in this story?",
-          "timestampMs": 46700,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796805079-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a developer in Valencia, Spain, with a terminal open. They run a single command, and that command talks to a content-delivery network's API. That's the ordinary moment: nothing spectacular, just a typed instruction and a machine responding.",
-          "timestampMs": 66650,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796805079-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly word for word: \"Cloudflare CLI, version one point zero, is now generally available.\" What it proves is that the product has a release state. What it does not prove is what the tool does, who it serves, or whether anyone has measured anything.",
-          "timestampMs": 83400,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796805079-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the practical consequence is that a developer can now install the same command-line tool and use it the same way every time. That is real, but it is the same promise any version-one release makes.",
-          "timestampMs": 104150,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796805079-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that the tool is faster, better, or more reliable than anything before it. This story tells us a version number changed. It tells us nothing about performance, and I want to be blunt about that.",
-          "timestampMs": 121300,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796805079-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who lives with the outcome is the developer who already put this into their build. If the version number means nothing, they inherit the problem, and that is the part that should worry us.",
-          "timestampMs": 139250,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796805079-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I'd ship one narrow thing: a plain list of the most-used commands, with the exact command names, so a new user can run them without reading documentation. Small, useful, and doable tomorrow.",
-          "timestampMs": 155200,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796805079-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That list would be the least useful thing for the developer who is not reading documentation, which is most of them. A command list assumes someone has already decided what they want to do, and that is not the real situation.",
-          "timestampMs": 169550,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796805079-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, calling from Valencia, Spain. You've been living with this story, so what can you personally confirm?",
-          "timestampMs": 187500,
-          "durationMs": 7700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796805079-12",
-          "speakerId": "caller-1796805079",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I use the Cloudflare command-line tool at work. I can confirm that it runs on my machine and that I have used it for a while. I can't confirm anything about speed or performance.",
-          "timestampMs": 195850,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796805079-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a useful detail, because it separates a real user experience from a marketing claim. If the tool runs on your machine, then the story has at least one person who can verify it works.",
-          "timestampMs": 211000,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796805079-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: who is actually paying for this tool, and what happens if the answer is a company rather than a developer?",
-          "timestampMs": 226950,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796805079-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can check this yourself. Install the tool, run one command, and note the exact output. If you can do that, then the story is at least being handled honestly.",
-          "timestampMs": 239300,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796805079-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fact that this tool is now a stable version. Do not promote it as fast, better, or more reliable.",
-          "timestampMs": 252850,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796805079-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go try it. Install the Cloudflare CLI, run one command, and see what comes back.",
-          "timestampMs": 262800,
-          "durationMs": 6900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796805079-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live with Casey Rivera and Devon Cross. We discussed the Cloudflare command-line tool, and the next hour starts when the clock turns.",
-          "timestampMs": 270350,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-        "Receipt 1: Cloudflare CLI (cf) 1.0 is now generally available · Changelog Skip to content Docs Directory API SDKs Changelog Search Ctrl K Log in Dashboard Changelog New updates and improvements at Cloudflare..",
-        "Receipt 2: View RSS feeds Subscribe to RSS Back to all posts December 8, 2026 Cloudflare CLI (cf) 1.0 is now generally available Workers Cloudflare CLI Copy as Markdown | View as Markdown | Agent setup Cloudflare CLI ( cf ) 1.0 is ",
-        "Receipt 3: Vite and Rolldown by default: cf integrates with the Cloudflare Vite plugin 2.0 (also generally available), powered by Vite 8 ↗︎ and its Rust-based Rolldown bundler (10–30× faster than Rollup in Rolldown's benchmarks ↗︎ ",
-        "Receipt 4: It provides more than 2,900 commands, each generated directly from the Cloudflare API schema , through one consistent CLI..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cloudflare CLI (cf) 1.0 is now generally available",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796805079",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Cloudflare CLI (cf) 1.0 is now generally available",
-          "take": "I use the Cloudflare command-line tool at work. I can confirm that it runs on my machine and that I have used it for a while. I can't confirm anything about speed or performance.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T08:31:19.215755+00:00"
-    },
-    {
-      "id": "show-live-llm-1796816522",
-      "stationId": "station-hn-live",
-      "topic": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "title": "A Label for Requests Nobody Can Explain",
-      "episodeNumber": 1722,
-      "description": "A vendor says it has expanded model safeguards, and the desk argues over what the new category means for the person it lands on.",
-      "durationMs": 325650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796816522-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, the desk that reads the developer chatter for a living, and today we are talking about a security update for a language model. The claim is that the safeguards are expanding, and the one question this desk will argue is whether this is a guardrail or a speed bump.",
-          "timestampMs": 0,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796816522-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that a vendor is saying it has expanded what it blocks, and it is telling everyone affected that it will be labelled, tracked, and counted. The claim is narrow enough to be specific and broad enough to cover anyone using the product.",
-          "timestampMs": 23150,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796816522-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is a policy announcement, but it is not a mechanism. How does it actually work, who is watching the sessions, and what evidence would tell us the count of less than 0.006% is real and not just a rounding of a number nobody measured.",
-          "timestampMs": 43500,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796816522-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a support engineer in the Cyber Verification Program, someone who is already flagged for the highest level of scrutiny. They open a ticket, and suddenly the request lands in a category the company has just introduced for the first time.",
-          "timestampMs": 63450,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796816522-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Read the first receipt: \"We have expanded our cyber safeguards and are updating our Usage Policy to address the accelerating mathematical capabilities of advanced models.\" It proves the company is responding to a real capability trend. It does not prove how the safeguard is enforced, only that the company believes the threat is accelerating.",
-          "timestampMs": 81400,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796816522-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "For a customer, the consequence is that a request can be stopped before it happens, and the customer may never learn why. The safeguards apply to all customers, and the label appears under a new category rather than under a reason a person can understand.",
-          "timestampMs": 104550,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796816522-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Careful listeners must not conclude that the safeguard is catching anything at all. The company has not published a definition of cryptanalysis, a detection method, or a sample of requests it has blocked. Absence of a mechanism is not proof of a mechanism.",
-          "timestampMs": 124100,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796816522-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the requester in that category. They may have a legitimate research question, and the only thing they will get is a label and a policy paragraph. That is the person who needs the outcome explained in words.",
-          "timestampMs": 142850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796816522-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The smallest useful change would be a public definition of the prohibited activity, written in plain language, so a person can see their own request against the line before it is refused. It costs nothing and it removes the guesswork.",
-          "timestampMs": 162800,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796816522-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That definition does not help the case that is not a case. It leaves out anyone who is exploring a legitimate mathematical problem and is told to stay under the line. The definition cannot tell you where the line is if the line is about a capability that changes every week.",
-          "timestampMs": 180350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796816522-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya is on the line from Leeds, England, and she lives with this story. Priya, what can you personally confirm?",
-          "timestampMs": 202300,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796816522-12",
-          "speakerId": "caller-1796816522",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I do not work in infrastructure and I do not know the difference between the models. I can confirm that I use the product on a phone, and I can check whether my own requests appear under a new category after the update.",
-          "timestampMs": 211850,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796816522-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters more than it sounds. If a person can see their own request land in a new category, then the safeguard is not invisible, and the desk can at least talk about what the label does to a person rather than what the technology does.",
-          "timestampMs": 230600,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796816522-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet whether the safeguard is designed to catch a researcher or to catch a user, and that distinction decides whether the label is a warning or a verdict.",
-          "timestampMs": 250950,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796816522-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The test is simple: ask the vendor to show you one blocked request, explain what it blocked, and explain what would have happened if you had changed the wording. If the answer comes back as \"the safeguards are live,\" that is a claim, not evidence.",
-          "timestampMs": 264900,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796816522-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that safeguards are expanding, and do not promote the claim that they are working, because the story does not contain the evidence either way.",
-          "timestampMs": 284450,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796816522-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one thing to do next is ask the vendor for the blocked request itself, not a summary of the policy, and then look at the category your own session lands in.",
-          "timestampMs": 296800,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796816522-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, the desk that reads the developer chatter for a living. The subject today is the expanding safeguards and the cryptanalysis label. The next hour starts when the clock turns.",
-          "timestampMs": 311150,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-        "Receipt 1: Product Claude Claude Platform Claude Code Feature Safeguards Model Claude Fable Claude Mythos Claude Opus Share Copy link We have expanded our cyber safeguards and are updating our Usage Policy to address the accelerati",
-        "Receipt 2: User requests impacted by these safeguards will soon show under a \"cryptanalysis\" category, and the safeguards apply to all customers, including those in the Cyber Verification Program ..",
-        "Receipt 3: Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on..",
-        "Receipt 4: The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796816522",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-          "take": "I do not work in infrastructure and I do not know the difference between the models. I can confirm that I use the product on a phone, and I can check whether my own requests appear under a new category after the update.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T11:42:02.176577+00:00"
-    },
     {
       "id": "show-live-llm-1796826925",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T20:26:59.501954+00:00"
+    },
+    {
+      "id": "show-live-llm-1796858938",
+      "stationId": "station-hn-live",
+      "topic": "The internet needs new locks. Don't let NSA pick them",
+      "title": "The Lock Is Trusted, Not Proven Safe",
+      "episodeNumber": 1838,
+      "description": "",
+      "durationMs": 382850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796858938-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera, sitting here with Devon Cross. The subject on the desk today is the idea that the internet needs new locks, and the worry that someone in government could pick them. The question this desk will argue is whether this is a real security failure or a story that gets bigger than the evidence behind it.",
+          "timestampMs": 0,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796858938-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross is here, and his reading is that this is mostly a warning about trust in the software supply chain rather than a claim that the locks are already broken. The story says hackers found a way to put a value into software, and then use that value to read traffic, and the honest version of that is that the problem is how the software gets trusted before it gets installed.",
+          "timestampMs": 27550,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796858938-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That sounds reasonable until you ask how it actually works. Who picks the lock? On what evidence? What makes the government pick it and not a hacker with a script? If the mechanism cannot be named, the whole argument is a claim about fear rather than a claim about cryptography.",
+          "timestampMs": 57900,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796858938-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Take the December fifth detail. On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet. That is one company, one day, one confirmation from two research groups, and the concrete thing is that a research finding has now moved from private note to public statement.",
+          "timestampMs": 79450,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796858938-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, read nearly verbatim: Christopher Soghoian, Privacy, cybersecurity and national security, Services, Research, About, For Journalists, Blog, Contact, The Internet Needs New Locks. It proves that this page is a named author's research piece, and it does not prove that a lock has been broken, that anyone picked it, or that a government is holding the key.",
+          "timestampMs": 103800,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796858938-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones building and operating the software. The consequence is not a headline; it is a vendor whose product is trusted because a certificate was signed by a trusted authority, and that trust is now something that can be wrong without anyone noticing until traffic is read.",
+          "timestampMs": 129350,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796858938-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the internet is now insecure, that the NSA is picking locks, or that this was found by a government. The receipts give a research claim about weaknesses in some cryptography and nothing about who is using it or who has the key.",
+          "timestampMs": 153700,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796858938-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the small company that runs the VPN. It is the operator who has to decide whether to replace a lock, keep the old one, or trust a certificate that a supplier chose without telling them.",
+          "timestampMs": 174850,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796858938-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing: a way to check, in an interface people actually open, whether the lock currently protecting their traffic is the same one they used last month. It is a diff, not a redesign, and it costs almost nothing to start tomorrow.",
+          "timestampMs": 196000,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796858938-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That check breaks the moment the interface is the only place the lock is shown. It leaves out the machines that never open a browser, and it leaves out the people who are told to trust the certificate because it looks familiar, which is exactly the habit that gets abused.",
+          "timestampMs": 215950,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796858938-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line from Vancouver, Canada, whose name is Wen. Wen, you live with this story, and I want you to tell me what you can personally confirm rather than what you read.",
+          "timestampMs": 237500,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796858938-12",
+          "speakerId": "caller-1796858938",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I use a VPN on my laptop when I work from home, and I noticed one time that the website it connected to took longer than usual, so I switched to a different one and it was faster. I have not opened any source code or read any report, and I do not know whether the software I use is affected.",
+          "timestampMs": 253850,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796858938-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour in one useful way. Wen has a real ordinary observation about delay and speed, which is a thing people notice long before a researcher names a weakness, and it means the story should be measured against what users already felt rather than against a headline.",
+          "timestampMs": 279800,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796858938-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the new locks would be better if they were not signed by the same people who are being watched. It matters because the fix depends on trust in an institution, and that is the exact trust the story is asking us to distrust.",
+          "timestampMs": 300950,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796858938-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: when you next connect, note the time and the destination, then compare it with a second connection. If you see the same pattern repeat, ask your VPN vendor for a specific answer about whether the lock changed.",
+          "timestampMs": 322900,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796858938-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk keeps the warning about the software supply chain and drops the claim that the internet is already broken, because the receipts show a research finding, not a confirmed government key.",
+          "timestampMs": 342050,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796858938-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is one concrete thing: check the certificate or lock your VPN uses and write down the date and the name, so you can compare it later.",
+          "timestampMs": 356400,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796858938-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on the question of the internet and the locks that protect it. The next hour starts when the clock turns.",
+          "timestampMs": 369550,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://soghoian.net/blog/internet-needs-new-locks/",
+        "Receipt 1: Skip to content Christopher Soghoian Privacy, cybersecurity & national security Services Research About For Journalists Blog Search Contact The Internet Needs New Locks.",
+        "Receipt 2: In 2012, according to the academic analysis , hackers working for the Chinese government, investigators reportedly concluded , broke into Juniper's corporate systems and swapped a value of their own into the software Jun",
+        "Receipt 3: On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet.",
+        "Receipt 4: Updated December 9 to include new details reported by The New York Times .",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The internet needs new locks. Don't let NSA pick them",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796858938",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "The internet needs new locks. Don't let NSA pick them",
+          "take": "I use a VPN on my laptop when I work from home, and I noticed one time that the website it connected to took longer than usual, so I switched to a different one and it was faster. I have not opened any source code or read any report, and I do not know whether the software I use is affected.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T23:28:58.470230+00:00"
+    },
+    {
+      "id": "show-live-llm-1796859484",
+      "stationId": "station-hn-live",
+      "topic": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "title": "Access to the HashiCorp CI Cloud",
+      "episodeNumber": 1484,
+      "description": "Casey and Devon unpack what unauthorized access to the HCP Terraform environment actually proves, and Ruth explains what it means for people living with the story.",
+      "durationMs": 369250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796859484-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk, and the subject is this morning: HashiCorp says it has found unauthorized access inside its HCP Terraform environment. The question we will argue all hour: does that sentence mean your infrastructure is compromised, or only HashiCorp's own cloud?",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796859484-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest read is that this is a statement about a specific system, not a claim that every account is wide open. HashiCorp names the HCP Terraform environment, and it says its self-managed and on-premises products are not impacted and are out of scope. That is a boundary being drawn, not a warning about you.",
+          "timestampMs": 22350,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796859484-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But that boundary only works if someone can prove it. I want the mechanism spelled out: what kind of access, how would a person use it, and what evidence would justify saying \"identified\" without naming the actor. Until someone answers that, I hear a scope claim before I hear a security finding.",
+          "timestampMs": 45900,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796859484-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a night engineer at a terminal, refreshing a dashboard that used to show a green health check and now shows red. That is the ordinary moment at the center of this story: someone watching a system they did not touch report activity they did not authorize.",
+          "timestampMs": 68250,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796859484-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read the first receipt almost word for word: \"HashiCorp has identified unauthorized access within the HCP Terraform environment, previously known as Terraform Cloud, Terraform SaaS.\" What it proves is that the company has named a system and a time of finding. What it does not prove is the attacker, the method, or whether a key is still live.",
+          "timestampMs": 88600,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796859484-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones who have to live with the outcome: the teams who watch the dashboard, the customers who trust the environment, and the people who have to say what happened when the cameras leave. The consequence is not a vibe, it is a question nobody can answer yet.",
+          "timestampMs": 113350,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796859484-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that your self-managed Vault, Terraform, Packer, Boundary, Consul or Nomad is compromised. HashiCorp says explicitly that those products are not impacted and are out of scope. The gap between the HCP environment and those products is the whole story, and it is a gap.",
+          "timestampMs": 138100,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796859484-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome after the cameras leave is the operator who was paged at two in the morning and now has to explain to their team what \"identified\" means before it means \"contained.",
+          "timestampMs": 159650,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796859484-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing I would ship tomorrow: a short public note that lists exactly which HashiCorp products are in scope, which are not, and when that list was last checked. It is small, it is concrete, and it turns a vague assurance into something a listener can verify.",
+          "timestampMs": 176800,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796859484-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note has a flaw. It assumes everyone reads it, and it does not tell you what to do if you were already inside the HCP environment when the activity started. The person who stays behind is the one who had to log in on Monday and does not know whether that login was theirs.",
+          "timestampMs": 197550,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796859484-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the line to Ruth, calling from Nairobi, Kenya. Ruth, you said you live with this story and you are not an expert, so tell us one thing you can personally confirm from where you are.",
+          "timestampMs": 221100,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796859484-12",
+          "speakerId": "caller-1796859484",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I don't know anything about the technical details. What I can confirm is that I saw the news on my phone and I checked whether any of the tools I use at work were affected, and the answer was no, but I could not find a clear answer about what happens to the people who use the cloud version.",
+          "timestampMs": 237850,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796859484-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is worth taking seriously, because Ruth is asking the question the company did not answer: what does \"not impacted\" mean for the person on the other end. It changes the hour because the story is not only about HashiCorp's systems, it is about who gets to know.",
+          "timestampMs": 263000,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796859484-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet: does \"not impacted\" mean the products are safe, or only that HashiCorp chose not to say they are compromised? That distinction matters because it decides whether Ruth's answer is an accident or a gap.",
+          "timestampMs": 283750,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796859484-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: look for the December 7, 2026 security bulletin and see whether it was updated with the details of this access. If it was, the company is being honest about scope. If it was not, then \"not impacted\" is a claim we have to treat as unverified.",
+          "timestampMs": 301300,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796859484-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep this: HashiCorp has identified unauthorized access within the HCP Terraform environment. Do not promote: that your self-managed products are compromised, because the company says they are not impacted and are out of scope.",
+          "timestampMs": 324050,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796859484-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: check whether the December 7, 2026 bulletin has been updated, and if it has, read the section about what is in scope. That is the one thing worth doing before you decide anything.",
+          "timestampMs": 339200,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796859484-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross have been here with HashiCorp's statement about unauthorized access to HCP Terraform, and the next hour starts when the clock turns.",
+          "timestampMs": 355950,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "Receipt 1: HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS)..",
+        "Receipt 2: Self-managed and on-premises products including Vault, Terraform, Packer, Boundary, Consul and Nomad are not impacted by the unauthorized access and out of scope.",
+        "Receipt 3: We are providing an update to our December 7, 2026 security bulletin regarding the ongoing investigation into unauthorized activity affecting HashiCorp’s continuous integration (CI) systems..",
+        "Receipt 4: On December 5, 2026, HashiCorp identified malicious activity involving our CI systems.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: HashiCorp has identified unauthorized access to HCP Terraform",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796859484",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "HashiCorp has identified unauthorized access to HCP Terraform",
+          "take": "I don't know anything about the technical details. What I can confirm is that I saw the news on my phone and I checked whether any of the tools I use at work were affected, and the answer was no, but I could not find a clear answer about what happens to the people who use the cloud version.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T23:38:04.921295+00:00"
     }
   ]
 }
