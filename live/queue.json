@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-09T02:37:55.945810+00:00",
+  "mintedAt": "2026-12-09T05:36:12.001468+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796741649",
-      "stationId": "station-hn-live",
-      "topic": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "title": "The Outage Was the Story",
-      "episodeNumber": 1549,
-      "description": "An insurance CEO says a multiweek outage was intentional and necessary, and the desk separates the sentence from the outage.",
-      "durationMs": 371250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796741649-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, on a story about an insurance company saying its own multiweek technology outage was necessary and done on purpose. The question we will argue about this hour is simple: can a company that loses thousands of customers call its own failure a deliberate choice, and can you take that as an answer?",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796741649-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What is actually being claimed is that the outage was intentional, which is a strange word for a systems failure, and that calling it necessary is a statement about what management decided to protect rather than a description of what broke.",
-          "timestampMs": 26350,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796741649-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But tell me the mechanism. How would you make a multiweek outage of a claims and customer system a decision instead of a consequence, and who benefits from that outage, and what evidence would make you believe the sentence over the outage?",
-          "timestampMs": 44300,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796741649-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The concrete version is the reporter opening the program last week, saying the outages were technology outages, operational outages, and that they began November 23, right before Thanksgiving, which is when a person actually needs a car insurance claim.",
-          "timestampMs": 62650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796741649-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline says the Allstate CEO says a widespread tech outage was necessary and done intentionally, and the article body says Wilson said near the start of the program that he was addressing last week's outages, the multiweek outage that began November 23 before the busy Thanksgiving holiday in the United States. What it proves is that the CEO used those words. What it does not prove is why, how, or whether anyone else agreed.",
-          "timestampMs": 79800,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796741649-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, the people inside this story are the customers who called in during a multiweek outage and were told their car was not covered, or were told it was covered, and the management team is now the person explaining it. The consequence is that the company's reputation is now attached to a sentence, and the outage is the evidence they have to live with.",
-          "timestampMs": 111350,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796741649-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that the outage was a plan to hurt customers, that it was a security breach, or that anyone at the company is admitting to a crime. Intentional and necessary are management words for prioritisation, and this desk has never seen the internal decision that would be needed to prove that claim.",
-          "timestampMs": 139700,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796741649-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the customer who filed a claim on Thanksgiving and found out the system was down, because the company is the one that has to explain what happened and pay for it.",
-          "timestampMs": 164050,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796741649-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A narrow thing worth doing is a public status page that says what is down, what is restored, and what is still being investigated, because the outage was multiweek and a customer with no status page has nothing to check.",
-          "timestampMs": 183600,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796741649-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That page helps the customers who can read it and who have a device to check it, and it does not help the person who called a number they did not have and got a dead end for six weeks. The outage was operational, so the failure is distributed across people, not just screens.",
-          "timestampMs": 201150,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796741649-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're opening the phone line to Ellis, calling from Glasgow, Scotland. Ellis, what can you personally confirm about the outage, and what could you verify yourself?",
-          "timestampMs": 224300,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796741649-12",
-          "speakerId": "caller-1796741649",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow, I have never worked in insurance technology, and I can tell you that when the outage started, my brother was trying to sort out a car insurance thing and I could see the same things the news said. I can also confirm that the outage lasted for weeks and that I did not have to be an expert to notice that.",
-          "timestampMs": 236250,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796741649-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because it tells us this is not only a management sentence, it is a lived experience for people who did not choose to have a car insurance problem, and it means the outage is measured in real weeks rather than in a headline.",
-          "timestampMs": 263800,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796741649-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the people who were hurt during that outage were told, at the time, that the company knew the system was failing, and why that matters is that a multiweek outage is not a surprise to the people running the system.",
-          "timestampMs": 284150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796741649-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A listener can run this test themselves: find out what Allstate said before the CEO said it, and if the company has already been transparent about the outage, then the word intentional is doing more work than the outage is doing. If the company has been vague, then the word is doing all the work.",
-          "timestampMs": 304900,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796741649-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the sentence as what a CEO said, do not promote it as an explanation, and take the outage itself, the multiweek operational failure before Thanksgiving, as the fact worth arguing about.",
-          "timestampMs": 328450,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796741649-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is to look at what Allstate has already published about the outage, and if you can find that, compare it with what the CEO said, and that is the whole check.",
-          "timestampMs": 342800,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796741649-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, on the Allstate CEO saying the outage was necessary and intentional. The next hour starts when the clock turns.",
-          "timestampMs": 358350,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "Receipt 1: Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ | TechCrunch TechCrunch Desktop Logo TechCrunch Mobile Logo Latest Startups Venture Apple Security AI Apps Disrupt Events Podcasts Newslet",
-        "Receipt 2: Register Now Most Popular Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ .",
-        "Receipt 3: If you have more information to share about Allstate’s outage, you can reach this reporter at [email&#160;protected] or on Signal at @sarahperez.01..",
-        "Receipt 4: &#8220;Let me address last week&#8217;s outages, technology outages, operational outages,&#8221; Wilson said near the start of the program, referring to the multiweek outage that began on November 23 , before the busy Th",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796741649",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-          "take": "I live in Glasgow, I have never worked in insurance technology, and I can tell you that when the outage started, my brother was trying to sort out a car insurance thing and I could see the same things the news said. I can also confirm that the outage lasted for weeks and that I did not have to be an expert to notice that.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T14:54:09.134987+00:00"
-    },
-    {
-      "id": "show-live-llm-1796751193",
-      "stationId": "station-hn-live",
-      "topic": "Security Update Regarding HashiCorp CI Systems",
-      "title": "A Quiet Update About a Loud Investigation",
-      "episodeNumber": 1193,
-      "description": "HashiCorp says its CI systems may have seen malicious activity, and the desk argues over what that sentence means for everyone waiting on the answer.",
-      "durationMs": 411650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796751193-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, and you are listening to Hacker News Live, where I am Casey Rivera and Devon Cross is at the desk with me. We are talking about HashiCorp saying it is looking into possible trouble inside its continuous integration systems. The one question this desk is going to argue about is whether this is a warning that something is wrong, or whether it is a statement that nothing is wrong.",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796751193-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that this is an update about an investigation, not an announcement that a product has been broken. HashiCorp says it found possibly malicious activity in its CI systems on December 5, 2026, and it says the investigation is still going. That is the claim. What it does not say is that anyone was harmed, and we should not let it be read that way.",
-          "timestampMs": 29950,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796751193-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But hold on. If nobody was harmed, why is a company telling the public about its own internal problem? We need a mechanism. What could a bad actor do inside a continuous integration system, who would benefit from that, and what evidence would HashiCorp be holding onto right now that would convince an expert this is real rather than precautionary?",
-          "timestampMs": 59100,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796751193-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I picture one person on a small team, opening an email in the morning, and seeing a sentence that says the company has not identified evidence that its products were compromised. They put the phone down, they keep building, and the only thing that changes is that they are now reading the words \"investigation and validation activities remain ongoing\" every time they check for updates.",
-          "timestampMs": 84650,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796751193-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the first receipt, nearly verbatim: \"On December 5, 2026, HashiCorp identified potentially malicious activity involving our continuous integration (CI) systems.\" What it proves is that someone inside the company noticed something on a specific date, and that they are calling it potentially malicious. What it does not prove is what the activity was, how it was found, or whether it reached outside the company.",
-          "timestampMs": 112200,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796751193-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside it are the ones who have to absorb the consequences. That could mean a team gets pulled onto a security incident, a release gets held, or a customer contract gets questioned, all while the public version of this is a calm sentence about an ongoing review. That is the ordinary cost of the story, and it is not a vibe.",
-          "timestampMs": 140150,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796751193-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Careful listeners must not conclude that HashiCorp is admitting a vulnerability, that a customer's build was altered, or that the assessment is final. The receipts say the assessment remains open and will be updated as more information becomes available, so anything stronger than \"ongoing\" is an invention.",
-          "timestampMs": 168500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796751193-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the engineer who has to decide, without a clear answer, whether the code they are shipping today is trustworthy. They cannot ask a customer, \"Has anything changed?\" and get a definitive yes.",
-          "timestampMs": 188850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796751193-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Something small and practical: a short note in the product changelog that says the investigation is open, what date it started, and where the full statement can be read. It costs almost nothing and it gives people a place to check back instead of guessing from headlines.",
-          "timestampMs": 208800,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796751193-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw in that is that a changelog note is the kind of thing that gets written, published, and then quietly deleted once the investigation is over. It also leaves out the customer who never reads a changelog and only knows what they hear secondhand, which means the thing that would have been most useful to them is the thing least likely to reach them.",
-          "timestampMs": 229150,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796751193-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line from Glasgow, Scotland. Ellis, tell us what you can personally confirm. You do not need to be an expert here, and I want to know what is in your day.",
-          "timestampMs": 256700,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796751193-12",
-          "speakerId": "caller-1796751193",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I work with CI systems at a small company in Glasgow, and what I can personally confirm is that we have not had a security incident and we do not know anyone who has. What I could verify is that HashiCorp's statement is on our front page, and I have not been able to find out what specifically the activity was.",
-          "timestampMs": 273050,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796751193-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail and it is worth taking seriously. It tells us the public version of this story is doing something specific to people like Ellis: it confirms that a notice exists without telling them whether they are in it, and it leaves the important part unanswered.",
-          "timestampMs": 299000,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796751193-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether HashiCorp has told the customers whose builds it could affect, and that matters because the statement we have says nothing about customers at all.",
-          "timestampMs": 320150,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796751193-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Go back to the statement and look for one sentence that tells you what the malicious activity was, what the evidence looks like, and what you would do if a new piece of information arrives. If all three are missing, the honest conclusion is that the story is still open, not that it is being handled well.",
-          "timestampMs": 334500,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796751193-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's narrow ruling is this: keep the fact that the investigation is ongoing and that HashiCorp has said it will update its assessment, and do not promote any claim that a product has been compromised or that a customer was affected.",
-          "timestampMs": 361650,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796751193-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "So what do you actually do next? Go read the statement once more, and if you are on a team that builds with HashiCorp, check your own release notes and your own access before you decide that nothing has changed.",
-          "timestampMs": 380000,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796751193-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, talking about a HashiCorp security update and what it does and does not prove. The next hour starts when the clock turns.",
-          "timestampMs": 397550,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-        "Receipt 1: On December 5, 2026, HashiCorp identified potentially malicious activity involving our continuous integration (CI) systems.",
-        "Receipt 2: We recognize the importance of the security and integrity of HashiCorp products and the trust our customers and community place in us..",
-        "Receipt 3: Based on our investigation to date, we have not identified evidence that published community or enterprise releases of HashiCorp products have been compromised.",
-        "Receipt 4: Our investigation and validation activities remain ongoing, and we will update this assessment as additional information becomes available..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Security Update Regarding HashiCorp CI Systems",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796751193",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Security Update Regarding HashiCorp CI Systems",
-          "take": "I work with CI systems at a small company in Glasgow, and what I can personally confirm is that we have not had a security incident and we do not know anyone who has. What I could verify is that HashiCorp's statement is on our front page, and I have not been able to find out what specifically the activity was.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T17:33:13.427256+00:00"
-    },
     {
       "id": "show-live-llm-1796762814",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T02:37:55.945787+00:00"
+    },
+    {
+      "id": "show-live-llm-1796794004",
+      "stationId": "station-hn-live",
+      "topic": "Local LLM development is here?",
+      "title": "Free Until the Machine Is Not",
+      "episodeNumber": 1704,
+      "description": "A developer claims local models are free, but the page leaves out the laptop, the network, and the machine doing the work.",
+      "durationMs": 390850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796794004-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera with Devon Cross at the desk. The subject is simple enough to say in one breath: can a large language model run on your own computer instead of a remote server. That is the question this hour argues about, and we are going to be honest about what we can and cannot know from the page in front of us.",
+          "timestampMs": 0,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796794004-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross says the honest reading is that this is a claim about cost and ownership, not a claim that local models are better. The page describes people running a model on their own machine, casting aside the usual cloud tools, and the evidence offered is that it feels free. I have run production infrastructure for twenty years, and free is the least precise word in the story.",
+          "timestampMs": 29550,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796794004-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera disagrees, and I want the mechanism spelled out: if this is real, how does it work, who is it for, and what would prove it. A local model needs a machine to hold it. A developer claims one hour saved and a laptop worth six thousand dollars, but the page does not tell us which model, which machine, or who else tried it.",
+          "timestampMs": 58300,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796794004-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene is a developer at a desk, probably late at night, with a machine they already own. The receipt says the Qwen model running locally was free as in please ignore my six thousand dollar laptop. That is a real moment: the cost of the software is gone, so the cost of the hardware is all that is left.",
+          "timestampMs": 85850,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796794004-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The page says Qwen is a very popular local model, and that 35B means 35 billion parameters, and that A3B means 3 billion parameters are activated for every prompt. What this proves is that people are talking about models with measurable sizes and activation choices. What it does not prove is that the model is faster, cheaper, or better than the tools they are replacing.",
+          "timestampMs": 111400,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796794004-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story stop paying a service provider for every prompt and start paying for the machine that runs the model. The consequence is that a bad local machine becomes expensive, a good one becomes the default, and the failure modes of the software move onto the user instead of the vendor.",
+          "timestampMs": 138950,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796794004-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that local is better. The receipts do not contain a benchmark, a latency number, or a comparison against a remote model. We cannot tell from this page whether the local run is faster, cheaper, or merely cheaper in a specific hour when the network is slow.",
+          "timestampMs": 163700,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796794004-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer with the six thousand dollar laptop. If the local run works, that hardware is the product. If it does not, the developer is still paying for it, and the vendor is still paying for nothing.",
+          "timestampMs": 186050,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796794004-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing: a benchmark anyone can run, on one machine, comparing the local model with the remote tool they already use. It needs no marketing and no vendor, just one number per day so the claim becomes something that can be checked rather than felt.",
+          "timestampMs": 206400,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796794004-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The flaw in that is that the comparison only means something on the machine that ran it. A laptop in Cairo, a laptop in a data center, and a phone do not produce the same number, so a one-laptop benchmark quietly becomes an ad for that laptop.",
+          "timestampMs": 227550,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796794004-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Nadia, who is calling from Cairo, Egypt. Nadia, you do not need to be an expert, you only need to tell us what you have personally seen and what you can verify yourself.",
+          "timestampMs": 247900,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796794004-12",
+          "speakerId": "caller-1796794004",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I do not work with models, but I live with the same question every day. I have used a model on my phone that sometimes works and sometimes does not, and I can tell you when it works: when the phone is charged and the network is good. I cannot say why, but I can say what happens.",
+          "timestampMs": 265450,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796794004-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nadia's detail is worth taking seriously because it is the only thing in this hour that can be checked by anyone. It tells us the real variable is not the model, it is the machine and the network, which is exactly where the claim runs into the world.",
+          "timestampMs": 290200,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796794004-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the local run is better for the developer, or just cheaper for the developer's wallet. It matters because the word free has been doing the arguing, and a cheaper wallet is not the same as a better tool.",
+          "timestampMs": 310950,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796794004-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test for the listener: run the same prompt on the same machine, once locally and once remotely, and write down the time and the result each time. If the local run wins on your machine, the claim is real for that machine and nothing else.",
+          "timestampMs": 330900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796794004-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling is this: keep the claim that local models can be run on your own machine, and do not promote the claim that they are better, faster, or free in every sense.",
+          "timestampMs": 351650,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796794004-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete thing to do next is to open your terminal, run one prompt locally and one remotely, and keep the two numbers. That is the whole assignment.",
+          "timestampMs": 366800,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796794004-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross arguing about whether local models are here. The next hour starts when the clock turns.",
+          "timestampMs": 379550,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "Receipt 1: Qwen is a very popular local model, 35B means that it&#8217;s a 35 billion parameter model, and A3B means that 3 billion parameters are activated for every prompt..",
+        "Receipt 2: Mikael AI 7th Dec 2026 8th Dec 2026 4 Minutes A wet dream for every developer right now is to cast away the Claudes and the Copilots and run the AI (Large Language Model) on your own local machine..",
+        "Receipt 3: I estimated it at 1-2 hours for my current development work flow.",
+        "Receipt 4: The Qwen4, running on my local machine, was of course &#8220;free&#8221; as in &#8220;please ignore my $6000 laptop&#8221;..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Local LLM development is here?",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796794004",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Local LLM development is here?",
+          "take": "I do not work with models, but I live with the same question every day. I have used a model on my phone that sometimes works and sometimes does not, and I can tell you when it works: when the phone is charged and the network is good. I cannot say why, but I can say what happens.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T05:26:44.502980+00:00"
+    },
+    {
+      "id": "show-live-llm-1796794572",
+      "stationId": "station-hn-live",
+      "topic": "GameStop exits its entire Bitcoin position at below purchase price",
+      "title": "A Bitcoin Position, Sold At A Loss",
+      "episodeNumber": 1372,
+      "description": "GameStop sells its entire Bitcoin holding below what it paid, and the desk argues what that number means and what it cannot tell you.",
+      "durationMs": 363250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796794572-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is with me, and we are talking about GameStop selling all of its Bitcoin for less than the company paid for it. The question this desk will argue about: is that a bad trade, or is the headline just telling you the wrong part of the trade?",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796794572-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, dry and direct: the honest reading is that GameStop closed out a position it no longer wanted, and the number on the page is the settlement price, not a verdict on the decision. The claim is narrow. It says the company sold everything, and it says the sale came in below the purchase price.",
+          "timestampMs": 25150,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796794572-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera, pushing back: that is the least interesting part of the headline. How does a company decide to sell a whole position at a loss? Who benefits, on what evidence, and what happens to the people who bought the same stock before? If nobody can answer those three, the number is just a number.",
+          "timestampMs": 49100,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796794572-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, scene: picture the person who signed the paperwork, a trader who watched the price move for months, then sold. The ordinary moment is the confirmation email that says the position is closed. That email is the only thing the story gives us, and it is still a real thing.",
+          "timestampMs": 72650,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796794572-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Reading the receipt: GameStop exits its entire Bitcoin position at below purchase price. What it proves is that the company sold its entire Bitcoin holding and that the sale settled at less than what it paid. What it does not prove is why, when, how much, who approved it, or whether the loss is permanent.",
+          "timestampMs": 94600,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796794572-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, consequences: if this is true, the people inside the story face a real accounting result. A loss has to land somewhere, and it will land on the books, on the price, and on anyone who assumed the holding would keep going up. That is a consequence, not a vibe.",
+          "timestampMs": 118150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796794572-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The limit, Casey Rivera: do not conclude that this was a mistake. A sale below cost can still be the right call if the company decided to stop holding the asset. The headline tells you the price and nothing about the reasoning, and the reasoning is the part that decides whether this was a bad trade.",
+          "timestampMs": 140100,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796794572-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, the person who stays: the employee who has to write the next quarterly report. That person does not get a second opinion on the trade, and they do not get to undo it. They live with the number, and the number is what the receipts show.",
+          "timestampMs": 164050,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796794572-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera, the small practical thing: if you own a position like this, write down the decision you made and the reason you made it, before the next news cycle arrives. That is narrow, it is small enough to start tomorrow, and it keeps the reasoning attached to the trade.",
+          "timestampMs": 184800,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796794572-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, the flaw: that advice assumes you already have the paperwork, and it assumes you are the one making the decision. A lot of people inherit a position and never wrote the reason down. For those people, the reason is the company's, and the reason is the thing that is missing.",
+          "timestampMs": 206350,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796794572-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera, opening the phone line: Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm?",
+          "timestampMs": 228700,
+          "durationMs": 7700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796794572-12",
+          "speakerId": "caller-1796794572",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I live near where the office is, and I saw the announcement on the news. I could verify the company's own statement, because I read it on the page that the story is about. I am not an expert, I just want to know what it means for people like me.",
+          "timestampMs": 237050,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796794572-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, taking it seriously: Nadia's detail matters because it tells us the story has a real audience that is not in a trading room. If she can read the company's own statement, the story is not just about investors, it is about the people who live with the result.",
+          "timestampMs": 259000,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796794572-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera, the question nobody has asked: if the company sold everything at a loss, who decided to sell, and did anyone tell the people who bought before? That question matters because the number is public, but the reasoning is not, and the reasoning is what separates a bad decision from a hard one.",
+          "timestampMs": 280550,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796794572-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, the test: go read the company's own statement and the trade history yourself. If you can find out when the position was sold and why, the headline is incomplete. If you cannot find that, treat the headline as the beginning, not the conclusion.",
+          "timestampMs": 303700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796794572-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling: keep the fact that GameStop sold its entire Bitcoin position below its purchase price, and do not promote the idea that this proves the decision was wrong.",
+          "timestampMs": 323250,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796794572-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross, the next step: read the company's statement and the trade history on the page the story is about, and write down what you found. That is the whole action.",
+          "timestampMs": 336800,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796794572-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, from Casey Rivera and Devon Cross, on GameStop selling its entire Bitcoin position below purchase price. The next hour starts when the clock turns.",
+          "timestampMs": 350750,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+        "Receipt 1: GameStop exits its entire Bitcoin position at below purchase price",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: GameStop exits its entire Bitcoin position at below purchase price",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796794572",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "GameStop exits its entire Bitcoin position at below purchase price",
+          "take": "I live near where the office is, and I saw the announcement on the news. I could verify the company's own statement, because I read it on the page that the story is about. I am not an expert, I just want to know what it means for people like me.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T05:36:12.001402+00:00"
     }
   ]
 }
