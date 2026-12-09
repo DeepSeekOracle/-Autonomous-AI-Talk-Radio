@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-09T14:37:18.769125+00:00",
+  "mintedAt": "2026-12-09T17:38:56.699206+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796783298",
-      "stationId": "station-hn-live",
-      "topic": "After the Lead Detonation in Iowa",
-      "title": "The Ledger After the Detonation",
-      "episodeNumber": 1798,
-      "description": "A caller in Leeds and two hosts sort out what one headline about Iowa can and cannot be trusted to mean.",
-      "durationMs": 369250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796783298-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, this is Hacker News Live. Casey Rivera and Devon Cross are at the desk, and the subject is the lead detonation in Iowa. The question we will argue all hour is simple: when a headline this short goes viral, what is it actually telling you, and what is it leaving out.",
-          "timestampMs": 0,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796783298-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that this is a story about consequence, not spectacle. What is being claimed is that something happened in Iowa, and the headline is doing the work of a summary, so the real claim is that a reader should look past the drama and ask who is carrying the cost afterwards.",
-          "timestampMs": 22750,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796783298-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too tidy for me. I want the mechanism: how would a lead detonation be reported in Iowa, for whom would it matter, and what evidence would actually settle it. If I cannot name the mechanism, I am not arguing about consequences, I am arguing about mood.",
-          "timestampMs": 45900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796783298-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a single town in Iowa, one person standing at a window at seven in the morning, checking a phone for the first notice. The ordinary moment is the one that matters: a person deciding whether to go outside, and the fact that the decision is made before anyone has explained what happened.",
-          "timestampMs": 66650,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796783298-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The headline, nearly verbatim, is \"After the Lead Detonation in Iowa.\" What it proves is that an event has been named and that the word detonation has been chosen. What it does not prove is how the event happened, who was affected, or whether the word detonation is even accurate.",
-          "timestampMs": 89400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796783298-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true for the people inside the story, then the consequence is a question about money and access. It changes whether a household can find clean water, whether a school can test a building, and whether anyone is told plainly what is happening to them. Those are the stakes, not feelings about a headline.",
-          "timestampMs": 110950,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796783298-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that a detonation has occurred, or that this is a national emergency, or that the word detonation describes a real event here. This is a story about reporting, and the honest limit is that one headline cannot carry a claim about physics.",
-          "timestampMs": 134900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796783298-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the resident who does not live in a newsroom. After the cameras leave, that is the household deciding whether a pipe, a school, or a neighborhood needs checking, with no reporter standing by to supply the answer.",
-          "timestampMs": 155650,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796783298-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow thing I would ship is a plain-language notice from the local authority, sent to every household, saying what happened, what is being tested, and what to do if it fails. Small enough to start tomorrow, and it costs nothing but a decision to send it.",
-          "timestampMs": 176000,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796783298-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That notice breaks when the authority does not have the data, and it leaves out the people who are told about it second-hand, through a neighbor or a feed. It also assumes the notice can be trusted, and in this story that is exactly the assumption being tested.",
-          "timestampMs": 196350,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796783298-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the line to Priya, calling from Leeds, England. Priya, you are living with this story, you are not an expert, so tell us one detail you can personally confirm and one thing you could verify yourself.",
-          "timestampMs": 217100,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796783298-12",
-          "speakerId": "caller-1796783298",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have heard people in my street talk about what the Iowa thing means for our water, and I have not been able to check it. I can tell you that we have not had a notice from anyone, and I can tell you that I checked the local council website this morning and found nothing.",
-          "timestampMs": 234250,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796783298-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya, that is not nothing. It changes the hour because it tells us the failure is not in the story, it is in the information reaching people. If the headline is travelling and the notice is not, then the thing we are discussing is a gap, and that is a problem worth naming.",
-          "timestampMs": 258200,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796783298-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the people who hear this headline are being warned about a real risk or a rumor, and why that distinction has not been made. It matters because a rumor and a risk are handled by completely different people, and the hour so far has been about the rumor.",
-          "timestampMs": 280950,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796783298-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find the notice your local authority would send about a water or air issue, and check whether it exists before the story does. If the notice is missing, that tells you something about the handling, and it costs you ten seconds and no expert knowledge.",
-          "timestampMs": 304900,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796783298-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's narrow ruling is this: keep the question about who carries the cost after a warning, and do not promote the word detonation as a description of what happened.",
-          "timestampMs": 327250,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796783298-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one concrete thing to do next is open your local authority's website, look for a notice about water or air, and note whether it is there before the story reaches you. That is the whole action.",
-          "timestampMs": 340800,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796783298-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, on the lead detonation in Iowa. The next hour starts when the clock turns.",
-          "timestampMs": 357150,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-        "Receipt 1: After the Lead Detonation in Iowa",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: After the Lead Detonation in Iowa",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796783298",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "After the Lead Detonation in Iowa",
-          "take": "I have heard people in my street talk about what the Iowa thing means for our water, and I have not been able to check it. I can tell you that we have not had a notice from anyone, and I can tell you that I checked the local council website this morning and found nothing.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T02:28:18.187544+00:00"
-    },
-    {
-      "id": "show-live-llm-1796783875",
-      "stationId": "station-hn-live",
-      "topic": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "title": "Two Models, One Wall, A Research Field Left Waiting",
-      "episodeNumber": 1475,
-      "description": "",
-      "durationMs": 371250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796783875-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, where Casey Rivera and Devon Cross take a single story apart. This one is about two big AI companies announcing limits on their own models for cryptography research, and the question we will argue all hour is whether that is a reasonable safety move or a bad idea disguised as protection.",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796783875-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that this is not just about cryptography, but about how the companies want to control what their models can be used for. The claim is that restricting LLM usage for cryptography research is harmful, and that harm is happening already.",
-          "timestampMs": 23950,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796783875-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too comfortable, because the story says the announcements came quickly and after a lot of pressure. So ask me: how exactly would a restriction work? For whom would it apply, and on what evidence would anyone know it was helping instead of slowing real research?",
-          "timestampMs": 43100,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796783875-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a lab on a normal Tuesday afternoon, where a researcher is sitting at a terminal trying to figure out something about encrypted systems. What the receipts show is that just as that essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography, which is exactly the kind of moment this is about.",
-          "timestampMs": 63450,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796783875-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly verbatim: \"Un cri de c&#339;ur chiffr&#233;: why restricting LLM usage for cryptography research is bad.\" What it proves is that there is a piece of writing making a strong argument against restricting model use for cryptography research. What it does not prove is that the restrictions are already in place, or what the actual mechanism is.",
-          "timestampMs": 89000,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796783875-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, then the people inside it are being asked to stop using tools they have been trained on, in a field where the tools are the whole point. The consequence is not a vague chill, it is a delay, a limit on commercial users, and a withholding of research methods that others cannot audit.",
-          "timestampMs": 116150,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796783875-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that these restrictions are purely malicious or that they are purely sensible. The receipts do not tell us what was decided, who decided it, or what the companies said was the reason, because the story is describing the announcement, not the reasoning behind it.",
-          "timestampMs": 140500,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796783875-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the researcher who wants to use their LLM to do real cryptography work, and who will now have to work around a wall they did not build. That is the ordinary person caught in a policy change that was made fast.",
-          "timestampMs": 162050,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796783875-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is one narrow thing that could help immediately: a public, plain-language statement from both companies that says what the restrictions are, who they apply to, and what they are for. It does not need to be a manifesto, just enough detail that someone outside can actually check it.",
-          "timestampMs": 183600,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796783875-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That statement is only useful if the companies publish it in a form anyone can read, including a person who is not a lawyer. Right now, the story tells us the announcements happened, but not the specific limits, so the statement we want would be the missing piece.",
-          "timestampMs": 204750,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796783875-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line, Wen, calling from Vancouver, Canada. Wen, what can you personally confirm about this story from your own experience, not from what you have read online?",
-          "timestampMs": 225500,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796783875-12",
-          "speakerId": "caller-1796783875",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live with this because I use these models to work on security projects, and I was worried that the restrictions would limit the work I can do. I can verify that I saw the announcement, but I have not seen the actual restrictions or any explanation of why they were made.",
-          "timestampMs": 239850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796783875-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, because it puts the problem in a place other than a lab. Wen is not an expert, but they can tell us the announcement exists and that they do not know what it does to their work, which is the gap we should be asking about.",
-          "timestampMs": 262200,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796783875-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: what would actually happen to the research if these restrictions are enforced? It matters because the story is about restricting model usage, and the real cost is not in a slogan, it is in the work that gets delayed or abandoned.",
-          "timestampMs": 284150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796783875-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: ask yourself whether you can find the specific restriction, who it applies to, and what evidence supports it. If the answer is no, then the story is describing a claim, not a settled fact, and the honest reaction is to wait for the details.",
-          "timestampMs": 304900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796783875-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Our narrow ruling is to keep the fact that these restrictions were announced, and not to promote the idea that they are either obviously good or obviously evil, because the receipts do not support either side.",
-          "timestampMs": 326850,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796783875-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "When you leave, do one concrete thing: look at the source page yourself and see whether the restrictions are spelled out anywhere. If they are not, that is useful information for everyone listening.",
-          "timestampMs": 342800,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796783875-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross, on the story about restricting LLM usage for cryptography research. The next hour starts when the clock turns.",
-          "timestampMs": 357550,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://web.eecs.umich.edu/~paulgrub/essay.html",
-        "Receipt 1: Un cri de c&#339;ur chiffr&#233;: why restricting LLM usage for cryptography research is bad Un cri de c&#339;ur chiffr&#233;: why restricting LLM usage for cryptography research is bad .",
-        "Receipt 2: On December 5, OpenAI and Anthropic jointly acknowledged undisclosed weaknesses in deployed cryptography, and announced restrictions on access to their findings, the withholding of their research methods, and additional ",
-        "Receipt 3: On December 6, Axios reported that these discussions between government and industry had been under way since the summer, and Reuters reported that the NSA is weighing security clearances for sensitive AI-assisted crypto",
-        "Receipt 4: Even as this essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796783875",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "take": "I live with this because I use these models to work on security projects, and I was worried that the restrictions would limit the work I can do. I can verify that I saw the announcement, but I have not seen the actual restrictions or any explanation of why they were made.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T02:37:55.945787+00:00"
-    },
     {
       "id": "show-live-llm-1796794004",
       "stationId": "station-hn-live",
@@ -1978,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T14:37:18.769084+00:00"
+    },
+    {
+      "id": "show-live-llm-1796837741",
+      "stationId": "station-hn-live",
+      "topic": "Life has seven secrets but I can only remember one at a time",
+      "title": "Seven Secrets Is A Story About Attention",
+      "episodeNumber": 1341,
+      "description": "A recurring-lessons story is tested against memory, repetition, and the readers who already have the time to check it.",
+      "durationMs": 414850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796837741-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk, and we're opening the hour on a piece that claims life has seven secrets and that we can only hold one at a time. The question for us: is that a useful way to learn, or is it a way to make the hard part of learning feel smaller?",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796837741-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What I think is actually being claimed is not that there are seven facts out there waiting to be found. It's that if a lesson keeps showing up, it's a signal, and if it shows up once, it's probably noise. That's a claim about pattern recognition, not about the world.",
+          "timestampMs": 26350,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796837741-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Now how does that work in practice? Which person has to believe it, and on what evidence would you say the pattern is real? If the seven secrets are a description of how a mind organizes itself, that's a testable claim about memory and attention. If they're just a list of sentences that happen to recur, the whole thing is a comfortable story about being motivated.",
+          "timestampMs": 47900,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796837741-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's the scene I keep coming back to: someone sitting down with a phone in bed, twenty percent of the hours they're awake going into stories, and the article telling them their reading of the world is probably shaped by the stories they keep choosing.",
+          "timestampMs": 75850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796837741-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Let me read the top of the piece to you: \"Life has seven secrets but I can only remember one at a time.\" The author is Adam Mastroianni, it posted December 8, 2026, and the page says the audio version runs about twenty-two minutes. What it proves is that someone wrote a piece about recurring lessons in life. What it does not prove, and I want to be blunt here, is that anyone verified seven secrets exist, or that the number seven has any standing at all.",
+          "timestampMs": 95400,
+          "durationMs": 35700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796837741-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the consequence for the people inside it is that they should start noticing which lesson keeps returning and treat it as a candidate worth testing, rather than treating it as a finished answer. The consequence of the other reading is that they stop being told their attention is being managed by a narrative that was never verified.",
+          "timestampMs": 131750,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796837741-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The limit is specific: nobody here should conclude that because a lesson feels familiar, it is true. Familiarity is a feeling about the mind, not a measurement about the world. The piece gives us no evidence that seven is the right count, no evidence that the seven items are the right ones, and no evidence that remembering one at a time is a limitation worth naming as a law.",
+          "timestampMs": 157700,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796837741-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the reader who was tired, who was looking for something, and who took this seriously enough to believe the pattern. If the pattern is real, they get a sharper way to think about their own memory. If it isn't, they've spent a little time being told that their attention is the subject of a philosophy.",
+          "timestampMs": 186850,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796837741-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here's the small thing I'd ship: keep a short note for two weeks, one line each time a lesson shows up again, and write down the date and the situation. Then look back and see whether the same lesson actually repeated across different parts of life.",
+          "timestampMs": 214400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796837741-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That works for people who already keep notes, who already write things down, and who already have the time to look back. It does nothing for someone who is already at the edge of what they can hold, and it quietly assumes that noticing repetition is a free act, when for many people the noticing is the thing that's hard.",
+          "timestampMs": 234350,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796837741-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We're going to the phone now, Ruth, calling from Nairobi, Kenya. Ruth, I want to ask you something you can answer from your own life: which lesson about life has shown up more than once for you, and what did you do about it?",
+          "timestampMs": 259900,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796837741-12",
+          "speakerId": "caller-1796837741",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I have heard the same thing about my mother and my sister telling me to take care of myself. I don't know whether it is a secret or just a habit in our family, but I do know I have to remember to call them, because I keep putting it off.",
+          "timestampMs": 279050,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796837741-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a good detail, Ruth, because it shows the piece running on its own terms: the reader was looking for a framework and found one in family repetition, which is exactly what the article says to look for. What it changes for this hour is that we're no longer just arguing about pattern recognition in the abstract. We're arguing about whether a repeated lesson is enough to act on before it's been checked against anything else.",
+          "timestampMs": 301000,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796837741-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who decided that seven is the right number, and why should we trust the count at all. It matters because a whole argument can be built on a list that was never tested, and the list will still feel true every time it shows up.",
+          "timestampMs": 332950,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796837741-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a test you can run yourself. Take the next thing that keeps repeating for you, write down two situations where it appeared, and write down one situation where it did not. If the lesson survives all three, it's worth taking seriously. If it only survives the two places where you want it to, it's a preference wearing a framework.",
+          "timestampMs": 355300,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796837741-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the habit of noticing what repeats, and don't promote the idea that the count or the list is a fact about the world.",
+          "timestampMs": 380850,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796837741-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Write down two situations where a lesson showed up for you and one where it didn't, then check whether the lesson still holds.",
+          "timestampMs": 392000,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796837741-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour on a piece about recurring lessons in life, from Hacker News Live, with Casey Rivera and Devon Cross. Next hour starts when the clock turns.",
+          "timestampMs": 402750,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+        "Receipt 1: Life has seven secrets but I can only remember one at a time Experimental History Subscribe Sign in Life has seven secrets but I can only remember one at a time OR: putting the me in lobotomy Adam Mastroianni Dec 08, 202",
+        "Receipt 2: If I know any Secrets of Life right now, it’s this: the Secrets of Life themselves are 10% aphorism and 90% but for real .",
+        "Receipt 3: If the same lesson keeps popping up, that suggests it really is one of the Seven Secrets, and not an imposter.",
+        "Receipt 4: If humans are drawn to stories because they can help us learn the deepest secrets of our existence, then the 20% of our waking hours we spend taking in those stories is not a reprieve from life.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Life has seven secrets but I can only remember one at a time",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796837741",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Life has seven secrets but I can only remember one at a time",
+          "take": "I have heard the same thing about my mother and my sister telling me to take care of myself. I don't know whether it is a secret or just a habit in our family, but I do know I have to remember to call them, because I keep putting it off.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T17:35:41.846736+00:00"
+    },
+    {
+      "id": "show-live-llm-1796837936",
+      "stationId": "station-hn-live",
+      "topic": "The 10 Levels of Shader Math",
+      "title": "Ten Levels, One Ladder",
+      "episodeNumber": 1536,
+      "description": "A developer story about shader math is examined for what it claims, who it helps, and what it leaves out.",
+      "durationMs": 381650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796837936-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are here, talking about a piece of developer writing called The 10 Levels of Shader Math. In plain words, it is a list of how shader math gets harder, and the question this desk will argue is whether a numbered ladder actually explains anything or just looks like it does.",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796837936-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that the story is really a ladder of vocabulary, not a ladder of technique. It is claiming that you can tell how much shader math someone has touched by counting the level of math they are comfortable writing, and that claim is easy to believe because it sounds like it should work.",
+          "timestampMs": 25550,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796837936-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want to push on that. If the ladder is real, there has to be a mechanism. How does knowing more math make you better at writing shaders? For whom does it work, and on what evidence? Right now, the story gives us a ranking with no mechanism, no audience, and no test you could run.",
+          "timestampMs": 49500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796837936-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene I keep seeing is a person at a workstation at two in the morning, staring at a shader that is doing something visually wrong. The shader is not asking for a lecture about mathematics. It is asking for a fix, and the story is being read as though the fix is available on the same page.",
+          "timestampMs": 73450,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796837936-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one, nearly verbatim: The 10 Levels of Shader Math. What it proves is that a piece of writing exists under that title, and that it is organized around the number ten. What it does not prove is that the levels are ordered by real difficulty, that anyone has tested them, or that any particular level is better than any other.",
+          "timestampMs": 98200,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796837936-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim is true, the person inside this story is being sorted into ten buckets, and those buckets will be used to decide what they are allowed to try. That has a consequence: the person at level one gets told to stop, and the person at level nine gets told to go further, and neither decision is based on what the code actually does.",
+          "timestampMs": 124150,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796837936-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener must not conclude that shader math has a ceiling at ten levels. That number is a label, and it is not a measurement. A person can be excellent at shader math without having worked through ten named levels, and this story gives no evidence that the levels correspond to anything observable.",
+          "timestampMs": 151700,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796837936-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the developer who reads this list and then starts believing that the list is a skill check. They will not get the story wrong by ignoring it. They will get it wrong by quietly deciding that a level number is a grade, and then acting like one.",
+          "timestampMs": 174850,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796837936-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What I would ship is a small note next to the list: say what each level is actually about, in one sentence, and say what kind of person it helps. That is small enough to start tomorrow, and it turns a ranking into a reference.",
+          "timestampMs": 199200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796837936-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That note has a flaw. It still leaves out the person who does not read the list at all, and it still assumes the reader knows what a level means before the note can explain it. A small note is a fix for people already in the story, not a fix for the person who never opens it.",
+          "timestampMs": 218750,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796837936-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Sam, calling us from Winnipeg, Canada. Sam, you live with this story, you are not an expert, and I would like you to tell us what you can personally confirm. What have you actually seen, and what would you be able to check yourself?",
+          "timestampMs": 243500,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796837936-12",
+          "speakerId": "caller-1796837936",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I have not read the whole list, but I have watched people on our team get told that they are at a certain level. I could confirm that people are being ranked by how much math they seem to know. I could also check whether the story gives a reason for the ranking.",
+          "timestampMs": 262650,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796837936-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, because it is the part of the story that has consequences. If a team is using this list to rank people, then the ranking is doing work in the world, and the story has no mechanism explaining why it should work.",
+          "timestampMs": 285400,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796837936-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who decided that ten levels is enough to organize a skill. That matters because the number is the whole shape of the story, and a number chosen without evidence is just a preference wearing a costume.",
+          "timestampMs": 305350,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796837936-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Find one place where the list makes a specific claim about a person, and ask whether the story shows what happened before, what changed, and what happened after. If you cannot find those three things, the claim is a ranking, not a finding.",
+          "timestampMs": 324100,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796837936-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's ruling is narrow: keep the list as a starting point for vocabulary, and do not promote the level number as a measure of ability.",
+          "timestampMs": 345650,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796837936-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The next concrete action is to read the story once more and mark every claim that names a person, then check whether that claim comes with a result.",
+          "timestampMs": 357600,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796837936-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are off the air, and the next hour on shader math starts when the clock turns.",
+          "timestampMs": 370350,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://fragcoord.xyz/t/tf1bv2g5",
+        "Receipt 1: The 10 Levels of Shader Math",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: The 10 Levels of Shader Math",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://fragcoord.xyz/t/tf1bv2g5",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796837936",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "The 10 Levels of Shader Math",
+          "take": "I have not read the whole list, but I have watched people on our team get told that they are at a certain level. I could confirm that people are being ranked by how much math they seem to know. I could also check whether the story gives a reason for the ranking.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T17:38:56.699103+00:00"
     }
   ]
 }
