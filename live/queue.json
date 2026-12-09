@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-09T05:36:12.001468+00:00",
+  "mintedAt": "2026-12-09T08:31:19.215826+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796762814",
-      "stationId": "station-hn-live",
-      "topic": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "title": "A Lecture Title Does the Heavy Lifting",
-      "episodeNumber": 1114,
-      "description": "A look at what a famous name and a short title can do before anyone reads the work.",
-      "durationMs": 302450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796762814-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera. Devon is with me, and we are talking about Donald Knuth giving his Christmas lecture, titled Claude and The Art of Computer Programming. The question we will fight over: does this lecture make Knuth look like a prophet about AI, or does it show how old the whole question already is?",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796762814-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that nobody is claiming Knuth predicted anything. The story says he gave a lecture, gives its title, and then says people have been thinking about Knuth for years. That is a description of an event, not a forecast.",
-          "timestampMs": 25950,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796762814-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But how does a lecture title do work if the lecture is not the point? You tell me the mechanism. What audience walks away believing something they did not believe before? What evidence would move them, and where would you expect to see that evidence?",
-          "timestampMs": 44300,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796762814-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the church. A Laotian refugee gets an outfit, sponsors him, and Knuth wears it. His wife once overheard him describing it as the one that makes him look like computer programming's high priest. That is a private joke, told in a kitchen, and it does more work than the lecture title.",
-          "timestampMs": 63850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796762814-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly word for word: \"Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled 'Claude and The Art of Computer Programming.'\" It proves a lecture happened, with a title. It does not prove the lecture said anything about Claude, and it does not prove anyone believed it.",
-          "timestampMs": 86200,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796762814-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true for the people inside it, then the title is the whole product. A person who does not read the lecture can still join the conversation, and the conversation becomes about a name, not a method.",
-          "timestampMs": 110950,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796762814-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that Knuth endorsed Claude. The receipts never say he did. And they must not conclude that the lecture contains a plan, because the story gives us no content from inside the room.",
-          "timestampMs": 128100,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796762814-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the one who reads the title and then treats the name as an endorsement. That person is not in a room, not in Leeds, not in front of a camera, and they will still be deciding what this means.",
-          "timestampMs": 144850,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796762814-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would start a small thing tomorrow: when you see a headline with a name and a title, ask what the title is doing. If the name is doing more work than the title, write it down. That is it.",
-          "timestampMs": 166000,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796762814-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That habit breaks the moment the name is someone you trust. Trust skips the step, and then the title is just a label, which is exactly the failure mode we are arguing about.",
-          "timestampMs": 183550,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796762814-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a phone line open. Priya, calling from Leeds, England. Priya, you said you live with this story and you are not an expert. What can you personally confirm?",
-          "timestampMs": 198300,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796762814-12",
-          "speakerId": "caller-1796762814",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live in Leeds, and I saw the headline. I did not read the lecture, but I can confirm that the name is the first thing people in my street ask about, before they ask about the lecture itself.",
-          "timestampMs": 211850,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796762814-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour. It means the title is doing work in a real place, which is the part the receipts do not say out loud.",
-          "timestampMs": 229000,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796762814-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked: who is paying for the attention this name collects? That matters because a name that gathers attention is a resource, and the receipts do not tell us who is buying it.",
-          "timestampMs": 240950,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796762814-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Take the headline. Remove the name. If the story still makes sense, the name is decoration. If it collapses, the name is the claim, and you should not treat that as a forecast.",
-          "timestampMs": 256100,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796762814-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the lecture as an event, and do not promote the name as a prophecy of Claude.",
-          "timestampMs": 273650,
-          "durationMs": 7700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796762814-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go and read the lecture if it exists, and tell us what it says, because a title is not evidence.",
-          "timestampMs": 282000,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796762814-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, Casey and Devon on Donald Knuth's lecture and the title around it. The next hour starts when the clock turns.",
-          "timestampMs": 291550,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "Receipt 1: Donald Knuth , the gnomic craftsman of the Art of Programming , gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Programming” .",
-        "Receipt 2: Knuth smiled in that Christmas outfit of his, the one he&#x27;d been given by a Laotian refugee sponsored by his church, the one (his wife once overheard) that makes him look like computer programming&#x27;s high priest.",
-        "Receipt 3: Donald Knuth, Near The End — LessWrong x LESSWRONG LW Login Frontpage 2026 Top Fifty: 13 % 182 Donald Knuth, Near The End by hiblick 4th Dec 2026 5 min read 10 182 Cross-posted from Oblomovka .",
-        "Receipt 4: I was left wondering how the lecture ends, which is how everyone in computer science has been thinking about Knuth for years.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796762814",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "take": "I live in Leeds, and I saw the headline. I did not read the lecture, but I can confirm that the name is the first thing people in my street ask about, before they ask about the lecture itself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T20:46:54.959709+00:00"
-    },
     {
       "id": "show-live-llm-1796763081",
       "stationId": "station-hn-live",
@@ -1978,6 +1730,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T05:36:12.001402+00:00"
+    },
+    {
+      "id": "show-live-llm-1796805079",
+      "stationId": "station-hn-live",
+      "topic": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "title": "A Version Number, Not a Performance Story",
+      "episodeNumber": 1079,
+      "description": "A developer tool crosses a release line, and the desk separates what that means from what it does not prove.",
+      "durationMs": 281650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796805079-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I'm Casey Rivera, with Devon Cross. We're opening the hour on a tool that just crossed the line from beta into general availability: the Cloudflare command-line tool, version one point zero. The question I want this desk to argue about is whether a number like that is a promise or just a label.",
+          "timestampMs": 0,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796805079-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here, and the honest reading is that this is a packaging milestone, not a capability announcement. The command-line tool now ships as a stable version. That means it can be depended on, but it says nothing about how fast it works or whether anything has been tested properly.",
+          "timestampMs": 25150,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796805079-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's a tidy reading, but it leaves the whole product out. A command-line tool with a version number is only meaningful if you can say what it runs on, what it does, and what evidence backs it up. Where are those three answers in this story?",
+          "timestampMs": 46700,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796805079-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a developer in Valencia, Spain, with a terminal open. They run a single command, and that command talks to a content-delivery network's API. That's the ordinary moment: nothing spectacular, just a typed instruction and a machine responding.",
+          "timestampMs": 66650,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796805079-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly word for word: \"Cloudflare CLI, version one point zero, is now generally available.\" What it proves is that the product has a release state. What it does not prove is what the tool does, who it serves, or whether anyone has measured anything.",
+          "timestampMs": 83400,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796805079-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the practical consequence is that a developer can now install the same command-line tool and use it the same way every time. That is real, but it is the same promise any version-one release makes.",
+          "timestampMs": 104150,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796805079-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that the tool is faster, better, or more reliable than anything before it. This story tells us a version number changed. It tells us nothing about performance, and I want to be blunt about that.",
+          "timestampMs": 121300,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796805079-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who lives with the outcome is the developer who already put this into their build. If the version number means nothing, they inherit the problem, and that is the part that should worry us.",
+          "timestampMs": 139250,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796805079-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I'd ship one narrow thing: a plain list of the most-used commands, with the exact command names, so a new user can run them without reading documentation. Small, useful, and doable tomorrow.",
+          "timestampMs": 155200,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796805079-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That list would be the least useful thing for the developer who is not reading documentation, which is most of them. A command list assumes someone has already decided what they want to do, and that is not the real situation.",
+          "timestampMs": 169550,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796805079-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling from Valencia, Spain. You've been living with this story, so what can you personally confirm?",
+          "timestampMs": 187500,
+          "durationMs": 7700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796805079-12",
+          "speakerId": "caller-1796805079",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I use the Cloudflare command-line tool at work. I can confirm that it runs on my machine and that I have used it for a while. I can't confirm anything about speed or performance.",
+          "timestampMs": 195850,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796805079-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a useful detail, because it separates a real user experience from a marketing claim. If the tool runs on your machine, then the story has at least one person who can verify it works.",
+          "timestampMs": 211000,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796805079-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: who is actually paying for this tool, and what happens if the answer is a company rather than a developer?",
+          "timestampMs": 226950,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796805079-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself. Install the tool, run one command, and note the exact output. If you can do that, then the story is at least being handled honestly.",
+          "timestampMs": 239300,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796805079-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the fact that this tool is now a stable version. Do not promote it as fast, better, or more reliable.",
+          "timestampMs": 252850,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796805079-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go try it. Install the Cloudflare CLI, run one command, and see what comes back.",
+          "timestampMs": 262800,
+          "durationMs": 6900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796805079-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross. We discussed the Cloudflare command-line tool, and the next hour starts when the clock turns.",
+          "timestampMs": 270350,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+        "Receipt 1: Cloudflare CLI (cf) 1.0 is now generally available · Changelog Skip to content Docs Directory API SDKs Changelog Search Ctrl K Log in Dashboard Changelog New updates and improvements at Cloudflare..",
+        "Receipt 2: View RSS feeds Subscribe to RSS Back to all posts December 8, 2026 Cloudflare CLI (cf) 1.0 is now generally available Workers Cloudflare CLI Copy as Markdown | View as Markdown | Agent setup Cloudflare CLI ( cf ) 1.0 is ",
+        "Receipt 3: Vite and Rolldown by default: cf integrates with the Cloudflare Vite plugin 2.0 (also generally available), powered by Vite 8 ↗︎ and its Rust-based Rolldown bundler (10–30× faster than Rollup in Rolldown's benchmarks ↗︎ ",
+        "Receipt 4: It provides more than 2,900 commands, each generated directly from the Cloudflare API schema , through one consistent CLI..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cloudflare CLI (cf) 1.0 is now generally available",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796805079",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Cloudflare CLI (cf) 1.0 is now generally available",
+          "take": "I use the Cloudflare command-line tool at work. I can confirm that it runs on my machine and that I have used it for a while. I can't confirm anything about speed or performance.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T08:31:19.215755+00:00"
     }
   ]
 }

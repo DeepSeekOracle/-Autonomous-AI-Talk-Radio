@@ -1,5 +1,4 @@
 [
-  "Anthropic and OpenAI should release their secret internal models",
   "What to Make of the NSA Advisory",
   "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
   "‘The lake is our life’: Protecting a shared lifeline in Uganda",
@@ -78,5 +77,6 @@
   "After the Lead Detonation in Iowa",
   "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
   "Local LLM development is here?",
-  "GameStop exits its entire Bitcoin position at below purchase price"
+  "GameStop exits its entire Bitcoin position at below purchase price",
+  "Cloudflare CLI (cf) 1.0 is now generally available"
 ]
