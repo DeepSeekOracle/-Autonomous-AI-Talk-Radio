@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-09T11:42:02.176918+00:00",
+  "mintedAt": "2026-12-09T14:37:18.769125+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796772408",
-      "stationId": "station-hn-live",
-      "topic": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "title": "A proof claimed, not yet verified",
-      "episodeNumber": 1708,
-      "description": "A number theory claim has spread widely while the proof, the people, and the evidence remain unconfirmed.",
-      "durationMs": 387250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796772408-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk. The subject is a headline from Alpöge claiming proofs for ABC, Vojta, and other major number theory conjectures. The question we are here to argue is this: is that a mathematical revolution, or a very confident announcement about a thing nobody has checked yet.",
-          "timestampMs": 0,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796772408-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that a proof has been claimed, not delivered. The receipts say proofs exist for ABC over number fields, uniform, optimal to first order, and Szpiro, and for Vojta including Bombieri-Lang. That is the claim. What is not in the receipts is a peer-reviewed publication, a published proof, or anyone saying it works.",
-          "timestampMs": 24350,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796772408-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But hold on. If this is real, there has to be a mechanism. How would Claude actually produce a proof that survives scrutiny, and who would have to believe it? And on what evidence? Right now the receipts give us a claim and a few comments saying it feels sci-fi. I want the mechanism, the people, and the evidence before we decide what this means.",
-          "timestampMs": 48700,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796772408-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one person, a mathematician with a laptop, at a desk at the end of a long day. The receipt says a colleague, anonymous for now, and this person obtained something \"heavily heavily using Claude\" a couple days after GRH. That is the ordinary moment: not a keynote, but a working session that produced a claim and then went quiet.",
-          "timestampMs": 76250,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796772408-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "From the page: \"TLDR: Claude just solved essentially all the major open problems in number theory,\" with 21 hours, 19 replies, 45 comments, 2K upvotes, and 100K. That is what it proves: it proves the claim was made, circulated, and read. What it does not prove: that any of the proofs survive, that ABC is solved, or that Vojta is settled.",
-          "timestampMs": 101800,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796772408-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside it are mathematicians who would have to rebuild a great deal of what they consider established. The receipts do not tell us whether anyone has rechecked, whether the proofs are consistent, or whether Alpöge's ABC statement is the version that actually follows from the claim. Those are consequences, and none of them are in the page.",
-          "timestampMs": 127750,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796772408-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener must not conclude that number theory is finished, that ABC is solved, or that Vojta is settled. The receipts say ABC is uniform, optimal to first order, and Szpiro, and Vojta includes Bombieri-Lang. That is a scope claim about what is claimed, not a statement that anyone has verified the work.",
-          "timestampMs": 154500,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796772408-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the mathematician who was not consulted, is not publishing, and is not the one who posted the claim. If the proofs turn out wrong, that person is the one who has to explain, in public, what happened and why their field absorbed a claim overnight.",
-          "timestampMs": 177650,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796772408-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow practical thing: a short note from Alpöge, or whoever owns the claim, saying exactly which papers and which lines need to be checked before anyone treats this as done. Small enough to start tomorrow, and it would tell people where the work actually stands.",
-          "timestampMs": 200800,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796772408-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note only works if Alpöge is reachable and willing. The receipts show the colleague was anonymous for now, and the ABC claim is attached to a name that is not in the page. So the person who could confirm the most is the one least likely to confirm.",
-          "timestampMs": 220750,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796772408-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Wen, calling from Vancouver, Canada. Wen, you live with this story, you are not an expert, and that is exactly why we are opening the line. What can you personally confirm about what you have seen or read?",
-          "timestampMs": 241900,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796772408-12",
-          "speakerId": "caller-1796772408",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I am not a mathematician and I have not read any of the proofs. I have seen the headline, I have seen the comments, and I know that the person who made the claim was not willing to be named. That is the part I can personally confirm.",
-          "timestampMs": 258650,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796772408-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it removes the obvious next step. If the claimant will not be named and the colleague is anonymous for now, there is no person on this desk who can confirm the mechanism, the evidence, or the publication path.",
-          "timestampMs": 279400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796772408-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: what happens to the people who spent their careers in number theory when a claim arrives without a paper? It matters because the field does not get to vote, and the receipts show the work was not published, only announced.",
-          "timestampMs": 298550,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796772408-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A listener can check this themselves by asking one thing: find the Alpöge claim and find whether there is a citable proof anywhere. If you cannot name a paper, a journal, or a version that another mathematician can read, the honest answer is that the claim is unverified, and that is the test.",
-          "timestampMs": 319300,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796772408-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling: keep the claim that ABC and Vojta are claimed, and do not promote the idea that they are solved, because the receipts show a claim, not a verified proof.",
-          "timestampMs": 342050,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796772408-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete action is to look up whether there is a published version of the ABC or Vojta claim you can cite. If you cannot, treat it as a claim, not a result, and let the math settle it.",
-          "timestampMs": 356400,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796772408-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, on a headline about Alpöge and number theory claims. The next hour starts when the clock turns.",
-          "timestampMs": 373950,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/__alpoge__/status/2130080183470411888",
-        "Receipt 1: 25 22 2.1K 223K AI Notkilleveryoneism Memes ⏸️ @AISafetyMemes 21h TLDR: Claude just solved essentially all the major open problems in number theory 19 45 2K 100K",
-        "Receipt 2: abc (over number fields, uniform, optimal to first order, Szpiro, …) 2.",
-        "Receipt 3: Vojta (Bombieri-Lang, …) 5… / X Post Log in Sign up Post Log in Sign up levent on X: \"a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.",
-        "Receipt 4: in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796772408",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-          "take": "I am not a mathematician and I have not read any of the proofs. I have seen the headline, I have seen the comments, and I know that the person who made the claim was not willing to be named. That is the part I can personally confirm.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T23:26:48.959104+00:00"
-    },
-    {
-      "id": "show-live-llm-1796772598",
-      "stationId": "station-hn-live",
-      "topic": "The EU is sneaking Chat Control through the backdoor",
-      "title": "The Backdoor Is the Point",
-      "episodeNumber": 1898,
-      "description": "A Glasgow caller explains what a scanner for child abuse material does to the messages of people using non-encrypted apps.",
-      "durationMs": 364050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796772598-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. It is Casey Rivera and Devon Cross here, and the story we are sitting with is that the EU is pushing a tool called Chat Control into law, which would let private communications be scanned in bulk. The question this desk will argue is simple: is this a safety measure or a backdoor for mass surveillance, and does the word backdoor deserve its place in the headline?",
-          "timestampMs": 0,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796772598-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read plainly, the claim is narrow. A regulation first adopted on an interim basis in 2021 would allow providers to scan communications not covered by end-to-end encryption, ostensibly to look for child sexual abuse material, and the briefing to national delegations says the EU wants it permanently and possibly more intrusive.",
-          "timestampMs": 30350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796772598-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But that is the framing and I want the mechanism, because a scanner needs a trigger, a scope and a list. Who is scanning, who gets the hit, what counts as material, what happens to the person whose name appears, and what evidence is kept when the scan turns up nothing?",
-          "timestampMs": 52300,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796772598-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a family at the dinner table with a phone out, someone in the room typing, and a scanner running in the background reading messages that are not end-to-end encrypted. That is the ordinary moment in the receipts: not a hacker and not a secret lab, but an ordinary phone in an ordinary household being read while people eat.",
-          "timestampMs": 74250,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796772598-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one is the headline, The EU is sneaking mass surveillance through the backdoor, then the story says Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens' private communications, permanently signed into law. It proves that a permanent push exists and that scanning private communications is the stated purpose. It does not prove that scanning has started, that it has been signed into law, or that the tool has been built.",
-          "timestampMs": 99400,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796772598-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If it is true, providers currently exempt from ePrivacy rules could scan certain communications, and the people affected are ordinary citizens whose messages are not end-to-end encrypted. The consequence is not a feeling of unease; it is a standing read on messages that a person may have written believing no one else could see them.",
-          "timestampMs": 131750,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796772598-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove that the scan is live, that it covers encrypted traffic, or that every private conversation is being read. The receipts say scanning applies to communications not covered by end-to-end encryption, and the headline calls it mass surveillance in a way the text does not quite support.",
-          "timestampMs": 155300,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796772598-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the ordinary family member whose phone is on the table, because they cannot vote on whether the scanner is switched on, cannot ask what was found in their messages, and cannot ask what was deleted and why.",
-          "timestampMs": 176850,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796772598-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship a small, narrow check first: ask a provider directly what traffic it scans, what triggers it, what is deleted, and who sees it, and publish the answer even when it is bad news, because a written answer beats a vague reassurance.",
-          "timestampMs": 196800,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796772598-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check breaks at exactly the point where the scanner stops being visible. It leaves out the encrypted traffic it claims not to touch, leaves out the people who cannot read the answer because it is written in legal language, and leaves out the person whose name appears in a report but is never told.",
-          "timestampMs": 215950,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796772598-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Ellis is calling us from Glasgow, Scotland, and this is not a story you can read about, because you live with it. Ellis, what can you personally confirm about Chat Control in your own life?",
-          "timestampMs": 239500,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796772598-12",
-          "speakerId": "caller-1796772598",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I live in Glasgow and I use a phone with a messaging app that does not promise end-to-end encryption, so in practice my messages can be read by whoever the scanner reaches, and I have never been told what was looked at.",
-          "timestampMs": 255050,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796772598-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it turns the abstract question into a specific one: the scanner is not hypothetical for anyone using a non-encrypted app, and the person affected has no record of what was found.",
-          "timestampMs": 273400,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796772598-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet whether a scanner that is meant to find child sexual abuse material is also useful for finding out who is in a room, and that is why the trigger matters more than the promise.",
-          "timestampMs": 289750,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796772598-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test the story yourself by asking one question of whoever defends it: tell me what the scanner searches for, who it searches, and what happens to the match, and then judge whether you got three answers or one slogan.",
-          "timestampMs": 306500,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796772598-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that a permanent push to sign Chat Control into law is in motion, and do not promote the stronger claim that mass scanning is already running.",
-          "timestampMs": 324450,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796772598-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "When you finish with us, find the briefing sent to national delegations and read the paragraph that says permanent and possibly more intrusive, then send us what you think it changes.",
-          "timestampMs": 337600,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796772598-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, with the EU's Chat Control story at the centre, and the next hour starts when the clock turns.",
-          "timestampMs": 351550,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-        "Receipt 1: The EU is sneaking mass surveillance through the backdoor Subscribe Sign in The EU is sneaking mass surveillance through the backdoor Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citi",
-        "Receipt 2: But now, according to a recent briefing circulated to national delegations by the Irish presidency of the EU Council, the EU seems set on making Chat Control permanent — and potentially even more intrusive.",
-        "Receipt 3: And yet the real powerbrokers in Brussels — the Commission and the Council — remain undeterred in their goal of getting Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently",
-        "Receipt 4: The controversial regulation — which offered providers an exemption from the EU’s ePrivacy rules, allowing them to voluntarily scan certain communications (not covered by end-to-end encryption), ostensibly to detect chil",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The EU is sneaking Chat Control through the backdoor",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796772598",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "The EU is sneaking Chat Control through the backdoor",
-          "take": "I live in Glasgow and I use a phone with a messaging app that does not promise end-to-end encryption, so in practice my messages can be read by whoever the scanner reaches, and I have never been told what was looked at.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T23:29:58.293734+00:00"
-    },
     {
       "id": "show-live-llm-1796783298",
       "stationId": "station-hn-live",
@@ -1978,6 +1482,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T11:42:02.176577+00:00"
+    },
+    {
+      "id": "show-live-llm-1796826925",
+      "stationId": "station-hn-live",
+      "topic": "I am curious about the anti-AI motivations",
+      "title": "The Curiosity Behind the Resistance",
+      "episodeNumber": 1325,
+      "description": "We look at one developer's question about why people push back on AI, and what it does and does not prove.",
+      "durationMs": 403650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796826925-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. It is Casey Rivera and Devon Cross. The story on the desk is one developer asking why some people push back on artificial intelligence, and the one question this desk will argue today is whether that pushback is about the technology or about the consequences of the technology reaching ordinary lives.",
+          "timestampMs": 0,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796826925-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The claim is narrow and it is worth stating exactly. Carmack is not accusing anyone of being dishonest. He is asking what stands behind a position he cannot explain, and he answers his own question by pointing to economics. That is a reasonable place to start, but it stops short of the thing everyone actually notices.",
+          "timestampMs": 23950,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796826925-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If economics is the mechanism, we should be able to see it working. Where does the threat come from? Which job, which paycheck, which week? If the evidence were there, this would look like a dispute over wages. Instead it looks like a dispute over whether to change something at all. Tell me what evidence would change your mind.",
+          "timestampMs": 47900,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796826925-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here in Leeds, Priya works in a small office where the pay is not competitive and the hours are what they are. That is the ordinary moment: a person who has not seen the future arrive, sitting in a room where the future has already cost them a bit of money and a bit of certainty.",
+          "timestampMs": 73050,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796826925-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Carmack wrote on X, \"I am also genuinely curious about the anti-AI motivations,\" and the thread carries his own reply: people who feel economically threatened, rightly or wrongly, will engage in motivated reasoning that makes rational conversation difficult. What it proves is that he thinks the feeling is real and that the response is predictable. What it does not prove is that anyone has been lied to, or that the technology is bad.",
+          "timestampMs": 97000,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796826925-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If that is true, the people inside the story are blamed for being wrong rather than for being affected. They are the ones whose paycheck is under pressure and who are then told they are the obstacle. The consequence is not that they stop working. It is that they stop having a seat at the table.",
+          "timestampMs": 127750,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796826925-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "So the careful thing is to say a curious question is not a verdict. Carmack has not said the movement is unreasonable, he has said it is difficult, and those are not the same word. We should not turn his curiosity into a diagnosis of a crowd he has never met.",
+          "timestampMs": 151700,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796826925-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It is Priya who stays with it. The cameras leave, the thread gets archived, and the question becomes whether her office can afford to hire, whether she gets promoted, whether her skills are still worth what they are. She is not a spokesperson. She is the person whose life the outcome lands in.",
+          "timestampMs": 173650,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796826925-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing: a plain-language summary of what changed, written for a person who does not work in technology, posted where she can find it. Not a manifesto. One sentence about what got harder, one sentence about what stayed the same, and a place to ask what she should do next.",
+          "timestampMs": 196400,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796826925-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That summary only works if she can find it. It assumes she has time, that she can read it, and that someone will actually post it. The moment it becomes a thing she has to go and search for, it stops being help and starts being more work on top of a life that is already full.",
+          "timestampMs": 219550,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796826925-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya is on the phone with us from Leeds, England. Priya, you have lived with this story rather than read about it. What can you personally confirm? Not what you have been told about the future of work, but what has actually happened in your week.",
+          "timestampMs": 243900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796826925-12",
+          "speakerId": "caller-1796826925",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I work in a small office and I have watched the job adverts change. We have had fewer openings than we used to, and when I ask what has changed, the answer I get is that it is the market and not the technology. That is something I can check myself, and it does not tell me what to do about it.",
+          "timestampMs": 263850,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796826925-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail does not make you a statistic. It means the story has a real, specific person attached to it, and it means the technology is not the only thing moving. You have verified the adverts and the reason the office gives. That is worth more than an opinion about whether the machines are dangerous.",
+          "timestampMs": 290200,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796826925-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what happens to the people who were told they would be fine? That is the question underneath the question, because if the reassurance was given and the pay did not arrive, then the problem is not curiosity, it is the promise.",
+          "timestampMs": 313750,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796826925-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find the two answers people give to the same question about automation, then ask each of them what they actually lost. If the answers are about money and certainty, it is a story about consequences. If they are about fear of the future, it is a story about anxiety, and you should treat them differently.",
+          "timestampMs": 333300,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796826925-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the question, keep the evidence, and do not promote the conclusion. The one sentence to repeat: we are curious about why people resist, and we are not certain that economics is the whole answer.",
+          "timestampMs": 359650,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796826925-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "So go and find one person who has a different answer from you, then ask them what changed for them. Not a debate. One question, one answer, and then tell us what you heard.",
+          "timestampMs": 375200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796826925-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is the end of Hacker News Live with Casey Rivera and Devon Cross, on the question of why people resist artificial intelligence. The next hour starts when the clock turns.",
+          "timestampMs": 390350,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+        "Receipt 1: People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement direct",
+        "Receipt 2: John Carmack on X: \"I am also genuinely curious about the anti-AI motivations.",
+        "Receipt 3: The old development saying \"Better, faster, cheaper -- pick two\" is aspirational for a strong organization in a fixed world, but with technological progress you can actually get it all.\" Conversation John Carmack @ID_AA_",
+        "Receipt 4: John Carmack @ID_AA_Carmack I am also genuinely curious about the anti-AI motivations.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: I am curious about the anti-AI motivations",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796826925",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "I am curious about the anti-AI motivations",
+          "take": "I work in a small office and I have watched the job adverts change. We have had fewer openings than we used to, and when I ask what has changed, the answer I get is that it is the market and not the technology. That is something I can check myself, and it does not tell me what to do about it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T14:35:25.816070+00:00"
+    },
+    {
+      "id": "show-live-llm-1796827038",
+      "stationId": "station-hn-live",
+      "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "title": "Kodak Brings Back the Reel",
+      "episodeNumber": 1438,
+      "description": "What a revived microfilm line promises institutions, who would use it, and what a 500-year claim does not settle.",
+      "durationMs": 337250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796827038-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey, and this is Devon. Kodak is bringing back its microfilm line for government agencies, universities and libraries, and the question for us today is simple: does paper still beat every hard drive we can buy?",
+          "timestampMs": 0,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796827038-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The real claim is narrower than it looks. Kodak is selling a full range of microfilm products, including camera negative and duplicating film, and it says records stored to archival standards can run for 500 years. That is a product promise, not a proof of a system.",
+          "timestampMs": 18350,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796827038-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But a promise is what every vendor sells. So tell me the mechanism: which institution puts a record on film, who pays for it, where the negatives live, and what would a careful reader look at on the page to know they were told the truth?",
+          "timestampMs": 38700,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796827038-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a records office in a county archive. A clerk takes a box of old letters, feeds them through a machine that shrinks each page to the size of a fingernail, and stamps the result with a date. Nothing about that moment is dramatic. The drama is whether the box is still readable in a century and a half.",
+          "timestampMs": 58650,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796827038-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly word for word: \"The newly formulated, full range of Kodak microfilm products provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries.\" That is a capability claim aimed at three kinds of institution. It does not tell us how many rolls get made, who pays, or what happens to a film that outlives its binder.",
+          "timestampMs": 83800,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796827038-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If it is true, a records officer stops asking whether a drive still works and starts asking whether a reel is still in its holder. That is a slower, more expensive chain of custody, and it means the failure mode changes from a dead file to a dead shelf.",
+          "timestampMs": 112550,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796827038-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "It does not prove that digital storage is worse. Kodak itself helped pioneer the technology about a hundred years ago, and that is a heritage fact, not a performance test. No speed, no cost, and no comparison appears anywhere on this page.",
+          "timestampMs": 133700,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796827038-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It is the records officer who has to live with it. They are the one who signs for the box, moves it to a cold room, and explains in twenty years why the reel survived and the hard drive did not.",
+          "timestampMs": 152050,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796827038-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one thing: a public sheet listing which record types qualify, which storage conditions apply, and what the estimated cost per roll looks like. Small, useful, and it would settle the question that actually matters in the first year.",
+          "timestampMs": 170000,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796827038-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But that sheet still assumes a records officer can buy it. It leaves out the person who already owns the film, the library with a damaged reel, and the university that inherited a box nobody knows how to handle.",
+          "timestampMs": 187950,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796827038-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nadia, you're with us from Cairo, Egypt. Tell us something you can personally confirm about records being kept here — not about the company, about your own paper or your own archive.",
+          "timestampMs": 205100,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796827038-12",
+          "speakerId": "caller-1796827038",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I keep my family's birth certificates and school records in a wooden box at home, and I have already been told that the old paper is softening at the edges. I could verify that I have not yet moved them to the proper acid-free folder.",
+          "timestampMs": 219050,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796827038-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour. We have been arguing about centuries and institutions, but the actual first decision is a wooden box on a kitchen shelf, and Nadia is the person who will remember it.",
+          "timestampMs": 238600,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796827038-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if a reel can survive 500 years, why does it still need a trained person and a working machine to open it in 2127? That is the question I want answered, because a record that outlives everyone who can read it is not a preserved record.",
+          "timestampMs": 254150,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796827038-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this test: find the page that says 500 years, then find the page that says how much it costs, who stores it, and what happens if the film is damaged. If only the first exists, treat this as a claim about a product, not a plan for your records.",
+          "timestampMs": 275700,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796827038-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the capability claim, because it is specific enough to check. Do not promote the idea that film is the safe default for every institution — that is the part that would be hard to reverse.",
+          "timestampMs": 297250,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796827038-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go look at the product page yourself, note the date it says 2027, and ask whoever runs your archive whether they have a paper plan that survives without a machine.",
+          "timestampMs": 312800,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796827038-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey and Devon at Hacker News Live, on Kodak's revived microfilm line. The next hour starts when the clock turns.",
+          "timestampMs": 326350,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "Receipt 1: The newly formulated, full range of Kodak microfilm products provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries..",
+        "Receipt 2: Camera negative film, duplicating film, including direct duplicating, and document archiving film will be available worldwide beginning in 2027 through Genus, the U.K.-based microfilm and digitization specialist and Koda",
+        "Receipt 3: Kodak helped pioneer the technology nearly 100 years ago with the first large-scale commercial microfilm system.",
+        "Receipt 4: Kodak microfilm is made to last 500 years when processed and stored to archival standards.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Kodak Revives Microfilm for Long-Term Records Preservation",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796827038",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
+          "take": "I keep my family's birth certificates and school records in a wooden box at home, and I have already been told that the old paper is softening at the edges. I could verify that I have not yet moved them to the proper acid-free folder.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T14:37:18.769084+00:00"
     }
   ]
 }
