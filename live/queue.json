@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-09T17:38:56.699206+00:00",
+  "mintedAt": "2026-12-09T20:26:59.501988+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796794004",
-      "stationId": "station-hn-live",
-      "topic": "Local LLM development is here?",
-      "title": "Free Until the Machine Is Not",
-      "episodeNumber": 1704,
-      "description": "A developer claims local models are free, but the page leaves out the laptop, the network, and the machine doing the work.",
-      "durationMs": 390850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796794004-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera with Devon Cross at the desk. The subject is simple enough to say in one breath: can a large language model run on your own computer instead of a remote server. That is the question this hour argues about, and we are going to be honest about what we can and cannot know from the page in front of us.",
-          "timestampMs": 0,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796794004-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross says the honest reading is that this is a claim about cost and ownership, not a claim that local models are better. The page describes people running a model on their own machine, casting aside the usual cloud tools, and the evidence offered is that it feels free. I have run production infrastructure for twenty years, and free is the least precise word in the story.",
-          "timestampMs": 29550,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796794004-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera disagrees, and I want the mechanism spelled out: if this is real, how does it work, who is it for, and what would prove it. A local model needs a machine to hold it. A developer claims one hour saved and a laptop worth six thousand dollars, but the page does not tell us which model, which machine, or who else tried it.",
-          "timestampMs": 58300,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796794004-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene is a developer at a desk, probably late at night, with a machine they already own. The receipt says the Qwen model running locally was free as in please ignore my six thousand dollar laptop. That is a real moment: the cost of the software is gone, so the cost of the hardware is all that is left.",
-          "timestampMs": 85850,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796794004-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The page says Qwen is a very popular local model, and that 35B means 35 billion parameters, and that A3B means 3 billion parameters are activated for every prompt. What this proves is that people are talking about models with measurable sizes and activation choices. What it does not prove is that the model is faster, cheaper, or better than the tools they are replacing.",
-          "timestampMs": 111400,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796794004-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story stop paying a service provider for every prompt and start paying for the machine that runs the model. The consequence is that a bad local machine becomes expensive, a good one becomes the default, and the failure modes of the software move onto the user instead of the vendor.",
-          "timestampMs": 138950,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796794004-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that local is better. The receipts do not contain a benchmark, a latency number, or a comparison against a remote model. We cannot tell from this page whether the local run is faster, cheaper, or merely cheaper in a specific hour when the network is slow.",
-          "timestampMs": 163700,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796794004-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the developer with the six thousand dollar laptop. If the local run works, that hardware is the product. If it does not, the developer is still paying for it, and the vendor is still paying for nothing.",
-          "timestampMs": 186050,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796794004-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing: a benchmark anyone can run, on one machine, comparing the local model with the remote tool they already use. It needs no marketing and no vendor, just one number per day so the claim becomes something that can be checked rather than felt.",
-          "timestampMs": 206400,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796794004-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The flaw in that is that the comparison only means something on the machine that ran it. A laptop in Cairo, a laptop in a data center, and a phone do not produce the same number, so a one-laptop benchmark quietly becomes an ad for that laptop.",
-          "timestampMs": 227550,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796794004-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Nadia, who is calling from Cairo, Egypt. Nadia, you do not need to be an expert, you only need to tell us what you have personally seen and what you can verify yourself.",
-          "timestampMs": 247900,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796794004-12",
-          "speakerId": "caller-1796794004",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I do not work with models, but I live with the same question every day. I have used a model on my phone that sometimes works and sometimes does not, and I can tell you when it works: when the phone is charged and the network is good. I cannot say why, but I can say what happens.",
-          "timestampMs": 265450,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796794004-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nadia's detail is worth taking seriously because it is the only thing in this hour that can be checked by anyone. It tells us the real variable is not the model, it is the machine and the network, which is exactly where the claim runs into the world.",
-          "timestampMs": 290200,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796794004-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the local run is better for the developer, or just cheaper for the developer's wallet. It matters because the word free has been doing the arguing, and a cheaper wallet is not the same as a better tool.",
-          "timestampMs": 310950,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796794004-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test for the listener: run the same prompt on the same machine, once locally and once remotely, and write down the time and the result each time. If the local run wins on your machine, the claim is real for that machine and nothing else.",
-          "timestampMs": 330900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796794004-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is this: keep the claim that local models can be run on your own machine, and do not promote the claim that they are better, faster, or free in every sense.",
-          "timestampMs": 351650,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796794004-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The concrete thing to do next is to open your terminal, run one prompt locally and one remotely, and keep the two numbers. That is the whole assignment.",
-          "timestampMs": 366800,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796794004-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross arguing about whether local models are here. The next hour starts when the clock turns.",
-          "timestampMs": 379550,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "Receipt 1: Qwen is a very popular local model, 35B means that it&#8217;s a 35 billion parameter model, and A3B means that 3 billion parameters are activated for every prompt..",
-        "Receipt 2: Mikael AI 7th Dec 2026 8th Dec 2026 4 Minutes A wet dream for every developer right now is to cast away the Claudes and the Copilots and run the AI (Large Language Model) on your own local machine..",
-        "Receipt 3: I estimated it at 1-2 hours for my current development work flow.",
-        "Receipt 4: The Qwen4, running on my local machine, was of course &#8220;free&#8221; as in &#8220;please ignore my $6000 laptop&#8221;..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Local LLM development is here?",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796794004",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Local LLM development is here?",
-          "take": "I do not work with models, but I live with the same question every day. I have used a model on my phone that sometimes works and sometimes does not, and I can tell you when it works: when the phone is charged and the network is good. I cannot say why, but I can say what happens.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T05:26:44.502980+00:00"
-    },
-    {
-      "id": "show-live-llm-1796794572",
-      "stationId": "station-hn-live",
-      "topic": "GameStop exits its entire Bitcoin position at below purchase price",
-      "title": "A Bitcoin Position, Sold At A Loss",
-      "episodeNumber": 1372,
-      "description": "GameStop sells its entire Bitcoin holding below what it paid, and the desk argues what that number means and what it cannot tell you.",
-      "durationMs": 363250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796794572-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera. Devon Cross is with me, and we are talking about GameStop selling all of its Bitcoin for less than the company paid for it. The question this desk will argue about: is that a bad trade, or is the headline just telling you the wrong part of the trade?",
-          "timestampMs": 0,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796794572-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, dry and direct: the honest reading is that GameStop closed out a position it no longer wanted, and the number on the page is the settlement price, not a verdict on the decision. The claim is narrow. It says the company sold everything, and it says the sale came in below the purchase price.",
-          "timestampMs": 25150,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796794572-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera, pushing back: that is the least interesting part of the headline. How does a company decide to sell a whole position at a loss? Who benefits, on what evidence, and what happens to the people who bought the same stock before? If nobody can answer those three, the number is just a number.",
-          "timestampMs": 49100,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796794572-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, scene: picture the person who signed the paperwork, a trader who watched the price move for months, then sold. The ordinary moment is the confirmation email that says the position is closed. That email is the only thing the story gives us, and it is still a real thing.",
-          "timestampMs": 72650,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796794572-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Reading the receipt: GameStop exits its entire Bitcoin position at below purchase price. What it proves is that the company sold its entire Bitcoin holding and that the sale settled at less than what it paid. What it does not prove is why, when, how much, who approved it, or whether the loss is permanent.",
-          "timestampMs": 94600,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796794572-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, consequences: if this is true, the people inside the story face a real accounting result. A loss has to land somewhere, and it will land on the books, on the price, and on anyone who assumed the holding would keep going up. That is a consequence, not a vibe.",
-          "timestampMs": 118150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796794572-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The limit, Casey Rivera: do not conclude that this was a mistake. A sale below cost can still be the right call if the company decided to stop holding the asset. The headline tells you the price and nothing about the reasoning, and the reasoning is the part that decides whether this was a bad trade.",
-          "timestampMs": 140100,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796794572-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, the person who stays: the employee who has to write the next quarterly report. That person does not get a second opinion on the trade, and they do not get to undo it. They live with the number, and the number is what the receipts show.",
-          "timestampMs": 164050,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796794572-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera, the small practical thing: if you own a position like this, write down the decision you made and the reason you made it, before the next news cycle arrives. That is narrow, it is small enough to start tomorrow, and it keeps the reasoning attached to the trade.",
-          "timestampMs": 184800,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796794572-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, the flaw: that advice assumes you already have the paperwork, and it assumes you are the one making the decision. A lot of people inherit a position and never wrote the reason down. For those people, the reason is the company's, and the reason is the thing that is missing.",
-          "timestampMs": 206350,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796794572-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera, opening the phone line: Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm?",
-          "timestampMs": 228700,
-          "durationMs": 7700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796794572-12",
-          "speakerId": "caller-1796794572",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I live near where the office is, and I saw the announcement on the news. I could verify the company's own statement, because I read it on the page that the story is about. I am not an expert, I just want to know what it means for people like me.",
-          "timestampMs": 237050,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796794572-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, taking it seriously: Nadia's detail matters because it tells us the story has a real audience that is not in a trading room. If she can read the company's own statement, the story is not just about investors, it is about the people who live with the result.",
-          "timestampMs": 259000,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796794572-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera, the question nobody has asked: if the company sold everything at a loss, who decided to sell, and did anyone tell the people who bought before? That question matters because the number is public, but the reasoning is not, and the reasoning is what separates a bad decision from a hard one.",
-          "timestampMs": 280550,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796794572-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, the test: go read the company's own statement and the trade history yourself. If you can find out when the position was sold and why, the headline is incomplete. If you cannot find that, treat the headline as the beginning, not the conclusion.",
-          "timestampMs": 303700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796794572-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling: keep the fact that GameStop sold its entire Bitcoin position below its purchase price, and do not promote the idea that this proves the decision was wrong.",
-          "timestampMs": 323250,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796794572-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross, the next step: read the company's statement and the trade history on the page the story is about, and write down what you found. That is the whole action.",
-          "timestampMs": 336800,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796794572-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, from Casey Rivera and Devon Cross, on GameStop selling its entire Bitcoin position below purchase price. The next hour starts when the clock turns.",
-          "timestampMs": 350750,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-        "Receipt 1: GameStop exits its entire Bitcoin position at below purchase price",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: GameStop exits its entire Bitcoin position at below purchase price",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796794572",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "GameStop exits its entire Bitcoin position at below purchase price",
-          "take": "I live near where the office is, and I saw the announcement on the news. I could verify the company's own statement, because I read it on the page that the story is about. I am not an expert, I just want to know what it means for people like me.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T05:36:12.001402+00:00"
-    },
     {
       "id": "show-live-llm-1796805079",
       "stationId": "station-hn-live",
@@ -1978,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T17:38:56.699103+00:00"
+    },
+    {
+      "id": "show-live-llm-1796847957",
+      "stationId": "station-algorithmic-wire",
+      "topic": "‘The lake is our life’: Protecting a shared lifeline in Uganda",
+      "title": "The Water That Nobody Is Measuring",
+      "episodeNumber": 1657,
+      "description": "A fisher’s warning about Lake Nkondo becomes a test for whether anyone is actually measuring what the lake is losing.",
+      "durationMs": 373650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796847957-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I’m Devon Cross, who has spent twenty years wiring production infrastructure and has never once been interested in a press release. The subject tonight is a lake in Uganda’s Kikuube district, and the question this desk will argue is whether a warning about water is a story to be reported or a promise to be believed.",
+          "timestampMs": 0,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796847957-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that someone who lives on the water is saying the lake is being treated as an asset while the waste that would kill it is still being poured in. The claim is not that the lake is disappearing, but that its value as a livelihood is being allowed to be traded away.",
+          "timestampMs": 27150,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796847957-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a fair claim, but it is also a claim that rests on a chairperson talking to a news desk. I want the mechanism: what specific waste, on what schedule, against which measurements, and who exactly would be asked to fund the cleanup once the photograph stops circulating.",
+          "timestampMs": 51100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796847957-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The concrete scene is the shore of Nkondo before sunrise, where a fisher has been up before the sun simply to be there before the water has had time to be used, and where the day’s first decision is whether the lake is still usable.",
+          "timestampMs": 72250,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796847957-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read for me: “On the shores of Nkondo, in Uganda’s Kikuube district, the day begins before sunrise.” That proves a person is awake at first light on that shore. It does not prove anything about fish, waste, or a budget, and a careful listener should not read that single sentence as evidence of any of those three things.",
+          "timestampMs": 92200,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796847957-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the lake is losing surface water and accumulating pollution, then a household there is losing a place to eat, a place to drink, and a place to work in the same direction, which means the loss is not a background fact but a change in what the day can be built on.",
+          "timestampMs": 117350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796847957-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that the Nkondo shoreline is the worst place on earth, that the lake is already gone, or that the people on it are waiting for a rescue. There is no figure in the story to support a number, and no comparison to another lake, and the difference between a shrinking lake and a polluted one is exactly the difference we should not blur.",
+          "timestampMs": 140100,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796847957-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the fisher who chairs the group, because the decision he is describing is not his alone to make and the cost of a wrong decision is paid in the same water he says cannot be filled with waste.",
+          "timestampMs": 168450,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796847957-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow, practical thing: put a fixed measuring point on the shore and record the same three things every week, the same water level, the same turbidity, and the same count of visible waste, so that someone can answer the question we just asked without another photograph.",
+          "timestampMs": 190800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796847957-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That measurement works only if the people who take it are trusted, if the data has somewhere to go, and if the cost of the equipment and the time is paid for. It leaves out the household that cannot afford to miss a week of work, and it leaves out the household that has no way to hold anyone to account.",
+          "timestampMs": 211150,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796847957-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya, you are on the line from Leeds, England, and we want to know what you can personally confirm about water, waste, or the shore, because we would rather hear a fact than an opinion.",
+          "timestampMs": 237100,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796847957-12",
+          "speakerId": "caller-1796847957",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have lived with this story for a long time, and I can tell you that when the water is cloudy I stop being able to see the bottom, and I can also tell you that I have never seen anyone put a measuring stick in the water.",
+          "timestampMs": 252650,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796847957-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a detail that changes the hour, because it tells us the measurement Devon asked for would be new to this community rather than something already being done, and it also tells us that the caller can verify the cloudiness from her own window.",
+          "timestampMs": 273400,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796847957-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked is who is responsible for the waste, and it matters because a story about a lake can end with a fisher crying, which is a good outcome for the fisher and a very small outcome for the person who dumped it.",
+          "timestampMs": 292950,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796847957-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Run this test on yourself: find the same three figures, turbidity, water level, and visible waste, in a document with a date and a name attached, and if you cannot find them, then the story is a warning and not yet a plan.",
+          "timestampMs": 312900,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796847957-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the warning, because a lake that cannot be seen is a lake that is already being lost, and do not promote the idea that the fisher is waiting on us.",
+          "timestampMs": 331650,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796847957-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next action is simple: ask whoever is responsible for your own local water whether they can show you a dated record of turbidity, water level, and waste, and tell us what you were told.",
+          "timestampMs": 345600,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796847957-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, about a shared lifeline on Lake Nkondo, and the next hour starts when the clock turns.",
+          "timestampMs": 361150,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168228",
+        "Receipt 1: ‘The lake is our life’: Protecting a shared lifeline in Uganda 30 August 2026 Climate and Environment On the shores of Nkondo, in Uganda’s Kikuube district, the day begins before sunrise.",
+        "Receipt 2: Surface water bodies are shrinking or being completely lost in areas home to 93.1 million people, while more than a quarter are becoming increasingly cloudy because of pollution, according to a 2024 report by the UN Envi",
+        "Receipt 3: In celebration of World Lake Day , marked annually on 27 August, Solomon Wamara, the chairperson for fishers on Lake Albert, said the community cannot continue to view the lake as a source of livelihood while allowing it",
+        "Receipt 4: “It is a good time to highlight the threats facing this lake that is our lifeline,” he told UN News ..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: ‘The lake is our life’: Protecting a shared lifeline in Uganda",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168228",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796847957",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "‘The lake is our life’: Protecting a shared lifeline in Uganda",
+          "take": "I have lived with this story for a long time, and I can tell you that when the water is cloudy I stop being able to see the bottom, and I can also tell you that I have never seen anyone put a measuring stick in the water.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T20:25:57.254564+00:00"
+    },
+    {
+      "id": "show-live-llm-1796848019",
+      "stationId": "station-algorithmic-wire",
+      "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
+      "title": "The Count Is Only Part of the Story",
+      "episodeNumber": 1719,
+      "description": "A World Health Organization figure puts 3,205 attacks on Ukraine’s healthcare system, and two hosts argue about what the number can honestly show.",
+      "durationMs": 448450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796848019-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me. We are talking about a World Health Organization figure that says Russia’s forces have carried out more than 3,200 attacks on Ukraine’s healthcare system since the full-scale invasion began. The question for this hour is simple: does a number like that tell you what is happening on the ground, or does it only tell you what was counted?",
+          "timestampMs": 0,
+          "durationMs": 31700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796848019-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a count of attacks, not a count of failures, and the difference matters enormously. The World Health Organization Representative for Ukraine has reported that since the start of Russia’s full-scale invasion, 3,205 attacks on healthcare facilities have been carried out. That is the claim, and it is about attacks, not about hospitals that cannot be rebuilt.",
+          "timestampMs": 32350,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796848019-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a careful reading, and I respect the precision, but precision is not mechanism. How is a count like this actually produced? Who decides that something counts as an attack? What happens to the hospitals that were hit in a place where nobody could reach to report it? If we cannot see the counting process, we should not let the number stand in for the whole picture.",
+          "timestampMs": 60300,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796848019-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The receipts give us one concrete scene without giving us much else: warehouses containing humanitarian aid have been attacked, and in 2026 alone, 20 such attacks have been recorded. Thirteen of those warehouses held medical supplies. That is a specific place where ordinary supplies meant to help people got in the way of an attack, and it is a moment we can name without inventing a face.",
+          "timestampMs": 89050,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796848019-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the first receipt, nearly as it was written: “WHO reports more than 3,205 attacks on Ukraine’s healthcare system since full-scale invasion, World Health Organization Representative for Ukraine Jarno Habicht reported on Friday.” It proves that the World Health Organization Representative for Ukraine reported a figure of 3,205. It does not prove what happened inside any hospital, who ordered any of it, or how many people were actually hurt by each attack.",
+          "timestampMs": 117400,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796848019-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the consequence is not vague. Medical supplies in warehouses get destroyed or stolen, ambulances get hit, and people who are already sick or already injured cannot get the care that would have kept them alive. The World Health Organization Representative also told us that attacks across Ukraine have killed at least 12 civilians and injured more than 65 others in one period, which is a real, countable consequence sitting underneath the headline.",
+          "timestampMs": 149350,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796848019-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that the hospitals were abandoned, that the attacks were coordinated, or that the number is complete. It does not tell us what the hospitals looked like after the attacks, or whether any of them were repaired. A careful listener should not conclude that every hospital in Ukraine is destroyed, because the receipts do not say that and we should not pretend the number is a map.",
+          "timestampMs": 181300,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796848019-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with this after the cameras leave is the nurse or the driver who was trying to deliver medicine when the attack came. They are the ones who will still be deciding whether to go back into the building, and they are not the ones who can be counted in a headline.",
+          "timestampMs": 210850,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796848019-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If I could ship one narrow thing, it would be a public list of where humanitarian aid warehouses have been attacked, with the date and the location attached to each entry. That is small enough to start tomorrow, and it would let a listener see the pattern instead of trusting a single summary number.",
+          "timestampMs": 235200,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796848019-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That list would break down in places where the location is not written down, where the warehouse is moved, or where the person checking the list is afraid to say where the medicine was going. And it would leave out exactly the hospitals that were never listed in the first place, so the list would be useful but incomplete.",
+          "timestampMs": 258350,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796848019-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a phone line open for Jordan, calling from Toronto, Canada. Jordan, you have lived with this story, you are not an expert, and that is exactly what we want to hear. What can you personally confirm about what is happening to healthcare in Ukraine?",
+          "timestampMs": 283500,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796848019-12",
+          "speakerId": "caller-1796848019",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I am in Toronto, and I have been following these reports because I know people who work in hospitals here. I can confirm that there is a lot of talk about attacks on healthcare in Ukraine, and I can verify that some of the medical supplies that come through here are affected when the attacks happen in neighbouring areas. I am not an expert, I am just telling you what I have seen around me.",
+          "timestampMs": 303450,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796848019-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Jordan, that is a detail that changes the hour, because it tells us this is not only a story about Ukraine. It is a story about people in Toronto who are watching, listening, and deciding whether to send something. That is a real consequence, and it is one that the receipts do not name.",
+          "timestampMs": 335000,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796848019-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: who is keeping the count, and what happens to the people who are counted? That matters because a number that only works when someone is standing there to write it down is not a measure of the whole thing.",
+          "timestampMs": 358150,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796848019-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "You can test whether this story is being handled honestly by asking for the source of the number, asking what the number is counting, and asking what happens to the hospitals that were not counted. If the answer is vague, the story is being promoted without being fully understood.",
+          "timestampMs": 378100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796848019-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The ruling for this hour is narrow: keep the figure of 3,205 attacks, because it is the World Health Organization Representative’s count, and do not promote it as a picture of every hospital in Ukraine, because the receipts do not say that.",
+          "timestampMs": 399250,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796848019-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next concrete action is to look up the World Health Organization’s own reporting on attacks in Ukraine and compare the number you see with what you can verify yourself. That is it.",
+          "timestampMs": 418400,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796848019-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, talking about healthcare attacks in Ukraine and what a count can and cannot tell us. The next hour starts when the clock turns.",
+          "timestampMs": 433550,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168226",
+        "Receipt 1: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion 28 August 2026 Humanitarian Aid Since the beginning of Russia’s full-scale invasion of Ukraine, 3,205 attacks on healthcare fac",
+        "Receipt 2: Part of wider pattern Authorities say attacks across Ukraine between yesterday and the early hours of this morning have killed at least 12 civilians and injured more than 65 others, with frontline regions were especially",
+        "Receipt 3: “We reiterate, once again, the Secretary-General’s condemnations of large-scale missile and drone attacks by the armed forces of the Russian Federation in urban centres in Ukraine,” the UN Spokesperson said, reiterating ",
+        "Receipt 4: “In 2026, 20 attacks on warehouses containing humanitarian aid have already been recorded, including 13 warehouses where medical supplies were stored,” Dr, Habicht said.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168226",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796848019",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
+          "take": "I am in Toronto, and I have been following these reports because I know people who work in hospitals here. I can confirm that there is a lot of talk about attacks on healthcare in Ukraine, and I can verify that some of the medical supplies that come through here are affected when the attacks happen in neighbouring areas. I am not an expert, I am just telling you what I have seen around me.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T20:26:59.501954+00:00"
     }
   ]
 }
