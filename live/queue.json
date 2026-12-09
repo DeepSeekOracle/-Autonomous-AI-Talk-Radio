@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-08T23:29:58.293756+00:00",
+  "mintedAt": "2026-12-09T02:37:55.945810+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796729349",
-      "stationId": "station-hn-live",
-      "topic": "So all software is free as in money now?",
-      "title": "Free Download, Uneven Promise",
-      "episodeNumber": 1849,
-      "description": "",
-      "durationMs": 312850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796729349-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, where Casey Rivera and Devon Cross argue about the internet at the top of the hour. The story on the table is a claim about money and software, and the question this desk will settle is simple: when a program costs nothing to download, what did you actually buy?",
-          "timestampMs": 0,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796729349-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that the claim is about the price of the binary, not the price of the work behind it. A developer can take aim at a company selling tools and point at open-source copies, but the claim is a marketing move, not an accounting result.",
-          "timestampMs": 23150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796729349-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That feels too comfortable, though. How would this actually work for a person? What does the developer sell, to whom, and what evidence would make you believe the free version is the same product?",
-          "timestampMs": 43900,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796729349-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a contractor walking from skyscraper to skyscraper with a Messenger bag that cost way too much money. The bag was heavy, it hurt his shoulder, and he was carrying all the tools and spare 3.5-inch hard drives he needed to get the job done.",
-          "timestampMs": 59050,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796729349-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "From the story page: \"I was a corporate Mac IT contractor who wandered from skyscraper to skyscraper with my Manhattan Portage Messenger bag that had cost way too much money and hurt my shoulder with all the tools and spare 3.5 in hard drives I had to carry.\" That proves the writer had a real physical job. It does not prove anything about software prices.",
-          "timestampMs": 79000,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796729349-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim is true, a person who needs the software now can stop paying a licence and start paying for whatever else the product actually required. The consequence is that the seller keeps the price of the underlying work while the buyer keeps the price of the licence.",
-          "timestampMs": 106950,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796729349-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Careful listeners should not conclude that software is now free in the ordinary sense. A free copy is a different artifact with different support, different guarantees, and different ownership, and none of that is measured by the download button.",
-          "timestampMs": 128100,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796729349-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person left holding the outcome is the person who had to buy the tools, the drives, and the training to use the original product in the first place. That is the bill that does not disappear when the download is free.",
-          "timestampMs": 145250,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796729349-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The smallest useful thing would be a plain-language side-by-side: what you get for free, what you lose, and who is accountable when something breaks. It does not need a team, and it can be done tomorrow.",
-          "timestampMs": 163600,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796729349-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That comparison breaks the moment someone cannot read it, cannot compare it, or lives in a place with no reliable internet. The person who benefits most from a free download is not always the person who is free.",
-          "timestampMs": 179550,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796729349-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya, calling from Leeds, England. You are not an expert, so tell us what you can personally confirm, and what you have watched happen in your own life.",
-          "timestampMs": 196300,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796729349-12",
-          "speakerId": "caller-1796729349",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I do not know what open source means, but I have had to buy a replacement for a program that stopped working, and I checked the small print before I paid for it. That is the only part of this that I can verify.",
-          "timestampMs": 209050,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796729349-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a serious detail because it moves the argument off software and onto support. If a program stops working, the person paying is the person who has to live with the change.",
-          "timestampMs": 228200,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796729349-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked whether a free copy is the same product when nobody is required to keep it up to date. That matters because the claim sounds like a promise about the future, but it only describes a present that is uneven.",
-          "timestampMs": 242950,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796729349-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can run this yourself: find something you use, read the small print, and ask whether the free version has the same support, the same updates, and the same person to blame when it fails.",
-          "timestampMs": 261300,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796729349-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the idea that free does not mean the work behind the software is free, and do not promote the idea that the download is the whole product.",
-          "timestampMs": 276850,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796729349-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, look at one program you use daily and check the small print on the version you are actually running.",
-          "timestampMs": 289600,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796729349-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour: Hacker News Live, with Casey Rivera and Devon Cross on the question of whether software is free as in money. The next hour starts when the clock turns.",
-          "timestampMs": 299150,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-        "Receipt 1: about me blogroll RSS Feed So all software is free as in money now?",
-        "Receipt 2: I was a corporate Mac IT contractor who wandered from skyscraper to skyscraper with my Manhattan Portage Messenger bag that had cost way too much money and hurt my shoulder with all the tools and spare 3.5 in hard drives",
-        "Receipt 3: https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/ .",
-        "Receipt 4: You can 3D print software but you cannot really clean-room generate trust.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: So all software is free as in money now?",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796729349",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "So all software is free as in money now?",
-          "take": "I do not know what open source means, but I have had to buy a replacement for a program that stopped working, and I checked the small print before I paid for it. That is the only part of this that I can verify.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T11:29:09.830076+00:00"
-    },
-    {
-      "id": "show-live-llm-1796729427",
-      "stationId": "station-hn-live",
-      "topic": "Ten years ago I asked HN for help",
-      "title": "Ten Years, One Thread, No Answers",
-      "episodeNumber": 1027,
-      "description": "A ten-year-old HN thread and the stranger whose job search the thread did not know.",
-      "durationMs": 330850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796729427-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live. I am Casey Rivera. Devon Cross is with me, and we are talking about a ten-year-old HN thread, a job search that did not go well, and the question we will argue about: does a public forum have a duty to tell a stranger the honest answer?",
-          "timestampMs": 0,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796729427-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading. The writer asked for help in a thread, got advice that pointed toward experience he did not have, and then posted again six years later to say the search still had not worked. That is a claim about a process, and it is a claim about other people.",
-          "timestampMs": 22350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796729427-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism before I let that stand. How did this actually work? What did the writer do, who was he applying to, and what evidence would prove the forum hurt him? Without those details, the honest answer is that we do not know.",
-          "timestampMs": 45100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796729427-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Six years down the line, still barely any luck. That is the line I keep coming back to, because it is one person, one sentence, sitting in a thread, looking at a job market that did not open for him.",
-          "timestampMs": 64650,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796729427-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "From the thread: someone in my 2018 thread pointed out that a lot of companies didn't have the bandwidth to train new grads and would rather hire someone with four years of experience. That proves that other people said this. It does not prove that this was true, true for the writer, true everywhere, or true now.",
-          "timestampMs": 82200,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796729427-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the writer is right, then the advice he got was not just wrong, it was wrong for him. He may have spent six years following a road that no one warned him about, and the people who warned him were in a thread he had already decided to trust.",
-          "timestampMs": 106550,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796729427-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that companies never train new graduates. That would be a conclusion about the world that no sentence in this thread supports. The story is about one person, one thread, and one unverified outcome.",
-          "timestampMs": 128100,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796729427-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the one who asked for help. He is the one who applied, who waited, and who decided to come back six years later and say the search was still barely any luck.",
-          "timestampMs": 145250,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796729427-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could ship something, I would start with a very small one: ask the people who gave the advice what they actually meant. Not a lawyer, not a demand, just a note that says your guidance did not fit what I was trying to do.",
-          "timestampMs": 163600,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796729427-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note hits whoever is reading it, and nobody is reading it. The writer may be long gone, the companies may have changed, and the person who gave the advice has no way to know what happened to him. The practical thing is aimed at the wrong room.",
-          "timestampMs": 183550,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796729427-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Ellis, calling from Glasgow, Scotland. Ellis, you live with this story. What can you personally confirm?",
-          "timestampMs": 204300,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796729427-12",
-          "speakerId": "caller-1796729427",
-          "speakerName": "Ellis (Glasgow, Scotland)",
-          "text": "I did not apply for that job. I am not an expert on job searches. What I can confirm is that my own people warned me that I should not waste six years, and I still ended up in the same place I was in.",
-          "timestampMs": 215050,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796729427-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the shape of the hour. If Ellis can confirm that the warning was given by people in his own community, then the thread is not only about HN. It is about who warns whom, and the answer may not always be the internet.",
-          "timestampMs": 234600,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796729427-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether advice that is wrong for a stranger can be correct for anyone at all. It matters because the writer trusted the thread, and the thread did not know him.",
-          "timestampMs": 254150,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796729427-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Ask one person who gave you advice what they were trying to fix, and ask what they would do differently if they knew the outcome. If you cannot answer both, you had the wrong kind of information.",
-          "timestampMs": 270500,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796729427-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the writer's account of what he was told, and do not promote it as a fact about hiring, about new graduates, or about anyone other than the person who asked for help.",
-          "timestampMs": 289650,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796729427-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Before you go, ask one person in your life to name what they are actually trying to help you with, and tell me what you found out.",
-          "timestampMs": 304400,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796729427-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, the story is a stranger's job search and a thread that did not know him. The next hour starts when the clock turns.",
-          "timestampMs": 316750,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://news.ycombinator.com/item?id=50805617",
-        "Receipt 1: Someone in my 2018 thread pointed out that a lot of companies didn&#x27;t have the bandwidth to train new grads and would rather hire someone with four years of experience.",
-        "Receipt 2: Some of them stayed with me for 10 years.",
-        "Receipt 3: 6 years down the line, still barely any luck.",
-        "Receipt 4: would love to see this comment 5 years from now reply arionmiles 1 hour ago | prev | next [–] .",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Ten years ago I asked HN for help",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50805617",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796729427",
-          "name": "Ellis",
-          "location": "Glasgow, Scotland",
-          "topic": "Ten years ago I asked HN for help",
-          "take": "I did not apply for that job. I am not an expert on job searches. What I can confirm is that my own people warned me that I should not waste six years, and I still ended up in the same place I was in.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T11:30:27.549186+00:00"
-    },
     {
       "id": "show-live-llm-1796741649",
       "stationId": "station-hn-live",
@@ -1984,6 +1488,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-08T23:29:58.293734+00:00"
+    },
+    {
+      "id": "show-live-llm-1796783298",
+      "stationId": "station-hn-live",
+      "topic": "After the Lead Detonation in Iowa",
+      "title": "The Ledger After the Detonation",
+      "episodeNumber": 1798,
+      "description": "A caller in Leeds and two hosts sort out what one headline about Iowa can and cannot be trusted to mean.",
+      "durationMs": 369250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796783298-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, this is Hacker News Live. Casey Rivera and Devon Cross are at the desk, and the subject is the lead detonation in Iowa. The question we will argue all hour is simple: when a headline this short goes viral, what is it actually telling you, and what is it leaving out.",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796783298-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "My honest reading is that this is a story about consequence, not spectacle. What is being claimed is that something happened in Iowa, and the headline is doing the work of a summary, so the real claim is that a reader should look past the drama and ask who is carrying the cost afterwards.",
+          "timestampMs": 22750,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796783298-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too tidy for me. I want the mechanism: how would a lead detonation be reported in Iowa, for whom would it matter, and what evidence would actually settle it. If I cannot name the mechanism, I am not arguing about consequences, I am arguing about mood.",
+          "timestampMs": 45900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796783298-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a single town in Iowa, one person standing at a window at seven in the morning, checking a phone for the first notice. The ordinary moment is the one that matters: a person deciding whether to go outside, and the fact that the decision is made before anyone has explained what happened.",
+          "timestampMs": 66650,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796783298-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The headline, nearly verbatim, is \"After the Lead Detonation in Iowa.\" What it proves is that an event has been named and that the word detonation has been chosen. What it does not prove is how the event happened, who was affected, or whether the word detonation is even accurate.",
+          "timestampMs": 89400,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796783298-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true for the people inside the story, then the consequence is a question about money and access. It changes whether a household can find clean water, whether a school can test a building, and whether anyone is told plainly what is happening to them. Those are the stakes, not feelings about a headline.",
+          "timestampMs": 110950,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796783298-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that a detonation has occurred, or that this is a national emergency, or that the word detonation describes a real event here. This is a story about reporting, and the honest limit is that one headline cannot carry a claim about physics.",
+          "timestampMs": 134900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796783298-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the resident who does not live in a newsroom. After the cameras leave, that is the household deciding whether a pipe, a school, or a neighborhood needs checking, with no reporter standing by to supply the answer.",
+          "timestampMs": 155650,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796783298-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow thing I would ship is a plain-language notice from the local authority, sent to every household, saying what happened, what is being tested, and what to do if it fails. Small enough to start tomorrow, and it costs nothing but a decision to send it.",
+          "timestampMs": 176000,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796783298-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That notice breaks when the authority does not have the data, and it leaves out the people who are told about it second-hand, through a neighbor or a feed. It also assumes the notice can be trusted, and in this story that is exactly the assumption being tested.",
+          "timestampMs": 196350,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796783298-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the line to Priya, calling from Leeds, England. Priya, you are living with this story, you are not an expert, so tell us one detail you can personally confirm and one thing you could verify yourself.",
+          "timestampMs": 217100,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796783298-12",
+          "speakerId": "caller-1796783298",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I have heard people in my street talk about what the Iowa thing means for our water, and I have not been able to check it. I can tell you that we have not had a notice from anyone, and I can tell you that I checked the local council website this morning and found nothing.",
+          "timestampMs": 234250,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796783298-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya, that is not nothing. It changes the hour because it tells us the failure is not in the story, it is in the information reaching people. If the headline is travelling and the notice is not, then the thing we are discussing is a gap, and that is a problem worth naming.",
+          "timestampMs": 258200,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796783298-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether the people who hear this headline are being warned about a real risk or a rumor, and why that distinction has not been made. It matters because a rumor and a risk are handled by completely different people, and the hour so far has been about the rumor.",
+          "timestampMs": 280950,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796783298-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find the notice your local authority would send about a water or air issue, and check whether it exists before the story does. If the notice is missing, that tells you something about the handling, and it costs you ten seconds and no expert knowledge.",
+          "timestampMs": 304900,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796783298-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk's narrow ruling is this: keep the question about who carries the cost after a warning, and do not promote the word detonation as a description of what happened.",
+          "timestampMs": 327250,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796783298-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one concrete thing to do next is open your local authority's website, look for a notice about water or air, and note whether it is there before the story reaches you. That is the whole action.",
+          "timestampMs": 340800,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796783298-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross on Hacker News Live, on the lead detonation in Iowa. The next hour starts when the clock turns.",
+          "timestampMs": 357150,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+        "Receipt 1: After the Lead Detonation in Iowa",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: After the Lead Detonation in Iowa",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796783298",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "After the Lead Detonation in Iowa",
+          "take": "I have heard people in my street talk about what the Iowa thing means for our water, and I have not been able to check it. I can tell you that we have not had a notice from anyone, and I can tell you that I checked the local council website this morning and found nothing.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T02:28:18.187544+00:00"
+    },
+    {
+      "id": "show-live-llm-1796783875",
+      "stationId": "station-hn-live",
+      "topic": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "title": "Two Models, One Wall, A Research Field Left Waiting",
+      "episodeNumber": 1475,
+      "description": "",
+      "durationMs": 371250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796783875-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, where Casey Rivera and Devon Cross take a single story apart. This one is about two big AI companies announcing limits on their own models for cryptography research, and the question we will argue all hour is whether that is a reasonable safety move or a bad idea disguised as protection.",
+          "timestampMs": 0,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796783875-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that this is not just about cryptography, but about how the companies want to control what their models can be used for. The claim is that restricting LLM usage for cryptography research is harmful, and that harm is happening already.",
+          "timestampMs": 23950,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796783875-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too comfortable, because the story says the announcements came quickly and after a lot of pressure. So ask me: how exactly would a restriction work? For whom would it apply, and on what evidence would anyone know it was helping instead of slowing real research?",
+          "timestampMs": 43100,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796783875-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a lab on a normal Tuesday afternoon, where a researcher is sitting at a terminal trying to figure out something about encrypted systems. What the receipts show is that just as that essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography, which is exactly the kind of moment this is about.",
+          "timestampMs": 63450,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796783875-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly verbatim: \"Un cri de c&#339;ur chiffr&#233;: why restricting LLM usage for cryptography research is bad.\" What it proves is that there is a piece of writing making a strong argument against restricting model use for cryptography research. What it does not prove is that the restrictions are already in place, or what the actual mechanism is.",
+          "timestampMs": 89000,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796783875-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, then the people inside it are being asked to stop using tools they have been trained on, in a field where the tools are the whole point. The consequence is not a vague chill, it is a delay, a limit on commercial users, and a withholding of research methods that others cannot audit.",
+          "timestampMs": 116150,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796783875-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that these restrictions are purely malicious or that they are purely sensible. The receipts do not tell us what was decided, who decided it, or what the companies said was the reason, because the story is describing the announcement, not the reasoning behind it.",
+          "timestampMs": 140500,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796783875-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the researcher who wants to use their LLM to do real cryptography work, and who will now have to work around a wall they did not build. That is the ordinary person caught in a policy change that was made fast.",
+          "timestampMs": 162050,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796783875-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is one narrow thing that could help immediately: a public, plain-language statement from both companies that says what the restrictions are, who they apply to, and what they are for. It does not need to be a manifesto, just enough detail that someone outside can actually check it.",
+          "timestampMs": 183600,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796783875-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That statement is only useful if the companies publish it in a form anyone can read, including a person who is not a lawyer. Right now, the story tells us the announcements happened, but not the specific limits, so the statement we want would be the missing piece.",
+          "timestampMs": 204750,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796783875-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line, Wen, calling from Vancouver, Canada. Wen, what can you personally confirm about this story from your own experience, not from what you have read online?",
+          "timestampMs": 225500,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796783875-12",
+          "speakerId": "caller-1796783875",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live with this because I use these models to work on security projects, and I was worried that the restrictions would limit the work I can do. I can verify that I saw the announcement, but I have not seen the actual restrictions or any explanation of why they were made.",
+          "timestampMs": 239850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796783875-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, because it puts the problem in a place other than a lab. Wen is not an expert, but they can tell us the announcement exists and that they do not know what it does to their work, which is the gap we should be asking about.",
+          "timestampMs": 262200,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796783875-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: what would actually happen to the research if these restrictions are enforced? It matters because the story is about restricting model usage, and the real cost is not in a slogan, it is in the work that gets delayed or abandoned.",
+          "timestampMs": 284150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796783875-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: ask yourself whether you can find the specific restriction, who it applies to, and what evidence supports it. If the answer is no, then the story is describing a claim, not a settled fact, and the honest reaction is to wait for the details.",
+          "timestampMs": 304900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796783875-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is to keep the fact that these restrictions were announced, and not to promote the idea that they are either obviously good or obviously evil, because the receipts do not support either side.",
+          "timestampMs": 326850,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796783875-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "When you leave, do one concrete thing: look at the source page yourself and see whether the restrictions are spelled out anywhere. If they are not, that is useful information for everyone listening.",
+          "timestampMs": 342800,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796783875-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, with Casey Rivera and Devon Cross, on the story about restricting LLM usage for cryptography research. The next hour starts when the clock turns.",
+          "timestampMs": 357550,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "Receipt 1: Un cri de c&#339;ur chiffr&#233;: why restricting LLM usage for cryptography research is bad Un cri de c&#339;ur chiffr&#233;: why restricting LLM usage for cryptography research is bad .",
+        "Receipt 2: On December 5, OpenAI and Anthropic jointly acknowledged undisclosed weaknesses in deployed cryptography, and announced restrictions on access to their findings, the withholding of their research methods, and additional ",
+        "Receipt 3: On December 6, Axios reported that these discussions between government and industry had been under way since the summer, and Reuters reported that the NSA is weighing security clearances for sensitive AI-assisted crypto",
+        "Receipt 4: Even as this essay was being written, Anthropic announced sweeping new restrictions on the usage of their LLMs for cryptography..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796783875",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "take": "I live with this because I use these models to work on security projects, and I was worried that the restrictions would limit the work I can do. I can verify that I saw the announcement, but I have not seen the actual restrictions or any explanation of why they were made.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T02:37:55.945787+00:00"
     }
   ]
 }
