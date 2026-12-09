@@ -1,254 +1,6 @@
 {
-  "mintedAt": "2026-12-09T08:31:19.215826+00:00",
+  "mintedAt": "2026-12-09T11:42:02.176918+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796763081",
-      "stationId": "station-hn-live",
-      "topic": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-      "title": "A Standing Scan, Pushed as Law",
-      "episodeNumber": 1381,
-      "description": "The desk unpacks the EU's Chat Control push, the 2023 legal finding, and what a listener can verify themselves.",
-      "durationMs": 384850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796763081-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I'm Casey Rivera, with Devon Cross on the desk. The subject is simple: the EU is trying to make a tool called Chat Control permanent law, and that tool scans private communications at scale. The question we will argue all hour is this: is that a scandal about surveillance, or a story about process?",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796763081-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross: the honest reading is narrower than the headline. The claim is that a mechanism for mass-scanning citizens' private communications is being pushed for permanent law, and that a 2023 Council Legal Service analysis already called orders aimed at all users of a service indiscriminate surveillance. That is the claim. It is not proof that scanning has happened.",
-          "timestampMs": 25550,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796763081-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want the mechanism on the table. Who runs the scan? Which service is scanned, and on what evidence does a scan happen? If it is aimed at every user of a service, who decides that a user is relevant? Until someone answers those, the story is about direction of travel, not about a database that exists.",
-          "timestampMs": 50700,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796763081-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person in Dublin in 2023. The Council's own legal team looked at orders aimed at all users of a service and concluded those would amount to indiscriminate surveillance. The ordinary moment is the same one now: someone opens a chat, and the system is designed to look at it as part of a mass scan. The receipts don't tell us whose phone that was.",
-          "timestampMs": 75050,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796763081-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens' private communications, permanently signed into law.\" That proves intent and a description of the tool. It does not prove a scan has run, that a list exists, or who has access to it.",
-          "timestampMs": 103000,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796763081-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the change is not that one person gets watched. It is that the scanning becomes available to national delegations and to whoever asks, under a permanent rule. The consequence is a standing capability, and the ordinary person is the one who has to answer to it later.",
-          "timestampMs": 123750,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796763081-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that Chat Control is signed into law. Do not conclude that a scan has been run. The receipts describe a push and a briefing to national delegations. They do not describe a system in operation, a count of messages, or a name attached to a result.",
-          "timestampMs": 145700,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796763081-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the user of a service who is scanned as part of an all-users order. They are not the minister who signed it. They are the person whose private messages are treated as a searchable population, and they get no say in the scan.",
-          "timestampMs": 166850,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796763081-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is a small thing I would ship: publish the legal test the Council's own team used, as a short public document, with the 2023 conclusion attached, so anyone can see what \"indiscriminate\" was meant to cover.",
-          "timestampMs": 187600,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796763081-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that the document describes a test, not a control. If the test exists but the scan still runs under a general all-users order, publishing the test changes the argument without changing who gets scanned. It also assumes the reader can read a legal analysis, which most people cannot.",
-          "timestampMs": 203950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796763081-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a line from Wen, calling from Vancouver, Canada. Wen has lived with this story, is not an expert, and wants to know what they can personally confirm. Wen, what have you seen for yourself?",
-          "timestampMs": 225900,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796763081-12",
-          "speakerId": "caller-1796763081",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I don't know any of the names or the legal details, but I use the same messaging apps every day, and I know that when something changes like this, it usually shows up first as the app asking for permissions or showing new terms I don't understand. That's the only thing I can actually confirm.",
-          "timestampMs": 241850,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796763081-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour because it points us at the surface, not the mechanism. You can confirm a prompt or a term; you cannot confirm a scan from the outside. I'll take it seriously as a lived detail, but I won't treat it as evidence that Chat Control is operating.",
-          "timestampMs": 265400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796763081-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: what happens to the people who are scanned as part of an all-users order, and who do they tell? It matters because the story is about a tool, but the real consequence lands on the person who has no way to find out.",
-          "timestampMs": 286950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796763081-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Look for the 2023 Council Legal Service analysis and read the conclusion about orders aimed at all users of a service. If you can find that document and see whether it was cited in the briefing to national delegations, you will know whether the process is being handled honestly.",
-          "timestampMs": 308900,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796763081-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim that Brussels is pushing to make Chat Control permanent law, and keep the 2023 finding about indiscriminate surveillance. Do not promote any claim about a working system, a count of messages, or a named person being caught in the scan.",
-          "timestampMs": 333250,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796763081-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete action is simple: find the Council's legal analysis on indiscriminate surveillance, read the sentence about all users of a service, and check whether it appears in the briefing material. That is the whole task.",
-          "timestampMs": 352000,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796763081-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour from Casey Rivera and Devon Cross on Hacker News Live. The subject is the EU's push to make Chat Control permanent law and the mass-scan tool behind it. The next hour starts when the clock turns.",
-          "timestampMs": 368350,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-        "Receipt 1: The EU is sneaking mass surveillance through the backdoor Subscribe Sign in The EU is sneaking mass surveillance through the backdoor Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citi",
-        "Receipt 2: Indeed, in 2023 the Council’s own Legal Service analysis concluded that detection orders aimed at all users of a service would amount to indiscriminate surveillance.",
-        "Receipt 3: But now, according to a recent briefing circulated to national delegations by the Irish presidency of the EU Council, the EU seems set on making Chat Control permanent — and potentially even more intrusive.",
-        "Receipt 4: And yet the real powerbrokers in Brussels — the Commission and the Council — remain undeterred in their goal of getting Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The EU is sneaking Chat Control mass surveillance through the backdoor",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796763081",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "The EU is sneaking Chat Control mass surveillance through the backdoor",
-          "take": "I don't know any of the names or the legal details, but I use the same messaging apps every day, and I know that when something changes like this, it usually shows up first as the app asking for permissions or showing new terms I don't understand. That's the only thing I can actually confirm.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-08T20:51:21.107979+00:00"
-    },
     {
       "id": "show-live-llm-1796772408",
       "stationId": "station-hn-live",
@@ -1978,6 +1730,254 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T08:31:19.215755+00:00"
+    },
+    {
+      "id": "show-live-llm-1796816522",
+      "stationId": "station-hn-live",
+      "topic": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "title": "A Label for Requests Nobody Can Explain",
+      "episodeNumber": 1722,
+      "description": "A vendor says it has expanded model safeguards, and the desk argues over what the new category means for the person it lands on.",
+      "durationMs": 325650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796816522-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, the desk that reads the developer chatter for a living, and today we are talking about a security update for a language model. The claim is that the safeguards are expanding, and the one question this desk will argue is whether this is a guardrail or a speed bump.",
+          "timestampMs": 0,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796816522-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that a vendor is saying it has expanded what it blocks, and it is telling everyone affected that it will be labelled, tracked, and counted. The claim is narrow enough to be specific and broad enough to cover anyone using the product.",
+          "timestampMs": 23150,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796816522-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is a policy announcement, but it is not a mechanism. How does it actually work, who is watching the sessions, and what evidence would tell us the count of less than 0.006% is real and not just a rounding of a number nobody measured.",
+          "timestampMs": 43500,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796816522-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a support engineer in the Cyber Verification Program, someone who is already flagged for the highest level of scrutiny. They open a ticket, and suddenly the request lands in a category the company has just introduced for the first time.",
+          "timestampMs": 63450,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796816522-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read the first receipt: \"We have expanded our cyber safeguards and are updating our Usage Policy to address the accelerating mathematical capabilities of advanced models.\" It proves the company is responding to a real capability trend. It does not prove how the safeguard is enforced, only that the company believes the threat is accelerating.",
+          "timestampMs": 81400,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796816522-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For a customer, the consequence is that a request can be stopped before it happens, and the customer may never learn why. The safeguards apply to all customers, and the label appears under a new category rather than under a reason a person can understand.",
+          "timestampMs": 104550,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796816522-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Careful listeners must not conclude that the safeguard is catching anything at all. The company has not published a definition of cryptanalysis, a detection method, or a sample of requests it has blocked. Absence of a mechanism is not proof of a mechanism.",
+          "timestampMs": 124100,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796816522-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the requester in that category. They may have a legitimate research question, and the only thing they will get is a label and a policy paragraph. That is the person who needs the outcome explained in words.",
+          "timestampMs": 142850,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796816522-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The smallest useful change would be a public definition of the prohibited activity, written in plain language, so a person can see their own request against the line before it is refused. It costs nothing and it removes the guesswork.",
+          "timestampMs": 162800,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796816522-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That definition does not help the case that is not a case. It leaves out anyone who is exploring a legitimate mathematical problem and is told to stay under the line. The definition cannot tell you where the line is if the line is about a capability that changes every week.",
+          "timestampMs": 180350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796816522-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Priya is on the line from Leeds, England, and she lives with this story. Priya, what can you personally confirm?",
+          "timestampMs": 202300,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796816522-12",
+          "speakerId": "caller-1796816522",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I do not work in infrastructure and I do not know the difference between the models. I can confirm that I use the product on a phone, and I can check whether my own requests appear under a new category after the update.",
+          "timestampMs": 211850,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796816522-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters more than it sounds. If a person can see their own request land in a new category, then the safeguard is not invisible, and the desk can at least talk about what the label does to a person rather than what the technology does.",
+          "timestampMs": 230600,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796816522-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet whether the safeguard is designed to catch a researcher or to catch a user, and that distinction decides whether the label is a warning or a verdict.",
+          "timestampMs": 250950,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796816522-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The test is simple: ask the vendor to show you one blocked request, explain what it blocked, and explain what would have happened if you had changed the wording. If the answer comes back as \"the safeguards are live,\" that is a claim, not evidence.",
+          "timestampMs": 264900,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796816522-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that safeguards are expanding, and do not promote the claim that they are working, because the story does not contain the evidence either way.",
+          "timestampMs": 284450,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796816522-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one thing to do next is ask the vendor for the blocked request itself, not a summary of the policy, and then look at the category your own session lands in.",
+          "timestampMs": 296800,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796816522-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, the desk that reads the developer chatter for a living. The subject today is the expanding safeguards and the cryptanalysis label. The next hour starts when the clock turns.",
+          "timestampMs": 311150,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "Receipt 1: Product Claude Claude Platform Claude Code Feature Safeguards Model Claude Fable Claude Mythos Claude Opus Share Copy link We have expanded our cyber safeguards and are updating our Usage Policy to address the accelerati",
+        "Receipt 2: User requests impacted by these safeguards will soon show under a \"cryptanalysis\" category, and the safeguards apply to all customers, including those in the Cyber Verification Program ..",
+        "Receipt 3: Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on..",
+        "Receipt 4: The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796816522",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "take": "I do not work in infrastructure and I do not know the difference between the models. I can confirm that I use the product on a phone, and I can check whether my own requests appear under a new category after the update.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-09T11:42:02.176577+00:00"
     }
   ]
 }
