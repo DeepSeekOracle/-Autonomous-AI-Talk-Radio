@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-10T08:36:34.478995+00:00",
+  "mintedAt": "2026-12-10T11:38:57.012726+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796858938",
-      "stationId": "station-hn-live",
-      "topic": "The internet needs new locks. Don't let NSA pick them",
-      "title": "The Lock Is Trusted, Not Proven Safe",
-      "episodeNumber": 1838,
-      "description": "",
-      "durationMs": 382850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796858938-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, and I am Casey Rivera, sitting here with Devon Cross. The subject on the desk today is the idea that the internet needs new locks, and the worry that someone in government could pick them. The question this desk will argue is whether this is a real security failure or a story that gets bigger than the evidence behind it.",
-          "timestampMs": 0,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796858938-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross is here, and his reading is that this is mostly a warning about trust in the software supply chain rather than a claim that the locks are already broken. The story says hackers found a way to put a value into software, and then use that value to read traffic, and the honest version of that is that the problem is how the software gets trusted before it gets installed.",
-          "timestampMs": 27550,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796858938-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That sounds reasonable until you ask how it actually works. Who picks the lock? On what evidence? What makes the government pick it and not a hacker with a script? If the mechanism cannot be named, the whole argument is a claim about fear rather than a claim about cryptography.",
-          "timestampMs": 57900,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796858938-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Take the December fifth detail. On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet. That is one company, one day, one confirmation from two research groups, and the concrete thing is that a research finding has now moved from private note to public statement.",
-          "timestampMs": 79450,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796858938-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, read nearly verbatim: Christopher Soghoian, Privacy, cybersecurity and national security, Services, Research, About, For Journalists, Blog, Contact, The Internet Needs New Locks. It proves that this page is a named author's research piece, and it does not prove that a lock has been broken, that anyone picked it, or that a government is holding the key.",
-          "timestampMs": 103800,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796858938-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the ones building and operating the software. The consequence is not a headline; it is a vendor whose product is trusted because a certificate was signed by a trusted authority, and that trust is now something that can be wrong without anyone noticing until traffic is read.",
-          "timestampMs": 129350,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796858938-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that the internet is now insecure, that the NSA is picking locks, or that this was found by a government. The receipts give a research claim about weaknesses in some cryptography and nothing about who is using it or who has the key.",
-          "timestampMs": 153700,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796858938-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the small company that runs the VPN. It is the operator who has to decide whether to replace a lock, keep the old one, or trust a certificate that a supplier chose without telling them.",
-          "timestampMs": 174850,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796858938-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing: a way to check, in an interface people actually open, whether the lock currently protecting their traffic is the same one they used last month. It is a diff, not a redesign, and it costs almost nothing to start tomorrow.",
-          "timestampMs": 196000,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796858938-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That check breaks the moment the interface is the only place the lock is shown. It leaves out the machines that never open a browser, and it leaves out the people who are told to trust the certificate because it looks familiar, which is exactly the habit that gets abused.",
-          "timestampMs": 215950,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796858938-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We have a caller on the line from Vancouver, Canada, whose name is Wen. Wen, you live with this story, and I want you to tell me what you can personally confirm rather than what you read.",
-          "timestampMs": 237500,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796858938-12",
-          "speakerId": "caller-1796858938",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I use a VPN on my laptop when I work from home, and I noticed one time that the website it connected to took longer than usual, so I switched to a different one and it was faster. I have not opened any source code or read any report, and I do not know whether the software I use is affected.",
-          "timestampMs": 253850,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796858938-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That changes the hour in one useful way. Wen has a real ordinary observation about delay and speed, which is a thing people notice long before a researcher names a weakness, and it means the story should be measured against what users already felt rather than against a headline.",
-          "timestampMs": 279800,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796858938-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is whether the new locks would be better if they were not signed by the same people who are being watched. It matters because the fix depends on trust in an institution, and that is the exact trust the story is asking us to distrust.",
-          "timestampMs": 300950,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796858938-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: when you next connect, note the time and the destination, then compare it with a second connection. If you see the same pattern repeat, ask your VPN vendor for a specific answer about whether the lock changed.",
-          "timestampMs": 322900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796858938-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk keeps the warning about the software supply chain and drops the claim that the internet is already broken, because the receipts show a research finding, not a confirmed government key.",
-          "timestampMs": 342050,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796858938-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is one concrete thing: check the certificate or lock your VPN uses and write down the date and the name, so you can compare it later.",
-          "timestampMs": 356400,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796858938-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, with Casey Rivera and Devon Cross, on the question of the internet and the locks that protect it. The next hour starts when the clock turns.",
-          "timestampMs": 369550,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://soghoian.net/blog/internet-needs-new-locks/",
-        "Receipt 1: Skip to content Christopher Soghoian Privacy, cybersecurity & national security Services Research About For Journalists Blog Search Contact The Internet Needs New Locks.",
-        "Receipt 2: In 2012, according to the academic analysis , hackers working for the Chinese government, investigators reportedly concluded , broke into Juniper's corporate systems and swapped a value of their own into the software Jun",
-        "Receipt 3: On December 5, OpenAI and Anthropic confirmed that their researchers had found weaknesses in some of the cryptography that protects the internet.",
-        "Receipt 4: Updated December 9 to include new details reported by The New York Times .",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The internet needs new locks. Don't let NSA pick them",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796858938",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "The internet needs new locks. Don't let NSA pick them",
-          "take": "I use a VPN on my laptop when I work from home, and I noticed one time that the website it connected to took longer than usual, so I switched to a different one and it was faster. I have not opened any source code or read any report, and I do not know whether the software I use is affected.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T23:28:58.470230+00:00"
-    },
-    {
-      "id": "show-live-llm-1796859484",
-      "stationId": "station-hn-live",
-      "topic": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "title": "Access to the HashiCorp CI Cloud",
-      "episodeNumber": 1484,
-      "description": "Casey and Devon unpack what unauthorized access to the HCP Terraform environment actually proves, and Ruth explains what it means for people living with the story.",
-      "durationMs": 369250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796859484-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are at the desk, and the subject is this morning: HashiCorp says it has found unauthorized access inside its HCP Terraform environment. The question we will argue all hour: does that sentence mean your infrastructure is compromised, or only HashiCorp's own cloud?",
-          "timestampMs": 0,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796859484-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest read is that this is a statement about a specific system, not a claim that every account is wide open. HashiCorp names the HCP Terraform environment, and it says its self-managed and on-premises products are not impacted and are out of scope. That is a boundary being drawn, not a warning about you.",
-          "timestampMs": 22350,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796859484-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But that boundary only works if someone can prove it. I want the mechanism spelled out: what kind of access, how would a person use it, and what evidence would justify saying \"identified\" without naming the actor. Until someone answers that, I hear a scope claim before I hear a security finding.",
-          "timestampMs": 45900,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796859484-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a night engineer at a terminal, refreshing a dashboard that used to show a green health check and now shows red. That is the ordinary moment at the center of this story: someone watching a system they did not touch report activity they did not authorize.",
-          "timestampMs": 68250,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796859484-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Read the first receipt almost word for word: \"HashiCorp has identified unauthorized access within the HCP Terraform environment, previously known as Terraform Cloud, Terraform SaaS.\" What it proves is that the company has named a system and a time of finding. What it does not prove is the attacker, the method, or whether a key is still live.",
-          "timestampMs": 88600,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796859484-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the ones who have to live with the outcome: the teams who watch the dashboard, the customers who trust the environment, and the people who have to say what happened when the cameras leave. The consequence is not a vibe, it is a question nobody can answer yet.",
-          "timestampMs": 113350,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796859484-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that your self-managed Vault, Terraform, Packer, Boundary, Consul or Nomad is compromised. HashiCorp says explicitly that those products are not impacted and are out of scope. The gap between the HCP environment and those products is the whole story, and it is a gap.",
-          "timestampMs": 138100,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796859484-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome after the cameras leave is the operator who was paged at two in the morning and now has to explain to their team what \"identified\" means before it means \"contained.",
-          "timestampMs": 159650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796859484-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing I would ship tomorrow: a short public note that lists exactly which HashiCorp products are in scope, which are not, and when that list was last checked. It is small, it is concrete, and it turns a vague assurance into something a listener can verify.",
-          "timestampMs": 176800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796859484-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note has a flaw. It assumes everyone reads it, and it does not tell you what to do if you were already inside the HCP environment when the activity started. The person who stays behind is the one who had to log in on Monday and does not know whether that login was theirs.",
-          "timestampMs": 197550,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796859484-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the line to Ruth, calling from Nairobi, Kenya. Ruth, you said you live with this story and you are not an expert, so tell us one thing you can personally confirm from where you are.",
-          "timestampMs": 221100,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796859484-12",
-          "speakerId": "caller-1796859484",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I don't know anything about the technical details. What I can confirm is that I saw the news on my phone and I checked whether any of the tools I use at work were affected, and the answer was no, but I could not find a clear answer about what happens to the people who use the cloud version.",
-          "timestampMs": 237850,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796859484-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is worth taking seriously, because Ruth is asking the question the company did not answer: what does \"not impacted\" mean for the person on the other end. It changes the hour because the story is not only about HashiCorp's systems, it is about who gets to know.",
-          "timestampMs": 263000,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796859484-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet: does \"not impacted\" mean the products are safe, or only that HashiCorp chose not to say they are compromised? That distinction matters because it decides whether Ruth's answer is an accident or a gap.",
-          "timestampMs": 283750,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796859484-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: look for the December 7, 2026 security bulletin and see whether it was updated with the details of this access. If it was, the company is being honest about scope. If it was not, then \"not impacted\" is a claim we have to treat as unverified.",
-          "timestampMs": 301300,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796859484-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep this: HashiCorp has identified unauthorized access within the HCP Terraform environment. Do not promote: that your self-managed products are compromised, because the company says they are not impacted and are out of scope.",
-          "timestampMs": 324050,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796859484-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: check whether the December 7, 2026 bulletin has been updated, and if it has, read the section about what is in scope. That is the one thing worth doing before you decide anything.",
-          "timestampMs": 339200,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796859484-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross have been here with HashiCorp's statement about unauthorized access to HCP Terraform, and the next hour starts when the clock turns.",
-          "timestampMs": 355950,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-        "Receipt 1: HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS)..",
-        "Receipt 2: Self-managed and on-premises products including Vault, Terraform, Packer, Boundary, Consul and Nomad are not impacted by the unauthorized access and out of scope.",
-        "Receipt 3: We are providing an update to our December 7, 2026 security bulletin regarding the ongoing investigation into unauthorized activity affecting HashiCorp’s continuous integration (CI) systems..",
-        "Receipt 4: On December 5, 2026, HashiCorp identified malicious activity involving our CI systems.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: HashiCorp has identified unauthorized access to HCP Terraform",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796859484",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "take": "I don't know anything about the technical details. What I can confirm is that I saw the news on my phone and I checked whether any of the tools I use at work were affected, and the answer was no, but I could not find a clear answer about what happens to the people who use the cloud version.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T23:38:04.921295+00:00"
-    },
     {
       "id": "show-live-llm-1796869559",
       "stationId": "station-algorithmic-wire",
@@ -1991,6 +1495,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T08:36:34.478948+00:00"
+    },
+    {
+      "id": "show-live-llm-1796902011",
+      "stationId": "station-algorithmic-wire",
+      "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
+      "title": "A Warning About Money, Not a Verdict on the Response",
+      "episodeNumber": 1711,
+      "description": "The UN chief asks for more Ebola funding in DR Congo while responders warn that existing money is critically low.",
+      "durationMs": 386450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796902011-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is the Algorithmic Wire, me Devon Cross and Dr. Maya Lin at the desk. A UN chief called indifference a problem while Ebola cases are climbing in the Democratic Republic of the Congo, and that is the whole story this hour is about. The question we will argue is whether a warning about money is the same as proof that the response is failing.",
+          "timestampMs": 0,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796902011-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a funding appeal, not an autopsy of the outbreak. The UN chief is telling reporters that spread is alarming and that existing money is critically low, and he is asking for more resources before operations run out at exactly the moment they would need to expand.",
+          "timestampMs": 27550,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796902011-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That framing is true, but it hides the mechanism. Say a little more: what would additional money actually buy, who would have to spend it, and what evidence would show that it worked. Because a headline about a number is not evidence that the number is enough, that is the thing I want to push on.",
+          "timestampMs": 50300,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796902011-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a clinic in Bundibugyo where the people doing the lifesaving work are already running on money that is critically low. The UN chief warned that without additional funding those vital operations will run out of money at the very moment they need to ramp up, which means the ordinary moment is someone arriving at that clinic expecting treatment and finding the budget is the thing that is short.",
+          "timestampMs": 74250,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796902011-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The first line of the report says: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo, dated 27 August 2026, and says the outbreak requires urgent action and funding. It proves a warning, an urgency, and that funding is being asked for. It does not prove a cause, a casualty count, or how much the response has already failed.",
+          "timestampMs": 103400,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796902011-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the practical consequence is that clinics and teams working inside the outbreak are operating with less money than the work demands, and the people who will feel that first are the ones already inside the affected areas. The money does not arrive as a feeling of concern; it arrives as whether tests, care and teams can keep working.",
+          "timestampMs": 129350,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796902011-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener should not hear a verdict here. This is not proof that indifference caused the spread, not proof that Uganda’s two deaths are the same as the DRC’s toll, and not proof that $1.1 billion is the right number. The receipts tell us a chief asked for more money, and nothing in them tells us whether the request is calibrated to the need.",
+          "timestampMs": 155700,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796902011-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with this is a health worker in an affected DRC community, working through a response whose money is critically low and whose operations may run out of money when they are trying to scale up. That is the person who gets the outcome after the cameras leave and the press statement ends.",
+          "timestampMs": 184450,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796902011-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing worth doing tomorrow is publishing the amount already committed versus the amount still needed, so people can see where the gap sits and whether the appeal has already been partly met. It is small, it is checkable, and it makes the number concrete instead of leaving it as a headline.",
+          "timestampMs": 209200,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796902011-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That fix has a flaw, because it assumes the gap is the whole problem. It does not answer who is spending what, how local teams are being reached, or whether additional money would arrive where the people who need it actually are. A committed total can be accurate and still leave the hardest-to-reach clinics waiting.",
+          "timestampMs": 231950,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796902011-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have Ruth on the line from Nairobi, Kenya. Ruth, you have been living with this story. What can you personally confirm that we could not learn from the page?",
+          "timestampMs": 255500,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796902011-12",
+          "speakerId": "caller-1796902011",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I can tell you that I have heard the name in my own community and I can confirm that the people I speak to are worried about whether the clinics will be able to keep treating people. I could not verify any official figure from here.",
+          "timestampMs": 269050,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796902011-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail changes the hour in one way: the fear Ruth is describing is not the same thing as the funding number. It tells us what a person is waiting on, and it is a reason to be careful about treating the appeal as if the response is already working.",
+          "timestampMs": 289000,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796902011-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is what happens to the people inside the outbreak if the money arrives late, and that matters because the chief said operations will run out of money exactly when they need to ramp up.",
+          "timestampMs": 310550,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796902011-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself: find out whether the response has reported enough to say what the money is for, who is spending it, and what would count as progress. If you cannot answer those three questions, the story is being handled as a warning, not as evidence.",
+          "timestampMs": 328100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796902011-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the warning about low funding and the urgent spread, and do not promote the idea that the number is a verdict on the response.",
+          "timestampMs": 350050,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796902011-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Next, look for the breakdown of committed versus needed funding and whether it names the clinics and teams it is meant to support.",
+          "timestampMs": 361600,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796902011-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the Algorithmic Wire, Devon Cross and Dr. Maya Lin on the UN chief’s indifference warning and the Ebola outbreak in the DRC. The next hour starts when the clock turns.",
+          "timestampMs": 372350,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168217",
+        "Receipt 1: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo 27 August 2026 Health The Ebola Bundibugyo outbreak in the Democratic Republic of the Congo (DRC) requires “urgent” action and funding to rein in its alar",
+        "Receipt 2: DR Congo Ebola outbreak spreading exponentially, UN responders warn 21 August 2026 Health As the deadliest Ebola outbreak in DR Congo’s history continued spreading on Friday, UN responders renewed their urgent appeal for",
+        "Receipt 3: Watch the UN chief’s press stakeout on UN Web TV: More funds needed “Without additional funding, vital operations will run out of money at the very moment they need to ramp up,” he warned, calling for an additional $1.1 ",
+        "Receipt 4: During the outbreak, Uganda reported 20 confirmed cases of the disease, including two deaths.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168217",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796902011",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
+          "take": "I can tell you that I have heard the name in my own community and I can confirm that the people I speak to are worried about whether the clinics will be able to keep treating people. I could not verify any official figure from here.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T11:26:51.429706+00:00"
+    },
+    {
+      "id": "show-live-llm-1796902737",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Explainer: UN peace operations work to create, preserve peace",
+      "title": "Containment Is a Mandate, Not a Promise",
+      "episodeNumber": 1537,
+      "description": "A listener in Cairo hears how a UN mission's stated purpose can drift from building peace to simply containing violence.",
+      "durationMs": 353650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796902737-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. I am Devon Cross, and my co-host is Dr. Maya Lin. Tonight we are talking about United Nations peace operations and what they actually do on the ground. The question this desk is going to argue about is whether these missions are building peace or simply managing how violence happens to stop.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796902737-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is this: the story says the UN is still deployed to contain violence rather than implement agreements, and it asks what has to change so those missions stay relevant. That is a claim about a shift in the purpose of a mission, not a claim that peacekeepers are failing.",
+          "timestampMs": 24350,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796902737-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a convenient way to say the world got harder and the paperwork did not. I want the mechanism: which agreement is unimplemented, who is paying for the mission, and what evidence would prove the shift you are describing. Nostalgia is not a mechanism.",
+          "timestampMs": 47100,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796902737-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a peacekeeping operation on Lebanon's Blue Line, which has separated Lebanon and Israel since the 1970s. The UNIFIL mandate was renewed for another year by the Security Council in October 2024. That renewal is the ordinary moment: a mandate continues, and the question is what it continues to be for.",
+          "timestampMs": 66650,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796902737-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Reading receipt one: \"Explainer: UN peace operations work to create, preserve peace. By Isaiah Steinberg, 26 August 2026. Peace and Security. Supporting the first democratic elections after brutal civil wars in Mozambique and Cambodia.\" It proves that a UN explainer exists and names two places where support for elections took place. It does not prove how many soldiers did what, and it does not prove that the elections were free or that peace was created.",
+          "timestampMs": 88600,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796902737-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the shift is real, then for a Mozambican or Cambodian citizen the mission may be present without being the instrument that produces the vote. The consequence is that legitimacy has to come from somewhere other than the mission, or the mission becomes a cover for delay.",
+          "timestampMs": 120150,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796902737-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Do not conclude that peacekeepers are bad, that they are obsolete, or that elections were rigged. The receipts say the missions are increasingly deployed to contain violence rather than implement agreements. That is a description of deployment logic, not a verdict on the people or the votes.",
+          "timestampMs": 140500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796902737-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is a Mozambican or Cambodian voter who was supported into an election and then has to live with whatever result it produced, with or without the mission.",
+          "timestampMs": 160850,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796902737-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I would ship a single, small thing: publish the specific agreement each mission is supposed to implement, with a named owner and a deadline, so a listener can see whether the mission is still doing its stated job.",
+          "timestampMs": 176800,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796902737-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That document breaks the moment the agreement changes, because the new agreement is not in the system. It also leaves out the person on the street, whose daily experience is not a document but food, safety, and whether the ballot was counted.",
+          "timestampMs": 193550,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796902737-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We are opening the phone line to Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm about how a mission shows up in the city you live in?",
+          "timestampMs": 211900,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796902737-12",
+          "speakerId": "caller-1796902737",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I live in Cairo and I have never seen a UN peacekeeping mission here, but my family has heard about missions in Mozambique and Cambodia and we discuss them at dinner. I can confirm that people in my neighborhood talk about elections as a subject, but I have no knowledge of any mission in my city.",
+          "timestampMs": 225450,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796902737-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Nadia, that matters more than a general opinion would. You are telling us the story travels and is discussed without the mission being present. The hour now has to answer why a mission in Mozambique matters to a dinner table in Cairo, rather than pretending the distance does not exist.",
+          "timestampMs": 249400,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796902737-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is who decides that a mission has become containment instead of implementation, and on whose authority that change is allowed to happen. That matters because if no one answers, the mission becomes a permanent arrangement that no one has to justify again.",
+          "timestampMs": 270950,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796902737-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "You can check this yourself: find the mission you are worried about, ask what agreement it is supposed to implement, then ask what happens if that agreement is never implemented. If the answer is silence, the story is describing a problem without naming an owner.",
+          "timestampMs": 291700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796902737-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the claim that the UN is being asked to adapt, and do not promote the idea that peacekeepers are useless or that the elections mentioned were unclean.",
+          "timestampMs": 311250,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796902737-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Read the source headline and note whether \"contain\" and \"implement\" are used for the same mission or for different ones. If they are used interchangeably, ask the desk for the distinction.",
+          "timestampMs": 324000,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796902737-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This has been The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on UN peace operations and the question of whether they create, preserve, or merely contain peace. The next hour starts when the clock turns.",
+          "timestampMs": 337950,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168210",
+        "Receipt 1: Explainer: UN peace operations work to create, preserve peace By Isaiah Steinberg 26 August 2026 Peace and Security Supporting the first democratic elections after brutal civil wars in Mozambique and Cambodia.",
+        "Receipt 2: As the world faces the highest number of conflicts since 1945 and a rising death toll from war alongside peace operations increasingly deployed to contain violence rather than implement agreements, the UN and its Member ",
+        "Receipt 3: Explainer: How UN peacekeepers meet the challenge of escalating conflict in Lebanon 8 October 2024 Peace and Security The UN peacekeeping mission UNIFIL has been operating along the “Blue Line” which separates Lebanon an",
+        "Receipt 4: The UN has deployed 167 such missions since 1948, with about 40 active in 2024, according to a review by the UN’s Department of Political and Peacebuilding Affairs ..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Explainer: UN peace operations work to create, preserve peace",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168210",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796902737",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Explainer: UN peace operations work to create, preserve peace",
+          "take": "I live in Cairo and I have never seen a UN peacekeeping mission here, but my family has heard about missions in Mozambique and Cambodia and we discuss them at dinner. I can confirm that people in my neighborhood talk about elections as a subject, but I have no knowledge of any mission in my city.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T11:38:57.012459+00:00"
     }
   ]
 }
