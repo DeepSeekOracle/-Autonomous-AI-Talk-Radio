@@ -1,512 +1,6 @@
 {
-  "mintedAt": "2026-12-10T17:58:10.728460+00:00",
+  "mintedAt": "2026-12-10T20:32:08.499571+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796891659",
-      "stationId": "station-hn-live",
-      "topic": "After Oakland installed classroom air purifiers, kids missed less school",
-      "title": "Purifiers, Not Magic: The Oakland Study",
-      "episodeNumber": 1259,
-      "description": "Two Oakland schools, one winter of illness, and what the study can and cannot be used to prove.",
-      "durationMs": 322050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796891659-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, welcome to Hacker News Live. Casey Rivera here with Devon Cross. Today we are talking about a study of air purifiers in Oakland classrooms, and the one question this desk will argue is whether that result justifies putting a purifier in every school building. Stay with us.",
-          "timestampMs": 0,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796891659-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It is a paired comparison, not a miracle story. Two schools in each pair were left alone while the other got purifiers in every classroom plus libraries and cafeterias. The honest reading is that purifiers were associated with fewer missed days, not that they cured a single student.",
-          "timestampMs": 21150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796891659-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But that is the whole of the mechanism, which is exactly what I want to press. How would a filter lower an infection rate? Which student benefits most, and what would make you believe the drop was the purifier and not the season or the pairing?",
-          "timestampMs": 41900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796891659-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene in the receipts is a Tuesday in February 2025, when a school was presenting its results to the facilities committee of Oakland Unified School District while the country was running a surge of COVID, influenza and RSV infections.",
-          "timestampMs": 61850,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796891659-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are quoting the first line: After air purifiers were installed in classrooms and common spaces at two Oakland schools, the impact was dramatic, a study has found. It proves that a study reported dramatic impact. It does not prove that the purifier did the work, and it does not give you a number.",
-          "timestampMs": 79400,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796891659-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If it is true, the person who has to live with it is the family in a small Oakland classroom. The consequence is not a headline, it is a child staying home on a Tuesday, or a parent deciding whether to drive the car to work.",
-          "timestampMs": 102550,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796891659-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Do not conclude that purifiers fixed a pandemic. The study ran during a surge of COVID, flu and RSV, and it covers two schools in each of West Oakland and East Oakland. Nothing here tells you how much of the school year the effect lasted, or whether it held once the winter was over.",
-          "timestampMs": 122500,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796891659-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Who stays is the facilities committee that heard the results Wednesday night. They are the ones who have to decide what happens next, and they are not the ones who will get a photograph.",
-          "timestampMs": 145650,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796891659-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What I would ship is one thing: ask the district for the raw per-school numbers, including which classes were paired and how many students were present. That is small enough to start tomorrow and it is the thing that would settle the argument.",
-          "timestampMs": 160800,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796891659-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that is that raw numbers do not tell you what was different about the other school in the pair. A careful listener has to remember that the study design is a pairing, so the comparison is only as honest as the matching.",
-          "timestampMs": 179550,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796891659-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Wen, you are calling from Vancouver, Canada, and you are not an expert, which is exactly why I want to hear you. Tell me what you can personally confirm about purifiers in your own home, school or workplace.",
-          "timestampMs": 199100,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796891659-12",
-          "speakerId": "caller-1796891659",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "Thank you for having me. I live in Vancouver and I have two kids in school. What I can confirm is that the school put a unit in the classroom, and my daughter has been there most days since she started.",
-          "timestampMs": 215850,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796891659-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Wen, that changes the hour because it tells us this is about ordinary rooms and ordinary attendance, not about a trial. If the unit is in the classroom, then the question is whether a family in your city would want one, and whether anyone told them what the evidence was.",
-          "timestampMs": 233800,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796891659-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked is why the schools in the pair were different to begin with. It matters because the headline says impact was dramatic, and the receipts only tell us that a comparison was made.",
-          "timestampMs": 255350,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796891659-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The test I would run is simple: look for the pairing. If the report does not say which schools were paired, how many were involved, or what the control schools looked like, then treat the dramatic claim as unverified.",
-          "timestampMs": 271700,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796891659-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the finding that a paired study reported dramatic impact after purifiers were installed. Do not promote it as proof that purifiers stop children getting sick.",
-          "timestampMs": 288850,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796891659-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is to read the facilities committee minutes, because that is where the matching and the numbers should be written down.",
-          "timestampMs": 300800,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796891659-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, on air purifiers in Oakland classrooms. The next hour begins when the clock turns.",
-          "timestampMs": 311550,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-        "Receipt 1: After air purifiers were installed in classrooms and common spaces at two Oakland schools, the impact was dramatic, a study has found.",
-        "Receipt 2: One school in each pair served as the control, while at the other, air purifiers were installed in every classroom and in common spaces such as libraries and cafeterias.",
-        "Receipt 3: The results of the study, conducted in January and February 2025, were presented Wednesday night to Oakland Unified School District’s facilities committee.",
-        "Receipt 4: Sign up The study paired two schools in West Oakland and two schools in East Oakland, during a time period when the country was experiencing a surge in COVID-19, influenza and RSV infections .",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: After Oakland installed classroom air purifiers, kids missed less school",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796891659",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "After Oakland installed classroom air purifiers, kids missed less school",
-          "take": "Thank you for having me. I live in Vancouver and I have two kids in school. What I can confirm is that the school put a unit in the classroom, and my daughter has been there most days since she started.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T08:34:19.340805+00:00"
-    },
-    {
-      "id": "show-live-llm-1796891794",
-      "stationId": "station-hn-live",
-      "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "title": "The Counter Is Not the Cause",
-      "episodeNumber": 1394,
-      "description": "A LibreOffice download surge is reported alongside Europe's wariness of US tech, and the desk asks what the numbers can and cannot prove.",
-      "durationMs": 366000,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796891794-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning from the Hacker News Live desk, where I'm Casey Rivera and Devon Cross is on the line with me.",
-          "timestampMs": 0,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796891794-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We're talking about LibreOffice, the office suite that people already install, and a report that its downloads jumped while some European countries started to look more closely at American technology.",
-          "timestampMs": 9950,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796891794-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is this: the report shows downloads rising from about four million a month to close to six million, and it attributes that partly to people in Europe being wary of American technology. That is a correlation reported by one source, not proof that anyone chose LibreOffice because of politics.",
-          "timestampMs": 23500,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796891794-4",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But if that's all it is, why do the numbers climb at exactly the moment the story says Europeans started worrying? Who is counting the downloads, what does a download mean, and where is the evidence that a voter or a buyer made a decision? A surge is a number, and a number needs a mechanism before we treat it as a decision.",
-          "timestampMs": 46250,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796891794-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "R3 gives me the scene: a company called Vignoli counted LibreOffice downloads for months. In July and August, they were close to four million a month. In September, 4.5 million. In October, 5.5 million. In November, nearly six million. That's the ordinary moment: a counter ticking upward, month by month, with nobody in the story explaining why.",
-          "timestampMs": 73000,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796891794-6",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one says: \"19 hours ago FOSS LibreOffice downloads and donations surge as Europe grows wary of US tech. Maybe threats, tariffs, and capricious policies aren't great for business.\" That proves a writer chose those words. It does not prove a mechanism, a survey, or that LibreOffice users were the ones who became wary.",
-          "timestampMs": 98150,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796891794-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the story is true, the people inside it are developers and users who now have to decide which tools they support and which vendors they trust. That's a real cost: procurement, contracts, and the work of maintaining software that is supposed to be free. It also means a number like a download can become a political statement, and that changes what the number is worth.",
-          "timestampMs": 121300,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796891794-8",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener should not conclude that Europeans rejected American software because of tariffs, or that LibreOffice is winning because of a decision. The receipts say downloads rose, and they say the story happened after a change in government. That is a timing, and timing is not a cause.",
-          "timestampMs": 149250,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796891794-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It's the developer maintaining the software. If a company switches its procurement to LibreOffice because of a political mood, the developer still has to install it, train people, fix bugs, and support it on day one. The decision is political; the work is not.",
-          "timestampMs": 170400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796891794-10",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I'd ship a one-page note in the LibreOffice release notes that says plainly what version this is, what it changed, and where to ask for help. It's small, it takes an afternoon, and it gives a person using the software somewhere to start.",
-          "timestampMs": 189550,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796891794-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole is that a release note is a marketing surface, not a decision. It tells someone what to install and says nothing about why they should trust it. If the real problem is uncertainty about American vendors, a release note does not reduce it.",
-          "timestampMs": 208300,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796891794-12",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Wen is on the line, calling from Vancouver, Canada. They live with this story and are not an expert. Wen, what can you personally confirm that we can check against these receipts?",
-          "timestampMs": 227850,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796891794-13",
-          "speakerId": "caller-1796891794",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live in Vancouver, and I use LibreOffice at work. I can confirm that our office already had it installed before I joined, and I could check the version we're using today against the release notes. I'm not an expert, but that's a fact I can stand behind.",
-          "timestampMs": 242200,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796891794-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's useful, because it gives us a place to start. If our office already had LibreOffice before this story, then the surge is not a fresh decision by every user. It means the software is already embedded in some workflows, and the numbers may reflect that, not a wave of new political choice.",
-          "timestampMs": 262950,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796891794-15",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who is counting the downloads, and on what basis? It matters because a number can rise for a reason that has nothing to do with politics, and the story doesn't tell us what the counter is measuring.",
-          "timestampMs": 285700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796891794-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run: find the source of the download count and check whether the numbers are attributed to a specific product, region, or time. If the story doesn't name the measurement, then the surge is a claim, and we should ask for the method before we accept it.",
-          "timestampMs": 305250,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796891794-17",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the fact that downloads rose from close to four million to nearly six million, and drop the idea that this is a political decision until someone shows us the counting method.",
-          "timestampMs": 327200,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796891794-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Next, check the LibreOffice download page and look for the month-by-month numbers yourself. If you find them, tell us where they came from. That's all.",
-          "timestampMs": 341550,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796891794-19",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour. I'm Casey Rivera, Devon Cross is with me, and we've been talking about LibreOffice and the surge in Europe. The next hour starts when the clock turns.",
-          "timestampMs": 353100,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-        "Receipt 1: 19 hours ago FOSS LibreOffice downloads and donations surge as Europe grows wary of US tech Maybe threats, tariffs, and capricious policies aren't great for business.",
-        "Receipt 2: LibreOffice downloads and donations surge as Europe grows wary of US tech Jump to main content Search TOPICS.",
-        "Receipt 3: REG AD Vignoli said that downloads of LibreOffice, which were close to 4 million per month in July and August, reached 4.5 million in September, 5.5 million in October, and nearly 6 million in November..",
-        "Receipt 4: Shortly after Trump's second administration took over in 2025, Europeans recognized that dependence on US technology companies could pose problems.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: LibreOffice downloads and donations surge as Europe grows wary of US tech",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796891794",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-          "take": "I live in Vancouver, and I use LibreOffice at work. I can confirm that our office already had it installed before I joined, and I could check the version we're using today against the release notes. I'm not an expert, but that's a fact I can stand behind.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T08:36:34.478948+00:00"
-    },
     {
       "id": "show-live-llm-1796902011",
       "stationId": "station-algorithmic-wire",
@@ -1992,6 +1486,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T17:58:10.728220+00:00"
+    },
+    {
+      "id": "show-live-llm-1796934420",
+      "stationId": "station-algorithmic-wire",
+      "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
+      "title": "The Centre Is Closed, the Plan Is Not",
+      "episodeNumber": 1720,
+      "description": "A vocational training centre is seized, and the warning follows the ordinary loss of a young person's shift.",
+      "durationMs": 439650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796934420-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I am Devon Cross, twenty years in production infrastructure and a man who trusts a raw socket over a press release. This hour is about the seizure of the Kalandia vocational training centre in occupied East Jerusalem and the warning that follows it from UNRWA about its effect on Palestinian youth. The question this desk will argue about is whether this is a small disruption to a training centre, or the first visible step in something much larger.",
+          "timestampMs": 0,
+          "durationMs": 34500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796934420-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that UNRWA is reporting a factual event with a clear date and a clear actor: Israeli authorities entered the Kalandia Vocational Training Centre on Tuesday, 24 August, and took control of the facility. The claim being made is that hundreds of Palestinian young people have lost access to the skills and training they need to shape their futures. That is the story. It is not a metaphor and it is not a campaign slogan.",
+          "timestampMs": 35150,
+          "durationMs": 32100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796934420-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I want the mechanism, Maya, because a warning is not a mechanism. How would this actually work? What exactly does taking control of one building do to a teenager who was going to arrive there tomorrow? For whom does this hurt, and on what evidence are we saying it hurts rather than merely that it could?",
+          "timestampMs": 67900,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796934420-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Let me make it concrete. In December, amendments were made to the anti-UNRWA laws. One provision authorizes Israeli security forces to seize, in the words of the source, our compound, the main headquarters, and the Kalandia Training Centre. So the ordinary moment is a young person who planned a shift at Kalandia, standing somewhere else with no class, no equipment, and no notice.",
+          "timestampMs": 91850,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796934420-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the first line from the page: \"After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth 27 August 2026. The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian young people without access to skills and training that could help shape their futures.\" What it proves is a seizure, a date, and a warning. What it does not prove is what the future was going to be, or who was in those hundreds, or what will happen next.",
+          "timestampMs": 118600,
+          "durationMs": 36500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796934420-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the consequence is specific. A person who was to learn a trade there does not learn it there. The consequence is not an abstract loss of hope; it is a cancelled shift, a broken plan, a young person told where they were to be and then told they cannot go. That is what changes for the people inside the story.",
+          "timestampMs": 155750,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796934420-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that this seizure is a complete closure of UNRWA services in East Jerusalem, that the centre has been destroyed, or that this is the end of the training programme. The page says a centre was seized and that UNRWA warns of an impact. Those are the bounds. Everything beyond them is inference, and this desk does not sell inference as fact.",
+          "timestampMs": 182900,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796934420-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who stays is the young person who had the shift. They are not going to be briefed on the legal amendments by a host. They are going to live with the fact that the building they were told to go to is now controlled by someone else, and they are going to decide what to do with that next week.",
+          "timestampMs": 211250,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796934420-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is something small I would ship. Publish the list of centres that fall under the December amendment and the list of the people who were scheduled to attend, so that the impact can be counted instead of described. It is narrow, it is practical, and it starts tomorrow.",
+          "timestampMs": 237600,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796934420-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That practical thing has a flaw, and I want to name it. A list of scheduled attendees would show impact in aggregate but would not show who is actually still able to come, or who was already blocked before this seizure. The people most affected may not appear on that list at all, and the list would look reassuringly complete while being incomplete.",
+          "timestampMs": 258750,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796934420-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We are opening the phone line now. This is Nadia, calling from Cairo, Egypt. Nadia, you said you live with this story. What can you personally confirm about what is happening at Kalandia or around it?",
+          "timestampMs": 285500,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796934420-12",
+          "speakerId": "caller-1796934420",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I can confirm that the training centre has been taken over, and that the young people who were going to come there are now not going. I cannot confirm what the future looks like for them, but I can tell you that the shift is gone.",
+          "timestampMs": 301450,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796934420-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a detail worth holding onto, Nadia. You are confirming a loss of the shift itself, which is the ordinary consequence rather than the long-term one. It changes the hour so far by giving the warning a person attached to it, and it shows us what the list would not show.",
+          "timestampMs": 321400,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796934420-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: who decides what counts as a training centre? That matters because the same legal provision names the main headquarters, and the line between a facility and a compound is exactly where the argument about what is being taken happens.",
+          "timestampMs": 343750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796934420-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself. Ask whether the story names a date, a place, an actor, and a consequence, and whether each one is separated from the ones around it. The date is 24 August. The place is Kalandia. The actor is Israeli authorities. The consequence is a warning about youth. If a piece of coverage mixes those together, it is doing more than reporting.",
+          "timestampMs": 363700,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796934420-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Our ruling is this: keep the seizure, the date, the place, the actor, and the warning about youth. Do not promote any claim about a permanent loss of opportunity, because the page does not say that.",
+          "timestampMs": 392450,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796934420-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "What you should do next is check the UNRWA page yourself and read the date and the actor before you repeat the warning to anyone. That is the whole action.",
+          "timestampMs": 408400,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796934420-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. I am Devon Cross, and we have Dr. Maya Lin with me, on the seizure of the Kalandia vocational training centre and the warning about its impact on youth. The next hour starts when the clock turns.",
+          "timestampMs": 421950,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168219",
+        "Receipt 1: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth 27 August 2026 Humanitarian Aid The seizure of a vocational training centre in occupied East Jerusalem has left hundreds of Palestinian yo",
+        "Receipt 2: Israeli authorities forcibly entered the Kalandia Vocational Training Centre on Tuesday, 24 August, and took control of the facility, according to the UN agency for Palestine refugees, UNRWA .",
+        "Receipt 3: In December, amendments were made to the anti-UNRWA laws, including a provision to cut water and electricity from UNRWA installations in East Jerusalem, and secondly, to authorize Israeli security forces to seize, our co",
+        "Receipt 4: UNRWA The UNRWA Kalandia vocational training centre in the West Bank.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168219",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796934420",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "After Israeli seizure of Kalandia training centre, UNRWA warns of impact on youth",
+          "take": "I can confirm that the training centre has been taken over, and that the young people who were going to come there are now not going. I cannot confirm what the future looks like for them, but I can tell you that the shift is gone.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T20:27:00.630535+00:00"
+    },
+    {
+      "id": "show-live-llm-1796934728",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Red Sea nations step up maritime cooperation as regional threats grow",
+      "title": "Coastal Nations Tighten Maritime Nets",
+      "episodeNumber": 1128,
+      "description": "Hosts unpack what regional maritime cooperation actually claims, proves, and leaves unanswered.",
+      "durationMs": 220450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796934728-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I'm Devon Cross, alongside Dr. Maya Lin. We're talking about Red Sea nations coordinating against maritime threats, and the one question for this desk: is this cooperation, or is it reassurance?",
+          "timestampMs": 0,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796934728-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that countries bordering one of the world's busiest waterways want closer coordination because the threats around them are changing quickly.",
+          "timestampMs": 16350,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796934728-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's a comfortable claim and it dodges the mechanism. How does coordination work in practice, who benefits, and on what evidence would you say it works?",
+          "timestampMs": 27500,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796934728-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The receipts put us at the 5th Regional Maritime Law Enforcement Dialogue for the Red Sea and Gulf of Aden, with participants photographed at the UN Nairobi office.",
+          "timestampMs": 39450,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796934728-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "From the story page: Red Sea nations step up maritime cooperation as regional threats grow. The Red Sea and Gulf of Aden form one of the world's most important maritime corridors, linking regional economies to international markets.",
+          "timestampMs": 52200,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796934728-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the people inside the story face a real test: does better coordination keep boats moving, or does it simply shift the work and the cost onto the communities already living near the water.",
+          "timestampMs": 68550,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796934728-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This does not prove the cooperation already works. It tells us what the countries are seeking, and nothing about whether the mechanism delivers.",
+          "timestampMs": 84900,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796934728-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The people who have to live with the outcome after the cameras leave are the local port crews, the fishing communities, and the families who depend on that corridor.",
+          "timestampMs": 95650,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796934728-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing worth starting tomorrow is a public summary of what the dialogue actually agreed, so people can see whether promises became commitments.",
+          "timestampMs": 108800,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796934728-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That summary breaks down the moment agreements are vague, because vague language is the easiest way for a coordination story to survive without being tested.",
+          "timestampMs": 119950,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796934728-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The phone line is open to Ruth, calling from Nairobi, Kenya, and Ruth, what can you personally confirm about the Red Sea corridor?",
+          "timestampMs": 131500,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796934728-12",
+          "speakerId": "caller-1796934728",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I live in Nairobi, and I can confirm that people are talking about the Red Sea as a place that affects them, even though I have never seen a Red Sea ship myself.",
+          "timestampMs": 142250,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796934728-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a useful detail. It tells us the corridor is understood here as a distant risk, which is exactly where the cooperation story can feel remote.",
+          "timestampMs": 157000,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796934728-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked whether the cooperation is designed to protect the corridor or to control it, and that distinction is the one that matters.",
+          "timestampMs": 169350,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796934728-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Listen for the word \"cooperation\" and ask what it costs the people who are not in the room.",
+          "timestampMs": 180500,
+          "durationMs": 8100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796934728-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the claim that the corridor matters, and drop the assumption that the cooperation is already working.",
+          "timestampMs": 189250,
+          "durationMs": 7700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796934728-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, look for a document from the dialogue that lists who was present and what was agreed.",
+          "timestampMs": 197600,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796934728-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's The Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, on the story of Red Sea maritime cooperation. The next hour starts when the clock turns.",
+          "timestampMs": 208350,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168211",
+        "Receipt 1: Red Sea nations step up maritime cooperation as regional threats grow 26 August 2026 Peace and Security From piracy and migrant smuggling to disruptions affecting global shipping routes, countries bordering one of the wo",
+        "Receipt 2: © UN Nairobi Mostafa Elbanna, Global Maritime Crime Gulf of Aden and Red Sea Programme Coordinator and Head of Office Somalia at the 5th Regional Maritime Law Enforcement Dialogue for the Red Sea and Gulf of Aden.",
+        "Receipt 3: Threats without borders The Red Sea and Gulf of Aden form one of the world’s most important maritime corridors, linking regional economies to international markets.",
+        "Receipt 4: © UN Nairobi Participants at the 5th Regional Maritime Law Enforcement Dialogue for the Red Sea and Gulf of Aden.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Red Sea nations step up maritime cooperation as regional threats grow",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168211",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796934728",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Red Sea nations step up maritime cooperation as regional threats grow",
+          "take": "I live in Nairobi, and I can confirm that people are talking about the Red Sea as a place that affects them, even though I have never seen a Red Sea ship myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T20:32:08.499489+00:00"
     }
   ]
 }
