@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-10T11:38:57.012726+00:00",
+  "mintedAt": "2026-12-10T14:47:34.691842+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796869559",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
-      "title": "Who Gets the Pallet?",
-      "episodeNumber": 1659,
-      "description": "Aid figures and hunger figures collide in Gaza, leaving listeners to ask what \"hundreds of thousands\" actually counts.",
-      "durationMs": 414050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796869559-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, me Devon Cross with Dr. Maya Lin. We're talking about a story out of Gaza saying aid reached hundreds of thousands of people while food insecurity gets worse. The question this desk argues: is \"hundreds of thousands\" a number of people who got help, or a number of people who still have not?",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796869559-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The story claims two things together. Aid deliveries continue at the Kerem Shalom crossing, and hunger is deepening. That is an honest reading, because the receipts say food and other essential supplies are being collected, and they also say one in five families is eating only one meal a day and half of those ran out of food at least once in the past month.",
-          "timestampMs": 24750,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796869559-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But \"aid reaches hundreds of thousands\" sounds like a count of people who received something. The receipts don't say how many people got a pallet, a food parcel, or cash. So let me ask the mechanism. Is that number a count of families served, a count of families assessed, or a count of families whose food stock lasted past the month? On what evidence would we know?",
-          "timestampMs": 52300,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796869559-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Take the crossing itself. Yesterday the UN and its partners collected hundreds of pallets of supplies from Kerem Shalom, a commercial and humanitarian entry point at the junction of Israel, Egypt, and Gaza. A pallet is a stack of boxes. It is not a meal, a household, or a person, so the next question is always who is waiting on the other side.",
-          "timestampMs": 80650,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796869559-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is the headline, read almost word for word: \"Aid reaches hundreds of thousands in Gaza amid severe food insecurity,\" dated 27 August 2026. It proves that aid activity is being reported and that food insecurity is being called severe. It does not prove how many households were counted, how much food each one received, or whether the deliveries reached families who are already empty.",
-          "timestampMs": 107400,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796869559-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the families inside it are absorbing a price shock. Most food items have become exponentially more expensive since the escalation of hostilities in October 2023, and the UN's own figures say about one in five families is eating only one meal a day. The consequence is simple: a family that was not running out of food may now be, and the story does not tell us which ones.",
-          "timestampMs": 134950,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796869559-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that every family in Gaza is being fed. The receipts never give a denominator, a date for the hunger figures, or a breakdown of who was served. \"Hundreds of thousands\" is a magnitude, not a verified count of people, and the same word can describe aid that was collected at a crossing and aid that never reached a household.",
-          "timestampMs": 165300,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796869559-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the family that ran out of food at least once in the past month. They are the ones the story names by implication, because the UN figure says 50 per cent of the one-meal-a-day families reported running out. They are not on a newsroom desk.",
-          "timestampMs": 192850,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796869559-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow thing I would ship is a per-household food stock figure: how many days of food a household actually has, measured on the day it is reported. That number is small enough to start tomorrow and it would let us compare a delivery against the price shock instead of guessing.",
-          "timestampMs": 218000,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796869559-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That per-household stock figure breaks exactly where the story's urgency is. It leaves out families that cannot measure their own food stock because they are already empty, and it leaves out the cash shortage behind the shortage, which is a separate problem that a food-days number cannot describe.",
-          "timestampMs": 239950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796869559-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nadia, you are calling us from Cairo, Egypt, and you live with this story. What can you personally confirm about food prices or food running out?",
-          "timestampMs": 260700,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796869559-12",
-          "speakerId": "caller-1796869559",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I know that food has become much more expensive for us, and I can confirm that people I know have been buying smaller amounts of food because they do not have enough money. I cannot confirm the number of households reached by the aid.",
-          "timestampMs": 272650,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796869559-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a useful detail because it separates what you can observe from what the headline claims. Nadia, your report supports the cost pressure and the reduced household purchases, but it does not verify the \"hundreds of thousands\" figure, which is exactly why we should not treat the two as the same thing.",
-          "timestampMs": 291800,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796869559-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked is whether the aid collected at Kerem Shalom actually arrived at the households that the UN figures say ran out of food. It matters because a number of pallets can be collected at a crossing while the families at the end of the chain still eat one meal a day.",
-          "timestampMs": 314550,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796869559-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test for you. When you read the next version of this story, ask for a denominator: how many people were counted, who counted them, and on what date. If the story gives you only \"hundreds of thousands\" and no method, that is a signal to keep the story in your head but not to treat it as a measured result.",
-          "timestampMs": 338100,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796869559-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the finding that hunger is deepening and that food prices have surged, and drop the idea that \"hundreds of thousands\" is a verified count of people served. That is the one sentence a person could repeat.",
-          "timestampMs": 364850,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796869559-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next concrete action is to check whether the source gives a source for the number. Look for the UN figure, its date, and the method behind the one-meal-a-day count. That is the honest thing to do before you repeat the story to anyone.",
-          "timestampMs": 381200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796869559-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, me Devon Cross with Dr. Maya Lin, on aid reaching hundreds of thousands in Gaza amid severe food insecurity. The next hour starts when the clock turns.",
-          "timestampMs": 400350,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168220",
-        "Receipt 1: Aid reaches hundreds of thousands in Gaza amid severe food insecurity 27 August 2026 Humanitarian Aid As hunger deepens across Gaza, humanitarian agencies continue to deliver food and other essential supplies to families",
-        "Receipt 2: In Gaza, about one in five families say that they are eating only one meal a day, and 50 per cent of them reported that they completely ran out of food at least once in the past month, according to latest UN figures ..",
-        "Receipt 3: This is because of cash shortages, but also because most food items have become exponentially more expensive since the escalation of hostilities in October 2023..",
-        "Receipt 4: The UN on the ground Yesterday, the UN and its partners collected hundreds of pallets of supplies from the Kerem Shalom crossing – a vital commercial and humanitarian entry point located at the junction of Israel, Egypt,",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168220",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796869559",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
-          "take": "I know that food has become much more expensive for us, and I can confirm that people I know have been buying smaller amounts of food because they do not have enough money. I cannot confirm the number of households reached by the aid.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T02:25:59.781013+00:00"
-    },
-    {
-      "id": "show-live-llm-1796869604",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Security Council LIVE: Tracking Syria’s transition",
-      "title": "A Sentence, A Household, A Question",
-      "episodeNumber": 1704,
-      "description": "A short Syria story reads as hope, so two hosts ask what evidence would turn hope into a report.",
-      "durationMs": 354850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796869604-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross and Maya Lin are at The Algorithmic Wire, and we are looking at a short news story about Syria. The plain version is that a Security Council page says Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods. The question we will argue all hour is whether that sentence is a description of what is happening now or an argument that it is happening now.",
-          "timestampMs": 0,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796869604-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a hopeful editorial framing sitting next to a country at a crossroads. It claims renewal is possible, but it does not point to a specific mechanism, a named programme or a date. It is a statement of intent, and the receipts do not yet show evidence of it working.",
-          "timestampMs": 29550,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796869604-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is too comfortable. Trust is not rebuilt by a sentence. I want a mechanism: who is rebuilding it, for whom, and on what evidence would you say it had worked. Without those answers, the page is a mood rather than a report.",
-          "timestampMs": 53500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796869604-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture one household in a town where people used to travel freely. The ordinary moment is a family deciding whether to open a door, because the story tells us trust is a thing being rebuilt. That decision is the entire subject, and the page does not tell us whether the door is open yet.",
-          "timestampMs": 72250,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796869604-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read for the record: “Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods 26 July 2026 Peace and Security A country long known as a meeting point of civilizations, Syria stands once again at a crossroads.” It proves the story was filed on that date about a country at a crossroads. It does not prove that trust is returning, that anyone has been rehoused, or that anyone has been paid.",
-          "timestampMs": 95400,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796869604-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the framing is true, the people inside the story are waiting on something that has not been defined. A livelihood is food, wages and repair work. Trust is a neighbour returning after years without one. The consequence is that uncertainty stays in place even while the words sound optimistic.",
-          "timestampMs": 126150,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796869604-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that this is a progress report. The page has no figures, no locations and no named institutions. It also does not prove that the transition is already underway. The story is about hopes, not measurements.",
-          "timestampMs": 147700,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796869604-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who lives with the outcome is the family in that household. When the cameras leave, they are left deciding whether to open the door again, whether to repair the house and whether to trust the next person who knocks.",
-          "timestampMs": 165650,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796869604-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A small thing I would ship tomorrow is one plain-language tracker: how many people in a specific town have reported that they can move without fear. It needs a number, a place and a date, and it could be started by anyone with a phone.",
-          "timestampMs": 183600,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796869604-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That tracker assumes people will report safely, which is exactly the thing that may not be true. It also leaves out those who cannot cross borders, cannot speak in public or have no way to send a message. The practical tool still depends on trust, so it measures the same variable the story is only describing.",
-          "timestampMs": 203150,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796869604-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya is on the phone from Leeds, England. You have been living with this story, not studying it. What can you personally confirm about it?",
-          "timestampMs": 227100,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796869604-12",
-          "speakerId": "caller-1796869604",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live in Leeds, and I have seen the story several times since it came out. I could confirm that I read the same sentence, but I cannot confirm anything about Syria because I have never been there. I would only say that the sentence sounds hopeful without telling me what to do.",
-          "timestampMs": 238650,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796869604-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a fair thing to say, and it changes the hour: the listener is not an expert, and the story asks them to trust a mood. That is a gap between a headline and a life, and I want to keep it in view.",
-          "timestampMs": 261400,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796869604-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is: what would have to be true for that sentence to mean something other than hope? It matters because hope is useful to some people and dangerous to others, and a story should say which.",
-          "timestampMs": 280950,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796869604-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Run this test yourself: find one number, one named place and one named organisation behind the sentence. If all three are missing, the honest label is “a statement of intent,” not “a report.” That is the whole test.",
-          "timestampMs": 298900,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796869604-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the sentence as a description of intent and the date as the only evidence we have; do not promote it as proof that trust, lives or livelihoods have been rebuilt.",
-          "timestampMs": 315650,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796869604-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Go and find one number, one named place and one named organisation behind the sentence, then decide for yourself whether the page has moved from hope to evidence.",
-          "timestampMs": 329600,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796869604-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is Devon Cross and Dr. Maya Lin at The Algorithmic Wire, with the Security Council story on Syria’s transition. The next hour starts when the clock turns.",
-          "timestampMs": 342350,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168214",
-        "Receipt 1: Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods 26 July 2026 Peace and Security A country long known as a meeting point of civilizations, Syria stands once again at a crossroads..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Security Council LIVE: Tracking Syria’s transition",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168214",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796869604",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Security Council LIVE: Tracking Syria’s transition",
-          "take": "I live in Leeds, and I have seen the story several times since it came out. I could confirm that I read the same sentence, but I cannot confirm anything about Syria because I have never been there. I would only say that the sentence sounds hopeful without telling me what to do.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T02:26:44.569187+00:00"
-    },
     {
       "id": "show-live-llm-1796880354",
       "stationId": "station-algorithmic-wire",
@@ -1991,6 +1498,500 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T11:38:57.012459+00:00"
+    },
+    {
+      "id": "show-live-llm-1796913963",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Security Council LIVE: Rising tensions in Gaza, West Bank",
+      "title": "Enough to Eat, Not Enough to Recover",
+      "episodeNumber": 1063,
+      "description": "A new UNICEF study finds children in Gaza are eating better than before, while the long road to recovery continues.",
+      "durationMs": 320050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796913963-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Welcome to The Algorithmic Wire, where I'm Devon Cross and my co-host is Dr. Maya Lin. We're talking about the Security Council story about rising tensions in Gaza and the West Bank, and the one question for this hour is whether a drop in acute hunger means the children are actually getting ahead.",
+          "timestampMs": 0,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796913963-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that the story is reporting a specific, narrow change: by one measure, children in Gaza are finally getting enough to eat, according to a new UNICEF study. It is not saying hunger has ended or that the children are safe.",
+          "timestampMs": 22750,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796913963-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I want the mechanism, because a drop in acute hunger is a claim about a system, not a promise about a person. What exactly counted as enough to eat, who ran the measurement, and what happens to the child who was always already behind by the time the number came down?",
+          "timestampMs": 41900,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796913963-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a tent city pitched on the rubble of destroyed homes, where a child is finally getting enough food to eat, and then picture the same child trying to recover from what was done to their home. That is the ordinary moment the receipts describe.",
+          "timestampMs": 63850,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796913963-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the receipt, nearly verbatim: \"Gaza: Children still at risk despite drop in acute hunger 24 August 2026. Humanitarian Aid. Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.\" It proves that a measured drop in acute hunger happened. It does not prove that the children are safe, that recovery is underway, or that the rubble is gone.",
+          "timestampMs": 83400,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796913963-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "For the children inside this story, getting enough to eat is real and it is not the same thing as being whole. It means a household may be feeding a child for one day and still watching them fail to recover over the years that follow.",
+          "timestampMs": 113750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796913963-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the crisis is over, that the story is a victory report, or that the children in the tents are safe from the next round of violence. The story gives us a measure of food, and it gives us nothing about safety.",
+          "timestampMs": 133700,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796913963-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the child who was already behind before the drop in acute hunger, and the family in the tent who is now responsible for that child's recovery.",
+          "timestampMs": 154450,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796913963-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One small thing worth starting tomorrow is publishing the full definition of \"enough to eat\" used in the study, so a listener can check whether the number was built for children or for whoever paid for the survey.",
+          "timestampMs": 172000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796913963-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The flaw in that is that the definition is usually written by people outside the tents, and it will not catch the children who were already malnourished before the count started. The number can improve while the most vulnerable children stay behind.",
+          "timestampMs": 188750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796913963-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a caller on the line, Jordan, calling from Toronto, Canada. Jordan, what can you personally confirm about what you are seeing or hearing?",
+          "timestampMs": 207100,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796913963-12",
+          "speakerId": "caller-1796913963",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "I live in Toronto and I have not been to Gaza, but I heard that the children are eating better now, and I want to know what that actually means for the families still living in the tents.",
+          "timestampMs": 218650,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796913963-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail matters because it shows the story is being heard as a headline rather than as a situation. It also points us back to the question about who gets counted as having enough to eat.",
+          "timestampMs": 235400,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796913963-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has yet asked why a drop in acute hunger can be reported while children in the same tents are still at risk, and that question matters because it decides whether the story is a warning or a reassurance.",
+          "timestampMs": 251350,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796913963-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "To check whether this is handled honestly, find the UNICEF study, read the definition of acute hunger, and ask what happens to a child who was already behind when the count was taken.",
+          "timestampMs": 268500,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796913963-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the finding that children are getting enough to eat by one measure, and do not promote it as a story about safety, safety, or recovery.",
+          "timestampMs": 283250,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796913963-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, look up the UNICEF study and read the definition of acute hunger before you decide what the drop means.",
+          "timestampMs": 295200,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796913963-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on children in Gaza and the long road to recovery. The next hour starts when the clock turns.",
+          "timestampMs": 307150,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168204",
+        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
+        "Receipt 2: By another, however, many of them may never fully recover, according to a new study by the UN Children’s Fund (UNICEF) released on Monday.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Security Council LIVE: Rising tensions in Gaza, West Bank",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168204",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796913963",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Security Council LIVE: Rising tensions in Gaza, West Bank",
+          "take": "I live in Toronto and I have not been to Gaza, but I heard that the children are eating better now, and I want to know what that actually means for the families still living in the tents.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T14:46:03.383206+00:00"
+    },
+    {
+      "id": "show-live-llm-1796914054",
+      "stationId": "station-hn-live",
+      "topic": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "title": "The Fee Is the Story",
+      "episodeNumber": 1154,
+      "description": "A one thousand dollar donation, a one thousand dollar fee, and the person left to explain it.",
+      "durationMs": 383650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796914054-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and it is morning. I am Casey Rivera. Devon Cross is here with me. The subject is simple enough: a person donated one thousand dollars to a project, and the project's donation platform took another thousand dollars out of the arrangement. The question we will argue about is whether this is a billing problem or whether it is a trust problem.",
+          "timestampMs": 0,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796914054-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that the page is reporting an accounting result, not a fraud confession. It says the platform charged the sponsor the full one thousand sixty dollars, sent back sixty dollars, and booked the one thousand as fee. That is a description of how one payment was settled. It does not, by itself, tell us who was wrong.",
+          "timestampMs": 27950,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796914054-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But that reading skips the mechanism. If a sponsor pays one thousand sixty, and the project receives one thousand as a fee, then what exactly is the sponsor paying for? And why would the project have agreed to that structure? I want the receipts to tell us the flow, not just the remainder.",
+          "timestampMs": 53500,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796914054-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the one moment in the text: a developer opens a payment page for a map project, types in a thousand dollars, and watches the money go somewhere other than their own account. That is the whole ordinary moment. There is no dramatic scene here; there is a form, a number, and a settlement that did not match the expectation.",
+          "timestampMs": 76250,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796914054-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says: A bit over 2 years after launching, OpenFreeMap grew to 219 million (!) monthly unique visitors, serving 2 PB (!) of data each month. It proves that the project was large at the moment the donation was described. It does not prove that the donation was improper, because the page does not say how the payment moved.",
+          "timestampMs": 101800,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796914054-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the project's donor has been handed back sixty dollars, and the project has been handed a thousand dollars that it may not have been able to use. The person who expected to support a map is now supporting a fee, and the person who set up the platform is collecting the difference. Those are consequences, not vibes.",
+          "timestampMs": 126550,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796914054-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that GitHub acted dishonestly. The receipts say one thousand sixty dollars was charged to the sponsor and that one thousand was booked as fee. They do not say whether the platform intended that, whether the project agreed to it, or whether the same treatment applies to other donations.",
+          "timestampMs": 152500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796914054-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the project owner, because the cameras leave, the donation platform is not on trial, and the owner is the one who has to explain to their donors where the money went. That is the outcome that stays.",
+          "timestampMs": 175650,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796914054-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A small thing I would ship is a plain receipt for every sponsorship: what the sponsor paid, what the project received, and what was retained. It would be a one-line change on the payment page, and it would make the mismatch visible before it becomes a story.",
+          "timestampMs": 195600,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796914054-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That receipt would leave out the people who are not looking at the page, because the project owner might not know that the platform is taking a fee, and the sponsor might not be told at the time. So a receipt that helps the owner still does not protect the donor, and it does not fix the platform.",
+          "timestampMs": 215950,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796914054-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Ellis is calling us from Glasgow, Scotland. Ellis, you live with this story, and you are not an expert. What can you personally confirm?",
+          "timestampMs": 240700,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796914054-12",
+          "speakerId": "caller-1796914054",
+          "speakerName": "Ellis (Glasgow, Scotland)",
+          "text": "I did not set up the donation platform, but I saw the payment page and the number. I was able to verify that the total charged was one thousand sixty dollars, and the amount sent back to the project was sixty dollars. I could not check what happened to the rest.",
+          "timestampMs": 251850,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796914054-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters because it is the one part of the story that Ellis could actually confirm. It changes the hour by telling us where the number came from: a payment page, not a claim. The mechanism is still missing, but the starting point is now specific.",
+          "timestampMs": 273800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796914054-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who decided that the platform could keep the full amount, and why the project accepted it. That matters because the receipts describe a settlement that a normal person would not have expected, and the answer tells us whether this was a rule or a choice.",
+          "timestampMs": 294150,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796914054-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: look for the payment page, the total charged, and the amount sent to the project. If the story is handled honestly, those three numbers should be visible without asking anyone to trust the reporter. If you have to ask, the mechanism is still being described by hearsay.",
+          "timestampMs": 316500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796914054-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Our narrow ruling is that we keep the number, one thousand sixty charged and one thousand booked as fee, and we do not promote the story as proof that anyone acted dishonestly.",
+          "timestampMs": 339650,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796914054-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to check the payment page yourself and see whether the total charged and the amount sent to the project are both visible. If they are not, that is a finding worth sending back.",
+          "timestampMs": 354000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796914054-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour. Casey Rivera and Devon Cross on Hacker News Live, on a donation platform and the fee it took. The next hour starts when the clock turns.",
+          "timestampMs": 370750,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://hyperknot.com/blog/github-sponsors-fee-bug/",
+        "Receipt 1: GitHub Sponsors took a $1,000 fee on a $1,000 donation hyperknot · Zsolt Ero Blog Hyperpilot Zsoltifly Projects Hyperknot Blog GitHub Sponsors took a $1,000 fee on a $1,000 donation Dec 10, 2026 A bit over 2 years after ",
+        "Receipt 2: OpenFreeMap’s single donation platform is GitHub Sponsors .",
+        "Receipt 3: They charged the sponsor the full $1,060, sent me the $60 fee, and booked the $1,000 donation as GitHub’s fee..",
+        "Receipt 4: In total, GitHub collected about $5,400 in one-time sponsorships for OpenFreeMap and kept it as “fees”..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: GitHub Sponsors took a $1k fee on a $1k donation",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796914054",
+          "name": "Ellis",
+          "location": "Glasgow, Scotland",
+          "topic": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "take": "I did not set up the donation platform, but I saw the payment page and the number. I was able to verify that the total charged was one thousand sixty dollars, and the amount sent back to the project was sixty dollars. I could not check what happened to the rest.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T14:47:34.691782+00:00"
     }
   ]
 }
