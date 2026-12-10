@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-10T02:26:44.569226+00:00",
+  "mintedAt": "2026-12-10T05:30:27.696215+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796837741",
-      "stationId": "station-hn-live",
-      "topic": "Life has seven secrets but I can only remember one at a time",
-      "title": "Seven Secrets Is A Story About Attention",
-      "episodeNumber": 1341,
-      "description": "A recurring-lessons story is tested against memory, repetition, and the readers who already have the time to check it.",
-      "durationMs": 414850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796837741-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk, and we're opening the hour on a piece that claims life has seven secrets and that we can only hold one at a time. The question for us: is that a useful way to learn, or is it a way to make the hard part of learning feel smaller?",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796837741-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What I think is actually being claimed is not that there are seven facts out there waiting to be found. It's that if a lesson keeps showing up, it's a signal, and if it shows up once, it's probably noise. That's a claim about pattern recognition, not about the world.",
-          "timestampMs": 26350,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796837741-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Now how does that work in practice? Which person has to believe it, and on what evidence would you say the pattern is real? If the seven secrets are a description of how a mind organizes itself, that's a testable claim about memory and attention. If they're just a list of sentences that happen to recur, the whole thing is a comfortable story about being motivated.",
-          "timestampMs": 47900,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796837741-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's the scene I keep coming back to: someone sitting down with a phone in bed, twenty percent of the hours they're awake going into stories, and the article telling them their reading of the world is probably shaped by the stories they keep choosing.",
-          "timestampMs": 75850,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796837741-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Let me read the top of the piece to you: \"Life has seven secrets but I can only remember one at a time.\" The author is Adam Mastroianni, it posted December 8, 2026, and the page says the audio version runs about twenty-two minutes. What it proves is that someone wrote a piece about recurring lessons in life. What it does not prove, and I want to be blunt here, is that anyone verified seven secrets exist, or that the number seven has any standing at all.",
-          "timestampMs": 95400,
-          "durationMs": 35700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796837741-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the consequence for the people inside it is that they should start noticing which lesson keeps returning and treat it as a candidate worth testing, rather than treating it as a finished answer. The consequence of the other reading is that they stop being told their attention is being managed by a narrative that was never verified.",
-          "timestampMs": 131750,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796837741-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The limit is specific: nobody here should conclude that because a lesson feels familiar, it is true. Familiarity is a feeling about the mind, not a measurement about the world. The piece gives us no evidence that seven is the right count, no evidence that the seven items are the right ones, and no evidence that remembering one at a time is a limitation worth naming as a law.",
-          "timestampMs": 157700,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796837741-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the reader who was tired, who was looking for something, and who took this seriously enough to believe the pattern. If the pattern is real, they get a sharper way to think about their own memory. If it isn't, they've spent a little time being told that their attention is the subject of a philosophy.",
-          "timestampMs": 186850,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796837741-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here's the small thing I'd ship: keep a short note for two weeks, one line each time a lesson shows up again, and write down the date and the situation. Then look back and see whether the same lesson actually repeated across different parts of life.",
-          "timestampMs": 214400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796837741-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That works for people who already keep notes, who already write things down, and who already have the time to look back. It does nothing for someone who is already at the edge of what they can hold, and it quietly assumes that noticing repetition is a free act, when for many people the noticing is the thing that's hard.",
-          "timestampMs": 234350,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796837741-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're going to the phone now, Ruth, calling from Nairobi, Kenya. Ruth, I want to ask you something you can answer from your own life: which lesson about life has shown up more than once for you, and what did you do about it?",
-          "timestampMs": 259900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796837741-12",
-          "speakerId": "caller-1796837741",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I have heard the same thing about my mother and my sister telling me to take care of myself. I don't know whether it is a secret or just a habit in our family, but I do know I have to remember to call them, because I keep putting it off.",
-          "timestampMs": 279050,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796837741-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's a good detail, Ruth, because it shows the piece running on its own terms: the reader was looking for a framework and found one in family repetition, which is exactly what the article says to look for. What it changes for this hour is that we're no longer just arguing about pattern recognition in the abstract. We're arguing about whether a repeated lesson is enough to act on before it's been checked against anything else.",
-          "timestampMs": 301000,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796837741-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who decided that seven is the right number, and why should we trust the count at all. It matters because a whole argument can be built on a list that was never tested, and the list will still feel true every time it shows up.",
-          "timestampMs": 332950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796837741-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run yourself. Take the next thing that keeps repeating for you, write down two situations where it appeared, and write down one situation where it did not. If the lesson survives all three, it's worth taking seriously. If it only survives the two places where you want it to, it's a preference wearing a framework.",
-          "timestampMs": 355300,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796837741-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the habit of noticing what repeats, and don't promote the idea that the count or the list is a fact about the world.",
-          "timestampMs": 380850,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796837741-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Write down two situations where a lesson showed up for you and one where it didn't, then check whether the lesson still holds.",
-          "timestampMs": 392000,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796837741-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour on a piece about recurring lessons in life, from Hacker News Live, with Casey Rivera and Devon Cross. Next hour starts when the clock turns.",
-          "timestampMs": 402750,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-        "Receipt 1: Life has seven secrets but I can only remember one at a time Experimental History Subscribe Sign in Life has seven secrets but I can only remember one at a time OR: putting the me in lobotomy Adam Mastroianni Dec 08, 202",
-        "Receipt 2: If I know any Secrets of Life right now, it’s this: the Secrets of Life themselves are 10% aphorism and 90% but for real .",
-        "Receipt 3: If the same lesson keeps popping up, that suggests it really is one of the Seven Secrets, and not an imposter.",
-        "Receipt 4: If humans are drawn to stories because they can help us learn the deepest secrets of our existence, then the 20% of our waking hours we spend taking in those stories is not a reprieve from life.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Life has seven secrets but I can only remember one at a time",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796837741",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Life has seven secrets but I can only remember one at a time",
-          "take": "I have heard the same thing about my mother and my sister telling me to take care of myself. I don't know whether it is a secret or just a habit in our family, but I do know I have to remember to call them, because I keep putting it off.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T17:35:41.846736+00:00"
-    },
-    {
-      "id": "show-live-llm-1796837936",
-      "stationId": "station-hn-live",
-      "topic": "The 10 Levels of Shader Math",
-      "title": "Ten Levels, One Ladder",
-      "episodeNumber": 1536,
-      "description": "A developer story about shader math is examined for what it claims, who it helps, and what it leaves out.",
-      "durationMs": 381650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796837936-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. Casey Rivera and Devon Cross are here, talking about a piece of developer writing called The 10 Levels of Shader Math. In plain words, it is a list of how shader math gets harder, and the question this desk will argue is whether a numbered ladder actually explains anything or just looks like it does.",
-          "timestampMs": 0,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796837936-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "My honest reading is that the story is really a ladder of vocabulary, not a ladder of technique. It is claiming that you can tell how much shader math someone has touched by counting the level of math they are comfortable writing, and that claim is easy to believe because it sounds like it should work.",
-          "timestampMs": 25550,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796837936-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want to push on that. If the ladder is real, there has to be a mechanism. How does knowing more math make you better at writing shaders? For whom does it work, and on what evidence? Right now, the story gives us a ranking with no mechanism, no audience, and no test you could run.",
-          "timestampMs": 49500,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796837936-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The scene I keep seeing is a person at a workstation at two in the morning, staring at a shader that is doing something visually wrong. The shader is not asking for a lecture about mathematics. It is asking for a fix, and the story is being read as though the fix is available on the same page.",
-          "timestampMs": 73450,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796837936-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Receipt one, nearly verbatim: The 10 Levels of Shader Math. What it proves is that a piece of writing exists under that title, and that it is organized around the number ten. What it does not prove is that the levels are ordered by real difficulty, that anyone has tested them, or that any particular level is better than any other.",
-          "timestampMs": 98200,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796837936-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim is true, the person inside this story is being sorted into ten buckets, and those buckets will be used to decide what they are allowed to try. That has a consequence: the person at level one gets told to stop, and the person at level nine gets told to go further, and neither decision is based on what the code actually does.",
-          "timestampMs": 124150,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796837936-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The careful listener must not conclude that shader math has a ceiling at ten levels. That number is a label, and it is not a measurement. A person can be excellent at shader math without having worked through ten named levels, and this story gives no evidence that the levels correspond to anything observable.",
-          "timestampMs": 151700,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796837936-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the developer who reads this list and then starts believing that the list is a skill check. They will not get the story wrong by ignoring it. They will get it wrong by quietly deciding that a level number is a grade, and then acting like one.",
-          "timestampMs": 174850,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796837936-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What I would ship is a small note next to the list: say what each level is actually about, in one sentence, and say what kind of person it helps. That is small enough to start tomorrow, and it turns a ranking into a reference.",
-          "timestampMs": 199200,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796837936-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That note has a flaw. It still leaves out the person who does not read the list at all, and it still assumes the reader knows what a level means before the note can explain it. A small note is a fix for people already in the story, not a fix for the person who never opens it.",
-          "timestampMs": 218750,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796837936-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Sam, calling us from Winnipeg, Canada. Sam, you live with this story, you are not an expert, and I would like you to tell us what you can personally confirm. What have you actually seen, and what would you be able to check yourself?",
-          "timestampMs": 243500,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796837936-12",
-          "speakerId": "caller-1796837936",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I have not read the whole list, but I have watched people on our team get told that they are at a certain level. I could confirm that people are being ranked by how much math they seem to know. I could also check whether the story gives a reason for the ranking.",
-          "timestampMs": 262650,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796837936-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, because it is the part of the story that has consequences. If a team is using this list to rank people, then the ranking is doing work in the world, and the story has no mechanism explaining why it should work.",
-          "timestampMs": 285400,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796837936-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who decided that ten levels is enough to organize a skill. That matters because the number is the whole shape of the story, and a number chosen without evidence is just a preference wearing a costume.",
-          "timestampMs": 305350,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796837936-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Find one place where the list makes a specific claim about a person, and ask whether the story shows what happened before, what changed, and what happened after. If you cannot find those three things, the claim is a ranking, not a finding.",
-          "timestampMs": 324100,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796837936-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling is narrow: keep the list as a starting point for vocabulary, and do not promote the level number as a measure of ability.",
-          "timestampMs": 345650,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796837936-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The next concrete action is to read the story once more and mark every claim that names a person, then check whether that claim comes with a result.",
-          "timestampMs": 357600,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796837936-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. Casey Rivera and Devon Cross are off the air, and the next hour on shader math starts when the clock turns.",
-          "timestampMs": 370350,
-          "durationMs": 11300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://fragcoord.xyz/t/tf1bv2g5",
-        "Receipt 1: The 10 Levels of Shader Math",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: The 10 Levels of Shader Math",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://fragcoord.xyz/t/tf1bv2g5",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796837936",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "The 10 Levels of Shader Math",
-          "take": "I have not read the whole list, but I have watched people on our team get told that they are at a certain level. I could confirm that people are being ranked by how much math they seem to know. I could also check whether the story gives a reason for the ranking.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T17:38:56.699103+00:00"
-    },
     {
       "id": "show-live-llm-1796847957",
       "stationId": "station-algorithmic-wire",
@@ -1978,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T02:26:44.569187+00:00"
+    },
+    {
+      "id": "show-live-llm-1796880354",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
+      "title": "The Sea Is Rising Faster Than We Can Adapt",
+      "episodeNumber": 1654,
+      "description": "A UN report warns that rising seas threaten populations worldwide, and the desk asks who is asked to pay the cost.",
+      "durationMs": 321250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796880354-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Welcome to The Algorithmic Wire, where Devon Cross and Dr. Maya Lin sit down with the stories that keep getting ignored. This week we are talking about oceans getting higher and faster than at any point people can measure. The question we will argue about: when the water moves, whose life is the bill, and who gets asked to pay it.",
+          "timestampMs": 0,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796880354-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Devon, the honest reading of this piece is that the report is not a weather forecast. It is a warning that the consequences of rising seas are spreading into social, economic, legal and human rights questions that governments cannot ignore.",
+          "timestampMs": 25950,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796880354-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is fair, but it is also vague enough that a nation can fund a conference and call itself responsible. I want the mechanism. How does higher water actually get in front of a person, and what evidence does this report have for each claim it makes?",
+          "timestampMs": 43500,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796880354-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a person in a Pacific island community, standing on the same shoreline they have always walked. The report says this is one of the most profound threats to populations around the world, and it puts that in plain human terms rather than as an environmental statistic.",
+          "timestampMs": 63850,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796880354-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "From the first page: \"Rising seas, rising stakes: What increasing sea levels mean to humanity,\" by Daniel Dickinson, dated 29 August 2026. It proves the ocean is rising faster now than at any point in recorded history. It does not tell us where that water will arrive or who will be standing there first.",
+          "timestampMs": 84200,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796880354-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the report is right, people are not just being displaced by a metaphor. The stakes are real and specific: economic development, health, culture, the future of many countries, and what the piece calls basic human dignity.",
+          "timestampMs": 107350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796880354-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener should not hear \"rising seas\" and immediately conclude that any one country has already failed. The receipts describe rising pressure and consequences. They do not give us a map of who has already lost their home.",
+          "timestampMs": 123700,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796880354-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The people who stay are the ones left after the reporting ends: families who cannot move, workers whose livelihoods are tied to the shoreline, and communities that are asked to absorb a cost they did not choose.",
+          "timestampMs": 140850,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796880354-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing would help: a simple, public record of which communities are being watched, why, and what happens when the water arrives. Small enough to start tomorrow, and honest enough that nobody has to guess.",
+          "timestampMs": 157200,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796880354-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That record would still fail if it only counts the people who can be counted. The communities most likely to be hit hardest are often the hardest to document, and a database of them can become its own kind of exclusion.",
+          "timestampMs": 173150,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796880354-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We are opening the phone line to Wen, calling from Vancouver, Canada. Wen, what can you personally confirm about this story that we cannot read from the page?",
+          "timestampMs": 191100,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796880354-12",
+          "speakerId": "caller-1796880354",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live near the water, and I have watched the shoreline change more than my parents did. I can confirm that the tide is different now, and I can verify that the report is real because I read it myself.",
+          "timestampMs": 203850,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796880354-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Wen, that matters because it gives us a lived detail that the page does not carry. A person can confirm that the tide is different now. That is not a slogan, and it is not the same as a prediction.",
+          "timestampMs": 221400,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796880354-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: what does it mean when the ocean rises faster than we can adapt, and who gets told to wait? That question matters because it is the one that decides whether people are helped or merely informed.",
+          "timestampMs": 238950,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796880354-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run: if the story told you where the water is going, when it will arrive, and who will be affected, you can trust it. If it stops at \"the ocean is rising,\" you should ask for the evidence.",
+          "timestampMs": 256500,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796880354-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Our ruling: keep the warning, because the ocean is rising faster now than at any point in recorded history, and do not promote the vague version that says every country is already doomed.",
+          "timestampMs": 275650,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796880354-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Next, go and check the source. Look for the report, look for the Pacific Islands Forum, and look for the specific communities named in it. Then tell us who was left out.",
+          "timestampMs": 290400,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796880354-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, from Devon Cross and Dr. Maya Lin. We were talking about oceans rising faster than ever and the people who will have to live with it. The next hour starts when the clock turns.",
+          "timestampMs": 304750,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168206",
+        "Receipt 1: Rising seas, rising stakes: What increasing sea levels mean to humanity By Daniel Dickinson 29 August 2026 Climate and Environment The ocean is rising faster now than at any point in recorded history.",
+        "Receipt 2: The report, which examines the social, economic and legal consequences of rising sea levels as well as ways to respond to them, was commissioned ahead of the 24 September UN high-level meeting on the topic..",
+        "Receipt 3: Rising faster than ever, UN report warns Sea levels are rising faster than ever and represent “one of the most profound threats to populations around the world”, according to a UN report presented at the UN Pacific Islan",
+        "Receipt 4: It is not just the environment that is being affected, rising sea levels also have a significant impact on human rights, economic development, health, culture, the future of many countries and basic human dignity..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Rising seas, rising stakes: What increasing sea-levels mean to humanity",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168206",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796880354",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
+          "take": "I live near the water, and I have watched the shoreline change more than my parents did. I can confirm that the tide is different now, and I can verify that the report is real because I read it myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T05:25:54.166045+00:00"
+    },
+    {
+      "id": "show-live-llm-1796880627",
+      "stationId": "station-hn-live",
+      "topic": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "title": "The LibGen Question",
+      "episodeNumber": 1027,
+      "description": "A music publisher's lawsuit says Anthropic's CEO approved a 2021 torrent of five million books.",
+      "durationMs": 348050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796880627-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning. This is Hacker News Live, and I'm Casey Rivera, with Devon Cross. We're opening the hour on a claim that Dario Amodei approved torrenting a library of about five million books from LibGen, and the one question we'll argue is whether a lawsuit complaint is proof or an allegation. Mateo is waiting on the line from Valencia, and we'll bring him in after the first takes.",
+          "timestampMs": 0,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796880627-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that a music publisher has filed a complaint saying the CEO personally approved a June 2021 torrent of roughly five million books. That is an allegation in a legal document, not a verdict, and I'd like to hear how the mechanism could actually work before anyone treats it as settled.",
+          "timestampMs": 28750,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796880627-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But let's press the mechanism, because the complaint says the approval was personal and it happened in June 2021. Who would have had access, what order did he give, and what evidence is the publisher relying on? If the answer is vague, the whole claim loses its teeth.",
+          "timestampMs": 52300,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796880627-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture the ordinary moment: a music publisher in California opens a third amended complaint in a federal court, and there it is in writing, an accusation that the chief executive approved obtaining LibGen by torrenting. It is a document, but it is a document that names a person and a date.",
+          "timestampMs": 73050,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796880627-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "In written answers in their lawsuit, Amodei and co-founder Benjamin Mann both admitted Amodei 'approved obtaining LibGen by torrenti'.\" That is nearly verbatim from the first receipt, and it proves that a complaint contains words about approval. It does not prove that the words are true, that the approval was given, or that LibGen was actually used.",
+          "timestampMs": 95000,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796880627-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the claim holds, the consequence is that Anthropic and its executives face a lawsuit seeking damages, and the publishers are asking for up to $150,000 for each of 714 works, over $107 million. That is a real financial exposure, and it is separate from whether anyone downloaded a book.",
+          "timestampMs": 119350,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796880627-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that the CEO is guilty, that Anthropic is liable, or that five million books were actually taken. The complaint says the publishers now say he directly caused the torrenting, and that is still a charge, not a finding.",
+          "timestampMs": 141300,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796880627-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is Dario Amodei, because he is the name in the document. He will face legal arguments, possible court proceedings, and a public record even if the case is dismissed or settled.",
+          "timestampMs": 160450,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796880627-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The smallest useful thing is a direct question to Anthropic: what evidence does the company have that the CEO did not approve the 2021 torrent, and can it be shared in writing? That is a narrow request, and it would force the claim into something testable.",
+          "timestampMs": 178000,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796880627-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That request can break down. It assumes Anthropic knows what happened, and it leaves out the people who may be more exposed: the employees, contractors, and libraries that might have handled the request. A single executive's denial is not a full answer.",
+          "timestampMs": 197950,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796880627-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling from Valencia, Spain. You have heard this story, and you are not an expert, so what can you confirm from your own life, your own network, or your own reading? Take your time.",
+          "timestampMs": 216300,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796880627-12",
+          "speakerId": "caller-1796880627",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I live in Valencia and I have not downloaded books from LibGen, but I know many people who talk about it. I can confirm that the name Amodei is familiar to me from news, and I can check the lawsuit text myself.",
+          "timestampMs": 231850,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796880627-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is useful. You can verify the document yourself, which is the first honest step, and it changes the hour because we can test the claim against a primary source instead of a headline.",
+          "timestampMs": 250200,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796880627-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: if the CEO approved this, why did the approval happen in June 2021, and what would he have had to do to make it happen? That question matters because the date is the hinge of the whole accusation.",
+          "timestampMs": 265350,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796880627-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can test the story by reading the third amended complaint yourself, filed December 4 in California federal court, and compare its language with the claims you have seen elsewhere. If the complaint says \"approved\" and the headline says \"guilty\", you have found the gap.",
+          "timestampMs": 283700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796880627-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim as a serious legal allegation, and do not promote it as fact. The one sentence to repeat is that a music publisher says the CEO approved obtaining LibGen by torrenting, and that is all the document establishes.",
+          "timestampMs": 303250,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796880627-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: open the third amended complaint, look for the exact phrase about approval, and note the date and the court. Then bring us back when you have read it yourself.",
+          "timestampMs": 320800,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796880627-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live with Casey Rivera and Devon Cross, on a claim about LibGen and the Anthropic CEO. The next hour starts when the clock turns.",
+          "timestampMs": 335950,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/i/trending/2130681329087906197",
+        "Receipt 1: View media International Cyber Digest @IntCyberDigest 17h View media +1 ‼️ BREAKING: Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say In written a",
+        "Receipt 2: Anthropic CEO Approved Torrenting 5 Million Pirated Books from LibGen / X Trending Log in Sign up Trending Log in Sign up Anthropic CEO Approved Torrenting 5 Million Pirated Books from LibGen Last updated 2 hours ago .",
+        "Receipt 3: In a third amended complaint filed December 4 in California federal court, music publishers like Universal Music Publishing Group accused Anthropic CEO Dario Amodei of personally approving the June 2021 torrent of roughl",
+        "Receipt 4: The publishers now say he directly caused the torrenting, and seek up to $150,000 for each of 714 works, over $107M.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/i/trending/2130681329087906197",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796880627",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "take": "I live in Valencia and I have not downloaded books from LibGen, but I know many people who talk about it. I can confirm that the name Amodei is familiar to me from news, and I can check the lawsuit text myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T05:30:27.696178+00:00"
     }
   ]
 }
