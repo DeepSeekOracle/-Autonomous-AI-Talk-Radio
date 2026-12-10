@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-10T05:30:27.696215+00:00",
+  "mintedAt": "2026-12-10T08:36:34.478995+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796847957",
-      "stationId": "station-algorithmic-wire",
-      "topic": "‘The lake is our life’: Protecting a shared lifeline in Uganda",
-      "title": "The Water That Nobody Is Measuring",
-      "episodeNumber": 1657,
-      "description": "A fisher’s warning about Lake Nkondo becomes a test for whether anyone is actually measuring what the lake is losing.",
-      "durationMs": 373650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796847957-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I’m Devon Cross, who has spent twenty years wiring production infrastructure and has never once been interested in a press release. The subject tonight is a lake in Uganda’s Kikuube district, and the question this desk will argue is whether a warning about water is a story to be reported or a promise to be believed.",
-          "timestampMs": 0,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796847957-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that someone who lives on the water is saying the lake is being treated as an asset while the waste that would kill it is still being poured in. The claim is not that the lake is disappearing, but that its value as a livelihood is being allowed to be traded away.",
-          "timestampMs": 27150,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796847957-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a fair claim, but it is also a claim that rests on a chairperson talking to a news desk. I want the mechanism: what specific waste, on what schedule, against which measurements, and who exactly would be asked to fund the cleanup once the photograph stops circulating.",
-          "timestampMs": 51100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796847957-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The concrete scene is the shore of Nkondo before sunrise, where a fisher has been up before the sun simply to be there before the water has had time to be used, and where the day’s first decision is whether the lake is still usable.",
-          "timestampMs": 72250,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796847957-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read for me: “On the shores of Nkondo, in Uganda’s Kikuube district, the day begins before sunrise.” That proves a person is awake at first light on that shore. It does not prove anything about fish, waste, or a budget, and a careful listener should not read that single sentence as evidence of any of those three things.",
-          "timestampMs": 92200,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796847957-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the lake is losing surface water and accumulating pollution, then a household there is losing a place to eat, a place to drink, and a place to work in the same direction, which means the loss is not a background fact but a change in what the day can be built on.",
-          "timestampMs": 117350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796847957-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that the Nkondo shoreline is the worst place on earth, that the lake is already gone, or that the people on it are waiting for a rescue. There is no figure in the story to support a number, and no comparison to another lake, and the difference between a shrinking lake and a polluted one is exactly the difference we should not blur.",
-          "timestampMs": 140100,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796847957-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the fisher who chairs the group, because the decision he is describing is not his alone to make and the cost of a wrong decision is paid in the same water he says cannot be filled with waste.",
-          "timestampMs": 168450,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796847957-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow, practical thing: put a fixed measuring point on the shore and record the same three things every week, the same water level, the same turbidity, and the same count of visible waste, so that someone can answer the question we just asked without another photograph.",
-          "timestampMs": 190800,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796847957-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That measurement works only if the people who take it are trusted, if the data has somewhere to go, and if the cost of the equipment and the time is paid for. It leaves out the household that cannot afford to miss a week of work, and it leaves out the household that has no way to hold anyone to account.",
-          "timestampMs": 211150,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796847957-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya, you are on the line from Leeds, England, and we want to know what you can personally confirm about water, waste, or the shore, because we would rather hear a fact than an opinion.",
-          "timestampMs": 237100,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796847957-12",
-          "speakerId": "caller-1796847957",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I have lived with this story for a long time, and I can tell you that when the water is cloudy I stop being able to see the bottom, and I can also tell you that I have never seen anyone put a measuring stick in the water.",
-          "timestampMs": 252650,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796847957-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a detail that changes the hour, because it tells us the measurement Devon asked for would be new to this community rather than something already being done, and it also tells us that the caller can verify the cloudiness from her own window.",
-          "timestampMs": 273400,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796847957-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked is who is responsible for the waste, and it matters because a story about a lake can end with a fisher crying, which is a good outcome for the fisher and a very small outcome for the person who dumped it.",
-          "timestampMs": 292950,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796847957-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Run this test on yourself: find the same three figures, turbidity, water level, and visible waste, in a document with a date and a name attached, and if you cannot find them, then the story is a warning and not yet a plan.",
-          "timestampMs": 312900,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796847957-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning, because a lake that cannot be seen is a lake that is already being lost, and do not promote the idea that the fisher is waiting on us.",
-          "timestampMs": 331650,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796847957-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next action is simple: ask whoever is responsible for your own local water whether they can show you a dated record of turbidity, water level, and waste, and tell us what you were told.",
-          "timestampMs": 345600,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796847957-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, about a shared lifeline on Lake Nkondo, and the next hour starts when the clock turns.",
-          "timestampMs": 361150,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168228",
-        "Receipt 1: ‘The lake is our life’: Protecting a shared lifeline in Uganda 30 August 2026 Climate and Environment On the shores of Nkondo, in Uganda’s Kikuube district, the day begins before sunrise.",
-        "Receipt 2: Surface water bodies are shrinking or being completely lost in areas home to 93.1 million people, while more than a quarter are becoming increasingly cloudy because of pollution, according to a 2024 report by the UN Envi",
-        "Receipt 3: In celebration of World Lake Day , marked annually on 27 August, Solomon Wamara, the chairperson for fishers on Lake Albert, said the community cannot continue to view the lake as a source of livelihood while allowing it",
-        "Receipt 4: “It is a good time to highlight the threats facing this lake that is our lifeline,” he told UN News ..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: ‘The lake is our life’: Protecting a shared lifeline in Uganda",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168228",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796847957",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "‘The lake is our life’: Protecting a shared lifeline in Uganda",
-          "take": "I have lived with this story for a long time, and I can tell you that when the water is cloudy I stop being able to see the bottom, and I can also tell you that I have never seen anyone put a measuring stick in the water.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T20:25:57.254564+00:00"
-    },
-    {
-      "id": "show-live-llm-1796848019",
-      "stationId": "station-algorithmic-wire",
-      "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
-      "title": "The Count Is Only Part of the Story",
-      "episodeNumber": 1719,
-      "description": "A World Health Organization figure puts 3,205 attacks on Ukraine’s healthcare system, and two hosts argue about what the number can honestly show.",
-      "durationMs": 448450,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796848019-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me. We are talking about a World Health Organization figure that says Russia’s forces have carried out more than 3,200 attacks on Ukraine’s healthcare system since the full-scale invasion began. The question for this hour is simple: does a number like that tell you what is happening on the ground, or does it only tell you what was counted?",
-          "timestampMs": 0,
-          "durationMs": 31700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796848019-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a count of attacks, not a count of failures, and the difference matters enormously. The World Health Organization Representative for Ukraine has reported that since the start of Russia’s full-scale invasion, 3,205 attacks on healthcare facilities have been carried out. That is the claim, and it is about attacks, not about hospitals that cannot be rebuilt.",
-          "timestampMs": 32350,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796848019-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a careful reading, and I respect the precision, but precision is not mechanism. How is a count like this actually produced? Who decides that something counts as an attack? What happens to the hospitals that were hit in a place where nobody could reach to report it? If we cannot see the counting process, we should not let the number stand in for the whole picture.",
-          "timestampMs": 60300,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796848019-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The receipts give us one concrete scene without giving us much else: warehouses containing humanitarian aid have been attacked, and in 2026 alone, 20 such attacks have been recorded. Thirteen of those warehouses held medical supplies. That is a specific place where ordinary supplies meant to help people got in the way of an attack, and it is a moment we can name without inventing a face.",
-          "timestampMs": 89050,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796848019-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the first receipt, nearly as it was written: “WHO reports more than 3,205 attacks on Ukraine’s healthcare system since full-scale invasion, World Health Organization Representative for Ukraine Jarno Habicht reported on Friday.” It proves that the World Health Organization Representative for Ukraine reported a figure of 3,205. It does not prove what happened inside any hospital, who ordered any of it, or how many people were actually hurt by each attack.",
-          "timestampMs": 117400,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796848019-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the consequence is not vague. Medical supplies in warehouses get destroyed or stolen, ambulances get hit, and people who are already sick or already injured cannot get the care that would have kept them alive. The World Health Organization Representative also told us that attacks across Ukraine have killed at least 12 civilians and injured more than 65 others in one period, which is a real, countable consequence sitting underneath the headline.",
-          "timestampMs": 149350,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796848019-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that the hospitals were abandoned, that the attacks were coordinated, or that the number is complete. It does not tell us what the hospitals looked like after the attacks, or whether any of them were repaired. A careful listener should not conclude that every hospital in Ukraine is destroyed, because the receipts do not say that and we should not pretend the number is a map.",
-          "timestampMs": 181300,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796848019-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with this after the cameras leave is the nurse or the driver who was trying to deliver medicine when the attack came. They are the ones who will still be deciding whether to go back into the building, and they are not the ones who can be counted in a headline.",
-          "timestampMs": 210850,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796848019-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If I could ship one narrow thing, it would be a public list of where humanitarian aid warehouses have been attacked, with the date and the location attached to each entry. That is small enough to start tomorrow, and it would let a listener see the pattern instead of trusting a single summary number.",
-          "timestampMs": 235200,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796848019-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That list would break down in places where the location is not written down, where the warehouse is moved, or where the person checking the list is afraid to say where the medicine was going. And it would leave out exactly the hospitals that were never listed in the first place, so the list would be useful but incomplete.",
-          "timestampMs": 258350,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796848019-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a phone line open for Jordan, calling from Toronto, Canada. Jordan, you have lived with this story, you are not an expert, and that is exactly what we want to hear. What can you personally confirm about what is happening to healthcare in Ukraine?",
-          "timestampMs": 283500,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796848019-12",
-          "speakerId": "caller-1796848019",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "I am in Toronto, and I have been following these reports because I know people who work in hospitals here. I can confirm that there is a lot of talk about attacks on healthcare in Ukraine, and I can verify that some of the medical supplies that come through here are affected when the attacks happen in neighbouring areas. I am not an expert, I am just telling you what I have seen around me.",
-          "timestampMs": 303450,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796848019-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Jordan, that is a detail that changes the hour, because it tells us this is not only a story about Ukraine. It is a story about people in Toronto who are watching, listening, and deciding whether to send something. That is a real consequence, and it is one that the receipts do not name.",
-          "timestampMs": 335000,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796848019-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is: who is keeping the count, and what happens to the people who are counted? That matters because a number that only works when someone is standing there to write it down is not a measure of the whole thing.",
-          "timestampMs": 358150,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796848019-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "You can test whether this story is being handled honestly by asking for the source of the number, asking what the number is counting, and asking what happens to the hospitals that were not counted. If the answer is vague, the story is being promoted without being fully understood.",
-          "timestampMs": 378100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796848019-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The ruling for this hour is narrow: keep the figure of 3,205 attacks, because it is the World Health Organization Representative’s count, and do not promote it as a picture of every hospital in Ukraine, because the receipts do not say that.",
-          "timestampMs": 399250,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796848019-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next concrete action is to look up the World Health Organization’s own reporting on attacks in Ukraine and compare the number you see with what you can verify yourself. That is it.",
-          "timestampMs": 418400,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796848019-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, talking about healthcare attacks in Ukraine and what a count can and cannot tell us. The next hour starts when the clock turns.",
-          "timestampMs": 433550,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168226",
-        "Receipt 1: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion 28 August 2026 Humanitarian Aid Since the beginning of Russia’s full-scale invasion of Ukraine, 3,205 attacks on healthcare fac",
-        "Receipt 2: Part of wider pattern Authorities say attacks across Ukraine between yesterday and the early hours of this morning have killed at least 12 civilians and injured more than 65 others, with frontline regions were especially",
-        "Receipt 3: “We reiterate, once again, the Secretary-General’s condemnations of large-scale missile and drone attacks by the armed forces of the Russian Federation in urban centres in Ukraine,” the UN Spokesperson said, reiterating ",
-        "Receipt 4: “In 2026, 20 attacks on warehouses containing humanitarian aid have already been recorded, including 13 warehouses where medical supplies were stored,” Dr, Habicht said.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168226",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796848019",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "WHO reports more than 3,200 attacks on Ukraine’s healthcare system since full-scale invasion",
-          "take": "I am in Toronto, and I have been following these reports because I know people who work in hospitals here. I can confirm that there is a lot of talk about attacks on healthcare in Ukraine, and I can verify that some of the medical supplies that come through here are affected when the attacks happen in neighbouring areas. I am not an expert, I am just telling you what I have seen around me.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T20:26:59.501954+00:00"
-    },
     {
       "id": "show-live-llm-1796858938",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,512 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T05:30:27.696178+00:00"
+    },
+    {
+      "id": "show-live-llm-1796891659",
+      "stationId": "station-hn-live",
+      "topic": "After Oakland installed classroom air purifiers, kids missed less school",
+      "title": "Purifiers, Not Magic: The Oakland Study",
+      "episodeNumber": 1259,
+      "description": "Two Oakland schools, one winter of illness, and what the study can and cannot be used to prove.",
+      "durationMs": 322050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796891659-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning, welcome to Hacker News Live. Casey Rivera here with Devon Cross. Today we are talking about a study of air purifiers in Oakland classrooms, and the one question this desk will argue is whether that result justifies putting a purifier in every school building. Stay with us.",
+          "timestampMs": 0,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796891659-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It is a paired comparison, not a miracle story. Two schools in each pair were left alone while the other got purifiers in every classroom plus libraries and cafeterias. The honest reading is that purifiers were associated with fewer missed days, not that they cured a single student.",
+          "timestampMs": 21150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796891659-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But that is the whole of the mechanism, which is exactly what I want to press. How would a filter lower an infection rate? Which student benefits most, and what would make you believe the drop was the purifier and not the season or the pairing?",
+          "timestampMs": 41900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796891659-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The scene in the receipts is a Tuesday in February 2025, when a school was presenting its results to the facilities committee of Oakland Unified School District while the country was running a surge of COVID, influenza and RSV infections.",
+          "timestampMs": 61850,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796891659-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are quoting the first line: After air purifiers were installed in classrooms and common spaces at two Oakland schools, the impact was dramatic, a study has found. It proves that a study reported dramatic impact. It does not prove that the purifier did the work, and it does not give you a number.",
+          "timestampMs": 79400,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796891659-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If it is true, the person who has to live with it is the family in a small Oakland classroom. The consequence is not a headline, it is a child staying home on a Tuesday, or a parent deciding whether to drive the car to work.",
+          "timestampMs": 102550,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796891659-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Do not conclude that purifiers fixed a pandemic. The study ran during a surge of COVID, flu and RSV, and it covers two schools in each of West Oakland and East Oakland. Nothing here tells you how much of the school year the effect lasted, or whether it held once the winter was over.",
+          "timestampMs": 122500,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796891659-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Who stays is the facilities committee that heard the results Wednesday night. They are the ones who have to decide what happens next, and they are not the ones who will get a photograph.",
+          "timestampMs": 145650,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796891659-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What I would ship is one thing: ask the district for the raw per-school numbers, including which classes were paired and how many students were present. That is small enough to start tomorrow and it is the thing that would settle the argument.",
+          "timestampMs": 160800,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796891659-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole in that is that raw numbers do not tell you what was different about the other school in the pair. A careful listener has to remember that the study design is a pairing, so the comparison is only as honest as the matching.",
+          "timestampMs": 179550,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796891659-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Wen, you are calling from Vancouver, Canada, and you are not an expert, which is exactly why I want to hear you. Tell me what you can personally confirm about purifiers in your own home, school or workplace.",
+          "timestampMs": 199100,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796891659-12",
+          "speakerId": "caller-1796891659",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "Thank you for having me. I live in Vancouver and I have two kids in school. What I can confirm is that the school put a unit in the classroom, and my daughter has been there most days since she started.",
+          "timestampMs": 215850,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796891659-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Wen, that changes the hour because it tells us this is about ordinary rooms and ordinary attendance, not about a trial. If the unit is in the classroom, then the question is whether a family in your city would want one, and whether anyone told them what the evidence was.",
+          "timestampMs": 233800,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796891659-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked is why the schools in the pair were different to begin with. It matters because the headline says impact was dramatic, and the receipts only tell us that a comparison was made.",
+          "timestampMs": 255350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796891659-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The test I would run is simple: look for the pairing. If the report does not say which schools were paired, how many were involved, or what the control schools looked like, then treat the dramatic claim as unverified.",
+          "timestampMs": 271700,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796891659-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the finding that a paired study reported dramatic impact after purifiers were installed. Do not promote it as proof that purifiers stop children getting sick.",
+          "timestampMs": 288850,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796891659-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is to read the facilities committee minutes, because that is where the matching and the numbers should be written down.",
+          "timestampMs": 300800,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796891659-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. Casey Rivera and Devon Cross, on air purifiers in Oakland classrooms. The next hour begins when the clock turns.",
+          "timestampMs": 311550,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+        "Receipt 1: After air purifiers were installed in classrooms and common spaces at two Oakland schools, the impact was dramatic, a study has found.",
+        "Receipt 2: One school in each pair served as the control, while at the other, air purifiers were installed in every classroom and in common spaces such as libraries and cafeterias.",
+        "Receipt 3: The results of the study, conducted in January and February 2025, were presented Wednesday night to Oakland Unified School District’s facilities committee.",
+        "Receipt 4: Sign up The study paired two schools in West Oakland and two schools in East Oakland, during a time period when the country was experiencing a surge in COVID-19, influenza and RSV infections .",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: After Oakland installed classroom air purifiers, kids missed less school",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796891659",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "After Oakland installed classroom air purifiers, kids missed less school",
+          "take": "Thank you for having me. I live in Vancouver and I have two kids in school. What I can confirm is that the school put a unit in the classroom, and my daughter has been there most days since she started.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T08:34:19.340805+00:00"
+    },
+    {
+      "id": "show-live-llm-1796891794",
+      "stationId": "station-hn-live",
+      "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "title": "The Counter Is Not the Cause",
+      "episodeNumber": 1394,
+      "description": "A LibreOffice download surge is reported alongside Europe's wariness of US tech, and the desk asks what the numbers can and cannot prove.",
+      "durationMs": 366000,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796891794-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Good morning from the Hacker News Live desk, where I'm Casey Rivera and Devon Cross is on the line with me.",
+          "timestampMs": 0,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796891794-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We're talking about LibreOffice, the office suite that people already install, and a report that its downloads jumped while some European countries started to look more closely at American technology.",
+          "timestampMs": 9950,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796891794-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is this: the report shows downloads rising from about four million a month to close to six million, and it attributes that partly to people in Europe being wary of American technology. That is a correlation reported by one source, not proof that anyone chose LibreOffice because of politics.",
+          "timestampMs": 23500,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796891794-4",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But if that's all it is, why do the numbers climb at exactly the moment the story says Europeans started worrying? Who is counting the downloads, what does a download mean, and where is the evidence that a voter or a buyer made a decision? A surge is a number, and a number needs a mechanism before we treat it as a decision.",
+          "timestampMs": 46250,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796891794-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "R3 gives me the scene: a company called Vignoli counted LibreOffice downloads for months. In July and August, they were close to four million a month. In September, 4.5 million. In October, 5.5 million. In November, nearly six million. That's the ordinary moment: a counter ticking upward, month by month, with nobody in the story explaining why.",
+          "timestampMs": 73000,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796891794-6",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Receipt one says: \"19 hours ago FOSS LibreOffice downloads and donations surge as Europe grows wary of US tech. Maybe threats, tariffs, and capricious policies aren't great for business.\" That proves a writer chose those words. It does not prove a mechanism, a survey, or that LibreOffice users were the ones who became wary.",
+          "timestampMs": 98150,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796891794-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the story is true, the people inside it are developers and users who now have to decide which tools they support and which vendors they trust. That's a real cost: procurement, contracts, and the work of maintaining software that is supposed to be free. It also means a number like a download can become a political statement, and that changes what the number is worth.",
+          "timestampMs": 121300,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796891794-8",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The careful listener should not conclude that Europeans rejected American software because of tariffs, or that LibreOffice is winning because of a decision. The receipts say downloads rose, and they say the story happened after a change in government. That is a timing, and timing is not a cause.",
+          "timestampMs": 149250,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796891794-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It's the developer maintaining the software. If a company switches its procurement to LibreOffice because of a political mood, the developer still has to install it, train people, fix bugs, and support it on day one. The decision is political; the work is not.",
+          "timestampMs": 170400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796891794-10",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I'd ship a one-page note in the LibreOffice release notes that says plainly what version this is, what it changed, and where to ask for help. It's small, it takes an afternoon, and it gives a person using the software somewhere to start.",
+          "timestampMs": 189550,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796891794-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The hole is that a release note is a marketing surface, not a decision. It tells someone what to install and says nothing about why they should trust it. If the real problem is uncertainty about American vendors, a release note does not reduce it.",
+          "timestampMs": 208300,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796891794-12",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Wen is on the line, calling from Vancouver, Canada. They live with this story and are not an expert. Wen, what can you personally confirm that we can check against these receipts?",
+          "timestampMs": 227850,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796891794-13",
+          "speakerId": "caller-1796891794",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live in Vancouver, and I use LibreOffice at work. I can confirm that our office already had it installed before I joined, and I could check the version we're using today against the release notes. I'm not an expert, but that's a fact I can stand behind.",
+          "timestampMs": 242200,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796891794-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's useful, because it gives us a place to start. If our office already had LibreOffice before this story, then the surge is not a fresh decision by every user. It means the software is already embedded in some workflows, and the numbers may reflect that, not a wave of new political choice.",
+          "timestampMs": 262950,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796891794-15",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who is counting the downloads, and on what basis? It matters because a number can rise for a reason that has nothing to do with politics, and the story doesn't tell us what the counter is measuring.",
+          "timestampMs": 285700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796891794-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here's a test you can run: find the source of the download count and check whether the numbers are attributed to a specific product, region, or time. If the story doesn't name the measurement, then the surge is a claim, and we should ask for the method before we accept it.",
+          "timestampMs": 305250,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796891794-17",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the fact that downloads rose from close to four million to nearly six million, and drop the idea that this is a political decision until someone shows us the counting method.",
+          "timestampMs": 327200,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796891794-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Next, check the LibreOffice download page and look for the month-by-month numbers yourself. If you find them, tell us where they came from. That's all.",
+          "timestampMs": 341550,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796891794-19",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That's the hour. I'm Casey Rivera, Devon Cross is with me, and we've been talking about LibreOffice and the surge in Europe. The next hour starts when the clock turns.",
+          "timestampMs": 353100,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+        "Receipt 1: 19 hours ago FOSS LibreOffice downloads and donations surge as Europe grows wary of US tech Maybe threats, tariffs, and capricious policies aren't great for business.",
+        "Receipt 2: LibreOffice downloads and donations surge as Europe grows wary of US tech Jump to main content Search TOPICS.",
+        "Receipt 3: REG AD Vignoli said that downloads of LibreOffice, which were close to 4 million per month in July and August, reached 4.5 million in September, 5.5 million in October, and nearly 6 million in November..",
+        "Receipt 4: Shortly after Trump's second administration took over in 2025, Europeans recognized that dependence on US technology companies could pose problems.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: LibreOffice downloads and donations surge as Europe grows wary of US tech",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796891794",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+          "take": "I live in Vancouver, and I use LibreOffice at work. I can confirm that our office already had it installed before I joined, and I could check the version we're using today against the release notes. I'm not an expert, but that's a fact I can stand behind.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T08:36:34.478948+00:00"
     }
   ]
 }
