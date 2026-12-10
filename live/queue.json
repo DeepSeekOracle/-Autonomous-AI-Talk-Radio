@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-10T20:32:08.499571+00:00",
+  "mintedAt": "2026-12-10T23:35:06.542384+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796902011",
-      "stationId": "station-algorithmic-wire",
-      "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
-      "title": "A Warning About Money, Not a Verdict on the Response",
-      "episodeNumber": 1711,
-      "description": "The UN chief asks for more Ebola funding in DR Congo while responders warn that existing money is critically low.",
-      "durationMs": 386450,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796902011-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is the Algorithmic Wire, me Devon Cross and Dr. Maya Lin at the desk. A UN chief called indifference a problem while Ebola cases are climbing in the Democratic Republic of the Congo, and that is the whole story this hour is about. The question we will argue is whether a warning about money is the same as proof that the response is failing.",
-          "timestampMs": 0,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796902011-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a funding appeal, not an autopsy of the outbreak. The UN chief is telling reporters that spread is alarming and that existing money is critically low, and he is asking for more resources before operations run out at exactly the moment they would need to expand.",
-          "timestampMs": 27550,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796902011-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That framing is true, but it hides the mechanism. Say a little more: what would additional money actually buy, who would have to spend it, and what evidence would show that it worked. Because a headline about a number is not evidence that the number is enough, that is the thing I want to push on.",
-          "timestampMs": 50300,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796902011-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a clinic in Bundibugyo where the people doing the lifesaving work are already running on money that is critically low. The UN chief warned that without additional funding those vital operations will run out of money at the very moment they need to ramp up, which means the ordinary moment is someone arriving at that clinic expecting treatment and finding the budget is the thing that is short.",
-          "timestampMs": 74250,
-          "durationMs": 28500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796902011-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The first line of the report says: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo, dated 27 August 2026, and says the outbreak requires urgent action and funding. It proves a warning, an urgency, and that funding is being asked for. It does not prove a cause, a casualty count, or how much the response has already failed.",
-          "timestampMs": 103400,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796902011-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the practical consequence is that clinics and teams working inside the outbreak are operating with less money than the work demands, and the people who will feel that first are the ones already inside the affected areas. The money does not arrive as a feeling of concern; it arrives as whether tests, care and teams can keep working.",
-          "timestampMs": 129350,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796902011-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not hear a verdict here. This is not proof that indifference caused the spread, not proof that Uganda’s two deaths are the same as the DRC’s toll, and not proof that $1.1 billion is the right number. The receipts tell us a chief asked for more money, and nothing in them tells us whether the request is calibrated to the need.",
-          "timestampMs": 155700,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796902011-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with this is a health worker in an affected DRC community, working through a response whose money is critically low and whose operations may run out of money when they are trying to scale up. That is the person who gets the outcome after the cameras leave and the press statement ends.",
-          "timestampMs": 184450,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796902011-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing worth doing tomorrow is publishing the amount already committed versus the amount still needed, so people can see where the gap sits and whether the appeal has already been partly met. It is small, it is checkable, and it makes the number concrete instead of leaving it as a headline.",
-          "timestampMs": 209200,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796902011-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That fix has a flaw, because it assumes the gap is the whole problem. It does not answer who is spending what, how local teams are being reached, or whether additional money would arrive where the people who need it actually are. A committed total can be accurate and still leave the hardest-to-reach clinics waiting.",
-          "timestampMs": 231950,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796902011-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have Ruth on the line from Nairobi, Kenya. Ruth, you have been living with this story. What can you personally confirm that we could not learn from the page?",
-          "timestampMs": 255500,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796902011-12",
-          "speakerId": "caller-1796902011",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I can tell you that I have heard the name in my own community and I can confirm that the people I speak to are worried about whether the clinics will be able to keep treating people. I could not verify any official figure from here.",
-          "timestampMs": 269050,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796902011-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour in one way: the fear Ruth is describing is not the same thing as the funding number. It tells us what a person is waiting on, and it is a reason to be careful about treating the appeal as if the response is already working.",
-          "timestampMs": 289000,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796902011-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is what happens to the people inside the outbreak if the money arrives late, and that matters because the chief said operations will run out of money exactly when they need to ramp up.",
-          "timestampMs": 310550,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796902011-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself: find out whether the response has reported enough to say what the money is for, who is spending it, and what would count as progress. If you cannot answer those three questions, the story is being handled as a warning, not as evidence.",
-          "timestampMs": 328100,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796902011-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning about low funding and the urgent spread, and do not promote the idea that the number is a verdict on the response.",
-          "timestampMs": 350050,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796902011-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, look for the breakdown of committed versus needed funding and whether it names the clinics and teams it is meant to support.",
-          "timestampMs": 361600,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796902011-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the Algorithmic Wire, Devon Cross and Dr. Maya Lin on the UN chief’s indifference warning and the Ebola outbreak in the DRC. The next hour starts when the clock turns.",
-          "timestampMs": 372350,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168217",
-        "Receipt 1: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo 27 August 2026 Health The Ebola Bundibugyo outbreak in the Democratic Republic of the Congo (DRC) requires “urgent” action and funding to rein in its alar",
-        "Receipt 2: DR Congo Ebola outbreak spreading exponentially, UN responders warn 21 August 2026 Health As the deadliest Ebola outbreak in DR Congo’s history continued spreading on Friday, UN responders renewed their urgent appeal for",
-        "Receipt 3: Watch the UN chief’s press stakeout on UN Web TV: More funds needed “Without additional funding, vital operations will run out of money at the very moment they need to ramp up,” he warned, calling for an additional $1.1 ",
-        "Receipt 4: During the outbreak, Uganda reported 20 confirmed cases of the disease, including two deaths.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168217",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796902011",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "UN chief condemns ‘indifference’ as Ebola cases mount in DR Congo",
-          "take": "I can tell you that I have heard the name in my own community and I can confirm that the people I speak to are worried about whether the clinics will be able to keep treating people. I could not verify any official figure from here.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T11:26:51.429706+00:00"
-    },
-    {
-      "id": "show-live-llm-1796902737",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Explainer: UN peace operations work to create, preserve peace",
-      "title": "Containment Is a Mandate, Not a Promise",
-      "episodeNumber": 1537,
-      "description": "A listener in Cairo hears how a UN mission's stated purpose can drift from building peace to simply containing violence.",
-      "durationMs": 353650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796902737-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. I am Devon Cross, and my co-host is Dr. Maya Lin. Tonight we are talking about United Nations peace operations and what they actually do on the ground. The question this desk is going to argue about is whether these missions are building peace or simply managing how violence happens to stop.",
-          "timestampMs": 0,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796902737-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is this: the story says the UN is still deployed to contain violence rather than implement agreements, and it asks what has to change so those missions stay relevant. That is a claim about a shift in the purpose of a mission, not a claim that peacekeepers are failing.",
-          "timestampMs": 24350,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796902737-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a convenient way to say the world got harder and the paperwork did not. I want the mechanism: which agreement is unimplemented, who is paying for the mission, and what evidence would prove the shift you are describing. Nostalgia is not a mechanism.",
-          "timestampMs": 47100,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796902737-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a peacekeeping operation on Lebanon's Blue Line, which has separated Lebanon and Israel since the 1970s. The UNIFIL mandate was renewed for another year by the Security Council in October 2024. That renewal is the ordinary moment: a mandate continues, and the question is what it continues to be for.",
-          "timestampMs": 66650,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796902737-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Reading receipt one: \"Explainer: UN peace operations work to create, preserve peace. By Isaiah Steinberg, 26 August 2026. Peace and Security. Supporting the first democratic elections after brutal civil wars in Mozambique and Cambodia.\" It proves that a UN explainer exists and names two places where support for elections took place. It does not prove how many soldiers did what, and it does not prove that the elections were free or that peace was created.",
-          "timestampMs": 88600,
-          "durationMs": 30900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796902737-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the shift is real, then for a Mozambican or Cambodian citizen the mission may be present without being the instrument that produces the vote. The consequence is that legitimacy has to come from somewhere other than the mission, or the mission becomes a cover for delay.",
-          "timestampMs": 120150,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796902737-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Do not conclude that peacekeepers are bad, that they are obsolete, or that elections were rigged. The receipts say the missions are increasingly deployed to contain violence rather than implement agreements. That is a description of deployment logic, not a verdict on the people or the votes.",
-          "timestampMs": 140500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796902737-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is a Mozambican or Cambodian voter who was supported into an election and then has to live with whatever result it produced, with or without the mission.",
-          "timestampMs": 160850,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796902737-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would ship a single, small thing: publish the specific agreement each mission is supposed to implement, with a named owner and a deadline, so a listener can see whether the mission is still doing its stated job.",
-          "timestampMs": 176800,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796902737-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That document breaks the moment the agreement changes, because the new agreement is not in the system. It also leaves out the person on the street, whose daily experience is not a document but food, safety, and whether the ballot was counted.",
-          "timestampMs": 193550,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796902737-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the phone line to Nadia, calling from Cairo, Egypt. Nadia, what can you personally confirm about how a mission shows up in the city you live in?",
-          "timestampMs": 211900,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796902737-12",
-          "speakerId": "caller-1796902737",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I live in Cairo and I have never seen a UN peacekeeping mission here, but my family has heard about missions in Mozambique and Cambodia and we discuss them at dinner. I can confirm that people in my neighborhood talk about elections as a subject, but I have no knowledge of any mission in my city.",
-          "timestampMs": 225450,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796902737-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Nadia, that matters more than a general opinion would. You are telling us the story travels and is discussed without the mission being present. The hour now has to answer why a mission in Mozambique matters to a dinner table in Cairo, rather than pretending the distance does not exist.",
-          "timestampMs": 249400,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796902737-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is who decides that a mission has become containment instead of implementation, and on whose authority that change is allowed to happen. That matters because if no one answers, the mission becomes a permanent arrangement that no one has to justify again.",
-          "timestampMs": 270950,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796902737-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "You can check this yourself: find the mission you are worried about, ask what agreement it is supposed to implement, then ask what happens if that agreement is never implemented. If the answer is silence, the story is describing a problem without naming an owner.",
-          "timestampMs": 291700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796902737-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the claim that the UN is being asked to adapt, and do not promote the idea that peacekeepers are useless or that the elections mentioned were unclean.",
-          "timestampMs": 311250,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796902737-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Read the source headline and note whether \"contain\" and \"implement\" are used for the same mission or for different ones. If they are used interchangeably, ask the desk for the distinction.",
-          "timestampMs": 324000,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796902737-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This has been The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on UN peace operations and the question of whether they create, preserve, or merely contain peace. The next hour starts when the clock turns.",
-          "timestampMs": 337950,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168210",
-        "Receipt 1: Explainer: UN peace operations work to create, preserve peace By Isaiah Steinberg 26 August 2026 Peace and Security Supporting the first democratic elections after brutal civil wars in Mozambique and Cambodia.",
-        "Receipt 2: As the world faces the highest number of conflicts since 1945 and a rising death toll from war alongside peace operations increasingly deployed to contain violence rather than implement agreements, the UN and its Member ",
-        "Receipt 3: Explainer: How UN peacekeepers meet the challenge of escalating conflict in Lebanon 8 October 2024 Peace and Security The UN peacekeeping mission UNIFIL has been operating along the “Blue Line” which separates Lebanon an",
-        "Receipt 4: The UN has deployed 167 such missions since 1948, with about 40 active in 2024, according to a review by the UN’s Department of Political and Peacebuilding Affairs ..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Explainer: UN peace operations work to create, preserve peace",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168210",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796902737",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Explainer: UN peace operations work to create, preserve peace",
-          "take": "I live in Cairo and I have never seen a UN peacekeeping mission here, but my family has heard about missions in Mozambique and Cambodia and we discuss them at dinner. I can confirm that people in my neighborhood talk about elections as a subject, but I have no knowledge of any mission in my city.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T11:38:57.012459+00:00"
-    },
     {
       "id": "show-live-llm-1796913963",
       "stationId": "station-algorithmic-wire",
@@ -1982,6 +1486,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T20:32:08.499489+00:00"
+    },
+    {
+      "id": "show-live-llm-1796945617",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
+      "title": "Haiti's Fight Spreads the Violence",
+      "episodeNumber": 1217,
+      "description": "A report on the fight against gangs in Haiti's capital, and on the families left holding the fear as the violence moves elsewhere.",
+      "durationMs": 301250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796945617-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. Devon Cross and Dr. Maya Lin are at this desk, and tonight we are talking about violence in Haiti's capital and about what happens to the country when the fight moves. The one question we will argue about is whether this is a plan or a trade-off.",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796945617-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is the honest reading. The article says the state has intensified its push against gangs in the capital while killings move elsewhere. The claim being made is not that the state is winning. It is that pressure on the gangs is producing displacement of violence, and that the methods used against the gangs are themselves putting civilians at risk.",
+          "timestampMs": 22350,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796945617-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a tidy sentence, and tidy sentences hide the mechanism. So I want you to explain it: where does the money go, who is actually doing the shooting, and what document would tell us a plan is working rather than a casualty count?",
+          "timestampMs": 47900,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796945617-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture the farming community in the hills overlooking the capital. Late Sunday, armed men descend on the place, homes burn, and residents are attacked. That is one person's ordinary Tuesday that turned into a Sunday.",
+          "timestampMs": 67050,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796945617-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The headline reads: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere. It is dated 25 August 2026 and filed under Peace and Security. It proves that violence is being reported as moving from one area to another. It does not prove who ordered it, why, or who will have to pay for it later.",
+          "timestampMs": 82600,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796945617-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the families in Kenscoff are not living inside a campaign. They are living in a place where the danger moved, and where the people who came to arrest the gangs are now part of the reason the danger is there.",
+          "timestampMs": 108150,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796945617-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that this is proof of a conspiracy, that the state is deliberately trading one neighbourhood for another, or that the capital is now safe because the gangs moved on.",
+          "timestampMs": 127300,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796945617-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The farmer who lived in the hills above the capital, and the family left behind from the homes that burned, is the person who has to live with this after the reporting stops.",
+          "timestampMs": 142850,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796945617-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I would ship one small thing: a weekly tally showing how many killings happen in the capital, how many happen elsewhere, and who is carrying the weapon. It costs almost nothing, and it would tell us whether the spread is real or just noise.",
+          "timestampMs": 157600,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796945617-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "But a tally measures what happened, not why. It leaves out the farmer who was attacked for no reason, and it leaves out the resident who is now living with a soldier at the door.",
+          "timestampMs": 176750,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796945617-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Mateo, calling from Valencia, Spain. You have lived with this story, though you are not an expert. Tell us one thing you can personally confirm.",
+          "timestampMs": 192300,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796945617-12",
+          "speakerId": "caller-1796945617",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I live in Valencia, and I cannot be standing in Haiti. But my father's cousin lives there, and the last letter he sent me says that they are afraid every day of the night.",
+          "timestampMs": 203850,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796945617-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is not proof, but it is a person. It changes the hour from a question about tactics to a question about who is left holding the fear.",
+          "timestampMs": 219000,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796945617-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: does the state know where the violence is moving, and if it does, does it want it to move?",
+          "timestampMs": 231750,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796945617-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is the test you can run yourself. Find the number of killings in the capital and the number of killings elsewhere, and then ask whether the same people who were killed are the same people being arrested. If those two lists never meet, you have a story. If they do, you have a mechanism.",
+          "timestampMs": 242500,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796945617-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the shift in violence as a fact. Do not promote the idea that it is a strategy.",
+          "timestampMs": 266050,
+          "durationMs": 8100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796945617-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Before you go, do one concrete thing: find out who in the story is still alive to tell you what happened next.",
+          "timestampMs": 274800,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796945617-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin. The subject tonight is violence in Haiti's capital and everything that happened to it as the fight moved. The next hour starts when the clock turns.",
+          "timestampMs": 285150,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168203",
+        "Receipt 1: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere 25 August 2026 Peace and Security The killings in Kenscoff began late Sunday, when armed men descended on the farming community in the",
+        "Receipt 2: More than half of the casualties were attributed to gangs, while about 40 per cent occurred during security operations against them and 5 per cent were linked to self-defense groups and vigilantes..",
+        "Receipt 3: Haiti’s gangs are adapting to pressure, seeking new territory and revenue, while the methods used against them are themselves creating risks for civilians..",
+        "Receipt 4: ‘Wanton, intentional infliction of incredible pain’ by gangs in Haiti 6 August 2026 Peace and Security Gangs in Haiti continue to terrorise communities with the “wanton, intentional infliction of incredible pain” on peop",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168203",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796945617",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Haiti ramps up the fight against gangs in the capital, but violence spreads elsewhere",
+          "take": "I live in Valencia, and I cannot be standing in Haiti. But my father's cousin lives there, and the last letter he sent me says that they are afraid every day of the night.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T23:33:37.879055+00:00"
+    },
+    {
+      "id": "show-live-llm-1796945706",
+      "stationId": "station-algorithmic-wire",
+      "topic": "As wars spread, the global food system unravels",
+      "title": "The Plot They Had To Leave",
+      "episodeNumber": 1306,
+      "description": "A family, a grain route, and two numbers that together show how local loss becomes global worry.",
+      "durationMs": 378050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796945706-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. Devon Cross and Dr. Maya Lin are at the desk tonight, and we are talking about food and war. The question for this hour is simple: when armed groups take land, does the world really fall apart, or does it only look like it does?",
+          "timestampMs": 0,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796945706-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is narrower than the headline. The story is about a specific family losing a working plot of land in Somalia, and a specific grain route shrinking through the Bosporus, and it is using those to show how much pressure food systems already carry.",
+          "timestampMs": 21550,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796945706-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Narrower is more honest, but it needs a mechanism. What actually moves grain from a farm to a port, who pays for it, and who is collecting what? If you tell me the mechanism, tell me the evidence, and tell me which of the numbers are measured rather than asserted, then I will take you seriously.",
+          "timestampMs": 41500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796945706-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a family with four children leaving the farm they have worked. Armed groups arrived and demanded payments for the right to keep cultivating the land. That is not a metaphor for a crisis. That is the ordinary moment the story is actually describing.",
+          "timestampMs": 65450,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796945706-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read from the page: a family with four children abandoned its farm in Somalia after armed groups arrived and demanded payments for the right to continue cultivating the land. It proves that a specific household was forced off land by armed groups. It does not prove that the world's food supply has collapsed, and it does not tell us how many people were involved or what the payments were.",
+          "timestampMs": 84600,
+          "durationMs": 28500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796945706-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, then the people inside the story lose a livelihood, lose their plot, and lose the ability to feed their children from where they stood. The consequence is displacement and a household now dependent on someone else for food. That is the real consequence, and it is much smaller in scale than a global system failure.",
+          "timestampMs": 113750,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796945706-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the world is running out of food or that one family's departure caused a collapse. The story does not show total stocks, it does not show how many people were forced off land, and it does not show that the 40 per cent figure represents everything. It shows one route and one family.",
+          "timestampMs": 138900,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796945706-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the family that left, and the families who did not, because the land is now somebody else's to pay for. The cameras leave, but the payment demand, the empty farm, and the four children still need food.",
+          "timestampMs": 164450,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796945706-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What I would build is a small, local route map. Show where grain goes from the farm, where it gets held, where it gets taxed, and where it arrives. That is something a person could start tomorrow and it would show exactly which link is the problem.",
+          "timestampMs": 184800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796945706-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That route map has a flaw. It shows movement, but it does not show who is being charged at each step, and it does not reach the family who was paid off. A map of shipments is useful for logistics and useless for the household that had to leave.",
+          "timestampMs": 205150,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796945706-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have a caller on the line, Wen, calling from Vancouver, Canada. Wen, this is the moment we asked for, so tell us what you can personally confirm from where you are sitting.",
+          "timestampMs": 226300,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796945706-12",
+          "speakerId": "caller-1796945706",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live in Vancouver and I bought a family of four the same amount of food twice this year. I could not check the source, but I could confirm that my grocery bill went up and that I noticed the increase when I compared the two receipts.",
+          "timestampMs": 241050,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796945706-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That detail changes the hour, because it moves the problem from a remote farm in Somalia into a household in Vancouver. You can verify the increase against your own receipts, and that is a real, checkable fact, even though it does not tell us why it happened.",
+          "timestampMs": 261400,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796945706-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: what is the actual difference between the food you cannot afford and the food that never reaches a port? That matters because both are real, both are caused by the same kind of pressure, and they do not require the same solution.",
+          "timestampMs": 281750,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796945706-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is how you can check this story yourself. Ask one question: when a number is given, what is the unit, the date, and the source? If the answer is missing, do not treat the number as a fact. Then ask who was affected by that number, and if you cannot name them, you have not understood the story yet.",
+          "timestampMs": 301700,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796945706-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the family, the payment demand, and the Bosporus route, and do not promote the idea that the world is out of food. The one sentence to repeat is this: a local disruption is real, a global collapse is an assumption.",
+          "timestampMs": 327250,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796945706-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The next thing to do is simple. Before you believe the next number you hear, write down who reported it and what happened to the person it counts. That single habit is the whole of what we are asking for.",
+          "timestampMs": 345200,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796945706-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire. Devon Cross and Dr. Maya Lin, the Algorithmic Wire, on food, war, and the difference between a local disruption and a global collapse. The next hour starts when the clock turns.",
+          "timestampMs": 362750,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168201",
+        "Receipt 1: As wars spread, the global food system unravels By Fabrice Robinet 25 August 2026 Peace and Security A family with four children abandoned its farm in Somalia after armed groups arrived and demanded payments for the righ",
+        "Receipt 2: At least 266 million people faced acute food insecurity last year , Mr.",
+        "Receipt 3: Grain shipments through the Bosporus are down 40 per cent from a year earlier, according to WFP ..",
+        "Receipt 4: Skau said, basic food costs have risen almost 40 per cent since February.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: As wars spread, the global food system unravels",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168201",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796945706",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "As wars spread, the global food system unravels",
+          "take": "I live in Vancouver and I bought a family of four the same amount of food twice this year. I could not check the source, but I could confirm that my grocery bill went up and that I noticed the increase when I compared the two receipts.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T23:35:06.542349+00:00"
     }
   ]
 }
