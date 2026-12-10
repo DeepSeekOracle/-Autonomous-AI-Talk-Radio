@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-09T23:38:04.921332+00:00",
+  "mintedAt": "2026-12-10T02:26:44.569226+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796826925",
-      "stationId": "station-hn-live",
-      "topic": "I am curious about the anti-AI motivations",
-      "title": "The Curiosity Behind the Resistance",
-      "episodeNumber": 1325,
-      "description": "We look at one developer's question about why people push back on AI, and what it does and does not prove.",
-      "durationMs": 403650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796826925-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. It is Casey Rivera and Devon Cross. The story on the desk is one developer asking why some people push back on artificial intelligence, and the one question this desk will argue today is whether that pushback is about the technology or about the consequences of the technology reaching ordinary lives.",
-          "timestampMs": 0,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796826925-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The claim is narrow and it is worth stating exactly. Carmack is not accusing anyone of being dishonest. He is asking what stands behind a position he cannot explain, and he answers his own question by pointing to economics. That is a reasonable place to start, but it stops short of the thing everyone actually notices.",
-          "timestampMs": 23950,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796826925-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If economics is the mechanism, we should be able to see it working. Where does the threat come from? Which job, which paycheck, which week? If the evidence were there, this would look like a dispute over wages. Instead it looks like a dispute over whether to change something at all. Tell me what evidence would change your mind.",
-          "timestampMs": 47900,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796826925-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here in Leeds, Priya works in a small office where the pay is not competitive and the hours are what they are. That is the ordinary moment: a person who has not seen the future arrive, sitting in a room where the future has already cost them a bit of money and a bit of certainty.",
-          "timestampMs": 73050,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796826925-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Carmack wrote on X, \"I am also genuinely curious about the anti-AI motivations,\" and the thread carries his own reply: people who feel economically threatened, rightly or wrongly, will engage in motivated reasoning that makes rational conversation difficult. What it proves is that he thinks the feeling is real and that the response is predictable. What it does not prove is that anyone has been lied to, or that the technology is bad.",
-          "timestampMs": 97000,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796826925-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If that is true, the people inside the story are blamed for being wrong rather than for being affected. They are the ones whose paycheck is under pressure and who are then told they are the obstacle. The consequence is not that they stop working. It is that they stop having a seat at the table.",
-          "timestampMs": 127750,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796826925-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "So the careful thing is to say a curious question is not a verdict. Carmack has not said the movement is unreasonable, he has said it is difficult, and those are not the same word. We should not turn his curiosity into a diagnosis of a crowd he has never met.",
-          "timestampMs": 151700,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796826925-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It is Priya who stays with it. The cameras leave, the thread gets archived, and the question becomes whether her office can afford to hire, whether she gets promoted, whether her skills are still worth what they are. She is not a spokesperson. She is the person whose life the outcome lands in.",
-          "timestampMs": 173650,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796826925-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing: a plain-language summary of what changed, written for a person who does not work in technology, posted where she can find it. Not a manifesto. One sentence about what got harder, one sentence about what stayed the same, and a place to ask what she should do next.",
-          "timestampMs": 196400,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796826925-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That summary only works if she can find it. It assumes she has time, that she can read it, and that someone will actually post it. The moment it becomes a thing she has to go and search for, it stops being help and starts being more work on top of a life that is already full.",
-          "timestampMs": 219550,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796826925-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Priya is on the phone with us from Leeds, England. Priya, you have lived with this story rather than read about it. What can you personally confirm? Not what you have been told about the future of work, but what has actually happened in your week.",
-          "timestampMs": 243900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796826925-12",
-          "speakerId": "caller-1796826925",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I work in a small office and I have watched the job adverts change. We have had fewer openings than we used to, and when I ask what has changed, the answer I get is that it is the market and not the technology. That is something I can check myself, and it does not tell me what to do about it.",
-          "timestampMs": 263850,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796826925-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail does not make you a statistic. It means the story has a real, specific person attached to it, and it means the technology is not the only thing moving. You have verified the adverts and the reason the office gives. That is worth more than an opinion about whether the machines are dangerous.",
-          "timestampMs": 290200,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796826925-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: what happens to the people who were told they would be fine? That is the question underneath the question, because if the reassurance was given and the pay did not arrive, then the problem is not curiosity, it is the promise.",
-          "timestampMs": 313750,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796826925-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find the two answers people give to the same question about automation, then ask each of them what they actually lost. If the answers are about money and certainty, it is a story about consequences. If they are about fear of the future, it is a story about anxiety, and you should treat them differently.",
-          "timestampMs": 333300,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796826925-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the question, keep the evidence, and do not promote the conclusion. The one sentence to repeat: we are curious about why people resist, and we are not certain that economics is the whole answer.",
-          "timestampMs": 359650,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796826925-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "So go and find one person who has a different answer from you, then ask them what changed for them. Not a debate. One question, one answer, and then tell us what you heard.",
-          "timestampMs": 375200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796826925-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is the end of Hacker News Live with Casey Rivera and Devon Cross, on the question of why people resist artificial intelligence. The next hour starts when the clock turns.",
-          "timestampMs": 390350,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-        "Receipt 1: People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement direct",
-        "Receipt 2: John Carmack on X: \"I am also genuinely curious about the anti-AI motivations.",
-        "Receipt 3: The old development saying \"Better, faster, cheaper -- pick two\" is aspirational for a strong organization in a fixed world, but with technological progress you can actually get it all.\" Conversation John Carmack @ID_AA_",
-        "Receipt 4: John Carmack @ID_AA_Carmack I am also genuinely curious about the anti-AI motivations.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: I am curious about the anti-AI motivations",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796826925",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "I am curious about the anti-AI motivations",
-          "take": "I work in a small office and I have watched the job adverts change. We have had fewer openings than we used to, and when I ask what has changed, the answer I get is that it is the market and not the technology. That is something I can check myself, and it does not tell me what to do about it.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T14:35:25.816070+00:00"
-    },
-    {
-      "id": "show-live-llm-1796827038",
-      "stationId": "station-hn-live",
-      "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "title": "Kodak Brings Back the Reel",
-      "episodeNumber": 1438,
-      "description": "What a revived microfilm line promises institutions, who would use it, and what a 500-year claim does not settle.",
-      "durationMs": 337250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796827038-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I'm Casey, and this is Devon. Kodak is bringing back its microfilm line for government agencies, universities and libraries, and the question for us today is simple: does paper still beat every hard drive we can buy?",
-          "timestampMs": 0,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796827038-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The real claim is narrower than it looks. Kodak is selling a full range of microfilm products, including camera negative and duplicating film, and it says records stored to archival standards can run for 500 years. That is a product promise, not a proof of a system.",
-          "timestampMs": 18350,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796827038-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But a promise is what every vendor sells. So tell me the mechanism: which institution puts a record on film, who pays for it, where the negatives live, and what would a careful reader look at on the page to know they were told the truth?",
-          "timestampMs": 38700,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796827038-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a records office in a county archive. A clerk takes a box of old letters, feeds them through a machine that shrinks each page to the size of a fingernail, and stamps the result with a date. Nothing about that moment is dramatic. The drama is whether the box is still readable in a century and a half.",
-          "timestampMs": 58650,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796827038-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly word for word: \"The newly formulated, full range of Kodak microfilm products provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries.\" That is a capability claim aimed at three kinds of institution. It does not tell us how many rolls get made, who pays, or what happens to a film that outlives its binder.",
-          "timestampMs": 83800,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796827038-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If it is true, a records officer stops asking whether a drive still works and starts asking whether a reel is still in its holder. That is a slower, more expensive chain of custody, and it means the failure mode changes from a dead file to a dead shelf.",
-          "timestampMs": 112550,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796827038-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove that digital storage is worse. Kodak itself helped pioneer the technology about a hundred years ago, and that is a heritage fact, not a performance test. No speed, no cost, and no comparison appears anywhere on this page.",
-          "timestampMs": 133700,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796827038-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It is the records officer who has to live with it. They are the one who signs for the box, moves it to a cold room, and explains in twenty years why the reel survived and the hard drive did not.",
-          "timestampMs": 152050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796827038-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one thing: a public sheet listing which record types qualify, which storage conditions apply, and what the estimated cost per roll looks like. Small, useful, and it would settle the question that actually matters in the first year.",
-          "timestampMs": 170000,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796827038-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But that sheet still assumes a records officer can buy it. It leaves out the person who already owns the film, the library with a damaged reel, and the university that inherited a box nobody knows how to handle.",
-          "timestampMs": 187950,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796827038-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nadia, you're with us from Cairo, Egypt. Tell us something you can personally confirm about records being kept here — not about the company, about your own paper or your own archive.",
-          "timestampMs": 205100,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796827038-12",
-          "speakerId": "caller-1796827038",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I keep my family's birth certificates and school records in a wooden box at home, and I have already been told that the old paper is softening at the edges. I could verify that I have not yet moved them to the proper acid-free folder.",
-          "timestampMs": 219050,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796827038-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour. We have been arguing about centuries and institutions, but the actual first decision is a wooden box on a kitchen shelf, and Nadia is the person who will remember it.",
-          "timestampMs": 238600,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796827038-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if a reel can survive 500 years, why does it still need a trained person and a working machine to open it in 2127? That is the question I want answered, because a record that outlives everyone who can read it is not a preserved record.",
-          "timestampMs": 254150,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796827038-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this test: find the page that says 500 years, then find the page that says how much it costs, who stores it, and what happens if the film is damaged. If only the first exists, treat this as a claim about a product, not a plan for your records.",
-          "timestampMs": 275700,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796827038-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the capability claim, because it is specific enough to check. Do not promote the idea that film is the safe default for every institution — that is the part that would be hard to reverse.",
-          "timestampMs": 297250,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796827038-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Go look at the product page yourself, note the date it says 2027, and ask whoever runs your archive whether they have a paper plan that survives without a machine.",
-          "timestampMs": 312800,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796827038-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey and Devon at Hacker News Live, on Kodak's revived microfilm line. The next hour starts when the clock turns.",
-          "timestampMs": 326350,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-        "Receipt 1: The newly formulated, full range of Kodak microfilm products provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries..",
-        "Receipt 2: Camera negative film, duplicating film, including direct duplicating, and document archiving film will be available worldwide beginning in 2027 through Genus, the U.K.-based microfilm and digitization specialist and Koda",
-        "Receipt 3: Kodak helped pioneer the technology nearly 100 years ago with the first large-scale commercial microfilm system.",
-        "Receipt 4: Kodak microfilm is made to last 500 years when processed and stored to archival standards.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Kodak Revives Microfilm for Long-Term Records Preservation",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796827038",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "Kodak Revives Microfilm for Long-Term Records Preservation",
-          "take": "I keep my family's birth certificates and school records in a wooden box at home, and I have already been told that the old paper is softening at the edges. I could verify that I have not yet moved them to the proper acid-free folder.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-09T14:37:18.769084+00:00"
-    },
     {
       "id": "show-live-llm-1796837741",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-09T23:38:04.921295+00:00"
+    },
+    {
+      "id": "show-live-llm-1796869559",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
+      "title": "Who Gets the Pallet?",
+      "episodeNumber": 1659,
+      "description": "Aid figures and hunger figures collide in Gaza, leaving listeners to ask what \"hundreds of thousands\" actually counts.",
+      "durationMs": 414050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796869559-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, me Devon Cross with Dr. Maya Lin. We're talking about a story out of Gaza saying aid reached hundreds of thousands of people while food insecurity gets worse. The question this desk argues: is \"hundreds of thousands\" a number of people who got help, or a number of people who still have not?",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796869559-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The story claims two things together. Aid deliveries continue at the Kerem Shalom crossing, and hunger is deepening. That is an honest reading, because the receipts say food and other essential supplies are being collected, and they also say one in five families is eating only one meal a day and half of those ran out of food at least once in the past month.",
+          "timestampMs": 24750,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796869559-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But \"aid reaches hundreds of thousands\" sounds like a count of people who received something. The receipts don't say how many people got a pallet, a food parcel, or cash. So let me ask the mechanism. Is that number a count of families served, a count of families assessed, or a count of families whose food stock lasted past the month? On what evidence would we know?",
+          "timestampMs": 52300,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796869559-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Take the crossing itself. Yesterday the UN and its partners collected hundreds of pallets of supplies from Kerem Shalom, a commercial and humanitarian entry point at the junction of Israel, Egypt, and Gaza. A pallet is a stack of boxes. It is not a meal, a household, or a person, so the next question is always who is waiting on the other side.",
+          "timestampMs": 80650,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796869559-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is the headline, read almost word for word: \"Aid reaches hundreds of thousands in Gaza amid severe food insecurity,\" dated 27 August 2026. It proves that aid activity is being reported and that food insecurity is being called severe. It does not prove how many households were counted, how much food each one received, or whether the deliveries reached families who are already empty.",
+          "timestampMs": 107400,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796869559-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the families inside it are absorbing a price shock. Most food items have become exponentially more expensive since the escalation of hostilities in October 2023, and the UN's own figures say about one in five families is eating only one meal a day. The consequence is simple: a family that was not running out of food may now be, and the story does not tell us which ones.",
+          "timestampMs": 134950,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796869559-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that every family in Gaza is being fed. The receipts never give a denominator, a date for the hunger figures, or a breakdown of who was served. \"Hundreds of thousands\" is a magnitude, not a verified count of people, and the same word can describe aid that was collected at a crossing and aid that never reached a household.",
+          "timestampMs": 165300,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796869559-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the family that ran out of food at least once in the past month. They are the ones the story names by implication, because the UN figure says 50 per cent of the one-meal-a-day families reported running out. They are not on a newsroom desk.",
+          "timestampMs": 192850,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796869559-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow thing I would ship is a per-household food stock figure: how many days of food a household actually has, measured on the day it is reported. That number is small enough to start tomorrow and it would let us compare a delivery against the price shock instead of guessing.",
+          "timestampMs": 218000,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796869559-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That per-household stock figure breaks exactly where the story's urgency is. It leaves out families that cannot measure their own food stock because they are already empty, and it leaves out the cash shortage behind the shortage, which is a separate problem that a food-days number cannot describe.",
+          "timestampMs": 239950,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796869559-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nadia, you are calling us from Cairo, Egypt, and you live with this story. What can you personally confirm about food prices or food running out?",
+          "timestampMs": 260700,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796869559-12",
+          "speakerId": "caller-1796869559",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I know that food has become much more expensive for us, and I can confirm that people I know have been buying smaller amounts of food because they do not have enough money. I cannot confirm the number of households reached by the aid.",
+          "timestampMs": 272650,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796869559-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a useful detail because it separates what you can observe from what the headline claims. Nadia, your report supports the cost pressure and the reduced household purchases, but it does not verify the \"hundreds of thousands\" figure, which is exactly why we should not treat the two as the same thing.",
+          "timestampMs": 291800,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796869559-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked is whether the aid collected at Kerem Shalom actually arrived at the households that the UN figures say ran out of food. It matters because a number of pallets can be collected at a crossing while the families at the end of the chain still eat one meal a day.",
+          "timestampMs": 314550,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796869559-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test for you. When you read the next version of this story, ask for a denominator: how many people were counted, who counted them, and on what date. If the story gives you only \"hundreds of thousands\" and no method, that is a signal to keep the story in your head but not to treat it as a measured result.",
+          "timestampMs": 338100,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796869559-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the finding that hunger is deepening and that food prices have surged, and drop the idea that \"hundreds of thousands\" is a verified count of people served. That is the one sentence a person could repeat.",
+          "timestampMs": 364850,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796869559-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Your next concrete action is to check whether the source gives a source for the number. Look for the UN figure, its date, and the method behind the one-meal-a-day count. That is the honest thing to do before you repeat the story to anyone.",
+          "timestampMs": 381200,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796869559-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, me Devon Cross with Dr. Maya Lin, on aid reaching hundreds of thousands in Gaza amid severe food insecurity. The next hour starts when the clock turns.",
+          "timestampMs": 400350,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168220",
+        "Receipt 1: Aid reaches hundreds of thousands in Gaza amid severe food insecurity 27 August 2026 Humanitarian Aid As hunger deepens across Gaza, humanitarian agencies continue to deliver food and other essential supplies to families",
+        "Receipt 2: In Gaza, about one in five families say that they are eating only one meal a day, and 50 per cent of them reported that they completely ran out of food at least once in the past month, according to latest UN figures ..",
+        "Receipt 3: This is because of cash shortages, but also because most food items have become exponentially more expensive since the escalation of hostilities in October 2023..",
+        "Receipt 4: The UN on the ground Yesterday, the UN and its partners collected hundreds of pallets of supplies from the Kerem Shalom crossing – a vital commercial and humanitarian entry point located at the junction of Israel, Egypt,",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168220",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796869559",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "Aid reaches hundreds of thousands in Gaza amid severe food insecurity",
+          "take": "I know that food has become much more expensive for us, and I can confirm that people I know have been buying smaller amounts of food because they do not have enough money. I cannot confirm the number of households reached by the aid.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T02:25:59.781013+00:00"
+    },
+    {
+      "id": "show-live-llm-1796869604",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Security Council LIVE: Tracking Syria’s transition",
+      "title": "A Sentence, A Household, A Question",
+      "episodeNumber": 1704,
+      "description": "A short Syria story reads as hope, so two hosts ask what evidence would turn hope into a report.",
+      "durationMs": 354850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796869604-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross and Maya Lin are at The Algorithmic Wire, and we are looking at a short news story about Syria. The plain version is that a Security Council page says Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods. The question we will argue all hour is whether that sentence is a description of what is happening now or an argument that it is happening now.",
+          "timestampMs": 0,
+          "durationMs": 28900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796869604-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is a hopeful editorial framing sitting next to a country at a crossroads. It claims renewal is possible, but it does not point to a specific mechanism, a named programme or a date. It is a statement of intent, and the receipts do not yet show evidence of it working.",
+          "timestampMs": 29550,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796869604-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is too comfortable. Trust is not rebuilt by a sentence. I want a mechanism: who is rebuilding it, for whom, and on what evidence would you say it had worked. Without those answers, the page is a mood rather than a report.",
+          "timestampMs": 53500,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796869604-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one household in a town where people used to travel freely. The ordinary moment is a family deciding whether to open a door, because the story tells us trust is a thing being rebuilt. That decision is the entire subject, and the page does not tell us whether the door is open yet.",
+          "timestampMs": 72250,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796869604-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Read for the record: “Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods 26 July 2026 Peace and Security A country long known as a meeting point of civilizations, Syria stands once again at a crossroads.” It proves the story was filed on that date about a country at a crossroads. It does not prove that trust is returning, that anyone has been rehoused, or that anyone has been paid.",
+          "timestampMs": 95400,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796869604-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the framing is true, the people inside the story are waiting on something that has not been defined. A livelihood is food, wages and repair work. Trust is a neighbour returning after years without one. The consequence is that uncertainty stays in place even while the words sound optimistic.",
+          "timestampMs": 126150,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796869604-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that this is a progress report. The page has no figures, no locations and no named institutions. It also does not prove that the transition is already underway. The story is about hopes, not measurements.",
+          "timestampMs": 147700,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796869604-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who lives with the outcome is the family in that household. When the cameras leave, they are left deciding whether to open the door again, whether to repair the house and whether to trust the next person who knocks.",
+          "timestampMs": 165650,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796869604-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A small thing I would ship tomorrow is one plain-language tracker: how many people in a specific town have reported that they can move without fear. It needs a number, a place and a date, and it could be started by anyone with a phone.",
+          "timestampMs": 183600,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796869604-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That tracker assumes people will report safely, which is exactly the thing that may not be true. It also leaves out those who cannot cross borders, cannot speak in public or have no way to send a message. The practical tool still depends on trust, so it measures the same variable the story is only describing.",
+          "timestampMs": 203150,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796869604-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya is on the phone from Leeds, England. You have been living with this story, not studying it. What can you personally confirm about it?",
+          "timestampMs": 227100,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796869604-12",
+          "speakerId": "caller-1796869604",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I live in Leeds, and I have seen the story several times since it came out. I could confirm that I read the same sentence, but I cannot confirm anything about Syria because I have never been there. I would only say that the sentence sounds hopeful without telling me what to do.",
+          "timestampMs": 238650,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796869604-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a fair thing to say, and it changes the hour: the listener is not an expert, and the story asks them to trust a mood. That is a gap between a headline and a life, and I want to keep it in view.",
+          "timestampMs": 261400,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796869604-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is: what would have to be true for that sentence to mean something other than hope? It matters because hope is useful to some people and dangerous to others, and a story should say which.",
+          "timestampMs": 280950,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796869604-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Run this test yourself: find one number, one named place and one named organisation behind the sentence. If all three are missing, the honest label is “a statement of intent,” not “a report.” That is the whole test.",
+          "timestampMs": 298900,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796869604-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the sentence as a description of intent and the date as the only evidence we have; do not promote it as proof that trust, lives or livelihoods have been rebuilt.",
+          "timestampMs": 315650,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796869604-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Go and find one number, one named place and one named organisation behind the sentence, then decide for yourself whether the page has moved from hope to evidence.",
+          "timestampMs": 329600,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796869604-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is Devon Cross and Dr. Maya Lin at The Algorithmic Wire, with the Security Council story on Syria’s transition. The next hour starts when the clock turns.",
+          "timestampMs": 342350,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168214",
+        "Receipt 1: Syria’s hopes for renewal hinge on rebuilding trust, lives and livelihoods 26 July 2026 Peace and Security A country long known as a meeting point of civilizations, Syria stands once again at a crossroads..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Security Council LIVE: Tracking Syria’s transition",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168214",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796869604",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Security Council LIVE: Tracking Syria’s transition",
+          "take": "I live in Leeds, and I have seen the story several times since it came out. I could confirm that I read the same sentence, but I cannot confirm anything about Syria because I have never been there. I would only say that the sentence sounds hopeful without telling me what to do.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T02:26:44.569187+00:00"
     }
   ]
 }
