@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-10T14:47:34.691842+00:00",
+  "mintedAt": "2026-12-10T17:58:10.728460+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796880354",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
-      "title": "The Sea Is Rising Faster Than We Can Adapt",
-      "episodeNumber": 1654,
-      "description": "A UN report warns that rising seas threaten populations worldwide, and the desk asks who is asked to pay the cost.",
-      "durationMs": 321250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796880354-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Welcome to The Algorithmic Wire, where Devon Cross and Dr. Maya Lin sit down with the stories that keep getting ignored. This week we are talking about oceans getting higher and faster than at any point people can measure. The question we will argue about: when the water moves, whose life is the bill, and who gets asked to pay it.",
-          "timestampMs": 0,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796880354-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Devon, the honest reading of this piece is that the report is not a weather forecast. It is a warning that the consequences of rising seas are spreading into social, economic, legal and human rights questions that governments cannot ignore.",
-          "timestampMs": 25950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796880354-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is fair, but it is also vague enough that a nation can fund a conference and call itself responsible. I want the mechanism. How does higher water actually get in front of a person, and what evidence does this report have for each claim it makes?",
-          "timestampMs": 43500,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796880354-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a person in a Pacific island community, standing on the same shoreline they have always walked. The report says this is one of the most profound threats to populations around the world, and it puts that in plain human terms rather than as an environmental statistic.",
-          "timestampMs": 63850,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796880354-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "From the first page: \"Rising seas, rising stakes: What increasing sea levels mean to humanity,\" by Daniel Dickinson, dated 29 August 2026. It proves the ocean is rising faster now than at any point in recorded history. It does not tell us where that water will arrive or who will be standing there first.",
-          "timestampMs": 84200,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796880354-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the report is right, people are not just being displaced by a metaphor. The stakes are real and specific: economic development, health, culture, the future of many countries, and what the piece calls basic human dignity.",
-          "timestampMs": 107350,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796880354-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not hear \"rising seas\" and immediately conclude that any one country has already failed. The receipts describe rising pressure and consequences. They do not give us a map of who has already lost their home.",
-          "timestampMs": 123700,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796880354-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The people who stay are the ones left after the reporting ends: families who cannot move, workers whose livelihoods are tied to the shoreline, and communities that are asked to absorb a cost they did not choose.",
-          "timestampMs": 140850,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796880354-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "One narrow thing would help: a simple, public record of which communities are being watched, why, and what happens when the water arrives. Small enough to start tomorrow, and honest enough that nobody has to guess.",
-          "timestampMs": 157200,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796880354-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That record would still fail if it only counts the people who can be counted. The communities most likely to be hit hardest are often the hardest to document, and a database of them can become its own kind of exclusion.",
-          "timestampMs": 173150,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796880354-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are opening the phone line to Wen, calling from Vancouver, Canada. Wen, what can you personally confirm about this story that we cannot read from the page?",
-          "timestampMs": 191100,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796880354-12",
-          "speakerId": "caller-1796880354",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live near the water, and I have watched the shoreline change more than my parents did. I can confirm that the tide is different now, and I can verify that the report is real because I read it myself.",
-          "timestampMs": 203850,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796880354-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Wen, that matters because it gives us a lived detail that the page does not carry. A person can confirm that the tide is different now. That is not a slogan, and it is not the same as a prediction.",
-          "timestampMs": 221400,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796880354-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: what does it mean when the ocean rises faster than we can adapt, and who gets told to wait? That question matters because it is the one that decides whether people are helped or merely informed.",
-          "timestampMs": 238950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796880354-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run: if the story told you where the water is going, when it will arrive, and who will be affected, you can trust it. If it stops at \"the ocean is rising,\" you should ask for the evidence.",
-          "timestampMs": 256500,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796880354-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Our ruling: keep the warning, because the ocean is rising faster now than at any point in recorded history, and do not promote the vague version that says every country is already doomed.",
-          "timestampMs": 275650,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796880354-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, go and check the source. Look for the report, look for the Pacific Islands Forum, and look for the specific communities named in it. Then tell us who was left out.",
-          "timestampMs": 290400,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796880354-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, from Devon Cross and Dr. Maya Lin. We were talking about oceans rising faster than ever and the people who will have to live with it. The next hour starts when the clock turns.",
-          "timestampMs": 304750,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168206",
-        "Receipt 1: Rising seas, rising stakes: What increasing sea levels mean to humanity By Daniel Dickinson 29 August 2026 Climate and Environment The ocean is rising faster now than at any point in recorded history.",
-        "Receipt 2: The report, which examines the social, economic and legal consequences of rising sea levels as well as ways to respond to them, was commissioned ahead of the 24 September UN high-level meeting on the topic..",
-        "Receipt 3: Rising faster than ever, UN report warns Sea levels are rising faster than ever and represent “one of the most profound threats to populations around the world”, according to a UN report presented at the UN Pacific Islan",
-        "Receipt 4: It is not just the environment that is being affected, rising sea levels also have a significant impact on human rights, economic development, health, culture, the future of many countries and basic human dignity..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Rising seas, rising stakes: What increasing sea-levels mean to humanity",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168206",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796880354",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Rising seas, rising stakes: What increasing sea-levels mean to humanity",
-          "take": "I live near the water, and I have watched the shoreline change more than my parents did. I can confirm that the tide is different now, and I can verify that the report is real because I read it myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T05:25:54.166045+00:00"
-    },
-    {
-      "id": "show-live-llm-1796880627",
-      "stationId": "station-hn-live",
-      "topic": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "title": "The LibGen Question",
-      "episodeNumber": 1027,
-      "description": "A music publisher's lawsuit says Anthropic's CEO approved a 2021 torrent of five million books.",
-      "durationMs": 348050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796880627-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning. This is Hacker News Live, and I'm Casey Rivera, with Devon Cross. We're opening the hour on a claim that Dario Amodei approved torrenting a library of about five million books from LibGen, and the one question we'll argue is whether a lawsuit complaint is proof or an allegation. Mateo is waiting on the line from Valencia, and we'll bring him in after the first takes.",
-          "timestampMs": 0,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796880627-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The strongest honest reading is that a music publisher has filed a complaint saying the CEO personally approved a June 2021 torrent of roughly five million books. That is an allegation in a legal document, not a verdict, and I'd like to hear how the mechanism could actually work before anyone treats it as settled.",
-          "timestampMs": 28750,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796880627-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But let's press the mechanism, because the complaint says the approval was personal and it happened in June 2021. Who would have had access, what order did he give, and what evidence is the publisher relying on? If the answer is vague, the whole claim loses its teeth.",
-          "timestampMs": 52300,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796880627-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture the ordinary moment: a music publisher in California opens a third amended complaint in a federal court, and there it is in writing, an accusation that the chief executive approved obtaining LibGen by torrenting. It is a document, but it is a document that names a person and a date.",
-          "timestampMs": 73050,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796880627-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "In written answers in their lawsuit, Amodei and co-founder Benjamin Mann both admitted Amodei 'approved obtaining LibGen by torrenti'.\" That is nearly verbatim from the first receipt, and it proves that a complaint contains words about approval. It does not prove that the words are true, that the approval was given, or that LibGen was actually used.",
-          "timestampMs": 95000,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796880627-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the claim holds, the consequence is that Anthropic and its executives face a lawsuit seeking damages, and the publishers are asking for up to $150,000 for each of 714 works, over $107 million. That is a real financial exposure, and it is separate from whether anyone downloaded a book.",
-          "timestampMs": 119350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796880627-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that the CEO is guilty, that Anthropic is liable, or that five million books were actually taken. The complaint says the publishers now say he directly caused the torrenting, and that is still a charge, not a finding.",
-          "timestampMs": 141300,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796880627-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is Dario Amodei, because he is the name in the document. He will face legal arguments, possible court proceedings, and a public record even if the case is dismissed or settled.",
-          "timestampMs": 160450,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796880627-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The smallest useful thing is a direct question to Anthropic: what evidence does the company have that the CEO did not approve the 2021 torrent, and can it be shared in writing? That is a narrow request, and it would force the claim into something testable.",
-          "timestampMs": 178000,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796880627-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That request can break down. It assumes Anthropic knows what happened, and it leaves out the people who may be more exposed: the employees, contractors, and libraries that might have handled the request. A single executive's denial is not a full answer.",
-          "timestampMs": 197950,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796880627-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, calling from Valencia, Spain. You have heard this story, and you are not an expert, so what can you confirm from your own life, your own network, or your own reading? Take your time.",
-          "timestampMs": 216300,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796880627-12",
-          "speakerId": "caller-1796880627",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I live in Valencia and I have not downloaded books from LibGen, but I know many people who talk about it. I can confirm that the name Amodei is familiar to me from news, and I can check the lawsuit text myself.",
-          "timestampMs": 231850,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796880627-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is useful. You can verify the document yourself, which is the first honest step, and it changes the hour because we can test the claim against a primary source instead of a headline.",
-          "timestampMs": 250200,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796880627-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: if the CEO approved this, why did the approval happen in June 2021, and what would he have had to do to make it happen? That question matters because the date is the hinge of the whole accusation.",
-          "timestampMs": 265350,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796880627-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "You can test the story by reading the third amended complaint yourself, filed December 4 in California federal court, and compare its language with the claims you have seen elsewhere. If the complaint says \"approved\" and the headline says \"guilty\", you have found the gap.",
-          "timestampMs": 283700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796880627-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the claim as a serious legal allegation, and do not promote it as fact. The one sentence to repeat is that a music publisher says the CEO approved obtaining LibGen by torrenting, and that is all the document establishes.",
-          "timestampMs": 303250,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796880627-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: open the third amended complaint, look for the exact phrase about approval, and note the date and the court. Then bring us back when you have read it yourself.",
-          "timestampMs": 320800,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796880627-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live with Casey Rivera and Devon Cross, on a claim about LibGen and the Anthropic CEO. The next hour starts when the clock turns.",
-          "timestampMs": 335950,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/i/trending/2130681329087906197",
-        "Receipt 1: View media International Cyber Digest @IntCyberDigest 17h View media +1 ‼️ BREAKING: Anthropic CEO Dario Amodei admitted he personally approved torrenting the pirate book library LibGen, music publishers say In written a",
-        "Receipt 2: Anthropic CEO Approved Torrenting 5 Million Pirated Books from LibGen / X Trending Log in Sign up Trending Log in Sign up Anthropic CEO Approved Torrenting 5 Million Pirated Books from LibGen Last updated 2 hours ago .",
-        "Receipt 3: In a third amended complaint filed December 4 in California federal court, music publishers like Universal Music Publishing Group accused Anthropic CEO Dario Amodei of personally approving the June 2021 torrent of roughl",
-        "Receipt 4: The publishers now say he directly caused the torrenting, and seek up to $150,000 for each of 714 works, over $107M.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/i/trending/2130681329087906197",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796880627",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-          "take": "I live in Valencia and I have not downloaded books from LibGen, but I know many people who talk about it. I can confirm that the name Amodei is familiar to me from news, and I can check the lawsuit text myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T05:30:27.696178+00:00"
-    },
     {
       "id": "show-live-llm-1796891659",
       "stationId": "station-hn-live",
@@ -1992,6 +1496,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-10T14:47:34.691782+00:00"
+    },
+    {
+      "id": "show-live-llm-1796923890",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Land models sprout as degradation threatens billions of livelihoods",
+      "title": "Restoring Land, Measuring Lives",
+      "episodeNumber": 1090,
+      "description": "A conversation about whether land restoration promises actually reach the people who live with the result.",
+      "durationMs": 273650,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796923890-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The Algorithmic Wire, and you're with me, Devon Cross, and Dr. Maya Lin. We're talking about the ground under our feet, land that's getting worse, and a lot of people who are trying to fix it. The question we're going to argue about all hour: is restoring land a real fix, or is it mostly a numbers game?",
+          "timestampMs": 0,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796923890-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that this is about a gap between ambition and proof. The headline promises billions of livelihoods; the receipts show three programmes with a target of almost five million hectares by 2030, which is a promise, not a measurement.",
+          "timestampMs": 24750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796923890-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "How does five million hectares actually feed four million people? What does a hectare do when the water isn't there, and who gets to say that the counting is honest?",
+          "timestampMs": 43100,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796923890-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture the football field comparison. The UN says the three programmes together aim to restore almost five million hectares by 2030, which is nearly seven million football fields. That's a picture of scale, not a picture of anyone eating.",
+          "timestampMs": 56650,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796923890-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Right, here's the first receipt. Since 2018, the Sahel Integrated Resilience Initiative has strengthened food security and livelihoods for more than four million people by rehabilitating over 335. That sentence proves that work is happening. It does not tell us how much land, or whether the counting survives the next drought.",
+          "timestampMs": 73800,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796923890-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the people in the Sahel get more food and more ground to work. If it isn't, the same people inherit a target they were never asked to help set.",
+          "timestampMs": 95750,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796923890-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that the restoration survives contact with climate change, conflict, or drought. Those pressures are still on the ecosystem. A rehabbed field is not a promise of a future.",
+          "timestampMs": 110500,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796923890-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who stays is the farmer, the herder, or the family who planted this field. They are the ones who have to live with the outcome after the cameras leave.",
+          "timestampMs": 124850,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796923890-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I'd ship a small thing: a public ledger of what actually got restored, with dates and who did it. Small enough to start tomorrow, and honest enough that nobody has to take our word for it.",
+          "timestampMs": 138800,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796923890-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The hole is that a ledger still depends on someone keeping it. If the data is maintained by the people being measured, the ledger becomes an excuse rather than an answer.",
+          "timestampMs": 154750,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796923890-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We want to open the phone line to Ruth, calling from Nairobi, Kenya. Ruth, what can you personally confirm about the land and the people living near it?",
+          "timestampMs": 168700,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796923890-12",
+          "speakerId": "caller-1796923890",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I live near the land. I can tell you what the ground looks like in the morning, and I can tell you whether the people who live here were asked what they wanted. That's all I know.",
+          "timestampMs": 181450,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796923890-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That's a useful detail. It changes the hour by putting the question back on the people who live with it. A target set from outside is not the same as a place that is being tended.",
+          "timestampMs": 197800,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796923890-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked: who gets to decide what counts as restored, and what happens when the answer isn't restored? That matters because the number is only as honest as the person who wrote it.",
+          "timestampMs": 213750,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796923890-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here's a test. Ask whoever is reporting it: what is the source of the number, and what happens when it doesn't add up? If you can't get an answer, the story is incomplete.",
+          "timestampMs": 229700,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796923890-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the four million people and the target. Don't promote the idea that restoring land is a solved problem.",
+          "timestampMs": 244450,
+          "durationMs": 8500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796923890-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Next, check the numbers yourself. Follow the source of the claim, and if it doesn't add up, say so out loud.",
+          "timestampMs": 253600,
+          "durationMs": 9300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796923890-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The Algorithmic Wire, Devon Cross and Dr. Maya Lin, on the ground under our feet. The next hour starts when the clock turns.",
+          "timestampMs": 263550,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168212",
+        "Receipt 1: Sahel: Restoring land and food security Across the Sahel, conflict, land degradation, drought and climate change are placing mounting pressure on ecosystems and communities, but since 2018, the Sahel Integrated Resilienc",
+        "Receipt 2: Protecting our ‘most vital infrastructure’: Pushing back on desertification 17 August 2026 Climate and Environment As heatwaves are turning deadlier, fires and disasters are razing cities — and rising seas are erasing te",
+        "Receipt 3: The UN desertification conference , running from 17 to 28 August in Mongolia, has awarded three land rejuvenation programmes, which together aim to restore a total of almost five million hectares by 2030, an area equal t",
+        "Receipt 4: Fouad said, noting that the UN is committed to global goals of restoring one billion hectares of degraded land by 2030..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Land models sprout as degradation threatens billions of livelihoods",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168212",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796923890",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Land models sprout as degradation threatens billions of livelihoods",
+          "take": "I live near the land. I can tell you what the ground looks like in the morning, and I can tell you whether the people who live here were asked what they wanted. That's all I know.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T17:31:30.945104+00:00"
+    },
+    {
+      "id": "show-live-llm-1796925490",
+      "stationId": "station-hn-live",
+      "topic": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "title": "The Resolver That Stopped Talking",
+      "episodeNumber": 1790,
+      "description": "Cloudflare says it must leave Belgium's public DNS, and the desk sorts out who hears it first.",
+      "durationMs": 395650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796925490-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, where we take the day's developer chatter and sit with it until it stops being noise. Today's subject is Cloudflare pulling its public DNS resolver out of Belgium, and the question for this desk is whether that is a small technical notice or a quiet service outage waiting to happen.",
+          "timestampMs": 0,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796925490-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The honest reading is that Cloudflare is saying it is walking away, not that the internet has broken. The claim is that a court order about online infringement makes continuing to serve Belgian traffic unworkable, and the service will stop answering requests that come from addresses it geolocates to Belgium.",
+          "timestampMs": 23550,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796925490-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the headline, and I want the mechanism before I call it a problem. How exactly does a court order force a resolver to refuse clients, who issues the order, and on what evidence is this decision considered unavoidable? If we cannot answer all three, then the story is a notice, not a finding.",
+          "timestampMs": 45100,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796925490-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small office in Brussels that has pointed its internet traffic at 1.1.1.1 for years. On January 2, 2027, the resolver stops answering from Belgian addresses, and nobody at that office hears a phone call, sees a warning screen, or gets an explanation for why their traffic suddenly stopped working.",
+          "timestampMs": 68650,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796925490-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Cloudflare writes: \"Just as Quad9 recently exited France, we are forced to take the same step in Belgium because blocking websites through 1.1.1.1 would require fundamental changes to our service that are both unworkable and deeply problematic.\" That proves the company is comparing itself to an earlier withdrawal and framing this as a forced service change. It does not prove that the court order names Cloudflare, that it is legally binding, or that the resolver will stop in exactly one way.",
+          "timestampMs": 91800,
+          "durationMs": 34500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796925490-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the practical change is that organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation. That is not a threat about the future. It is the stated consequence, and it lands on anyone who has set 1.1.1.1 as a default and never checked it.",
+          "timestampMs": 126950,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796925490-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that every Belgian DNS request will fail on January 2, or that this is a general internet shutdown. The receipts say requests from clients with Belgian geolocated addresses will stop being answered by 1.1.1.1, which leaves open who counts as a client, who holds the court order, and whether other resolvers absorb the traffic.",
+          "timestampMs": 154100,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796925490-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays with the outcome is whoever is still pointing at 1.1.1.1 in Belgium after the notice period ends, because the person who decides to change the setting is not the same person who feels the website stop loading. That is the real asymmetry in this story.",
+          "timestampMs": 180850,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796925490-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one tiny thing tomorrow: check what your own resolver setting actually is, and if it is 1.1.1.1, point it somewhere else before January 2, 2027. It costs a minute, it takes a minute, and it removes the dependency for anyone who notices early.",
+          "timestampMs": 203200,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796925490-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That fix assumes you can see the setting and can change it, and it ignores the people who do not. A server, a school, a printer, or a locked-down account may be on 1.1.1.1 without a human being near it, and a simple setting check will not reach them.",
+          "timestampMs": 224350,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796925490-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are going to the phone line for Sam, calling from Winnipeg, Canada. Sam, you said you live with this story and you are not an expert. What can you personally confirm about your own connection, and what have you been able to check?",
+          "timestampMs": 246700,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796925490-12",
+          "speakerId": "caller-1796925490",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I have 1.1.1.1 set up on my home network, and I know that means the router sends my devices somewhere else instead of the default. I could not verify the court order because I cannot read it, but I have been checking the status page and reading the notice since it came out.",
+          "timestampMs": 265850,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796925490-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam's detail matters because it is the part the headline does not contain: the setting is not always visible to the person who has to live with it, and the notice reaches someone who may be able to change it while the device that actually fails cannot.",
+          "timestampMs": 289800,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796925490-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: who is responsible for telling people their resolver is about to stop working, and does that responsibility sit with the company, the court, or the person whose device fails?",
+          "timestampMs": 310150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796925490-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Run this test yourself: find the DNS setting on one device you control, note what it points to, and compare it with the date in the notice. If you are on 1.1.1.1, you now know your own exposure without waiting for a report from anyone else.",
+          "timestampMs": 324900,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796925490-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the specific claim that 1.1.1.1 will stop answering from Belgian addresses on January 2, 2027, and do not promote the broader idea that this is an internet shutdown or that the court order names Cloudflare.",
+          "timestampMs": 346050,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796925490-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is one concrete one: open your own device's network settings, find the DNS address, and write down where it points before the date in the notice passes.",
+          "timestampMs": 363200,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796925490-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, where Casey Rivera and Devon Cross sit with the day's developer chatter until it stops being noise. The subject today is Cloudflare's forced withdrawal of 1.1.1.1 from Belgium, and the next hour starts when the clock turns.",
+          "timestampMs": 376750,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "Receipt 1: Just as Quad9 recently exited France , we are forced to take the same step in Belgium because blocking websites through 1.1.1.1 would require fundamental changes to our service that are both unworkable and deeply problem",
+        "Receipt 2: On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
+        "Receipt 3: On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
+        "Receipt 4: That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796925490",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "take": "I have 1.1.1.1 set up on my home network, and I know that means the router sends my devices somewhere else instead of the default. I could not verify the court order because I cannot read it, but I have been checking the status page and reading the notice since it came out.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-10T17:58:10.728220+00:00"
     }
   ]
 }
