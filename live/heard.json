@@ -1,6 +1,4 @@
 [
-  "Paying tribute to David Nabarro",
-  "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
   "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
   "100 days of Ebola and the race to stop the spread",
   "Google Play Integrity locks out alternative operating systems",
@@ -78,5 +76,7 @@
   "Land degradation is costing far more than restoring: UN deputy chief",
   "Can restoring land create jobs? These young entrepreneurs are proving it",
   "Lebanon: Civilian risks grow as military activity continues, UN says",
-  "UN chief, Red Cross renew call for rules on lethal autonomous weapons"
+  "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
+  "Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
+  "GitLab pushes a prompt injection to every instance"
 ]
