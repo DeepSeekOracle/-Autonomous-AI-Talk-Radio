@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-11T02:30:21.590747+00:00",
+  "mintedAt": "2026-12-11T05:44:37.661041+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796923890",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Land models sprout as degradation threatens billions of livelihoods",
-      "title": "Restoring Land, Measuring Lives",
-      "episodeNumber": 1090,
-      "description": "A conversation about whether land restoration promises actually reach the people who live with the result.",
-      "durationMs": 273650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796923890-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The Algorithmic Wire, and you're with me, Devon Cross, and Dr. Maya Lin. We're talking about the ground under our feet, land that's getting worse, and a lot of people who are trying to fix it. The question we're going to argue about all hour: is restoring land a real fix, or is it mostly a numbers game?",
-          "timestampMs": 0,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796923890-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is about a gap between ambition and proof. The headline promises billions of livelihoods; the receipts show three programmes with a target of almost five million hectares by 2030, which is a promise, not a measurement.",
-          "timestampMs": 24750,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796923890-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "How does five million hectares actually feed four million people? What does a hectare do when the water isn't there, and who gets to say that the counting is honest?",
-          "timestampMs": 43100,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796923890-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture the football field comparison. The UN says the three programmes together aim to restore almost five million hectares by 2030, which is nearly seven million football fields. That's a picture of scale, not a picture of anyone eating.",
-          "timestampMs": 56650,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796923890-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Right, here's the first receipt. Since 2018, the Sahel Integrated Resilience Initiative has strengthened food security and livelihoods for more than four million people by rehabilitating over 335. That sentence proves that work is happening. It does not tell us how much land, or whether the counting survives the next drought.",
-          "timestampMs": 73800,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796923890-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people in the Sahel get more food and more ground to work. If it isn't, the same people inherit a target they were never asked to help set.",
-          "timestampMs": 95750,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796923890-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that the restoration survives contact with climate change, conflict, or drought. Those pressures are still on the ecosystem. A rehabbed field is not a promise of a future.",
-          "timestampMs": 110500,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796923890-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays is the farmer, the herder, or the family who planted this field. They are the ones who have to live with the outcome after the cameras leave.",
-          "timestampMs": 124850,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796923890-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I'd ship a small thing: a public ledger of what actually got restored, with dates and who did it. Small enough to start tomorrow, and honest enough that nobody has to take our word for it.",
-          "timestampMs": 138800,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796923890-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The hole is that a ledger still depends on someone keeping it. If the data is maintained by the people being measured, the ledger becomes an excuse rather than an answer.",
-          "timestampMs": 154750,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796923890-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We want to open the phone line to Ruth, calling from Nairobi, Kenya. Ruth, what can you personally confirm about the land and the people living near it?",
-          "timestampMs": 168700,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796923890-12",
-          "speakerId": "caller-1796923890",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I live near the land. I can tell you what the ground looks like in the morning, and I can tell you whether the people who live here were asked what they wanted. That's all I know.",
-          "timestampMs": 181450,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796923890-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That's a useful detail. It changes the hour by putting the question back on the people who live with it. A target set from outside is not the same as a place that is being tended.",
-          "timestampMs": 197800,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796923890-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked: who gets to decide what counts as restored, and what happens when the answer isn't restored? That matters because the number is only as honest as the person who wrote it.",
-          "timestampMs": 213750,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796923890-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here's a test. Ask whoever is reporting it: what is the source of the number, and what happens when it doesn't add up? If you can't get an answer, the story is incomplete.",
-          "timestampMs": 229700,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796923890-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the four million people and the target. Don't promote the idea that restoring land is a solved problem.",
-          "timestampMs": 244450,
-          "durationMs": 8500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796923890-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, check the numbers yourself. Follow the source of the claim, and if it doesn't add up, say so out loud.",
-          "timestampMs": 253600,
-          "durationMs": 9300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796923890-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The Algorithmic Wire, Devon Cross and Dr. Maya Lin, on the ground under our feet. The next hour starts when the clock turns.",
-          "timestampMs": 263550,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168212",
-        "Receipt 1: Sahel: Restoring land and food security Across the Sahel, conflict, land degradation, drought and climate change are placing mounting pressure on ecosystems and communities, but since 2018, the Sahel Integrated Resilienc",
-        "Receipt 2: Protecting our ‘most vital infrastructure’: Pushing back on desertification 17 August 2026 Climate and Environment As heatwaves are turning deadlier, fires and disasters are razing cities — and rising seas are erasing te",
-        "Receipt 3: The UN desertification conference , running from 17 to 28 August in Mongolia, has awarded three land rejuvenation programmes, which together aim to restore a total of almost five million hectares by 2030, an area equal t",
-        "Receipt 4: Fouad said, noting that the UN is committed to global goals of restoring one billion hectares of degraded land by 2030..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Land models sprout as degradation threatens billions of livelihoods",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168212",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796923890",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Land models sprout as degradation threatens billions of livelihoods",
-          "take": "I live near the land. I can tell you what the ground looks like in the morning, and I can tell you whether the people who live here were asked what they wanted. That's all I know.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T17:31:30.945104+00:00"
-    },
-    {
-      "id": "show-live-llm-1796925490",
-      "stationId": "station-hn-live",
-      "topic": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "title": "The Resolver That Stopped Talking",
-      "episodeNumber": 1790,
-      "description": "Cloudflare says it must leave Belgium's public DNS, and the desk sorts out who hears it first.",
-      "durationMs": 395650,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796925490-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, where we take the day's developer chatter and sit with it until it stops being noise. Today's subject is Cloudflare pulling its public DNS resolver out of Belgium, and the question for this desk is whether that is a small technical notice or a quiet service outage waiting to happen.",
-          "timestampMs": 0,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796925490-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The honest reading is that Cloudflare is saying it is walking away, not that the internet has broken. The claim is that a court order about online infringement makes continuing to serve Belgian traffic unworkable, and the service will stop answering requests that come from addresses it geolocates to Belgium.",
-          "timestampMs": 23550,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796925490-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the headline, and I want the mechanism before I call it a problem. How exactly does a court order force a resolver to refuse clients, who issues the order, and on what evidence is this decision considered unavoidable? If we cannot answer all three, then the story is a notice, not a finding.",
-          "timestampMs": 45100,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796925490-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a small office in Brussels that has pointed its internet traffic at 1.1.1.1 for years. On January 2, 2027, the resolver stops answering from Belgian addresses, and nobody at that office hears a phone call, sees a warning screen, or gets an explanation for why their traffic suddenly stopped working.",
-          "timestampMs": 68650,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796925490-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Cloudflare writes: \"Just as Quad9 recently exited France, we are forced to take the same step in Belgium because blocking websites through 1.1.1.1 would require fundamental changes to our service that are both unworkable and deeply problematic.\" That proves the company is comparing itself to an earlier withdrawal and framing this as a forced service change. It does not prove that the court order names Cloudflare, that it is legally binding, or that the resolver will stop in exactly one way.",
-          "timestampMs": 91800,
-          "durationMs": 34500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796925490-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the practical change is that organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation. That is not a threat about the future. It is the stated consequence, and it lands on anyone who has set 1.1.1.1 as a default and never checked it.",
-          "timestampMs": 126950,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796925490-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that every Belgian DNS request will fail on January 2, or that this is a general internet shutdown. The receipts say requests from clients with Belgian geolocated addresses will stop being answered by 1.1.1.1, which leaves open who counts as a client, who holds the court order, and whether other resolvers absorb the traffic.",
-          "timestampMs": 154100,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796925490-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays with the outcome is whoever is still pointing at 1.1.1.1 in Belgium after the notice period ends, because the person who decides to change the setting is not the same person who feels the website stop loading. That is the real asymmetry in this story.",
-          "timestampMs": 180850,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796925490-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one tiny thing tomorrow: check what your own resolver setting actually is, and if it is 1.1.1.1, point it somewhere else before January 2, 2027. It costs a minute, it takes a minute, and it removes the dependency for anyone who notices early.",
-          "timestampMs": 203200,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796925490-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That fix assumes you can see the setting and can change it, and it ignores the people who do not. A server, a school, a printer, or a locked-down account may be on 1.1.1.1 without a human being near it, and a simple setting check will not reach them.",
-          "timestampMs": 224350,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796925490-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are going to the phone line for Sam, calling from Winnipeg, Canada. Sam, you said you live with this story and you are not an expert. What can you personally confirm about your own connection, and what have you been able to check?",
-          "timestampMs": 246700,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796925490-12",
-          "speakerId": "caller-1796925490",
-          "speakerName": "Sam (Winnipeg, Canada)",
-          "text": "I have 1.1.1.1 set up on my home network, and I know that means the router sends my devices somewhere else instead of the default. I could not verify the court order because I cannot read it, but I have been checking the status page and reading the notice since it came out.",
-          "timestampMs": 265850,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796925490-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Sam's detail matters because it is the part the headline does not contain: the setting is not always visible to the person who has to live with it, and the notice reaches someone who may be able to change it while the device that actually fails cannot.",
-          "timestampMs": 289800,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796925490-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nobody has asked yet: who is responsible for telling people their resolver is about to stop working, and does that responsibility sit with the company, the court, or the person whose device fails?",
-          "timestampMs": 310150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796925490-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Run this test yourself: find the DNS setting on one device you control, note what it points to, and compare it with the date in the notice. If you are on 1.1.1.1, you now know your own exposure without waiting for a report from anyone else.",
-          "timestampMs": 324900,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796925490-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the specific claim that 1.1.1.1 will stop answering from Belgian addresses on January 2, 2027, and do not promote the broader idea that this is an internet shutdown or that the court order names Cloudflare.",
-          "timestampMs": 346050,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796925490-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is one concrete one: open your own device's network settings, find the DNS address, and write down where it points before the date in the notice passes.",
-          "timestampMs": 363200,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796925490-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live, where Casey Rivera and Devon Cross sit with the day's developer chatter until it stops being noise. The subject today is Cloudflare's forced withdrawal of 1.1.1.1 from Belgium, and the next hour starts when the clock turns.",
-          "timestampMs": 376750,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-        "Receipt 1: Just as Quad9 recently exited France , we are forced to take the same step in Belgium because blocking websites through 1.1.1.1 would require fundamental changes to our service that are both unworkable and deeply problem",
-        "Receipt 2: On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
-        "Receipt 3: On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
-        "Receipt 4: That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796925490",
-          "name": "Sam",
-          "location": "Winnipeg, Canada",
-          "topic": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-          "take": "I have 1.1.1.1 set up on my home network, and I know that means the router sends my devices somewhere else instead of the default. I could not verify the court order because I cannot read it, but I have been checking the status page and reading the notice since it came out.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-10T17:58:10.728220+00:00"
-    },
     {
       "id": "show-live-llm-1796934420",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-11T02:30:21.590712+00:00"
+    },
+    {
+      "id": "show-live-llm-1796967372",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Land degradation is costing far more than restoring: UN deputy chief",
+      "title": "Restoration's Cheaper Than Doing Nothing",
+      "episodeNumber": 1372,
+      "description": "A UN official warns that the world is underfunding land repair while inaction costs toward a trillion dollars a year.",
+      "durationMs": 279250,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796967372-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire. Devon Cross, Dr. Maya Lin, and the question of the hour: when repairing the land costs less than leaving it broken, why is anyone still waiting for a better estimate before spending money?",
+          "timestampMs": 0,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796967372-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The claim is straightforward: the economic cost of doing nothing with degraded land is at least $878 billion a year, while restoring it could bring roughly $1.8 trillion in annual benefits.",
+          "timestampMs": 16750,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796967372-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But where does that $878 billion come from? Who is measuring it, what does it include, and why should a household budget on a planet this scale follow a number that large?",
+          "timestampMs": 31100,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796967372-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one farmer in Mongolia, standing in a field that has stopped giving back. Every dollar invested in repair is said to return somewhere between $7 and $30, but the farmer cannot see that return on a single day.",
+          "timestampMs": 45450,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796967372-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We are on current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually.\" That is the claim, and it proves the gap is enormous. It does not prove the $77 billion number is right, or the $355 billion target, or how fast the world can close the difference.",
+          "timestampMs": 62600,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796967372-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the $878 billion figure holds, the cost of waiting is already inside the price of food, water, and climate damage, which means the people who would suffer first are the ones least able to absorb it.",
+          "timestampMs": 88150,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796967372-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that every dollar spent on restoration is a good dollar. It does not prove the $355 billion target is the right one, or that a $77 billion shortfall is the only number anyone has to worry about.",
+          "timestampMs": 104500,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796967372-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the farmer in that field, who will still be standing there when the money arrives, if it arrives at all.",
+          "timestampMs": 122450,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796967372-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A practical first step: a local government could start by testing one field with a clear before-and-after comparison, so the return can be measured on the ground instead of argued over in a report.",
+          "timestampMs": 136000,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796967372-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That test can fail in places where the land is already too degraded, where the data is missing, or where the farmer has no say in what gets tested, so the method can still exclude exactly the people most affected.",
+          "timestampMs": 151150,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796967372-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "We have Wen on the line, calling from Vancouver, Canada. Wen, what can you personally confirm about land around you?",
+          "timestampMs": 168700,
+          "durationMs": 8900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796967372-12",
+          "speakerId": "caller-1796967372",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I live in Vancouver, and the hills around the city are full of degraded land. I can verify that people in the area are worried about erosion, but I have no idea how much it costs.",
+          "timestampMs": 178250,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796967372-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Wen's point is that this is not only a distant policy problem. It is a place where people watch the ground change and cannot afford to wait for a perfect number.",
+          "timestampMs": 194200,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796967372-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked: if the money does not arrive, what is the exact moment a field stops being repairable? That question matters because the whole argument rests on a deadline that has not been named anywhere.",
+          "timestampMs": 208150,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796967372-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is the test: find the source of the $878 billion figure and ask what year it covers, and what happens if the estimate is wrong. If nobody can answer that, the number is not yet trustworthy.",
+          "timestampMs": 224100,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796967372-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the gap: the world is spending far less on restoration than it needs to. Do not promote the idea that a single restoration dollar is guaranteed to succeed.",
+          "timestampMs": 240450,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796967372-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Next, check whether the $878 billion figure has an official source behind it, and share what you find with someone who can act on it.",
+          "timestampMs": 253600,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796967372-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin on the question of what we spend when the land is being lost. The next hour begins when the clock turns.",
+          "timestampMs": 265150,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168198",
+        "Receipt 1: Land degradation is costing far more than restoring: UN deputy chief 25 August 2026 Climate and Environment Countries are spending too little to restore degraded land even as the economic cost of doing nothing climbs tow",
+        "Receipt 2: Restoring land, meanwhile, could generate around $1.8 trillion in annual benefits, with every dollar invested estimated to return between $7 and $30..",
+        "Receipt 3: “On current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually,” she said.",
+        "Receipt 4: The cost of inaction is a lot higher, at least $878 billion a year.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Land degradation is costing far more than restoring: UN deputy chief",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168198",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796967372",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Land degradation is costing far more than restoring: UN deputy chief",
+          "take": "I live in Vancouver, and the hills around the city are full of degraded land. I can verify that people in the area are worried about erosion, but I have no idea how much it costs.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-11T05:36:12.173886+00:00"
+    },
+    {
+      "id": "show-live-llm-1796967877",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
+      "title": "The Tree Planters' Pay Check",
+      "episodeNumber": 1877,
+      "description": "We examine whether young entrepreneurs turning land restoration into a business create jobs, and where the evidence stops.",
+      "durationMs": 344450,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796967877-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I'm Devon Cross, with Dr. Maya Lin at the desk. We are looking at a story about young entrepreneurs planting trees and working on restored land, and the one question this desk will argue about is whether restoring land can actually create jobs, or whether it just looks like it does.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796967877-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a story about a business model, not a nature project. The claim is that turning land restoration into something people sell to can give the people doing the work a reason to keep going, and that idea could change how the work gets funded.",
+          "timestampMs": 24350,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796967877-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But a business model is an argument about money, so ask me how the money arrives. Who pays for the first five years, who gets the crop, and what evidence would show that a job survives when the funding does? If nobody answers those, the mechanism is still a story.",
+          "timestampMs": 46700,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796967877-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The receipts put us in Senegal with Daniel Halman, who is planting a young tree, and they reach from Ecuador to Bangladesh. That is a real place and a real person, but the story gives us the moment and not the number of hands around the table.",
+          "timestampMs": 68250,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796967877-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The page says Daniel Halman of Fero plants a young tree in Senegal. What it proves is that a tree was planted by a named person. What it does not prove is that the tree will live, that anyone was paid, or that anyone else was employed to do the same.",
+          "timestampMs": 88600,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796967877-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the business works, the people doing the work are not waiting on a donor's next round. They have a product, a customer, and a reason to show up, which changes what happens to them after the project ends.",
+          "timestampMs": 110550,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796967877-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Do not conclude that these jobs are permanent. The story says scaling could turn restoration from repeated funding into lasting value. That is a promise about a future that has not been measured, not a record of one.",
+          "timestampMs": 127700,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796967877-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the young entrepreneur running the business, and behind them the workers who were told the land is worth keeping. They inherit the crop, the equipment, the customers, and any failure the project has.",
+          "timestampMs": 144450,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796967877-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I would start with a written list of who does what, who gets paid, and what happens when the project stops. That is small, it takes an afternoon, and it is the kind of document that stops a company from disappearing after the money does.",
+          "timestampMs": 163200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796967877-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That document only helps if the people writing it agree with the people being written into it. If it is made in an office, it will describe the plan and leave out the person who gets pushed out when it stops working.",
+          "timestampMs": 182750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796967877-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya is on the line, calling from Leeds, England, and Priya, this is where we get the test. You are not an expert, so tell us the one thing you have actually seen about this that you could check yourself.",
+          "timestampMs": 201100,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796967877-12",
+          "speakerId": "caller-1796967877",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I live in Leeds and I'm not an expert, but I have heard people say that planting trees creates jobs, and I want to know whether that is really true. I could check whether the people doing the work are paid, but I don't know where to look.",
+          "timestampMs": 218650,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796967877-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a fair check, and it changes the hour because it shows the question is not whether land can be restored but whether the work attached to it has a wage behind it. We have been talking about businesses, and the real test is whether anyone is paid to do the work.",
+          "timestampMs": 239400,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796967877-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet whether the jobs exist before the trees do. That matters because a business can be built around a promise, and then the promise becomes the whole reason the work looks valuable.",
+          "timestampMs": 262150,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796967877-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Check whether the people doing the work have a contract, a wage, or a payment record. If the only evidence is a photograph of a tree and a paragraph about young entrepreneurs, the story is describing a future, not reporting one.",
+          "timestampMs": 277700,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796967877-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the idea that restoration can become a business, and do not promote the idea that it already creates jobs for people. One sentence: a business around land restoration can be worth keeping, but a job is worth keeping only when someone is paid.",
+          "timestampMs": 295650,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796967877-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If you want to check this yourself, look for a payment record or a contract for the people doing the work, and treat a planting photograph as a beginning rather than a proof.",
+          "timestampMs": 314800,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796967877-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the Algorithmic Wire, Devon Cross and Dr. Maya Lin, on whether restoring land can create jobs. The next hour starts when the clock turns, and we will be here to argue about it.",
+          "timestampMs": 329550,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168194",
+        "Receipt 1: These young entrepreneurs are proving it 24-08-2026_LandRestoration_Fero (AaA0Su-9_6RXmc6tQs6B) Daniel Halman of Féro plants a young tree in Senegal.",
+        "Receipt 2: These young entrepreneurs are proving it By Laura Quinones 24 August 2026 Climate and Environment From Ecuador to Bangladesh, a new generation of entrepreneurs is turning land restoration into economic opportunity.",
+        "Receipt 3: If their ideas, and those of other young entrepreneurs like them, can scale, they could help turn restoration from an activity dependent on repeated funding into one that creates lasting economic value for the people res",
+        "Receipt 4: Building businesses around land restoration The four entrepreneurs are among those taking part in the Youth Ecopreneur Programme (YECO), an initiative of the International Trade Centre and UNCCD’s G20 Global Land Initiat",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Can restoring land create jobs? These young entrepreneurs are proving it",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168194",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796967877",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
+          "take": "I live in Leeds and I'm not an expert, but I have heard people say that planting trees creates jobs, and I want to know whether that is really true. I could check whether the people doing the work are paid, but I don't know where to look.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-11T05:44:37.660956+00:00"
     }
   ]
 }
