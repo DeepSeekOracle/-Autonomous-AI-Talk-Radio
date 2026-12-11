@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-11T11:51:56.743747+00:00",
+  "mintedAt": "2026-12-11T15:01:16.756476+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796955997",
-      "stationId": "station-algorithmic-wire",
-      "topic": "More health workers, stronger systems: Africa’s new ambitious goal",
-      "title": "Africa's Health Goal: The Number Is Real",
-      "episodeNumber": 1697,
-      "description": "A ten-year plan to add health workers, read as a promise, a photograph or a question about who pays.",
-      "durationMs": 388050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796955997-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross, twenty years deep in production infrastructure and allergic to hype. My desk partner is Dr. Maya Lin, who will keep asking for the evidence. Today we're talking about Africa's new ten-year plan to train, employ and retain three million extra health workers, and the one question this desk will argue is whether a headline number is a promise or just a photograph.",
-          "timestampMs": 0,
-          "durationMs": 29300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796955997-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that this is a workforce plan, not a miracle. The story says a projected shortage of more than six million health professionals by 2035, and the ministers approved a decade programme to add three million. So the claim is that training people, paying them and keeping them is the fix, and the plan is real, dated and approved on Wednesday at a meeting of health ministers in Addis.",
-          "timestampMs": 29950,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796955997-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That reading is too comfortable. Three million is a target, and a target is only a target until someone shows me the mechanism. I want to know what training looks like, what the salaries are, where the money comes from, and how a country that is short by six million expects three million to close a gap rather than shrink it. Evidence, please.",
-          "timestampMs": 60300,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796955997-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is the concrete scene. In a clinic, one nurse has a queue that runs out the door. The story tells us that the health workforce grew to nearly 5.72 million professionals in 2024, so the ordinary moment is a person in that queue who has grown into a system that now has more people and still has too few. The number is real, and the queue is real.",
-          "timestampMs": 87050,
-          "durationMs": 28900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796955997-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Read nearly verbatim: \"More health workers, stronger systems: Africa's new ambitious goal 26 August 2026. Health Facing a projected shortage of more than six million health professionals by 2035, African countries are stepping up efforts to strengthen their workforce, with a new decade-long plan announced on Wednesday during a meeting of health ministers in Addi.\" That proves a shortage is projected and a plan exists. It does not prove the plan is funded, distributed or finished, and it does not tell us which six million.",
-          "timestampMs": 116600,
-          "durationMs": 34900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796955997-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the change is specific. A nurse in a district clinic gets a job, a salary and a place to work, and families stop sending a parent to bed for a fever. That is the consequence: more people in the workforce, and if retention holds, fewer people abandoning it.",
-          "timestampMs": 152150,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796955997-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that this solves the shortage. The plan adds three million to a projected gap of more than six million by 2035, and the story never says how much money is attached, which countries carry it or whether retention works. Three million is a goal, not a delivery receipt.",
-          "timestampMs": 174500,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796955997-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the nurse who stays after the cameras leave, in a district that was already short before this plan and is short now. If the wage and the job do not hold, the plan's arithmetic survives and the clinic does not.",
-          "timestampMs": 197650,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796955997-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would ship one small thing: publish the salary range for the health worker being trained, in each country that joins. It is narrow, it is checkable and it can be true tomorrow, and it tells a listener whether \"retain\" means anything at all.",
-          "timestampMs": 219200,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796955997-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That fix breaks the moment someone assumes a salary is the whole mechanism. A wage does not create a clinic, a supervising doctor or a road to a hospital, and the countries that are furthest behind on infrastructure are often exactly the ones with the thinnest workforce. Paying people is necessary; it is not the whole system.",
-          "timestampMs": 238350,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796955997-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have a call on the line. Wen, calling from Vancouver, Canada. Wen, what is one thing you can personally confirm about this from where you live?",
-          "timestampMs": 262700,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796955997-12",
-          "speakerId": "caller-1796955997",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I work at a clinic in my neighbourhood, and I can tell you that when a nurse is short, the waiting gets longer, and I have never heard anyone describe the plan in a way that mentions what happens to the nurse who has to cover the extra patients.",
-          "timestampMs": 275050,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796955997-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is exactly the person I said would live with the outcome. It changes the hour because the story's number is about supply, and Wen is describing the demand side: the same nurse, more patients, and the plan has not yet answered what happens to that nurse.",
-          "timestampMs": 296200,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796955997-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: who pays the nurse who stays, and for how many years? That matters because a workforce plan without a funding line is a photograph with a date on it.",
-          "timestampMs": 316550,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796955997-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is the test you can run yourself. Find the number, three million, and then find the number attached to it in the same sentence. If the source gives you a target without a budget, a country list or a retention figure, treat the headline as a direction, not a promise.",
-          "timestampMs": 331300,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796955997-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the plan as an ambitious target and the workforce number as context, and do not promote three million as a solved problem.",
-          "timestampMs": 353250,
-          "durationMs": 10100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796955997-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Go to the story and read the sentence after \"three million,\" and check whether it names a budget, a country or a retention figure. That is the whole action.",
-          "timestampMs": 364000,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796955997-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That's the hour: The Algorithmic Wire, with Devon Cross and Dr. Maya Lin on Africa's health-worker plan. The next hour starts when the clock turns.",
-          "timestampMs": 377150,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168207",
-        "Receipt 1: More health workers, stronger systems: Africa’s new ambitious goal 26 August 2026 Health Facing a projected shortage of more than six million health professionals by 2035, African countries are stepping up efforts to str",
-        "Receipt 2: The ministers approved a 10-year programme to train, employ and retain three million additional health workers in a major push to bolster health systems across the continent..",
-        "Receipt 3: More health workers, but still not enough The commitment comes as Africa’s health workforce has grown significantly over the past decade , reaching nearly 5.72 million professionals in 2024..",
-        "Receipt 4: Every dollar invested in health workers could generate up to $10 in economic benefits and roughly 30 times that amount in broader social returns, through better health, higher productivity and stronger economies..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: More health workers, stronger systems: Africa’s new ambitious goal",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168207",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796955997",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "More health workers, stronger systems: Africa’s new ambitious goal",
-          "take": "I work at a clinic in my neighbourhood, and I can tell you that when a nurse is short, the waiting gets longer, and I have never heard anyone describe the plan in a way that mentions what happens to the nurse who has to cover the extra patients.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T02:26:37.360254+00:00"
-    },
-    {
-      "id": "show-live-llm-1796956221",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-      "title": "The Heat Has a Date",
-      "episodeNumber": 1021,
-      "description": "A Japanese heat projection becomes a campaign, and Devon and Maya argue about whether a future forecast can move the people living in it.",
-      "durationMs": 320450,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796956221-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, talking about a Japanese video that shows a hot future and asks whether we can still act on it. The question we are arguing about is simple: is this evidence, or is it a warning with a date on it?",
-          "timestampMs": 0,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796956221-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is this: Japan has already projected that mid-century summers could hold long stretches above thirty-five degrees, and it is using that projection to push for climate action. The claim is not that those temperatures are happening today. It is that the risk is already priced into planning.",
-          "timestampMs": 22350,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796956221-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a fair claim, but tell me the mechanism. What is actually changing in the model between now and 2050? Who is paying for the response, and on what evidence? A forecast with a date is not a thermometer.",
-          "timestampMs": 44300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796956221-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a worker on a construction site in Tokyo during a July afternoon, watching the forecast and knowing that the next stretch of heat is the one the video was built around. That is the ordinary moment the piece is describing.",
-          "timestampMs": 61850,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796956221-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the first receipt, almost as it appears: “Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future 25 August 2026 Climate and Environment As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses and professional footballers are joining forces to encourage stronger climate action and raise awareness of the risks pose.” What it proves is that this is a campaign with named participants and a real date. What it does not prove is that the heat is already here.",
-          "timestampMs": 79800,
-          "durationMs": 34900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796956221-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the people inside the story are not being told about a distant problem. They are being asked to prepare for a July that is already in the forecast, and to make decisions now that will be judged against that future.",
-          "timestampMs": 115350,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796956221-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A listener must not conclude that Japan is currently above thirty-five degrees because a video says it will be. The receipts describe a projection from 2014 and a campaign that has since been updated, not a measurement.",
-          "timestampMs": 134500,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796956221-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the professional footballer who has to schedule training around a heat wave, and the worker who has to do the work.",
-          "timestampMs": 150850,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796956221-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Something small enough to start tomorrow: a heat schedule for one shift, with a clear temperature at which work moves indoors, and a name for whoever decides whether to move it.",
-          "timestampMs": 166400,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796956221-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That schedule only works for people whose work can be moved. It does not help someone standing in an open field, or someone in a job where the decision is not theirs to make.",
-          "timestampMs": 180350,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796956221-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya is on the line from Leeds, England. Priya, what can you personally confirm about heat in your own street?",
-          "timestampMs": 195500,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796956221-12",
-          "speakerId": "caller-1796956221",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "We get the same days off in Leeds when the temperature goes above thirty, so I know people are working around it. I could check the local forecast to see how close it is to that level, but I am not sure it means the same thing as Japan.",
-          "timestampMs": 205050,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796956221-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is worth taking seriously, because it means the same number means different things in different places. If a listener is going to act on this, the first thing they need is their own baseline, not a projection from Tokyo.",
-          "timestampMs": 226200,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796956221-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: who decides that thirty-five degrees is the line, and who gets to argue about moving it? That matters because a forecast is only useful if the person living with it can use it.",
-          "timestampMs": 243750,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796956221-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is the test I would run: find out what the last few July afternoons in your own place looked like, then ask whether the story describes a measurement from your place or a projection from somewhere else. If it is the second, the story is a warning, not a report.",
-          "timestampMs": 260100,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796956221-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the warning, keep the campaign, but do not treat a 2050 projection as today’s temperature, and do not promote it as a measurement.",
-          "timestampMs": 282050,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796956221-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "One concrete thing: check the forecast for your own street this week and write down the highest temperature you have seen in July, then compare it with the line the story is arguing about.",
-          "timestampMs": 293600,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796956221-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire with Devon Cross and Dr. Maya Lin on a forecast with a date attached. The next hour starts when the clock turns.",
-          "timestampMs": 308750,
-          "durationMs": 11700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168197",
-        "Receipt 1: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future 25 August 2026 Climate and Environment As extreme heat becomes an increasingly visible reality across Japan, meteorologists, scientists, businesses an",
-        "Receipt 2: When tomorrow arrives ahead of schedule The new video updates an earlier forecast produced by Japan’s national broadcaster, NHK, in 2014 as part of a campaign by the UN’s World Meteorological Organization ( WMO ) which d",
-        "Receipt 3: The initiative, which has as its centerpiece the 2050 Weather Forecast video, comes as Japan grapples with increasingly severe heat.",
-        "Receipt 4: Among them are prolonged periods of temperatures exceeding 35°C, once presented as a potential future outcome for mid-century Japan..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168197",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796956221",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Japan’s ‘2050 Weather Forecast’ highlights extreme heat in the future",
-          "take": "We get the same days off in Leeds when the temperature goes above thirty, so I know people are working around it. I could check the local forecast to see how close it is to that level, but I am not sure it means the same thing as Japan.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T02:30:21.590712+00:00"
-    },
     {
       "id": "show-live-llm-1796967372",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-11T11:51:56.742892+00:00"
+    },
+    {
+      "id": "show-live-llm-1796999668",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Gaza: Children still at risk despite drop in acute hunger",
+      "title": "The Number Falls, The Child Keeps Growing",
+      "episodeNumber": 1268,
+      "description": "A report on children in Gaza shows acute hunger improving, while long-term growth risks remain.",
+      "durationMs": 356050,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1796999668-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me. We are talking about children in Gaza and whether the drop in acute hunger has actually made them safer. The question this desk will argue tonight is whether a number falling is the same as a child being protected.",
+          "timestampMs": 0,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1796999668-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The honest reading is that the story is reporting a real improvement in one specific measure. More children are getting enough to eat right now, and that is worth saying plainly, without turning it into a celebration.",
+          "timestampMs": 23550,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1796999668-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But I want the mechanism before I buy it. Tell me how a number falls, who has to change what, and what evidence would show it working. Because I can see a hospital admitting fewer sick children while the same child grows up shorter than he should.",
+          "timestampMs": 39900,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1796999668-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one hospital in Gaza. In a single month, seventeen thousand children were admitted for acute malnutrition treatment. Later, that same count was three thousand in March 2026. The moment is a parent watching a queue get shorter, not a parent watching a child recover.",
+          "timestampMs": 60250,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1796999668-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the first receipt, nearly as it appears: \"Gaza: Children still at risk despite drop in acute hunger, 24 August 2026. Humanitarian aid. Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.\" It proves that a measure has improved. It does not prove that every child is safe, and it does not prove that the improvement is permanent.",
+          "timestampMs": 79800,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1796999668-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, the immediate consequence is that fewer children are entering acute malnutrition treatment, which means fewer are being caught by a system designed to catch them. The longer consequence is that children who were already short are still growing up short, and that is not something a monthly count can fix.",
+          "timestampMs": 110150,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1796999668-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that famine is over, that the ceasefire has delivered, or that the children who were admitted in the war years have been made whole. The story says the situation remains critical, and more than three-quarters of the population still faces acute hunger.",
+          "timestampMs": 133300,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1796999668-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is the child who was admitted years ago and is now in a tent city on the rubble of a destroyed home. He will be measured by the next count, and by the height on the next school chart, not by the news headline.",
+          "timestampMs": 154050,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1796999668-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If I had to ship something tomorrow, I would build one long-term growth register that follows each child from the moment of admission, with a local health worker checking height and weight at least monthly, so the improvement is not measured by the hospital queue alone.",
+          "timestampMs": 176800,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1796999668-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That register has a flaw. It assumes a health worker can keep following a child who moves, who is in a tent city, or who has left Gaza. It also assumes the family will keep returning for a measurement, which is a big assumption when they are trying to survive.",
+          "timestampMs": 196750,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1796999668-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Wen, you are calling us from Vancouver, Canada. You are not an expert, and that is fine. Tell me what you can personally confirm about children in Gaza, and tell me what you have actually been able to verify yourself.",
+          "timestampMs": 218300,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1796999668-12",
+          "speakerId": "caller-1796999668",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I have heard that fewer children are being admitted for malnutrition treatment, and I want to know what that means for the families who live there. I can confirm that I have seen reports of this, but I cannot confirm what is happening on the ground from where I am.",
+          "timestampMs": 235850,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1796999668-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a useful limit, Wen, because it tells us the story is being checked against what people outside Gaza can verify, which is a narrow view. It also means the desk should be careful not to make this sound like a solved problem.",
+          "timestampMs": 257400,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1796999668-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is whether the improvement is being measured in the same places where the children were sick before. That matters because a number can fall in one hospital while the damage continues elsewhere.",
+          "timestampMs": 276550,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1796999668-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Here is a test you can run yourself. Find the source, read the date, and then ask two questions: what measure improved, and what happened to children who were already affected before the improvement? If the answer to the second question is not there, the story is incomplete.",
+          "timestampMs": 293300,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1796999668-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the improvement, because it is real and it is worth reporting. Do not promote the idea that children in Gaza are now safe, because the evidence only says that one measure has dropped.",
+          "timestampMs": 314050,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1796999668-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Go find the original story, read the date, and ask who is measuring the children who were sick before the number dropped. Then tell us what you find.",
+          "timestampMs": 329200,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1796999668-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is the hour. Devon Cross and Dr. Maya Lin, The Algorithmic Wire, and the question is whether a falling number means a protected child. The next hour starts when the clock turns.",
+          "timestampMs": 341950,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168193",
+        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
+        "Receipt 2: Gaza famine pushed back, but millions still face hunger and malnutrition, UN says 19 December 2025 Peace and Security Food security in Gaza has improved since the ceasefire declared in October, pushing back famine condit",
+        "Receipt 3: At the time, humanitarian access had been severely restricted since the war began in 2023, and 17,000 children were admitted for acute malnutrition treatment that month at hospitals in Gaza ..",
+        "Receipt 4: The same figure dropped to 3,000 by March 2026 , but it hasn’t been enough to protect children’s long-term growth and development..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Gaza: Children still at risk despite drop in acute hunger",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168193",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1796999668",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Gaza: Children still at risk despite drop in acute hunger",
+          "take": "I have heard that fewer children are being admitted for malnutrition treatment, and I want to know what that means for the families who live there. I can confirm that I have seen reports of this, but I cannot confirm what is happening on the ground from where I am.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-11T14:34:28.087653+00:00"
+    },
+    {
+      "id": "show-live-llm-1797001276",
+      "stationId": "station-hn-live",
+      "topic": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "title": "The Free Model Is the One They Can Kill",
+      "episodeNumber": 1076,
+      "description": "A rumor about AI models explains who benefits, who pays, and how a listener can check the claim themselves.",
+      "durationMs": 416450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797001276-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera and Devon Cross are here at Hacker News Live, and the story we are sitting on is that the US government and the big AI companies may be planning to shut down open-weight AI models. The question we will argue about all hour is simple: is that a warning about competition, or is that a warning about what happens next.",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797001276-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. The story claims that open-weight models are becoming too useful and too profitable, and that a deliberate push to kill them off would protect the labs' revenue, stop advanced research and cybersecurity work, and stop countries from building their own AI systems. That is a claim about intent, and intent is the thing we should treat with suspicion.",
+          "timestampMs": 26350,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797001276-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, push back on that. If that is the plan, who is doing the killing, and on what evidence? The receipts say the labs need revenue for expensive infrastructure, so how would they actually kill an open model they are losing money to? Is this a policy, a shutdown, a funding cut, or something quieter, and does anyone have a document to point at.",
+          "timestampMs": 53100,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797001276-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture one small server room, and picture the person on the other side of the screen who downloaded an open-weight model because it was free and did not need permission. That person is running the same research and the same security work the story says open models enable, and the story is saying that this ability is now enough to matter at a national level.",
+          "timestampMs": 80250,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797001276-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, nearly verbatim: \"There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.\" That proves the story is reporting on rumors. It does not prove the government has a plan, it does not prove the labs have agreed, and it does not tell us what would actually happen to an open model if someone tried.",
+          "timestampMs": 107800,
+          "durationMs": 29700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797001276-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If any of this is true, the people inside the story are the ones who lose. An open-weight model is a tool that people have already downloaded and are already running, so a kill would be aimed at the people doing the work, not at the companies selling the work. The consequence is that research and security operations become dependent on someone else's infrastructure, and that is a real cost, not a vibe.",
+          "timestampMs": 138150,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797001276-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that the US government has decided to kill open models, that the frontier labs have coordinated on it, or that this is already happening. The receipts describe rumors and reasons, and reasons are not a plan. We also should not assume the story is a hoax, because the reasons it gives are plausible enough to be worth taking seriously.",
+          "timestampMs": 168900,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797001276-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the researcher who built a system on an open model and then found it gone. That is not a headline, that is a career, a project, and possibly a lab they cannot rebuild overnight. The cameras leave, and that person is still paying the cost.",
+          "timestampMs": 196450,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797001276-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I could ship one narrow thing tomorrow, it is a public list of open-weight models that are still running, with dates and who runs them. Small, useful, and hard to argue with, because it turns a rumor into a record of what is actually available.",
+          "timestampMs": 220000,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797001276-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That list breaks the day a model disappears without notice, because the list only tells you what was there yesterday. It also leaves out the people who can never see a list, because if you cannot install an open model in the first place, a list of what exists is not a survival tool.",
+          "timestampMs": 239950,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797001276-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Ruth, calling from Nairobi, Kenya. Ruth, we are talking about open-weight AI models and the idea that they could be killed. What can you personally confirm about your life and your work, because you are not an expert and that is fine.",
+          "timestampMs": 263100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797001276-12",
+          "speakerId": "caller-1797001276",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I use an open-weight model because it is free and it is available to me here. I can verify that I downloaded it myself, and I can tell you when I last used it, but I cannot tell you what the government is doing or what the labs are planning.",
+          "timestampMs": 284250,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797001276-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a real detail, Ruth. The fact that you can verify a download and a last-use date is the part of this story that matters most, because it is evidence from the person actually living with the tool. If a model goes away, that is what the story should be measured against.",
+          "timestampMs": 305800,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797001276-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: if the goal is to kill open models, does anyone actually want to be the person who does it, and who would be blamed when it goes wrong. That matters because a plan that removes a public tool leaves the blame on whoever is left holding it.",
+          "timestampMs": 328550,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797001276-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the test you can run yourself. Go find an open-weight model that is still running today, note the date, and try to install it again tomorrow. If it is still there, the story is a rumor. If it is gone, then the story has at least proved one thing happened, and you can report that from your own hands.",
+          "timestampMs": 352100,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797001276-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is this: keep the rumor, the reasons, and Ruth's download, and do not promote a plot that no one has shown us.",
+          "timestampMs": 378050,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797001276-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The one concrete thing to do next is to check one open-weight model you already use, write down when it worked, and check again tomorrow. That is it.",
+          "timestampMs": 389600,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797001276-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Casey Rivera and Devon Cross at Hacker News Live, on the question of whether open-weight AI models are in trouble. The next hour starts when the clock turns.",
+          "timestampMs": 402350,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "Receipt 1: There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.",
+        "Receipt 2: They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models, but the frontier AI labs need that revenue to pay for the expensive AI infrastructure buildout.",
+        "Receipt 3: 2) Open-weight models have become so powerful that they can be used for advanced AI research and cybersecurity operations.",
+        "Receipt 4: 3) Open-weight model capabilities have nearly reached the point where it is now possible to ignite recursive self-improvement (RSI), allowing any country to build out their own sovereign AI systems, which reduces their r",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797001276",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "take": "I use an open-weight model because it is free and it is available to me here. I can verify that I downloaded it myself, and I can tell you when I last used it, but I cannot tell you what the government is doing or what the labs are planning.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-11T15:01:16.755587+00:00"
     }
   ]
 }
