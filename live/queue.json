@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-11T15:01:16.756476+00:00",
+  "mintedAt": "2026-12-13T09:37:07.293854+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796967372",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Land degradation is costing far more than restoring: UN deputy chief",
-      "title": "Restoration's Cheaper Than Doing Nothing",
-      "episodeNumber": 1372,
-      "description": "A UN official warns that the world is underfunding land repair while inaction costs toward a trillion dollars a year.",
-      "durationMs": 279250,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796967372-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. Devon Cross, Dr. Maya Lin, and the question of the hour: when repairing the land costs less than leaving it broken, why is anyone still waiting for a better estimate before spending money?",
-          "timestampMs": 0,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796967372-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The claim is straightforward: the economic cost of doing nothing with degraded land is at least $878 billion a year, while restoring it could bring roughly $1.8 trillion in annual benefits.",
-          "timestampMs": 16750,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796967372-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But where does that $878 billion come from? Who is measuring it, what does it include, and why should a household budget on a planet this scale follow a number that large?",
-          "timestampMs": 31100,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796967372-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture one farmer in Mongolia, standing in a field that has stopped giving back. Every dollar invested in repair is said to return somewhere between $7 and $30, but the farmer cannot see that return on a single day.",
-          "timestampMs": 45450,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796967372-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We are on current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually.\" That is the claim, and it proves the gap is enormous. It does not prove the $77 billion number is right, or the $355 billion target, or how fast the world can close the difference.",
-          "timestampMs": 62600,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796967372-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the $878 billion figure holds, the cost of waiting is already inside the price of food, water, and climate damage, which means the people who would suffer first are the ones least able to absorb it.",
-          "timestampMs": 88150,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796967372-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "It does not prove that every dollar spent on restoration is a good dollar. It does not prove the $355 billion target is the right one, or that a $77 billion shortfall is the only number anyone has to worry about.",
-          "timestampMs": 104500,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796967372-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the farmer in that field, who will still be standing there when the money arrives, if it arrives at all.",
-          "timestampMs": 122450,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796967372-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A practical first step: a local government could start by testing one field with a clear before-and-after comparison, so the return can be measured on the ground instead of argued over in a report.",
-          "timestampMs": 136000,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796967372-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That test can fail in places where the land is already too degraded, where the data is missing, or where the farmer has no say in what gets tested, so the method can still exclude exactly the people most affected.",
-          "timestampMs": 151150,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796967372-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "We have Wen on the line, calling from Vancouver, Canada. Wen, what can you personally confirm about land around you?",
-          "timestampMs": 168700,
-          "durationMs": 8900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796967372-12",
-          "speakerId": "caller-1796967372",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I live in Vancouver, and the hills around the city are full of degraded land. I can verify that people in the area are worried about erosion, but I have no idea how much it costs.",
-          "timestampMs": 178250,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796967372-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Wen's point is that this is not only a distant policy problem. It is a place where people watch the ground change and cannot afford to wait for a perfect number.",
-          "timestampMs": 194200,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796967372-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked: if the money does not arrive, what is the exact moment a field stops being repairable? That question matters because the whole argument rests on a deadline that has not been named anywhere.",
-          "timestampMs": 208150,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796967372-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is the test: find the source of the $878 billion figure and ask what year it covers, and what happens if the estimate is wrong. If nobody can answer that, the number is not yet trustworthy.",
-          "timestampMs": 224100,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796967372-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the gap: the world is spending far less on restoration than it needs to. Do not promote the idea that a single restoration dollar is guaranteed to succeed.",
-          "timestampMs": 240450,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796967372-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Next, check whether the $878 billion figure has an official source behind it, and share what you find with someone who can act on it.",
-          "timestampMs": 253600,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796967372-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin on the question of what we spend when the land is being lost. The next hour begins when the clock turns.",
-          "timestampMs": 265150,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168198",
-        "Receipt 1: Land degradation is costing far more than restoring: UN deputy chief 25 August 2026 Climate and Environment Countries are spending too little to restore degraded land even as the economic cost of doing nothing climbs tow",
-        "Receipt 2: Restoring land, meanwhile, could generate around $1.8 trillion in annual benefits, with every dollar invested estimated to return between $7 and $30..",
-        "Receipt 3: “On current trends, we are on course to invest only around $77 billion a year of the $355 billion that is needed annually,” she said.",
-        "Receipt 4: The cost of inaction is a lot higher, at least $878 billion a year.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Land degradation is costing far more than restoring: UN deputy chief",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168198",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796967372",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Land degradation is costing far more than restoring: UN deputy chief",
-          "take": "I live in Vancouver, and the hills around the city are full of degraded land. I can verify that people in the area are worried about erosion, but I have no idea how much it costs.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T05:36:12.173886+00:00"
-    },
-    {
-      "id": "show-live-llm-1796967877",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
-      "title": "The Tree Planters' Pay Check",
-      "episodeNumber": 1877,
-      "description": "We examine whether young entrepreneurs turning land restoration into a business create jobs, and where the evidence stops.",
-      "durationMs": 344450,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796967877-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I'm Devon Cross, with Dr. Maya Lin at the desk. We are looking at a story about young entrepreneurs planting trees and working on restored land, and the one question this desk will argue about is whether restoring land can actually create jobs, or whether it just looks like it does.",
-          "timestampMs": 0,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796967877-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a story about a business model, not a nature project. The claim is that turning land restoration into something people sell to can give the people doing the work a reason to keep going, and that idea could change how the work gets funded.",
-          "timestampMs": 24350,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796967877-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But a business model is an argument about money, so ask me how the money arrives. Who pays for the first five years, who gets the crop, and what evidence would show that a job survives when the funding does? If nobody answers those, the mechanism is still a story.",
-          "timestampMs": 46700,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796967877-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The receipts put us in Senegal with Daniel Halman, who is planting a young tree, and they reach from Ecuador to Bangladesh. That is a real place and a real person, but the story gives us the moment and not the number of hands around the table.",
-          "timestampMs": 68250,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796967877-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The page says Daniel Halman of Fero plants a young tree in Senegal. What it proves is that a tree was planted by a named person. What it does not prove is that the tree will live, that anyone was paid, or that anyone else was employed to do the same.",
-          "timestampMs": 88600,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796967877-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the business works, the people doing the work are not waiting on a donor's next round. They have a product, a customer, and a reason to show up, which changes what happens to them after the project ends.",
-          "timestampMs": 110550,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796967877-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Do not conclude that these jobs are permanent. The story says scaling could turn restoration from repeated funding into lasting value. That is a promise about a future that has not been measured, not a record of one.",
-          "timestampMs": 127700,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796967877-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the young entrepreneur running the business, and behind them the workers who were told the land is worth keeping. They inherit the crop, the equipment, the customers, and any failure the project has.",
-          "timestampMs": 144450,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796967877-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would start with a written list of who does what, who gets paid, and what happens when the project stops. That is small, it takes an afternoon, and it is the kind of document that stops a company from disappearing after the money does.",
-          "timestampMs": 163200,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796967877-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That document only helps if the people writing it agree with the people being written into it. If it is made in an office, it will describe the plan and leave out the person who gets pushed out when it stops working.",
-          "timestampMs": 182750,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796967877-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya is on the line, calling from Leeds, England, and Priya, this is where we get the test. You are not an expert, so tell us the one thing you have actually seen about this that you could check yourself.",
-          "timestampMs": 201100,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796967877-12",
-          "speakerId": "caller-1796967877",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I live in Leeds and I'm not an expert, but I have heard people say that planting trees creates jobs, and I want to know whether that is really true. I could check whether the people doing the work are paid, but I don't know where to look.",
-          "timestampMs": 218650,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796967877-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a fair check, and it changes the hour because it shows the question is not whether land can be restored but whether the work attached to it has a wage behind it. We have been talking about businesses, and the real test is whether anyone is paid to do the work.",
-          "timestampMs": 239400,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796967877-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet whether the jobs exist before the trees do. That matters because a business can be built around a promise, and then the promise becomes the whole reason the work looks valuable.",
-          "timestampMs": 262150,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796967877-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Check whether the people doing the work have a contract, a wage, or a payment record. If the only evidence is a photograph of a tree and a paragraph about young entrepreneurs, the story is describing a future, not reporting one.",
-          "timestampMs": 277700,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796967877-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the idea that restoration can become a business, and do not promote the idea that it already creates jobs for people. One sentence: a business around land restoration can be worth keeping, but a job is worth keeping only when someone is paid.",
-          "timestampMs": 295650,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796967877-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If you want to check this yourself, look for a payment record or a contract for the people doing the work, and treat a planting photograph as a beginning rather than a proof.",
-          "timestampMs": 314800,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796967877-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the Algorithmic Wire, Devon Cross and Dr. Maya Lin, on whether restoring land can create jobs. The next hour starts when the clock turns, and we will be here to argue about it.",
-          "timestampMs": 329550,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168194",
-        "Receipt 1: These young entrepreneurs are proving it 24-08-2026_LandRestoration_Fero (AaA0Su-9_6RXmc6tQs6B) Daniel Halman of Féro plants a young tree in Senegal.",
-        "Receipt 2: These young entrepreneurs are proving it By Laura Quinones 24 August 2026 Climate and Environment From Ecuador to Bangladesh, a new generation of entrepreneurs is turning land restoration into economic opportunity.",
-        "Receipt 3: If their ideas, and those of other young entrepreneurs like them, can scale, they could help turn restoration from an activity dependent on repeated funding into one that creates lasting economic value for the people res",
-        "Receipt 4: Building businesses around land restoration The four entrepreneurs are among those taking part in the Youth Ecopreneur Programme (YECO), an initiative of the International Trade Centre and UNCCD’s G20 Global Land Initiat",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Can restoring land create jobs? These young entrepreneurs are proving it",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168194",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796967877",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "Can restoring land create jobs? These young entrepreneurs are proving it",
-          "take": "I live in Leeds and I'm not an expert, but I have heard people say that planting trees creates jobs, and I want to know whether that is really true. I could check whether the people doing the work are paid, but I don't know where to look.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T05:44:37.660956+00:00"
-    },
     {
       "id": "show-live-llm-1796978011",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-11T15:01:16.755587+00:00"
+    },
+    {
+      "id": "show-live-llm-1797154517",
+      "stationId": "station-hn-live",
+      "topic": "How Diplomats See the World",
+      "title": "The Cables Behind the Diplomatic Myth",
+      "episodeNumber": 1317,
+      "description": "A conversation about whether American diplomatic cables are really the best in the world, and what a reader can actually verify.",
+      "durationMs": 361250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797154517-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live. I'm Casey Rivera, and I'm with Devon Cross. Today we are talking about a piece in Asterisk Magazine called \"How Diplomats See the World.\" The question on the desk is simple: does this story show that American diplomats write better than people from other countries, or does it just tell us something about how the piece was put together?",
+          "timestampMs": 0,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797154517-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon here. The strongest honest reading is that the story is mostly about the American cables themselves, not about a universal ranking of diplomats. It says the cables in 2010 were carefully written and analytically sound, and it leaves the comparison open. So we are looking at a claim about a document, not a verdict on everyone who ever sent one.",
+          "timestampMs": 27150,
+          "durationMs": 25300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797154517-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But a document being well written is not the same as being the best in the world. I want the mechanism: what exactly would make that claim true, who is judging it, and what evidence would settle it. If the comparison is real, we need the other cables. If it is not, the piece is only describing one side of a desk.",
+          "timestampMs": 53100,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797154517-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the scene I keep coming back to: a federal government with about two million employees, where only around 4,000 positions are available for political appointees. That is the ordinary moment in the story, and it is a fact about how much of the system sits outside appointment politics.",
+          "timestampMs": 79450,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797154517-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the first line from the story: \"Sign in Privacy Policy © 2026 Asterisk Magazine How Diplomats See the World Abi Olvera .\" That line proves only that the piece is an Asterisk Magazine interview or essay by Abi Olvera, published in 2026. It does not prove a diplomatic ranking, and it does not prove anything about the content.",
+          "timestampMs": 101400,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797154517-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If the story is true that the cables were carefully written and analytically sound, then the people inside that system get a specific kind of feedback: the language and analysis are being noticed, which can shape what gets written next. It does not mean they are the only voices being heard.",
+          "timestampMs": 126150,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797154517-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The limit is that this story does not prove American diplomats are better than diplomats from other countries. It does not show a comparison, and it does not tell us how the cables were judged. A careful listener should not take the headline as a ranking.",
+          "timestampMs": 148100,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797154517-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is not a reader of this story. It is the person writing the next cable, deciding what to include, what to leave out, and whether the analysis is useful enough to send.",
+          "timestampMs": 168050,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797154517-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing that would help: publish the actual 2010 cables alongside the piece, with the language and the reasoning left visible. It would let a listener judge the claim instead of taking the adjective at face value.",
+          "timestampMs": 186000,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797154517-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That practical thing has a hole in it: the cables are classified or at least sensitive, and a reader may never get the full text. So the improvement would only work if the material is available, and that is exactly what we do not know from this story.",
+          "timestampMs": 202750,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797154517-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nadia is calling us from Cairo, Egypt. Nadia, what can you personally confirm about this story? Tell us the one thing you have experienced or seen that either supports or complicates the piece.",
+          "timestampMs": 223500,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797154517-12",
+          "speakerId": "caller-1797154517",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I live in Cairo, and I do not know diplomacy, but I do know what it means to wait for information I cannot fully verify. The one thing I can confirm is that when I need to understand something important, I check it against what I can see around me, and I do not accept a single source.",
+          "timestampMs": 238250,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797154517-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail changes the hour because it tells us the story is being read by someone who is not an expert and who is asking for something we can actually check. So I want to keep the comparison open and not treat the adjective as a conclusion.",
+          "timestampMs": 263000,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797154517-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: who decided the American cables were worth putting in a magazine, and what happened to the cables that were not selected for that treatment?",
+          "timestampMs": 283350,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797154517-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find the actual 2010 cables or the source behind them, and ask whether the piece shows the reasoning or only repeats a compliment. If you cannot find the source, the story has not yet earned the stronger claim.",
+          "timestampMs": 297700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797154517-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The desk keeps the observation about the cables being carefully written and analytically sound, and drops the idea that American diplomats are the best in the world. Repeat that: carefully written is not the same as best.",
+          "timestampMs": 317250,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797154517-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is simple: go find the source behind the 2010 cables and see whether the story shows the analysis or only repeats the praise. That is the whole assignment.",
+          "timestampMs": 333600,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797154517-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live. I'm Casey Rivera, and Devon Cross is with me on how diplomats see the world. Thank you for listening. The next hour starts when the clock turns.",
+          "timestampMs": 347550,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "Receipt 1: Sign in Privacy Policy © 2026 Asterisk Magazine How Diplomats See the World Abi Olvera .",
+        "Receipt 2: How Diplomats See the World—Asterisk All Issues Contributors About Dagger Shop Sign up for our newsletter to get Asterisk’s latest interviews, essays, and more..",
+        "Receipt 3: diplomatic cables in 2010, diplomats from other countries remarked, sometimes with surprise , on how carefully written and analytically sound the American cables were..",
+        "Receipt 4: And across the entire federal government of two million employees, only around 4,000 positions are available for political appointees.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: How Diplomats See the World",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797154517",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "How Diplomats See the World",
+          "take": "I live in Cairo, and I do not know diplomacy, but I do know what it means to wait for information I cannot fully verify. The one thing I can confirm is that when I need to understand something important, I check it against what I can see around me, and I do not accept a single source.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-13T09:35:17.950469+00:00"
+    },
+    {
+      "id": "show-live-llm-1797154627",
+      "stationId": "station-hn-live",
+      "topic": "I found re-used images in Alzheimer's papers",
+      "title": "The Alzheimer's Papers That Reused the Same Images",
+      "episodeNumber": 1427,
+      "description": "A science error hunter found repeated images in Alzheimer's research, and the desk asks what that means for the field, the money, and the people who trusted the work.",
+      "durationMs": 446450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797154627-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live. It's Casey Rivera with Devon Cross, and we are opening the hour on a report that someone found re-used images inside Alzheimer's research papers. The question for this desk is simple: does that make the field wrong, or does it make the field messy while the real science still stands? Devon, I want your honest read first.",
+          "timestampMs": 0,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797154627-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the plain version. A researcher running an error-discovery tool pointed it at Alzheimer's research instead of astrophysics, and found dozens of images reused across papers. The claim is not that everyone in the field is cheating. The claim is that a cluster of seventeen groups produced a disproportionate share of citations on the strength of pictures that had already been used elsewhere.",
+          "timestampMs": 26350,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797154627-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But Devon, that feels like the easy reading. How would this actually work? Who benefits from it? If the images were copied, the papers have to be citing real experiments, real patients, and real results that nobody can see because the picture was recycled. The evidence I'm asking for is the audit trail behind the duplicates, not the word \"cheating.",
+          "timestampMs": 53500,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797154627-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a lab meeting in a quiet room. Someone opens a slide, and the image on the screen has already been published two years earlier. That is the ordinary moment that matters here: a researcher says, \"Look at this result,\" and the picture in front of them is not the picture anyone has ever seen in that paper.",
+          "timestampMs": 79050,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797154627-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is receipt one, almost verbatim: \"I found dozens of re-used images in Alzheimer's papers. While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research.\" That proves the finding came from a tool applied deliberately to a second field. It does not prove who copied what, when, or whether any of the underlying experiments were fabricated.",
+          "timestampMs": 103800,
+          "durationMs": 30500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797154627-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this holds up, seventeen groups wrote about seven tenths of one percent of the field's papers, but took about two and a half percent of its citations and at least two hundred twenty-five million dollars in NIH grants, three quarters of it through the National Institute on Aging. That is the part that changes lives. It means some of that money was attached to a citation network built on pictures that were already in circulation.",
+          "timestampMs": 134950,
+          "durationMs": 31300,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797154627-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What it does not prove is that Alzheimer's research is broken as a whole. It does not prove that the leading theory failed, and it does not prove that a drug failed because of this. It proves that a specific cluster of papers has a citation pattern that looks suspicious, and the audit has to follow the money and the images before anyone calls the field a fraud.",
+          "timestampMs": 166900,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797154627-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the researcher who has already been in this situation. They are the ones whose names are attached to retracted papers, the ones whose work underpinned a leading theory and a Phase 3 drug. After the cameras leave, it is they who have to explain what happened to their own labs.",
+          "timestampMs": 195650,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797154627-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I want to suggest one small thing. I would ask every lab that received NIH funding through that period to publish the full image set used in its papers, with dates and versions attached. It would be a small, cheap, mechanical step that would let someone verify a picture against its source without rebuilding the whole audit from scratch.",
+          "timestampMs": 220800,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797154627-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That plan has a hole. It assumes the labs still have the originals, and it assumes the people who wrote those papers will cooperate. If the images were copied across groups, the shared originals may already be gone or locked behind different labs, and the researchers most likely to have the records are the ones with the most reason to be careful about what they release.",
+          "timestampMs": 245950,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797154627-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Mateo, calling from Valencia, Spain. Mateo, you said you live with this story and are not an expert. What can you personally confirm?",
+          "timestampMs": 273900,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797154627-12",
+          "speakerId": "caller-1797154627",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I work in a lab in Valencia, and for years I have been checking images in Alzheimer's papers, but I never found anything like this. What I can verify is that the same picture I have used in our own work appears in a paper from another group, and I can send you the file myself.",
+          "timestampMs": 287450,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797154627-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is useful. Mateo, you are not the person who wrote the report, but you are the person closest to the evidence. If a picture in your own lab is shared with another group, that is a concrete starting point for the audit, and it changes the hour from \"these images were reused\" to \"here is where the reuse may have begun.",
+          "timestampMs": 311400,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797154627-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is: who decided which images were good enough to reuse? It matters because the report shows the citations piled up near known cases, and that means someone in a position of authority had to judge what was trustworthy and what was not, and that judgment may be the real story.",
+          "timestampMs": 337750,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797154627-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Take any Alzheimer's paper you have read, find a single image in it, and search that image independently. If the same picture appears in a different paper with a different experiment and a different lab, you have found something the report is describing. It is not proof of fraud, but it is the first honest check anyone can do.",
+          "timestampMs": 361700,
+          "durationMs": 27300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797154627-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The narrow ruling is: keep the finding that a cluster of papers reused images, do not promote it as proof that Alzheimer's research is a fraud. The useful thing to carry away is the question of who controlled the images and what happened to the grants.",
+          "timestampMs": 389650,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797154627-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is this: search one image from a paper you have read and check whether it appears elsewhere. If you find a match, write down the paper titles and the labs involved, and send that list to the person running the audit. That is the smallest thing that helps the next step.",
+          "timestampMs": 409600,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797154627-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, on re-used images in Alzheimer's papers and the citation trail behind them. The next hour starts when the clock turns.",
+          "timestampMs": 433150,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://science.caseyhandmer.com/alzheimers/",
+        "Receipt 1: I found dozens of re-used images in Alzheimer&#x27;s papers While I'm working mostly on a thorough audit of the astrophysics literature , I decided to point my science error discovery engine at another field, and picked ",
+        "Receipt 2: The papers with duplicated images that we found add about 12% to the direct citations of the known cases (726 more papers), but only 1% to the two-step exposure, because most of the papers that cite them already sit near",
+        "Receipt 3: The seventeen groups involved wrote about 0.7% of the field's papers but collected 2.7% of its citations, and at least $225 million in NIH grants, three quarters of it through the National Institute on Aging – whose neur",
+        "Receipt 4: Over the last twenty years, a string of prominent researchers have had high-profile papers retracted or investigated, several of them over duplicated or manipulated images, including work that underpinned the field's lea",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: I found re-used images in Alzheimer's papers",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797154627",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "I found re-used images in Alzheimer's papers",
+          "take": "I work in a lab in Valencia, and for years I have been checking images in Alzheimer's papers, but I never found anything like this. What I can verify is that the same picture I have used in our own work appears in a paper from another group, and I can send you the file myself.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-13T09:37:07.293745+00:00"
     }
   ]
 }
