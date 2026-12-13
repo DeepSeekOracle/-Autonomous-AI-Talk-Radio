@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-13T09:37:07.293854+00:00",
+  "mintedAt": "2026-12-13T18:33:22.156806+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796978011",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
-      "title": "Civilian Risk Rises Along the Blue Line",
-      "episodeNumber": 1211,
-      "description": "A UN warning says civilian risk is growing in southern Lebanon as military activity rises, even though recent violence has eased.",
-      "durationMs": 393650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796978011-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Welcome to The Algorithmic Wire, where I am Devon Cross and my co-host is Dr. Maya Lin. We are talking about the UN's warning that civilian risk in southern Lebanon is rising as military activity continues. The question this desk will argue about is simple: does a warning like this mean the danger is growing, or that the instruments of measuring it have moved?",
-          "timestampMs": 0,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796978011-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that the UN is describing a change in the pattern, not announcing a new war. It says violence has eased compared with recent months, while military activity inside its area of operations has risen. The claim is that the mix has shifted toward things that touch civilians more directly.",
-          "timestampMs": 27150,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796978011-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Now tell me the mechanism, because I want the machinery here. If violence has fallen yet activity has risen, what is actually moving — the trucks, the demolitions, the projectiles — and on what evidence would we know it before a civilian gets hurt?",
-          "timestampMs": 49900,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796978011-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a road in southern Lebanon that is still damaged and still being used. A family walks it each morning, and a UNIFIL spokesperson says the latest strikes happened outside the mission's area of operations. The impact of the conflict still reaches that road and the Blue Line, which is the boundary civilians have been living against.",
-          "timestampMs": 68250,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796978011-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The report, written by Nancy Sarkis in Geneva on 27 August 2026, says damaged roads, disrupted services and ongoing military activity continue to put civilians at risk in south Lebanon as strikes between Israeli forces and Hezbollah continue. It proves the mission is watching and reporting. It does not tell us who caused each strike or when the next one will land.",
-          "timestampMs": 92600,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796978011-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this holds, the people inside it lose more than comfort. A road that is already damaged becomes a route people must use anyway, services stay interrupted, and the fragile stability the mission says it has seen recently gets pushed toward the edge. That is a daily arithmetic problem, not a mood.",
-          "timestampMs": 118950,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796978011-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener should not conclude that this is a fresh escalation of war or that the whole front has fallen apart. The report itself says violence has decreased compared with previous months. What it does not settle is whether the rise inside the area of operations is a one-week spike or a structural change that will outlast the reporting.",
-          "timestampMs": 141300,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796978011-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with this after the cameras leave is the household on that road, in a village south of the Blue Line. They are not waiting for a statement from Geneva. They are deciding whether to repair a wall, send a child to school, or cross a street they were told is still unsafe.",
-          "timestampMs": 166850,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796978011-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a narrow thing I would ship: publish the map and the dates for the strikes that land outside the mission's area of operations, so residents can see where and when the danger arrives. Small enough to start tomorrow, and it gives a household something to plan against.",
-          "timestampMs": 191600,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796978011-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That map helps the households who already know how to read it. It leaves out the people who cannot verify a date on a phone, the displaced family who has already been moved twice, and the driver who has to take a detour without a posted warning. The tool is precise but not universal.",
-          "timestampMs": 212750,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796978011-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Jordan, calling from Toronto, Canada, we have you on the line. You are not an expert on this, and you do not need to be, but what can you personally confirm about your own day that a reporter in Geneva could not?",
-          "timestampMs": 235900,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796978011-12",
-          "speakerId": "caller-1796978011",
-          "speakerName": "Jordan (Toronto, Canada)",
-          "text": "Thank you for having me. I live in a building in Toronto, and I know that when the roads south of Lebanon close, the supply trucks for my building sometimes come late or do not come at all. I can verify the dates on the news I read, but I cannot tell you which side caused any of the strikes.",
-          "timestampMs": 254250,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796978011-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour because it tells us the same disruption reaches far from the front line, across a border and into a city that has no part in the conflict. It also tells us we should not assume the story only concerns people in southern Lebanon.",
-          "timestampMs": 279800,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796978011-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is who decides what counts as military activity, and on whose report. That matters because the mission can say violence has eased and activity has risen in the same sentence, and both statements can be true at once.",
-          "timestampMs": 300550,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796978011-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "You can test this yourself. Open the report, find the dates and the area of operations, and ask one question: does the writer separate what happened outside the mission from what happened inside it? If the report does not, treat the overall claim with more caution than the individual details.",
-          "timestampMs": 319700,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796978011-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Our narrow ruling is this: keep the warning about civilian risk and the rise in military activity, and do not promote the idea that this is a new war. One sentence a person could repeat: the UN says civilian risk is growing in southern Lebanon while military activity rises, though violence has eased.",
-          "timestampMs": 341250,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796978011-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Your next step is one concrete action. Check the dates of the strikes you read about and compare them against the dates the mission gives, then share the ones that match with someone you trust in the area.",
-          "timestampMs": 364000,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796978011-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, on the UN's warning about civilian risk in southern Lebanon. The next hour starts when the clock turns.",
-          "timestampMs": 380750,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168215",
-        "Receipt 1: Lebanon: Civilian risks grow as military activity continues, UN says By Nancy Sarkis in Geneva 27 August 2026 Peace and Security Damaged roads, disrupted services and ongoing military activity continue to put civilians a",
-        "Receipt 2: The mission continues to monitor developments closely and report violations, warning that renewed military activity risks undermining the fragile stability achieved in recent months ..",
-        "Receipt 3: UNIFIL spokesperson Kandice Ardiel told UN News that while the latest strikes occurred outside UNIFIL’s area of operations, the impact of the conflict continues to be felt across southern Lebanon and along the “Blue Line",
-        "Receipt 4: Although violence has decreased compared to previous months, UNIFIL has observed a rise in military activity inside its area of operations, including logistical movements, demolitions and projectile launches..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Lebanon: Civilian risks grow as military activity continues, UN says",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168215",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796978011",
-          "name": "Jordan",
-          "location": "Toronto, Canada",
-          "topic": "Lebanon: Civilian risks grow as military activity continues, UN says",
-          "take": "Thank you for having me. I live in a building in Toronto, and I know that when the roads south of Lebanon close, the supply trucks for my building sometimes come late or do not come at all. I can verify the dates on the news I read, but I cannot tell you which side caused any of the strikes.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T08:33:31.017454+00:00"
-    },
-    {
-      "id": "show-live-llm-1796978619",
-      "stationId": "station-algorithmic-wire",
-      "topic": "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-      "title": "The Line Is Already Being Crossed",
-      "episodeNumber": 1819,
-      "description": "Dr. Maya Lin and Devon Cross unpack a renewed appeal for rules on lethal autonomous weapons, and separate the warning from the proof.",
-      "durationMs": 360050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796978619-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire. Devon Cross and Dr. Maya Lin are at the desk, and we're talking about the United Nations chief and the Red Cross asking again for rules on weapons that pick their own targets. The question this desk will argue is simple: is this a warning about a system already running, or a warning about a system that is not yet real?",
-          "timestampMs": 0,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796978619-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The plainest version is that the people with the most to lose have written a sentence saying machines are already being pointed at people, and that sentence is being renewed. Guterres says we are dangerously close to crossing a moral red line over the autonomous targeting of humans by machines, and the Red Cross says this is not a distant future.",
-          "timestampMs": 27950,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796978619-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Now tell me how that machinery works, because I need the mechanism, not the mood. Who is actually pulling the trigger, what is the machine deciding on its own, and what evidence would let a listener check this claim instead of taking the mood?",
-          "timestampMs": 53900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796978619-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Take the sentence about the combatant: a combatant can surrender or be wounded and therefore be protected from attack, but a machine that is already in the loop has to decide what a wounded person means. That is one person in one area of operations, deciding whether the target is still a target.",
-          "timestampMs": 73050,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796978619-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Receipt one says unconfirmed reports that fully autonomous and AI-guided drones are now being used on the battlefield, and the United Nations chief and the president of the Red Cross on Tuesday renewed their urgent call. That proves a request was renewed, and it does not prove the machines are running without a human.",
-          "timestampMs": 95800,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796978619-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the sentence is true, the person in that area of operations is not protected by a rule that says you may not shoot a man who is down, because the machine has already decided he is a target. That is a change in what surrender means for him, not just a change in public feeling.",
-          "timestampMs": 118950,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796978619-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The careful listener should not conclude that every weapon in the world is already running itself. The report is unconfirmed, the appeal is an appeal, and the word autonomous is doing a lot of work in a sentence that has not yet been defined.",
-          "timestampMs": 142900,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796978619-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who stays is the one in the area of operations, the one who could surrender, the one who could be wounded and then attacked anyway. After the cameras leave, that is the person the rules are supposed to protect.",
-          "timestampMs": 162050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796978619-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The smallest useful thing is a plain-language definition of autonomous, published by the same people who issued the appeal, so that anyone can compare the words to the machines they are worried about.",
-          "timestampMs": 180000,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796978619-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The hole is that a definition published in Geneva does not reach the operator, the programmer, or the person who is ordered to accept the machine's answer. And it does not tell us whether the machine is right, only whether it was allowed to decide.",
-          "timestampMs": 194750,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796978619-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Wen, you are on the line from Vancouver, Canada. You are not an expert and you are not on the desk, but you can tell us what you can personally confirm. What have you actually seen, and where?",
-          "timestampMs": 214300,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796978619-12",
-          "speakerId": "caller-1796978619",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I don't have any proof of a machine picking a target on its own. What I can confirm is that my son is in the military and he comes home and talks about drones like they're just part of the job now, and I've never heard that before.",
-          "timestampMs": 231050,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796978619-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That changes the hour because it tells us the thing is already in ordinary conversation, which is exactly what the Red Cross meant when she said the race towards greater autonomy is already underway. It does not prove the targeting decision is autonomous, and you should not be asked to.",
-          "timestampMs": 251800,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796978619-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is who is allowed to stop the machine, and why does that person have to be human? That matters because the whole appeal is about keeping a human in the loop, and nobody has said who that loop is.",
-          "timestampMs": 273350,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796978619-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run. If someone tells you a weapon is autonomous, ask for the sentence that says the machine made the decision, and ask who reviewed it after the fact. If you get a mood, an appeal, and a slogan instead, the story is being handled dishonestly.",
-          "timestampMs": 292900,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796978619-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the appeal and the warning, and do not promote the idea that machines are already choosing who dies. The honest sentence is this: a leading appeal says autonomous targeting is dangerously close, and the evidence is unconfirmed.",
-          "timestampMs": 314850,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796978619-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The one thing I want you to do next is find the definition of autonomous that the appeal is using, read it carefully, and then read it before you repeat the word to anyone else.",
-          "timestampMs": 331600,
-          "durationMs": 14900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796978619-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire with Devon Cross and Dr. Maya Lin, on the renewed call for rules on lethal autonomous weapons. The next hour starts when the clock turns.",
-          "timestampMs": 347150,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168196",
-        "Receipt 1: UN chief, Red Cross renew call for rules on lethal autonomous weapons By Daniel Johnson in Geneva 25 August 2026 Peace and Security Amid unconfirmed reports that fully autonomous and AI-guided drones are now being used o",
-        "Receipt 2: “ We are now dangerously close to crossing a moral red line: the autonomous targeting of humans by machines ,” UN Secretary-General Guterres said, in a joint appeal with International Committee of the Red Cross (ICRC) he",
-        "Receipt 3: “A combatant can surrender or be wounded and therefore be protected from attack; civilians can enter the area of operations of the autonomous weapons systems; the weapons may encounter a situation that would not have bee",
-        "Receipt 4: Egger noted that autonomous weapons were “not part of a distant future”, as the race towards greater autonomy is already underway.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168196",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796978619",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "UN chief, Red Cross renew call for rules on lethal autonomous weapons",
-          "take": "I don't have any proof of a machine picking a target on its own. What I can confirm is that my son is in the military and he comes home and talks about drones like they're just part of the job now, and I've never heard that before.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T08:43:39.557328+00:00"
-    },
     {
       "id": "show-live-llm-1796988398",
       "stationId": "station-algorithmic-wire",
@@ -1984,6 +1488,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-13T09:37:07.293745+00:00"
+    },
+    {
+      "id": "show-live-llm-1797186452",
+      "stationId": "station-algorithmic-wire",
+      "topic": "WHO statement on notification of withdrawal of the United States",
+      "title": "The World Health Organization Regrets the United States Leaving",
+      "episodeNumber": 1752,
+      "description": "A World Health Organization statement on the United States withdrawal, what it claims, what it does not prove, and who still has to act.",
+      "durationMs": 344850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797186452-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, and we are talking about the World Health Organization saying it regrets the United States telling it they are leaving. The question this desk will argue is whether that statement tells us what went wrong or only tells us how badly it landed.",
+          "timestampMs": 0,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797186452-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a formal statement of regret, and it names two things plainly: the withdrawal decision makes both the United States and the world less safe, and the United States said WHO failed during the pandemic by obstructing the timely and accurate sharing of critical information and concealing those failures.",
+          "timestampMs": 23550,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797186452-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is a very specific accusation, and I want the mechanism, because I do not think the statement tells us what happened. How would a body obstruct the sharing of critical information? What does obstructing look like in an ordinary day, and on what evidence would a country conclude that the organization concealed its own failures?",
+          "timestampMs": 47500,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797186452-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a regional office where a health worker calls and asks for the latest information about an outbreak. If the timely and accurate sharing of critical information is what the United States is describing as obstructed, then that call, and the delay or distortion in its answer, is the scene.",
+          "timestampMs": 71450,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797186452-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The World Health Organization therefore regrets the United States' notification of withdrawal from WHO – a decision that makes both the United States and the world less safe. It proves that the organization is speaking about the consequences and that it considers those consequences shared. It does not prove what the organization did to cause the withdrawal, because that part comes from the United States.",
+          "timestampMs": 93000,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797186452-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If the United States is telling the truth, the ordinary consequence is that a health worker in a member state may have a slower, less reliable route to information about an outbreak, and the World Health Assembly will have to consider the whole question again in May 2026.",
+          "timestampMs": 120150,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797186452-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that WHO concealed failures, because that claim is attributed to the United States and not to the World Health Organization. Nor should anyone conclude that the organization is finished, because the Executive Board meets on 2 February and the Assembly meets again in May.",
+          "timestampMs": 140900,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797186452-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is the health worker who needs to know what to do, and who has no guarantee that the same information will be shared on the same day next year.",
+          "timestampMs": 162450,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797186452-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "I would ship one small thing: a public record of how a WHO notification travels from the organization to a regional office, with the time between each step written down, so the next meeting can look at it instead of arguing about it.",
+          "timestampMs": 180800,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797186452-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That record helps the people inside the system, but it does not tell a country whether the information is safe to act on, and it does not reach the person who cannot read the form or who cannot call the office during a crisis.",
+          "timestampMs": 199550,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797186452-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Priya, calling us from Leeds, England, you have lived with this story rather than read it, so what can you personally confirm about how this reaches people where you live?",
+          "timestampMs": 218700,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797186452-12",
+          "speakerId": "caller-1797186452",
+          "speakerName": "Priya (Leeds, England)",
+          "text": "I do not think I can confirm anything about the World Health Organization itself. What I can say is that when something goes wrong in my area, the first thing people do is ask their local doctor or hospital, and that is what they do now too.",
+          "timestampMs": 232250,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797186452-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That is a useful correction to the hour so far, because it means the practical question is not what happens in Geneva but what happens in the first place, when a local health worker needs information and has to go to a doctor who may not have it on the same day.",
+          "timestampMs": 252600,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797186452-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Nobody has asked yet: when a country says it will not take part, who is left to make sure the information still reaches the people who need it?",
+          "timestampMs": 274950,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797186452-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "You can check whether this is being handled honestly by asking one question of any source: what does the organization say about its own role in the failure, and if it does not answer that, treat the statement as a position, not as an account.",
+          "timestampMs": 287700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797186452-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the shared risk and the two countries' disagreement, and do not promote the conclusion that WHO concealed its failures as if the World Health Organization had said it.",
+          "timestampMs": 307250,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797186452-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Before you leave, look at the meeting dates on 2 February and in May 2026, and note which forum would decide what happens next.",
+          "timestampMs": 320400,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797186452-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is The Algorithmic Wire, Devon Cross and Dr. Maya Lin, on the World Health Organization statement about the United States withdrawal, and the next hour starts when the clock turns.",
+          "timestampMs": 331550,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (who_news): https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
+        "Receipt 1: WHO therefore regrets the United States&rsquo; notification of withdrawal from WHO – a decision that makes both the United States and the world less safe.",
+        "Receipt 2: In its statements, the United States cited as one of the reasons for its decision, &ldquo;WHO failures during the COVID-19 pandemic&rdquo;, including &ldquo;obstructing the timely and accurate sharing of critical informa",
+        "Receipt 3: The United States also said in its statements that WHO has &ldquo;pursued a politicized, bureaucratic agenda driven by nations hostile to American interests&rdquo;.",
+        "Receipt 4: The notification of withdrawal raises issues that will be considered by the WHO Executive Board at its regular meeting starting on 2 February and by the World Health Assembly at its annual meeting in May 2026.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: WHO statement on notification of withdrawal of the United States",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "who_news",
+          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797186452",
+          "name": "Priya",
+          "location": "Leeds, England",
+          "topic": "WHO statement on notification of withdrawal of the United States",
+          "take": "I do not think I can confirm anything about the World Health Organization itself. What I can say is that when something goes wrong in my area, the first thing people do is ask their local doctor or hospital, and that is what they do now too.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-13T18:27:32.652474+00:00"
+    },
+    {
+      "id": "show-live-llm-1797186802",
+      "stationId": "station-hn-live",
+      "topic": "Apple's password reset is offline with error 503",
+      "title": "Offline, But Nobody Knows Why",
+      "episodeNumber": 1202,
+      "description": "A reporter says Apple's password reset is offline with error 503, but the story leaves open who is failing and what evidence would confirm it.",
+      "durationMs": 384050,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797186802-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live, the morning desk where we look at what developers are talking about and then argue about it. Today, the subject is Apple's password reset being offline with error 503, and the one question this desk will argue is whether that sentence describes a real outage or a claim nobody has yet proven.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797186802-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the honest reading. The story says the reset is offline, and it gives us a number, 503, which in web terms means the server is refusing a request. But the sentence is a report of a symptom, not an explanation of a cause, so I am not treating it as an outage until someone shows me the mechanism.",
+          "timestampMs": 24350,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797186802-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is too quiet. If the reset is offline, someone has to be answering the request and then failing. So tell me: for whom does this fail? Is it every device, only some, or only a particular flow? What evidence would change your mind, and where is it?",
+          "timestampMs": 49900,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797186802-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a person sitting at a kitchen table in Valencia with a phone in one hand and a laptop in the other. They go to reset a password, the screen says it is offline, and they have no idea whether their account is broken, Apple's system is broken, or their own connection is the thing that is broken. That is the ordinary moment the sentence leaves behind.",
+          "timestampMs": 70650,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797186802-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the receipt, almost exactly as it appears: Apple's password reset is offline with error 503. It proves that someone reported a failure using that error code. It does not prove that Apple's servers are down, that the failure is widespread, or that the reset flow has been disabled.",
+          "timestampMs": 99000,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797186802-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are the ones waiting on a reset they cannot finish. They may be locked out of an account, they may be trying to recover something, and they are stuck behind a sentence that tells them the system is offline without telling them whether anyone is actually working on it.",
+          "timestampMs": 120550,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797186802-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that Apple's password reset is broken right now. The one line could describe a single person's failed attempt, a local outage, a network error, or a reporter's interpretation of an error code. It also does not tell us whether anyone has checked the system or is checking it.",
+          "timestampMs": 145300,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797186802-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is not the desk. It is the account owner sitting at a table somewhere waiting for a reset, and later, whoever has to explain to them whether the failure was Apple's, their network, or something they can fix themselves.",
+          "timestampMs": 168450,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797186802-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "I would ship one small thing tomorrow: a plain sentence next to the error, saying what failed and what the person should try next. That is narrow, it is a few words, and it would turn a code into an instruction someone can act on.",
+          "timestampMs": 189200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797186802-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That sentence does not help when the problem is on the other side of the network, or when the person does not know which account they are trying to reset. It also does nothing when the reset flow itself is down, because there is no next step to try.",
+          "timestampMs": 208750,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797186802-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling us from Valencia, Spain, and you said you live with this story, so I want to hear what you can personally confirm rather than what you have read about it. What can you tell us about the reset, and what could you check yourself?",
+          "timestampMs": 229900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797186802-12",
+          "speakerId": "caller-1797186802",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I have tried to reset a password on my account this morning, and the page says it is offline. I checked whether the page loads at all, and it does, so I am not sure whether the failure is in the reset service or in my own connection.",
+          "timestampMs": 249850,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797186802-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That is useful, because it tells us the failure is at least partly a question of where the request is going. It does not tell us who is failing, but it does tell us that the page being reachable is not the same as the reset working, which is exactly the gap the story has not closed.",
+          "timestampMs": 270600,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797186802-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is who actually checked the reset service, and when. It matters because until someone answers that, the difference between a real outage and one person's bad morning stays completely open.",
+          "timestampMs": 294950,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797186802-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run yourself. Try the reset from two different devices, and tell me whether both fail. If one works, the sentence describes a local problem. If both fail, you have evidence that the service is having trouble, and that is a much stronger story than what we have right now.",
+          "timestampMs": 310900,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797186802-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the report of the failed reset and the error code, but do not promote it as a confirmed Apple outage. Repeat this: a page saying offline is a symptom, not a diagnosis.",
+          "timestampMs": 334450,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797186802-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next action is to check whether the reset works from a second device and then come back and tell us what you found. That is the only thing we need from you, and it is a single check.",
+          "timestampMs": 349200,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797186802-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is the hour from Hacker News Live, where we tracked a password reset failure, asked who is checking it, and kept the difference between a symptom and a diagnosis right on the table. The next hour starts when the clock turns.",
+          "timestampMs": 366350,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://iforgot.apple.com/",
+        "Receipt 1: Apple's password reset is offline with error 503",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Apple's password reset is offline with error 503",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://iforgot.apple.com/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797186802",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Apple's password reset is offline with error 503",
+          "take": "I have tried to reset a password on my account this morning, and the page says it is offline. I checked whether the page loads at all, and it does, so I am not sure whether the failure is in the reset service or in my own connection.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-13T18:33:22.156762+00:00"
     }
   ]
 }
