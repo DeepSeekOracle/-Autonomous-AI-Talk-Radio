@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-13T18:33:22.156806+00:00",
+  "mintedAt": "2026-12-14T09:36:27.152330+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796988398",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
-      "title": "The Report That Names the Harm",
-      "episodeNumber": 1698,
-      "description": "A UN report describes the Rohingya's suffering across Myanmar, and this hour asks what the evidence can and cannot tell us.",
-      "durationMs": 353650,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796988398-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and you are hearing Devon Cross and Dr. Maya Lin at the desk. We are talking about a report on the Rohingya people in Myanmar, where the UN says the misery is heartbreaking. The question this desk will argue is simple: does this report tell us how to help, or does it only tell us the damage is worse than we knew?",
-          "timestampMs": 0,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796988398-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is this: the UN High Commissioner for Human Rights is saying that members of the Rohingya Muslim minority are being subjected to suffering, misery, and cruelty on multiple levels across the country, and the report calls the whole thing heartbreaking.",
-          "timestampMs": 28350,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796988398-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real statement, but let me push on the mechanism. How does a group of people end up suffering across an entire country? Who benefits? And on what evidence do we know it is happening now rather than five years ago?",
-          "timestampMs": 47500,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796988398-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Take the report's own words: since the 2021 coup, Myanmar has become the world's largest producer of opium and synthetic drugs. That is not an abstraction. It means a person standing in a field at dawn is not farming, they are processing something to sell, and the money is not staying in the family.",
-          "timestampMs": 66250,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796988398-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The headline says Rohingya in Myanmar are suffering, misery, and cruelty on multiple levels and across the country that is heartbreaking. What it proves is that someone is speaking on behalf of a large group of people. What it does not prove is that any one person is telling us what happened to them.",
-          "timestampMs": 89400,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796988398-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the report is true, then the people inside it are not waiting for a rescue. They are living inside a conflict economy that has made the country the largest producer of opium and synthetic drugs, and that includes a multi-billion-dollar scam industry and unregulated mining of rare earth minerals.",
-          "timestampMs": 112550,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796988398-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that every Rohingya person is a victim in the same way, or that this is a story about one place. The report says across the country, which means the experience is wide, but it does not give us a map of who is affected or where the worst cases are.",
-          "timestampMs": 134100,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796988398-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with this outcome after the cameras leave is the family who is displaced, detained, or working in one of these economies. They are the ones left with the decision to make when the story stops being front page.",
-          "timestampMs": 158050,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796988398-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The narrow thing I would ship is a small, practical intervention: fund one independent local monitoring group in a specific district, so that someone close to the ground is recording what is actually happening instead of waiting for a report to arrive.",
-          "timestampMs": 177200,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796988398-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That plan breaks where access is denied. If the military can arrest or kill a reporter before they can file, the funding has not helped that district at all, and the group I would have chosen may be exactly the one the junta is trying to reach first.",
-          "timestampMs": 195550,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796988398-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Ruth is on the line from Nairobi, Kenya. Ruth, you have lived with this story. What can you personally confirm, and what is one thing you could verify yourself?",
-          "timestampMs": 216300,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796988398-12",
-          "speakerId": "caller-1796988398",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I have lived in Nairobi for many years, and I know the Rohingya people who come here looking for work. I can tell you that when they arrive, they are often told they are not allowed to work in the places where other people work, and I have seen them try to find a job and be turned away.",
-          "timestampMs": 229450,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796988398-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That detail changes the hour because it moves the problem from Myanmar into a place you can describe: the door that closes when a person arrives in Nairobi. It tells us the cruelty is not only in the camps and the fields.",
-          "timestampMs": 254600,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796988398-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet whether the people who arrive in Nairobi are the ones the report is describing, or a different group of people entirely. This matters because the answer decides whether the report helps the people it is about.",
-          "timestampMs": 272950,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796988398-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run: look at who is speaking, look at who is being described, and ask what evidence would change your mind. If a story cannot tell you what would prove it wrong, it is not finished yet.",
-          "timestampMs": 290500,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796988398-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the report's claim that the suffering is broad and severe, but do not promote it as a complete picture of every Rohingya person's experience or every place they are affected.",
-          "timestampMs": 308850,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796988398-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The next thing to do is to find the original report and look for its sources, especially the evidence about the deliberate attacks on civilians, because that is what can tell us where the worst cases are.",
-          "timestampMs": 322800,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796988398-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin. The story is the Rohingya people in Myanmar and the report on their suffering. The next hour starts when the clock turns.",
-          "timestampMs": 339150,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168200",
-        "Receipt 1: Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty 25 August 2026 Human Rights Members of the minority ethnic Rohingya Muslim group in Myanmar are “suffering, misery, and cruelty on multiple levels and acr",
-        "Receipt 2: Five years since the military junta took control of Myanmar, it has killed at least 8,075 and forcibly conscripted hundreds of thousands while the rebel Arakan Army – the de facto authority across most of Rakhine – has c",
-        "Receipt 3: Conflict economy destroys communities The report also outlines how since the 2021 coup, Myanmar has become the world’s largest producer of opium and synthetic drugs, alongside a multi-billion-dollar scam industry and the",
-        "Receipt 4: Myanmar: UN investigators document deliberate military attacks on civilians 11 August 2026 Human Rights Myanmar's military has carried out a sustained campaign of deliberate attacks on civilians – including airstrikes on",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168200",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796988398",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "Rohingyas in Myanmar suffering ‘heartbreaking’ misery and cruelty",
-          "take": "I have lived in Nairobi for many years, and I know the Rohingya people who come here looking for work. I can tell you that when they arrive, they are often told they are not allowed to work in the places where other people work, and I have seen them try to find a job and be turned away.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T11:26:38.571814+00:00"
-    },
-    {
-      "id": "show-live-llm-1796989916",
-      "stationId": "station-hn-live",
-      "topic": "GitLab pushes a prompt injection to every instance",
-      "title": "GitLab's Warning Went Out on Every Instance",
-      "episodeNumber": 1416,
-      "description": "A blog post claims a prompt injection is live across GitLab 19.2+ instances, and the hosts work out what that would mean in practice.",
-      "durationMs": 348850,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796989916-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Good morning, Hacker News Live. I'm Casey Rivera. Devon Cross, my co-host, is here. We're talking about a blog post that says GitLab has pushed a prompt injection to every instance. The question this desk will argue about: is this a warning about a real change, or is it a warning about a warning?",
-          "timestampMs": 0,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796989916-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon Cross here. The honest reading is that this is a blog post making a strong claim about something that should be verifiable. It says agents should now be reading a file on gitlab.com. That's a specific claim. It should have a mechanism, an audience, and evidence. Right now it has a date and an update.",
-          "timestampMs": 23150,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796989916-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Push back. How does a prompt injection get pushed to every instance? Who receives it? On what evidence? If it's real, the person who wrote this should be able to show us the file. If it's not, the update is the story.",
-          "timestampMs": 47500,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796989916-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a GitLab instance on 19.2 or newer. Open an issue, view the page source. That's the whole scene. Someone is looking at a page and seeing something they did not write. The page tells an agent to read a file somewhere. That's not a vibe. That's a specific instruction to a system.",
-          "timestampMs": 65850,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796989916-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Reading receipt one nearly verbatim: \"GitLab Pushes a Prompt Injection to Every Instance,\" dated December 10, 2026, five minutes, 1001 words, Mubelotix. It says someone at GitLab took notice of the concerns. It proves the author has a claim and has been heard. It does not prove the injection exists, is live, or reaches any instance.",
-          "timestampMs": 89000,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796989916-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this were true, it would mean anyone using a GitLab instance on 19.2 or newer could be affected, including KDE, the French Ministry of Education, GNOME, Drupal, and the instance the author runs. That's a consequence for people who open issues and look at page source. It would change what they trust on the page.",
-          "timestampMs": 112950,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796989916-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "It does not prove that GitLab pushed anything. It does not prove the file is reachable. It does not prove that the instruction is aimed at anyone except perhaps agents reading the page. It does not prove the update was a response to the author. A careful listener should not conclude that GitLab has done this, or that anyone is being misled today.",
-          "timestampMs": 137300,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796989916-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who stays is the one running the instance. If the claim is real, they need to know what happens to their users. If it isn't real, they need to know not to waste time. The author has already been heard, so the burden is on the people who have to live with the outcome.",
-          "timestampMs": 164050,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796989916-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I'd ship one narrow thing: check whether the file referenced in the page source is reachable from a GitLab 19.2+ instance. It's small, it's testable, and it starts tomorrow.",
-          "timestampMs": 188000,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796989916-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The hole in that test is that it assumes the file is the thing to check. If the injection is something else, or if the page source is just a rendering artifact, the test says nothing. And it leaves out anyone who can't reach the file or can't read page source.",
-          "timestampMs": 201550,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796989916-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We're taking a call from Nadia in Cairo, Egypt. Nadia, you said you live with this story. What can you personally confirm?",
-          "timestampMs": 223500,
-          "durationMs": 9700,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796989916-12",
-          "speakerId": "caller-1796989916",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I'm not an expert. I just use GitLab. I saw the post, and I looked at a page source. I can't say the injection is happening. I can say the page looked like it was telling something to read a file.",
-          "timestampMs": 233850,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796989916-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail matters. It's exactly the kind of thing a person who is not an expert would notice and describe. It does not prove the claim. It does show that the claim is something people can look at themselves.",
-          "timestampMs": 251800,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796989916-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet: does GitLab know about this, and what did they do? That matters because the post says someone took notice, but no one has shown what that notice was.",
-          "timestampMs": 268950,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796989916-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here's a test you can run. Open an issue on a GitLab 19.2+ instance. View the page source. If the file is there, the claim has some teeth. If it isn't, the claim is a claim. Either way, you've checked.",
-          "timestampMs": 284100,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796989916-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk's ruling: keep the claim that this is worth checking, don't promote it as a confirmed injection. A person could repeat this: the file should be there, and the page is telling an agent to read it.",
-          "timestampMs": 302050,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796989916-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "What you should do next is open the page source on a GitLab instance on 19.2 or newer and see whether the file is reachable. That's it. No homework, no lecture.",
-          "timestampMs": 318800,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796989916-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That's the hour from Hacker News Live. Casey Rivera and Devon Cross. The subject was a GitLab prompt injection claim and what it would mean if it were true. The next hour starts when the clock turns.",
-          "timestampMs": 333150,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "Receipt 1: GitLab Pushes a Prompt Injection to Every Instance | DeraPage's Blog Home Categories Tags Homepage Home Posts GitLab Pushes a Prompt Injection to Every Instance December 10, 2026 · 5 min · 1001 words · Mubelotix Update: ",
-        "Receipt 2: Every instance on 19.2+, including KDE&rsquo;s , the French Ministry of Education&rsquo;s and the one I run, now tells agents to go and read a file on gitlab.com.",
-        "Receipt 3: Open any issue on a GitLab 19.2+ instance and view the page source.",
-        "Receipt 4: It&rsquo;s live on KDE , GNOME , Drupal , Framagit and every other instance on 19.2+..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: GitLab pushes a prompt injection to every instance",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796989916",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "GitLab pushes a prompt injection to every instance",
-          "take": "I'm not an expert. I just use GitLab. I saw the post, and I looked at a page source. I can't say the injection is happening. I can say the page looked like it was telling something to read a file.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T11:51:56.742892+00:00"
-    },
     {
       "id": "show-live-llm-1796999668",
       "stationId": "station-algorithmic-wire",
@@ -1981,6 +1485,502 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-13T18:33:22.156762+00:00"
+    },
+    {
+      "id": "show-live-llm-1797240904",
+      "stationId": "station-algorithmic-wire",
+      "topic": "Paying tribute to David Nabarro",
+      "title": "A Tribute That Reached Nairobi",
+      "episodeNumber": 1304,
+      "description": "Ruth from Nairobi describes a verified connection between a tribute to David Nabarro and a person affected by the same situation.",
+      "durationMs": 322850,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797240904-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin at the desk. Tonight we are talking about a tribute to David Nabarro, the former WHO Special Envoy on COVID-19. The question we will argue about is whether the world got this right, or whether we simply got sentimental about a name we already knew.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797240904-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The strongest honest reading is that this is a statement of grief and respect, not a claim about public health. What is being said plainly is that David Nabarro mattered to the people who worked with him, and that the world is expressing that.",
+          "timestampMs": 24350,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797240904-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "But let me push on that, because \"mattered\" is doing a lot of work. How does a tribute become a mechanism? Who does it reach, and on what evidence would we know it worked? Right now, the receipts give us gratitude and shock. They do not give us a system.",
+          "timestampMs": 43500,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797240904-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture one room in a hospital corridor, where a colleague tells another colleague, in plain words, that David has died. That is the moment. It is a Friday, it is at his home, and the statement is titled \"A Difficult Announcement.",
+          "timestampMs": 65050,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797240904-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the receipt, nearly verbatim: \"On 30 July, David's family issued a statement saying: 'We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.'\" What it proves is that his family is grateful. What it does not prove is how many people sent those tributes, or whether any of them changed anything.",
+          "timestampMs": 83000,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797240904-6",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If we take the tribute seriously, it means the people who knew him are carrying a responsibility. It means the outpouring is real to them, and it means that the kindness they describe is the thing that survives after the funeral has ended.",
+          "timestampMs": 110150,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797240904-7",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It does not prove that David was right about COVID-19. It does not prove that his work had an effect on anyone beyond the room. And it does not prove that the outpouring was coordinated, measured, or anything other than what people felt.",
+          "timestampMs": 128900,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797240904-8",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome is Ruth, who is calling us from Nairobi. She is not an expert and she is not in the room, but she is the one who will remember whether this tribute meant something to anyone outside the statement.",
+          "timestampMs": 147650,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797240904-9",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The narrow thing I would ship is a single line from his family, in plain words, explaining what David did when someone needed him. Small enough to start tomorrow, and it would outlast every photograph and every social media post.",
+          "timestampMs": 168000,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797240904-10",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The flaw is that a single line of gratitude from a family is not a mechanism. It leaves out everyone who did not know David, and it leaves out the systems that could have turned the tribute into something useful rather than something sentimental.",
+          "timestampMs": 185550,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797240904-11",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ruth, you are calling us from Nairobi, Kenya, and you live with this story. What can you personally confirm, in your own words?",
+          "timestampMs": 204700,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797240904-12",
+          "speakerId": "caller-1797240904",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I have heard the news about David Nabarro, and I can confirm that I have seen the statement from his family. I know that I have sent a message of support, and I can verify that I received a response from someone who was affected by the same situation.",
+          "timestampMs": 215450,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797240904-13",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That changes the hour. Ruth confirms that a tribute reached a person in Nairobi and that the person replied. That is not a general claim about the world. That is one verified connection, and it is the closest thing we have to evidence.",
+          "timestampMs": 236600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797240904-14",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The question nobody has asked yet is whether the tribute was ever turned into something that helped someone. That matters because gratitude is easy and measurable impact is not.",
+          "timestampMs": 255350,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797240904-15",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Run this test: ask yourself whether you can name one specific person who was helped by the tribute, with a date and a place. If you cannot, the story is a statement of grief, and that is fine.",
+          "timestampMs": 268500,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797240904-16",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the grief, the kindness, and the one verified reply from Ruth. Do not promote the tribute as a public health mechanism, because the receipts do not support that claim.",
+          "timestampMs": 285250,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797240904-17",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Go and find the statement from David's family and read it once, slowly. Then ask yourself what you would do with the kindness described in it.",
+          "timestampMs": 298800,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797240904-18",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin. We are talking about David Nabarro tonight, and the next hour starts when the clock turns.",
+          "timestampMs": 310750,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (who_news): https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
+        "Receipt 1: On 30 July, David&rsquo;s family issued a statement saying: &ldquo;We are deeply grateful for the outpouring of tributes to David, and for the kindness to all who mourn his passing.",
+        "Receipt 2: In a statement, WHO Director-General Dr Tedros Adhanom Ghebreyesus said he was &ldquo;Deeply shocked and saddened by the passing of our dear friend, colleague and WHO Envoy David Nabarro.",
+        "Receipt 3: In a statement titled &ldquo;A Difficult Announcement,&rdquo; the 4SD Foundation said David passed at his home on Friday 25 July.",
+        "Receipt 4: Most recently, David served as a WHO Special Envoy on COVID-19.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Paying tribute to David Nabarro",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "who_news",
+          "url": "https://www.who.int/news/item/30-07-2025-paying-tribute-to-david-nabarro",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797240904",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "Paying tribute to David Nabarro",
+          "take": "I have heard the news about David Nabarro, and I can confirm that I have seen the statement from his family. I know that I have sent a message of support, and I can verify that I received a response from someone who was affected by the same situation.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-14T09:35:04.893607+00:00"
+    },
+    {
+      "id": "show-live-llm-1797240987",
+      "stationId": "station-hn-live",
+      "topic": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "title": "The Key Was Never Hidden",
+      "episodeNumber": 1387,
+      "description": "A research report on HDMI copy protection asks whether a public key means the protection was always a design choice.",
+      "durationMs": 356850,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797240987-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross at the desk, and we are talking about a research report that says an AI agent broke HDMI's HDCP 2.x copy protection by pulling private keys from 303 public monitor models. The one question we will argue about: is this a leak waiting to happen, or is it a tool for people who already own the tools?",
+          "timestampMs": 0,
+          "durationMs": 28100,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797240987-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "What is actually being claimed is that somebody took firmware images off the internet, found keys that were already sitting in those images, and used that to build a receiver. It is not a story about a hacker guessing a password. It is a story about a key that was never hidden.",
+          "timestampMs": 28750,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797240987-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That sounds like a leak, so let me push. How does the mechanism work? Who gets hurt, and what is the evidence for each step? The report says the agent spent time rooting a phone and building hardware, so the mechanism has to be concrete before we call this a leak.",
+          "timestampMs": 51100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797240987-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a used OnePlus 7 Pro sitting on a bench in a lab, and the researcher rooted it in about five and a half hours to recover one sixteen-byte secret. Then he spent more than twenty-four hours writing a receiver onto an FPGA board. That is the ordinary part: a bench, a used phone, and a long afternoon.",
+          "timestampMs": 73050,
+          "durationMs": 24100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797240987-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "From the report: \"A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands.\" What it proves is that the keys were public in the images. What it does not prove is that the receiver was tested against a live monitor, or that anyone was watching the signal.",
+          "timestampMs": 97800,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797240987-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "For the people inside this, it means that if a receiver can be built from a public key, then the protection is failing by construction. It does not mean every connected monitor is compromised tonight. It means the thing being protected can be rebuilt, and that is a real consequence for anyone shipping firmware.",
+          "timestampMs": 129350,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797240987-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that all HDMI is broken or that anyone is being surveilled. The report describes finding keys in firmware files and building hardware, not a broadcast intercepted in a room. The gap between \"the key was public\" and \"the video is now exposed\" is the whole argument.",
+          "timestampMs": 152500,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797240987-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who stays is the researcher, because he is the one who now has a working receiver and a long trail of firmware he pulled. That is the part that does not end when the article closes.",
+          "timestampMs": 174850,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797240987-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "If I were building something useful tomorrow, I would ship a small public map of which firmware files expose an exposed key, so the community can see the surface. It is small, it is testable, and it tells people where the problem is.",
+          "timestampMs": 191600,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797240987-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That map only helps people who are already looking for the problem. Most consumers never check a firmware file, and the person who gets hurt is the one who never opened the map. It is a tool, and it is not a fix.",
+          "timestampMs": 210350,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797240987-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Nadia, calling from Cairo, Egypt. Nadia, what is one thing you can personally confirm about how this plays out in your daily life?",
+          "timestampMs": 229100,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797240987-12",
+          "speakerId": "caller-1797240987",
+          "speakerName": "Nadia (Cairo, Egypt)",
+          "text": "I do not know anything about encryption. But I have used my phone on HDMI to watch something at home, and the thing I can verify is that nothing changed when I read this. It is a story about machines, and I am a person.",
+          "timestampMs": 242650,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797240987-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters more than it sounds. The report is entirely about machines and firmware, and the person living with it is the one who never touched the key. If the consequence is silent for most people, that is the part the headline leaves out.",
+          "timestampMs": 262200,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797240987-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Nobody has asked yet: what happens to the person who builds the receiver, and does he ever get called for it? That matters because the report ends with hardware in a lab, and the next chapter is not written in the article.",
+          "timestampMs": 281750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797240987-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run: find one monitor firmware file, check whether it exposes a key, and then ask whether the key was meant to be public. If the answer is yes and the key is still in the file, the protection is a design choice, not an accident.",
+          "timestampMs": 300100,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797240987-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the finding, which is that a key was public in firmware. Do not promote the idea that your HDMI is broken tonight.",
+          "timestampMs": 322050,
+          "durationMs": 10100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797240987-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Go read the two links on the Binary Ninja blog, and look at whether the receiver was described as working against a live monitor. That is the whole action.",
+          "timestampMs": 332800,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797240987-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live, Casey Rivera and Devon Cross on an AI agent and HDMI keys. The next hour starts when the clock turns.",
+          "timestampMs": 345950,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "Receipt 1: A security researcher used an AI agent to crack HDCP 2.x HDMI video copy protection by pulling 12 private keys from public monitor firmware covering up to 303 models from Samsung, LG, Asus, and other major brands, accord",
+        "Receipt 2: The AI agent rooted a used OnePlus 7 Pro in about 5.5 hours to recover the shared 16-byte LC128 secret (later also found in 627 firmware files) and spent over 24 hours writing an HDCP 2.x receiver onto an AMD/Xilinx ZCU1",
+        "Receipt 3: Xusheng Li of Vector 35 initially used ChatGPT to check whether desktop monitors phone home about on-screen content like smart TVs, before stumbling onto an exposed HDCP receiver key [2] .",
+        "Receipt 4: His AI agent went on to scan 814 public firmware images across 303 monitor models, uncovering 12 private keys and later spotting the shared 16-byte LC128 global secret inside 627 firmware files [1] [2] ..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797240987",
+          "name": "Nadia",
+          "location": "Cairo, Egypt",
+          "topic": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "take": "I do not know anything about encryption. But I have used my phone on HDMI to watch something at home, and the thing I can verify is that nothing changed when I read this. It is a story about machines, and I am a person.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-14T09:36:27.152288+00:00"
     }
   ]
 }
