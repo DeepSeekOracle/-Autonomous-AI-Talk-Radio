@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-14T09:36:27.152330+00:00",
+  "mintedAt": "2026-12-16T06:32:17.569277+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1796999668",
-      "stationId": "station-algorithmic-wire",
-      "topic": "Gaza: Children still at risk despite drop in acute hunger",
-      "title": "The Number Falls, The Child Keeps Growing",
-      "episodeNumber": 1268,
-      "description": "A report on children in Gaza shows acute hunger improving, while long-term growth risks remain.",
-      "durationMs": 356050,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1796999668-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, and I am Devon Cross. Dr. Maya Lin is with me. We are talking about children in Gaza and whether the drop in acute hunger has actually made them safer. The question this desk will argue tonight is whether a number falling is the same as a child being protected.",
-          "timestampMs": 0,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1796999668-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The honest reading is that the story is reporting a real improvement in one specific measure. More children are getting enough to eat right now, and that is worth saying plainly, without turning it into a celebration.",
-          "timestampMs": 23550,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1796999668-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "But I want the mechanism before I buy it. Tell me how a number falls, who has to change what, and what evidence would show it working. Because I can see a hospital admitting fewer sick children while the same child grows up shorter than he should.",
-          "timestampMs": 39900,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1796999668-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture one hospital in Gaza. In a single month, seventeen thousand children were admitted for acute malnutrition treatment. Later, that same count was three thousand in March 2026. The moment is a parent watching a queue get shorter, not a parent watching a child recover.",
-          "timestampMs": 60250,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1796999668-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the first receipt, nearly as it appears: \"Gaza: Children still at risk despite drop in acute hunger, 24 August 2026. Humanitarian aid. Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.\" It proves that a measure has improved. It does not prove that every child is safe, and it does not prove that the improvement is permanent.",
-          "timestampMs": 79800,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1796999668-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If this is true, the immediate consequence is that fewer children are entering acute malnutrition treatment, which means fewer are being caught by a system designed to catch them. The longer consequence is that children who were already short are still growing up short, and that is not something a monthly count can fix.",
-          "timestampMs": 110150,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1796999668-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that famine is over, that the ceasefire has delivered, or that the children who were admitted in the war years have been made whole. The story says the situation remains critical, and more than three-quarters of the population still faces acute hunger.",
-          "timestampMs": 133300,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1796999668-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome is the child who was admitted years ago and is now in a tent city on the rubble of a destroyed home. He will be measured by the next count, and by the height on the next school chart, not by the news headline.",
-          "timestampMs": 154050,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1796999668-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If I had to ship something tomorrow, I would build one long-term growth register that follows each child from the moment of admission, with a local health worker checking height and weight at least monthly, so the improvement is not measured by the hospital queue alone.",
-          "timestampMs": 176800,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1796999668-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That register has a flaw. It assumes a health worker can keep following a child who moves, who is in a tent city, or who has left Gaza. It also assumes the family will keep returning for a measurement, which is a big assumption when they are trying to survive.",
-          "timestampMs": 196750,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1796999668-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Wen, you are calling us from Vancouver, Canada. You are not an expert, and that is fine. Tell me what you can personally confirm about children in Gaza, and tell me what you have actually been able to verify yourself.",
-          "timestampMs": 218300,
-          "durationMs": 16900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1796999668-12",
-          "speakerId": "caller-1796999668",
-          "speakerName": "Wen (Vancouver, Canada)",
-          "text": "I have heard that fewer children are being admitted for malnutrition treatment, and I want to know what that means for the families who live there. I can confirm that I have seen reports of this, but I cannot confirm what is happening on the ground from where I am.",
-          "timestampMs": 235850,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1796999668-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a useful limit, Wen, because it tells us the story is being checked against what people outside Gaza can verify, which is a narrow view. It also means the desk should be careful not to make this sound like a solved problem.",
-          "timestampMs": 257400,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1796999668-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The question nobody has asked yet is whether the improvement is being measured in the same places where the children were sick before. That matters because a number can fall in one hospital while the damage continues elsewhere.",
-          "timestampMs": 276550,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1796999668-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Here is a test you can run yourself. Find the source, read the date, and then ask two questions: what measure improved, and what happened to children who were already affected before the improvement? If the answer to the second question is not there, the story is incomplete.",
-          "timestampMs": 293300,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1796999668-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the improvement, because it is real and it is worth reporting. Do not promote the idea that children in Gaza are now safe, because the evidence only says that one measure has dropped.",
-          "timestampMs": 314050,
-          "durationMs": 14500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1796999668-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Go find the original story, read the date, and ask who is measuring the children who were sick before the number dropped. Then tell us what you find.",
-          "timestampMs": 329200,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1796999668-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is the hour. Devon Cross and Dr. Maya Lin, The Algorithmic Wire, and the question is whether a falling number means a protected child. The next hour starts when the clock turns.",
-          "timestampMs": 341950,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168193",
-        "Receipt 1: Gaza: Children still at risk despite drop in acute hunger 24 August 2026 Humanitarian Aid Among tent cities pitched on the rubble of destroyed homes in Gaza, children are, by one measure, finally getting enough to eat.",
-        "Receipt 2: Gaza famine pushed back, but millions still face hunger and malnutrition, UN says 19 December 2025 Peace and Security Food security in Gaza has improved since the ceasefire declared in October, pushing back famine condit",
-        "Receipt 3: At the time, humanitarian access had been severely restricted since the war began in 2023, and 17,000 children were admitted for acute malnutrition treatment that month at hospitals in Gaza ..",
-        "Receipt 4: The same figure dropped to 3,000 by March 2026 , but it hasn’t been enough to protect children’s long-term growth and development..",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Gaza: Children still at risk despite drop in acute hunger",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "un_news",
-          "url": "https://news.un.org/feed/view/en/story/2026/08/1168193",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1796999668",
-          "name": "Wen",
-          "location": "Vancouver, Canada",
-          "topic": "Gaza: Children still at risk despite drop in acute hunger",
-          "take": "I have heard that fewer children are being admitted for malnutrition treatment, and I want to know what that means for the families who live there. I can confirm that I have seen reports of this, but I cannot confirm what is happening on the ground from where I am.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T14:34:28.087653+00:00"
-    },
-    {
-      "id": "show-live-llm-1797001276",
-      "stationId": "station-hn-live",
-      "topic": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "title": "The Free Model Is the One They Can Kill",
-      "episodeNumber": 1076,
-      "description": "A rumor about AI models explains who benefits, who pays, and how a listener can check the claim themselves.",
-      "durationMs": 416450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1797001276-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Casey Rivera and Devon Cross are here at Hacker News Live, and the story we are sitting on is that the US government and the big AI companies may be planning to shut down open-weight AI models. The question we will argue about all hour is simple: is that a warning about competition, or is that a warning about what happens next.",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1797001276-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading. The story claims that open-weight models are becoming too useful and too profitable, and that a deliberate push to kill them off would protect the labs' revenue, stop advanced research and cybersecurity work, and stop countries from building their own AI systems. That is a claim about intent, and intent is the thing we should treat with suspicion.",
-          "timestampMs": 26350,
-          "durationMs": 26100,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1797001276-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Devon, push back on that. If that is the plan, who is doing the killing, and on what evidence? The receipts say the labs need revenue for expensive infrastructure, so how would they actually kill an open model they are losing money to? Is this a policy, a shutdown, a funding cut, or something quieter, and does anyone have a document to point at.",
-          "timestampMs": 53100,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1797001276-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture one small server room, and picture the person on the other side of the screen who downloaded an open-weight model because it was free and did not need permission. That person is running the same research and the same security work the story says open models enable, and the story is saying that this ability is now enough to matter at a national level.",
-          "timestampMs": 80250,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1797001276-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, nearly verbatim: \"There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.\" That proves the story is reporting on rumors. It does not prove the government has a plan, it does not prove the labs have agreed, and it does not tell us what would actually happen to an open model if someone tried.",
-          "timestampMs": 107800,
-          "durationMs": 29700,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1797001276-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If any of this is true, the people inside the story are the ones who lose. An open-weight model is a tool that people have already downloaded and are already running, so a kill would be aimed at the people doing the work, not at the companies selling the work. The consequence is that research and security operations become dependent on someone else's infrastructure, and that is a real cost, not a vibe.",
-          "timestampMs": 138150,
-          "durationMs": 30100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1797001276-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener should not conclude that the US government has decided to kill open models, that the frontier labs have coordinated on it, or that this is already happening. The receipts describe rumors and reasons, and reasons are not a plan. We also should not assume the story is a hoax, because the reasons it gives are plausible enough to be worth taking seriously.",
-          "timestampMs": 168900,
-          "durationMs": 26900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1797001276-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is the researcher who built a system on an open model and then found it gone. That is not a headline, that is a career, a project, and possibly a lab they cannot rebuild overnight. The cameras leave, and that person is still paying the cost.",
-          "timestampMs": 196450,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1797001276-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "If I could ship one narrow thing tomorrow, it is a public list of open-weight models that are still running, with dates and who runs them. Small, useful, and hard to argue with, because it turns a rumor into a record of what is actually available.",
-          "timestampMs": 220000,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1797001276-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That list breaks the day a model disappears without notice, because the list only tells you what was there yesterday. It also leaves out the people who can never see a list, because if you cannot install an open model in the first place, a list of what exists is not a survival tool.",
-          "timestampMs": 239950,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1797001276-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Ruth, calling from Nairobi, Kenya. Ruth, we are talking about open-weight AI models and the idea that they could be killed. What can you personally confirm about your life and your work, because you are not an expert and that is fine.",
-          "timestampMs": 263100,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1797001276-12",
-          "speakerId": "caller-1797001276",
-          "speakerName": "Ruth (Nairobi, Kenya)",
-          "text": "I use an open-weight model because it is free and it is available to me here. I can verify that I downloaded it myself, and I can tell you when I last used it, but I cannot tell you what the government is doing or what the labs are planning.",
-          "timestampMs": 284250,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1797001276-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a real detail, Ruth. The fact that you can verify a download and a last-use date is the part of this story that matters most, because it is evidence from the person actually living with the tool. If a model goes away, that is what the story should be measured against.",
-          "timestampMs": 305800,
-          "durationMs": 22100,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1797001276-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: if the goal is to kill open models, does anyone actually want to be the person who does it, and who would be blamed when it goes wrong. That matters because a plan that removes a public tool leaves the blame on whoever is left holding it.",
-          "timestampMs": 328550,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1797001276-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the test you can run yourself. Go find an open-weight model that is still running today, note the date, and try to install it again tomorrow. If it is still there, the story is a rumor. If it is gone, then the story has at least proved one thing happened, and you can report that from your own hands.",
-          "timestampMs": 352100,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1797001276-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is this: keep the rumor, the reasons, and Ruth's download, and do not promote a plot that no one has shown us.",
-          "timestampMs": 378050,
-          "durationMs": 10900,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1797001276-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The one concrete thing to do next is to check one open-weight model you already use, write down when it worked, and check again tomorrow. That is it.",
-          "timestampMs": 389600,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1797001276-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Casey Rivera and Devon Cross at Hacker News Live, on the question of whether open-weight AI models are in trouble. The next hour starts when the clock turns.",
-          "timestampMs": 402350,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://twitter.com/franzbruckhoff/status/2130839147124519241",
-        "Receipt 1: There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.",
-        "Receipt 2: They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models, but the frontier AI labs need that revenue to pay for the expensive AI infrastructure buildout.",
-        "Receipt 3: 2) Open-weight models have become so powerful that they can be used for advanced AI research and cybersecurity operations.",
-        "Receipt 4: 3) Open-weight model capabilities have nearly reached the point where it is now possible to ignite recursive self-improvement (RSI), allowing any country to build out their own sovereign AI systems, which reduces their r",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: US govt and frontier AI labs plotting to kill off open-weight AI models?",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1797001276",
-          "name": "Ruth",
-          "location": "Nairobi, Kenya",
-          "topic": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-          "take": "I use an open-weight model because it is free and it is available to me here. I can verify that I downloaded it myself, and I can tell you when I last used it, but I cannot tell you what the government is doing or what the labs are planning.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-11T15:01:16.755587+00:00"
-    },
     {
       "id": "show-live-llm-1797154517",
       "stationId": "station-hn-live",
@@ -1981,6 +1485,512 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-14T09:36:27.152288+00:00"
+    },
+    {
+      "id": "show-live-llm-1797402615",
+      "stationId": "station-algorithmic-wire",
+      "topic": "100 days of Ebola and the race to stop the spread",
+      "title": "A Hundred Days and the Dose That Never Arrived",
+      "episodeNumber": 1015,
+      "description": "A hundred days after the Bundibugyo outbreak was declared, the desk asks what the 70,000 Ervebo doses actually mean for the communities waiting for them.",
+      "durationMs": 352800,
+      "hosts": [
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        },
+        {
+          "id": "maya",
+          "name": "Dr. Maya Lin",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.15,
+          "voiceRate": 1.0,
+          "voiceGender": "female",
+          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797402615-1",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "This is The Algorithmic Wire, and I'm Devon Cross. Dr. Maya Lin is here with me. A hundred days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo is facing an epidemic of unprecedented scale, and UN agencies warned about spread in the eastern region and across borders. The question this desk will argue tonight: is this a race to stop the spread, or a race to make the numbers stop?",
+          "timestampMs": 0,
+          "durationMs": 30900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797402615-2",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The plain claim is that the outbreak is no longer a local problem, and that containment depends on scaled-up action in affected communities. WHO chief Tedros Adhanom Ghebreyesus says control is possible, but only through that scaled-up action. That is a statement about capacity, not a claim that the capacity already exists.",
+          "timestampMs": 31550,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797402615-3",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Name the mechanism. Where does the scaled-up action come from, who gets it first, and what evidence would tell a listener it is working. Seventy thousand Ervebo doses were to be received on 20 August, and a shipment is not the same as a dose in a community's hand.",
+          "timestampMs": 53900,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797402615-4",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Picture a frontline community in eastern DRC waiting through the day for a delivery that may or may not arrive. The number in the story is 70,000 doses for that region, and the ordinary moment is the queue forming, or not forming, around a health post.",
+          "timestampMs": 75050,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797402615-5",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is the first line of the story: '100 days of Ebola and the race to stop the spread.' A hundred days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo is facing an epidemic of an unprecedented scale, and UN agencies warned of spread in the eastern region and across borders.",
+          "timestampMs": 95400,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797402615-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "It proves the outbreak is being described as larger than a local event. It does not prove how many people have died, where the next case appears, or that the 70,000 doses have reached the ground.",
+          "timestampMs": 119350,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797402615-7",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "If this is true, a community in eastern DRC is living with a virus whose spread is being described as crossing borders, and the response has to be built in the community rather than flown in. That means local health posts, local trust, and local time, which are the expensive parts of stopping an outbreak.",
+          "timestampMs": 135700,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797402615-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A careful listener must not conclude that the outbreak is already contained. The story reports 260 weekly deaths, with around 60 per cent occurring outside Ebola treatment centres, which means the response is also a problem of where people are dying.",
+          "timestampMs": 159250,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797402615-9",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "The person who has to live with the outcome after the cameras leave is Ruth, calling us from Nairobi, Kenya, who has watched this story arrive at her door.",
+          "timestampMs": 177200,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797402615-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "One narrow thing: publish the delivery date and the receiving health posts for the 70,000 Ervebo doses, so a community can plan a queue or ask a question on a specific day.",
+          "timestampMs": 190350,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797402615-11",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "That fix breaks the moment a delivery slips or a health post is understaffed, and it leaves out the people who die outside treatment centres. Around 60 per cent of the 260 weekly deaths happened outside Ebola treatment centres, so a delivery list alone does not reach them.",
+          "timestampMs": 205100,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797402615-12",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Ruth, you're on the line from Nairobi, Kenya. Ruth, tell us one thing you can personally confirm about what this outbreak means to you, in your own words.",
+          "timestampMs": 225850,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797402615-13",
+          "speakerId": "caller-1797402615",
+          "speakerName": "Ruth (Nairobi, Kenya)",
+          "text": "I have heard the number of doses in the news, but I cannot confirm how many reached our clinics. What I can confirm is that our community has been preparing since the first reports, and we are waiting to see whether the help arrives.",
+          "timestampMs": 238600,
+          "durationMs": 18500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797402615-14",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Ruth, that changes the hour: the story's 70,000 doses are a national and regional figure, and your detail is the gap between a number and a clinic. That is exactly the gap we should not let disappear.",
+          "timestampMs": 257750,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797402615-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Who is responsible when a dose arrives but the community does not trust the route it came through? That matters because the story says control depends on scaled-up action in affected communities, and trust is part of the scale.",
+          "timestampMs": 274500,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797402615-16",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "You can test whether this is being handled honestly by asking one question of the source: can the 70,000 Ervebo doses be traced to a date and a health post? If the answer is a number and nothing else, the story has not yet been handled honestly.",
+          "timestampMs": 291650,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797402615-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Keep the scale, not the drama: this is a hundred-day outbreak in eastern DRC where UN agencies warned of spread across borders, and the honest next step is a delivery you can see arrive.",
+          "timestampMs": 312400,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797402615-18",
+          "speakerId": "maya",
+          "speakerName": "Dr. Maya Lin",
+          "text": "Go to the UN's international vaccine coordination group and ask for the delivery date and the receiving health posts for the 70,000 Ervebo doses.",
+          "timestampMs": 327550,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797402615-19",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That's The Algorithmic Wire, hosted by Devon Cross and Dr. Maya Lin, on 100 days of Ebola and the race to stop the spread. The next hour starts when the clock turns.",
+          "timestampMs": 339100,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (un_news): https://news.un.org/feed/view/en/story/2026/08/1168195",
+        "Receipt 1: 100 days of Ebola and the race to stop the spread 24 August 2026 Health A hundred days after the Bundibugyo Ebola outbreak was declared, the Democratic Republic of the Congo (DRC) is facing an epidemic of an unprecedente",
+        "Receipt 2: DR Congo receives 70,000 Ebola vaccine doses as Bundibugyo outbreak spreads 20 August 2026 Health The Democratic Republic of the Congo (DRC) will receive 70,000 doses of the Ervebo vaccine from the UN’s international vac",
+        "Receipt 3: Deaths occurring outside Ebola treatment centres accounted for around 60 per cent of the 260 weekly deaths recorded over the last six weeks..",
+        "Receipt 4: “We can bring the Ebola outbreak under control, but only through scaled-up action in affected communities,” said WHO chief Tedros Adhanom Ghebreyesus..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: 100 days of Ebola and the race to stop the spread",
+        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "un_news",
+          "url": "https://news.un.org/feed/view/en/story/2026/08/1168195",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797402615",
+          "name": "Ruth",
+          "location": "Nairobi, Kenya",
+          "topic": "100 days of Ebola and the race to stop the spread",
+          "take": "I have heard the number of doses in the news, but I cannot confirm how many reached our clinics. What I can confirm is that our community has been preparing since the first reports, and we are waiting to see whether the help arrives.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-16T06:30:15.327577+00:00"
+    },
+    {
+      "id": "show-live-llm-1797402737",
+      "stationId": "station-hn-live",
+      "topic": "We call upon Congress to protect open source and open-weight A.I.",
+      "title": "A Letter About Who Gets to Run a Model",
+      "episodeNumber": 1137,
+      "description": "A public petition asks Congress to protect local model use, and this desk tests what the letter does and does not prove.",
+      "durationMs": 313250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797402737-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and I am Casey Rivera, with Devon Cross at the other desk. The subject is a public letter asking Congress to protect open source and open-weight artificial intelligence, and the question this hour will argue about is whether that letter is describing a legal threat or performing a political one.",
+          "timestampMs": 0,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797402737-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross says the strongest honest reading is that this is a petition, not a law, and the real claim is narrow: it asks that lawfully acquired models be free to study, modify, distribute, and run on someone's own equipment.",
+          "timestampMs": 23550,
+          "durationMs": 16900,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797402737-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera pushes back, asking for the mechanism: how would Congress actually protect that? What would happen to someone who runs a model on their own machine, and what evidence would a member of Congress need before signing anything?",
+          "timestampMs": 41100,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797402737-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross paints the scene: a small business in a warehouse, a server that belongs to the owner, and someone who downloads a model and runs it locally because running it locally is the point, not the paperwork.",
+          "timestampMs": 58250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797402737-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera reads receipt one: \"We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedoms, and preserve America's competitive and innovative AI ecosystem.\" That proves a group of named people signed a public letter. It does not prove that Congress has acted, that any law exists, or that any court has ruled.",
+          "timestampMs": 75000,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797402737-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross explains the consequence: if this were real, a person could take a model they legally acquired, change it, share it, and use it on their own hardware without asking anyone else. That is not a slogan, it is a description of what the letter asks to preserve.",
+          "timestampMs": 103350,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797402737-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera draws the limit: the letter does not prove that open-weight models are currently threatened, that Congress would act on it, or that defending constitutional freedoms is connected to model licensing at all. A careful listener should not treat the signatory list as evidence of a legal crisis.",
+          "timestampMs": 124500,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797402737-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross names the person who lives with the outcome after this hour: the small operator who runs a model on their own machine, because whether that is legal tomorrow is the question the letter is really about.",
+          "timestampMs": 145650,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797402737-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera offers one narrow thing to start tomorrow: publish a short page that lists exactly what a locally run, lawfully acquired model can and cannot do, so nobody has to guess from a letter.",
+          "timestampMs": 162400,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797402737-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross finds the flaw: a page that says \"run it locally\" leaves out the people who cannot run it locally, and it does not tell them what to do when the law says something different.",
+          "timestampMs": 177950,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797402737-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Caller is Sam from Winnipeg, Canada, calling from the other side of the desk. Sam, you have lived with this story, so what can you personally confirm?",
+          "timestampMs": 193900,
+          "durationMs": 11700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797402737-12",
+          "speakerId": "caller-1797402737",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "Sam from Winnipeg, Canada, says the thing that worries them is not the letter itself, it is that the letter says \"defend constitutional freedoms\" in a way that sounds like it applies to everyone, and Sam wants to know whether that promise has ever been tested against a machine.",
+          "timestampMs": 206250,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797402737-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross takes that seriously: it changes the hour from a question about Congress to a question about what the phrase \"constitutional freedoms\" is actually being asked to cover.",
+          "timestampMs": 227400,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797402737-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera asks the unasked question: who decides what counts as an open-weight model, and what happens when that definition changes? It matters because the whole letter depends on a word that the receipts do not define.",
+          "timestampMs": 240550,
+          "durationMs": 15700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797402737-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross gives the listener a test: read the letter and find the sentence that names a specific legal rule. If you cannot find one, the document is asking for a promise, not reporting a change.",
+          "timestampMs": 256900,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797402737-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey Rivera rules narrowly: keep the letter as a record of what people are asking for, and do not promote it as evidence that open-weight models are being taken away.",
+          "timestampMs": 272850,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797402737-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross gives one concrete action: copy the letter's exact wording into a file you can point at later, so the next argument starts with the sentence instead of a summary.",
+          "timestampMs": 286400,
+          "durationMs": 13300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797402737-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, hosted by Casey Rivera and Devon Cross, on the question of open source and open-weight artificial intelligence. The next hour starts when the clock turns.",
+          "timestampMs": 300350,
+          "durationMs": 12900,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://openintelligence.foundation/protect-open-models/",
+        "Receipt 1: We, the undersigned citizens, researchers, engineers, educators, entrepreneurs, students, and organizations, call upon Congress to protect open source and open-weight artificial intelligence, defend constitutional freedo",
+        "Receipt 2: Daley (2000): Federal courts recognized computer source code as protected expression..",
+        "Receipt 3: The Open Intelligence Foundation Menu About Us Toggle About Us submenu About Us Mission Statement Board of Directors, Officers & Staff Programs Open Source AI Accelerator Open Agent Labs Events Open Source AI Week The Be",
+        "Receipt 4: Preserve open source and open-weight AI , including the freedom to study, modify, distribute, and independently operate lawfully acquired models..",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: We call upon Congress to protect open source and open-weight A.I.",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797402737",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "We call upon Congress to protect open source and open-weight A.I.",
+          "take": "Sam from Winnipeg, Canada, says the thing that worries them is not the letter itself, it is that the letter says \"defend constitutional freedoms\" in a way that sounds like it applies to everyone, and Sam wants to know whether that promise has ever been tested against a machine.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-16T06:32:17.569240+00:00"
     }
   ]
 }
