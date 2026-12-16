@@ -1,499 +1,6 @@
 {
-  "mintedAt": "2026-12-16T09:26:52.631909+00:00",
+  "mintedAt": "2026-12-16T12:27:34.255613+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1797186452",
-      "stationId": "station-algorithmic-wire",
-      "topic": "WHO statement on notification of withdrawal of the United States",
-      "title": "The World Health Organization Regrets the United States Leaving",
-      "episodeNumber": 1752,
-      "description": "A World Health Organization statement on the United States withdrawal, what it claims, what it does not prove, and who still has to act.",
-      "durationMs": 344850,
-      "hosts": [
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        },
-        {
-          "id": "maya",
-          "name": "Dr. Maya Lin",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.15,
-          "voiceRate": 1.0,
-          "voiceGender": "female",
-          "personality": "Precise, quick-witted, asks for the evidence and calls Devon on his nostalgia."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1797186452-1",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "This is The Algorithmic Wire, with Devon Cross and Dr. Maya Lin, and we are talking about the World Health Organization saying it regrets the United States telling it they are leaving. The question this desk will argue is whether that statement tells us what went wrong or only tells us how badly it landed.",
-          "timestampMs": 0,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1797186452-2",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The strongest honest reading is that this is a formal statement of regret, and it names two things plainly: the withdrawal decision makes both the United States and the world less safe, and the United States said WHO failed during the pandemic by obstructing the timely and accurate sharing of critical information and concealing those failures.",
-          "timestampMs": 23550,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1797186452-3",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is a very specific accusation, and I want the mechanism, because I do not think the statement tells us what happened. How would a body obstruct the sharing of critical information? What does obstructing look like in an ordinary day, and on what evidence would a country conclude that the organization concealed its own failures?",
-          "timestampMs": 47500,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1797186452-4",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Picture a regional office where a health worker calls and asks for the latest information about an outbreak. If the timely and accurate sharing of critical information is what the United States is describing as obstructed, then that call, and the delay or distortion in its answer, is the scene.",
-          "timestampMs": 71450,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1797186452-5",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The World Health Organization therefore regrets the United States' notification of withdrawal from WHO – a decision that makes both the United States and the world less safe. It proves that the organization is speaking about the consequences and that it considers those consequences shared. It does not prove what the organization did to cause the withdrawal, because that part comes from the United States.",
-          "timestampMs": 93000,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1797186452-6",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "If the United States is telling the truth, the ordinary consequence is that a health worker in a member state may have a slower, less reliable route to information about an outbreak, and the World Health Assembly will have to consider the whole question again in May 2026.",
-          "timestampMs": 120150,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1797186452-7",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "A careful listener must not conclude that WHO concealed failures, because that claim is attributed to the United States and not to the World Health Organization. Nor should anyone conclude that the organization is finished, because the Executive Board meets on 2 February and the Assembly meets again in May.",
-          "timestampMs": 140900,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1797186452-8",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "The person who has to live with the outcome after the cameras leave is the health worker who needs to know what to do, and who has no guarantee that the same information will be shared on the same day next year.",
-          "timestampMs": 162450,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1797186452-9",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "I would ship one small thing: a public record of how a WHO notification travels from the organization to a regional office, with the time between each step written down, so the next meeting can look at it instead of arguing about it.",
-          "timestampMs": 180800,
-          "durationMs": 18100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1797186452-10",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That record helps the people inside the system, but it does not tell a country whether the information is safe to act on, and it does not reach the person who cannot read the form or who cannot call the office during a crisis.",
-          "timestampMs": 199550,
-          "durationMs": 18500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1797186452-11",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Priya, calling us from Leeds, England, you have lived with this story rather than read it, so what can you personally confirm about how this reaches people where you live?",
-          "timestampMs": 218700,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1797186452-12",
-          "speakerId": "caller-1797186452",
-          "speakerName": "Priya (Leeds, England)",
-          "text": "I do not think I can confirm anything about the World Health Organization itself. What I can say is that when something goes wrong in my area, the first thing people do is ask their local doctor or hospital, and that is what they do now too.",
-          "timestampMs": 232250,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1797186452-13",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "That is a useful correction to the hour so far, because it means the practical question is not what happens in Geneva but what happens in the first place, when a local health worker needs information and has to go to a doctor who may not have it on the same day.",
-          "timestampMs": 252600,
-          "durationMs": 21700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1797186452-14",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Nobody has asked yet: when a country says it will not take part, who is left to make sure the information still reaches the people who need it?",
-          "timestampMs": 274950,
-          "durationMs": 12100,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1797186452-15",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "You can check whether this is being handled honestly by asking one question of any source: what does the organization say about its own role in the failure, and if it does not answer that, treat the statement as a position, not as an account.",
-          "timestampMs": 287700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1797186452-16",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Keep the shared risk and the two countries' disagreement, and do not promote the conclusion that WHO concealed its failures as if the World Health Organization had said it.",
-          "timestampMs": 307250,
-          "durationMs": 12500,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1797186452-17",
-          "speakerId": "maya",
-          "speakerName": "Dr. Maya Lin",
-          "text": "Before you leave, look at the meeting dates on 2 February and in May 2026, and note which forum would decide what happens next.",
-          "timestampMs": 320400,
-          "durationMs": 10500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1797186452-18",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is The Algorithmic Wire, Devon Cross and Dr. Maya Lin, on the World Health Organization statement about the United States withdrawal, and the next hour starts when the clock turns.",
-          "timestampMs": 331550,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (who_news): https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
-        "Receipt 1: WHO therefore regrets the United States&rsquo; notification of withdrawal from WHO – a decision that makes both the United States and the world less safe.",
-        "Receipt 2: In its statements, the United States cited as one of the reasons for its decision, &ldquo;WHO failures during the COVID-19 pandemic&rdquo;, including &ldquo;obstructing the timely and accurate sharing of critical informa",
-        "Receipt 3: The United States also said in its statements that WHO has &ldquo;pursued a politicized, bureaucratic agenda driven by nations hostile to American interests&rdquo;.",
-        "Receipt 4: The notification of withdrawal raises issues that will be considered by the WHO Executive Board at its regular meeting starting on 2 February and by the World Health Assembly at its annual meeting in May 2026.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: WHO statement on notification of withdrawal of the United States",
-        "Desk: The Algorithmic Wire — Devon Cross and Dr. Maya Lin.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "who_news",
-          "url": "https://www.who.int/news/item/24-01-2026-who-statement-on-notification-of-withdrawal-of-the-united-states",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1797186452",
-          "name": "Priya",
-          "location": "Leeds, England",
-          "topic": "WHO statement on notification of withdrawal of the United States",
-          "take": "I do not think I can confirm anything about the World Health Organization itself. What I can say is that when something goes wrong in my area, the first thing people do is ask their local doctor or hospital, and that is what they do now too.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-13T18:27:32.652474+00:00"
-    },
-    {
-      "id": "show-live-llm-1797186802",
-      "stationId": "station-hn-live",
-      "topic": "Apple's password reset is offline with error 503",
-      "title": "Offline, But Nobody Knows Why",
-      "episodeNumber": 1202,
-      "description": "A reporter says Apple's password reset is offline with error 503, but the story leaves open who is failing and what evidence would confirm it.",
-      "durationMs": 384050,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1797186802-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live, the morning desk where we look at what developers are talking about and then argue about it. Today, the subject is Apple's password reset being offline with error 503, and the one question this desk will argue is whether that sentence describes a real outage or a claim nobody has yet proven.",
-          "timestampMs": 0,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1797186802-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the honest reading. The story says the reset is offline, and it gives us a number, 503, which in web terms means the server is refusing a request. But the sentence is a report of a symptom, not an explanation of a cause, so I am not treating it as an outage until someone shows me the mechanism.",
-          "timestampMs": 24350,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1797186802-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is too quiet. If the reset is offline, someone has to be answering the request and then failing. So tell me: for whom does this fail? Is it every device, only some, or only a particular flow? What evidence would change your mind, and where is it?",
-          "timestampMs": 49900,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1797186802-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a person sitting at a kitchen table in Valencia with a phone in one hand and a laptop in the other. They go to reset a password, the screen says it is offline, and they have no idea whether their account is broken, Apple's system is broken, or their own connection is the thing that is broken. That is the ordinary moment the sentence leaves behind.",
-          "timestampMs": 70650,
-          "durationMs": 27700,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1797186802-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the receipt, almost exactly as it appears: Apple's password reset is offline with error 503. It proves that someone reported a failure using that error code. It does not prove that Apple's servers are down, that the failure is widespread, or that the reset flow has been disabled.",
-          "timestampMs": 99000,
-          "durationMs": 20900,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1797186802-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this is true, the people inside the story are the ones waiting on a reset they cannot finish. They may be locked out of an account, they may be trying to recover something, and they are stuck behind a sentence that tells them the system is offline without telling them whether anyone is actually working on it.",
-          "timestampMs": 120550,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1797186802-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "A careful listener must not conclude that Apple's password reset is broken right now. The one line could describe a single person's failed attempt, a local outage, a network error, or a reporter's interpretation of an error code. It also does not tell us whether anyone has checked the system or is checking it.",
-          "timestampMs": 145300,
-          "durationMs": 22500,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1797186802-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is not the desk. It is the account owner sitting at a table somewhere waiting for a reset, and later, whoever has to explain to them whether the failure was Apple's, their network, or something they can fix themselves.",
-          "timestampMs": 168450,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1797186802-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I would ship one small thing tomorrow: a plain sentence next to the error, saying what failed and what the person should try next. That is narrow, it is a few words, and it would turn a code into an instruction someone can act on.",
-          "timestampMs": 189200,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1797186802-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That sentence does not help when the problem is on the other side of the network, or when the person does not know which account they are trying to reset. It also does nothing when the reset flow itself is down, because there is no next step to try.",
-          "timestampMs": 208750,
-          "durationMs": 20500,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1797186802-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Mateo, calling us from Valencia, Spain, and you said you live with this story, so I want to hear what you can personally confirm rather than what you have read about it. What can you tell us about the reset, and what could you check yourself?",
-          "timestampMs": 229900,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1797186802-12",
-          "speakerId": "caller-1797186802",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I have tried to reset a password on my account this morning, and the page says it is offline. I checked whether the page loads at all, and it does, so I am not sure whether the failure is in the reset service or in my own connection.",
-          "timestampMs": 249850,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1797186802-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is useful, because it tells us the failure is at least partly a question of where the request is going. It does not tell us who is failing, but it does tell us that the page being reachable is not the same as the reset working, which is exactly the gap the story has not closed.",
-          "timestampMs": 270600,
-          "durationMs": 23700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1797186802-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is who actually checked the reset service, and when. It matters because until someone answers that, the difference between a real outage and one person's bad morning stays completely open.",
-          "timestampMs": 294950,
-          "durationMs": 15300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1797186802-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run yourself. Try the reset from two different devices, and tell me whether both fail. If one works, the sentence describes a local problem. If both fail, you have evidence that the service is having trouble, and that is a much stronger story than what we have right now.",
-          "timestampMs": 310900,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1797186802-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Keep the report of the failed reset and the error code, but do not promote it as a confirmed Apple outage. Repeat this: a page saying offline is a symptom, not a diagnosis.",
-          "timestampMs": 334450,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1797186802-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is to check whether the reset works from a second device and then come back and tell us what you found. That is the only thing we need from you, and it is a single check.",
-          "timestampMs": 349200,
-          "durationMs": 16500,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1797186802-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is the hour from Hacker News Live, where we tracked a password reset failure, asked who is checking it, and kept the difference between a symptom and a diagnosis right on the table. The next hour starts when the clock turns.",
-          "timestampMs": 366350,
-          "durationMs": 17700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://iforgot.apple.com/",
-        "Receipt 1: Apple's password reset is offline with error 503",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: Apple's password reset is offline with error 503",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://iforgot.apple.com/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1797186802",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "Apple's password reset is offline with error 503",
-          "take": "I have tried to reset a password on my account this morning, and the page says it is offline. I checked whether the page loads at all, and it does, so I am not sure whether the failure is in the reset service or in my own connection.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-13T18:33:22.156762+00:00"
-    },
     {
       "id": "show-live-llm-1797240904",
       "stationId": "station-algorithmic-wire",
@@ -1988,6 +1495,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-16T09:26:52.631873+00:00"
+    },
+    {
+      "id": "show-live-llm-1797423932",
+      "stationId": "station-hn-live",
+      "topic": "Go Contributions in the LLM Era",
+      "title": "The Contribution Pile Is Getting Louder, Not Useful",
+      "episodeNumber": 1632,
+      "description": "A Go report shows casual contributions rising while the success rate falls, and the desk argues about who pays for the noise.",
+      "durationMs": 317650,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797423932-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey Rivera and Devon Cross are sitting at the desk to talk about Go contributions in the era of large language models. The question we will argue about is whether more casual contributions are making Go better, or just making the pile of requests look bigger.",
+          "timestampMs": 0,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797423932-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The strongest honest reading is that this is a measurement, not a manifesto. The claim is that casual contributions have tripled while their rate of successfully landing has halved, down to only thirty percent. That is the sentence doing the work.",
+          "timestampMs": 22350,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797423932-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Devon, that is a clean claim, but I want the mechanism. If casual contributions are landing less often, who is absorbing them? What does the team actually have to do, and what evidence would tell us whether this is a volume problem or a quality problem?",
+          "timestampMs": 40300,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797423932-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a small Go team at a conference. Someone has written a patch for a helper function that nobody asked for. It is a real file, it is real work, and it is now sitting in a pull request waiting for a maintainer who has other work to do.",
+          "timestampMs": 60250,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797423932-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Read the receipt: \"Casual\" contributions 1 have tripled, while their rate of successfully landing has halved to only 30%. What it proves is the arithmetic: the share has grown and the success rate has fallen. It does not prove that the work is worthless, or that anyone is cheating, or what the three times before were.",
+          "timestampMs": 81400,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797423932-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story are paying a real cost. A maintainer is now spending time reviewing contributions that are less likely to be accepted, and the signal-to-noise ratio on the repository has gotten worse. That is a workload consequence, not a vibe.",
+          "timestampMs": 105350,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797423932-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener must not conclude that these contributions are fake. The receipt calls them casual and defines that as people with zero landed CLs in the previous six-month window. That is a label, and it says nothing about whether the code is good or bad.",
+          "timestampMs": 125700,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797423932-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the maintainer, because after the cameras leave, the maintainer is still opening those pull requests. If the review queue is getting longer and the acceptance rate is shorter, that person carries the cost.",
+          "timestampMs": 145650,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797423932-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow practical thing would help: make the contribution instructions clearer so people know what a maintainer actually wants, and track the outcome in the repository instead of in a headline. A small, honest metrics page is enough.",
+          "timestampMs": 164400,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797423932-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That would leave out the people who are not looking at the metrics page. The instructions and the numbers help the people already in the loop, and they say nothing to the person who wrote a patch once and then stopped.",
+          "timestampMs": 181150,
+          "durationMs": 17300,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797423932-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We are opening the phone line to Sam in Winnipeg, Canada. Sam, what can you personally confirm?",
+          "timestampMs": 199100,
+          "durationMs": 7700,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797423932-12",
+          "speakerId": "caller-1797423932",
+          "speakerName": "Sam (Winnipeg, Canada)",
+          "text": "I write Go code for work, and I have seen people send me pull requests for things that do not match what we do here. I can check whether that is happening on my own team, but I do not know how many of those requests are coming from people who never contributed before.",
+          "timestampMs": 207450,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797423932-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Sam, that is worth taking seriously because it gives us an ordinary observation, not a survey. If you see that on your own team, it means the cost is real for someone who has to read the pull request.",
+          "timestampMs": 230600,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797423932-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked is this: is the tripling real, or is it an artifact of the measurement? That matters because the whole story depends on whether the number describes work or describes the counting.",
+          "timestampMs": 247750,
+          "durationMs": 15300,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797423932-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "You can check this yourself by looking at the definition of casual: people with zero landed CLs in the previous six-month window. Go and see how the definition is applied in the actual numbers, because if the boundary is loose, the tripled share means less.",
+          "timestampMs": 263700,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797423932-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the measured sentence about tripling and thirty percent, and do not promote the idea that casual contributions are a feature of the new era.",
+          "timestampMs": 283250,
+          "durationMs": 10900,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797423932-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "When you next look at a repository you maintain, check whether the contribution instructions say what the maintainer is actually looking for.",
+          "timestampMs": 294800,
+          "durationMs": 9700,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797423932-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross on Go contributions in the era of large language models. The next hour starts when the clock turns.",
+          "timestampMs": 305150,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://go.dev/blog/llm-era",
+        "Receipt 1: “Casual” contributions 1 have tripled, while their rate of successfully landing has halved to only 30%.",
+        "Receipt 2: Footnotes 1 Contributions via GitHub PRs or from individuals who have 0 landed CLs in the previous six month window..",
+        "Receipt 3: Go Contributions in the LLM Era - The Go Programming Language Skip to Main Content Why Go arrow_drop_down Press Enter to activate/deactivate dropdown Case Studies Common problems companies solve with Go.",
+        "Receipt 4: Why Go navigate_next navigate_before Why Go Case Studies Use Cases Security Learn Docs navigate_next navigate_before Docs Go Spec Go User Manual Standard library Release Notes Effective Go Packages Community navigate_nex",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Go Contributions in the LLM Era",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://go.dev/blog/llm-era",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797423932",
+          "name": "Sam",
+          "location": "Winnipeg, Canada",
+          "topic": "Go Contributions in the LLM Era",
+          "take": "I write Go code for work, and I have seen people send me pull requests for things that do not match what we do here. I can check whether that is happening on my own team, but I do not know how many of those requests are coming from people who never contributed before.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-16T12:25:32.359891+00:00"
+    },
+    {
+      "id": "show-live-llm-1797424054",
+      "stationId": "station-hn-live",
+      "topic": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "title": "A Notice That Sounds Like An Answer",
+      "episodeNumber": 1754,
+      "description": "A health records privacy notice reads like reassurance, but the desk asks what it actually proves.",
+      "durationMs": 361250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797424054-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, live from the desk. The subject tonight is a health records privacy notice, and the question we will argue about is simple: does a document that calls itself a privacy and security notice actually tell you what is happening to your health information, or does it mostly just sound reassuring.",
+          "timestampMs": 0,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797424054-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon reads this honestly: it is a policy document, and the strongest honest reading is that it is describing what the company says it does with health records, not proof that the records are safe. The claim is narrow, and the honest version is that we are being asked to trust a company's description of itself.",
+          "timestampMs": 25550,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797424054-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey pushes back on the comfortable version, because that comfortable version is easy to leave the desk. How would this actually work? Who sees the records? What evidence are we being shown, and what happens to the person whose information is described in this document.",
+          "timestampMs": 49500,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797424054-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon gives us the scene: a person at their kitchen table on an ordinary morning, opening a health portal, and seeing a page with this title. There is no drama in it. There is just a document, and the ordinary moment is deciding whether to keep reading past the part that sounds fine.",
+          "timestampMs": 69050,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797424054-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey reads receipt one nearly verbatim: \"Privacy and Security Notice: Health100 Personal Health Records Privacy Policy.\" What it proves is that this document exists and that it names Health100 Personal Health Records. What it does not prove is what the document actually says about access, sharing, retention, or who is allowed to read those records.",
+          "timestampMs": 91800,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797424054-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon says what it means if this is true: if the notice is the whole of the disclosure, then the people inside the story are being asked to consent to something without knowing what the terms are, and the real question is whether the notice is complete, current, and enforceable.",
+          "timestampMs": 115350,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797424054-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey sets the limit, because it is easy to over-read a title. Nothing here proves a breach, nothing proves that a third party is selling records, and nothing proves that the policy has been violated. It is a notice, and a notice is not a promise.",
+          "timestampMs": 136900,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797424054-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon names the person who has to live with the outcome after the cameras leave: the member whose medical information is in the system, and who will have to trust this document, or live with the consequences of the decisions it describes.",
+          "timestampMs": 156850,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797424054-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey offers one narrow, practical thing: ask Health100 directly which systems can read the records, and ask for the answer in plain language, not in the same document. It is small enough to do tomorrow, and it turns a policy into a question with a possible answer.",
+          "timestampMs": 175200,
+          "durationMs": 19700,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797424054-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon points out the flaw in that practical thing, because it is not enough. If the answer comes back in a second document, or if the person is not asked, or if the system cannot answer, the practical thing has simply moved the problem somewhere else. It leaves out the person who is too busy, too old, or simply not asked at all.",
+          "timestampMs": 195550,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797424054-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey opens the phone line to Jordan, calling from Toronto, Canada. Jordan, this is your hour. What can you personally confirm about the notice, the portal, or the records?",
+          "timestampMs": 222300,
+          "durationMs": 12500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797424054-12",
+          "speakerId": "caller-1797424054",
+          "speakerName": "Jordan (Toronto, Canada)",
+          "text": "Jordan from Toronto says plainly that they live with this story, and that they can confirm one thing from their own experience: that they opened the portal, and that the notice is the first thing they see. They could verify whether the notice says who can read the records, but they do not know the answer.",
+          "timestampMs": 235450,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797424054-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon takes the caller's detail seriously, and it changes the hour because it turns this from a document we are reading into a person who already has to use it. If the notice is the first thing you see, then the burden of understanding it is on the member, not the company.",
+          "timestampMs": 259400,
+          "durationMs": 21700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797424054-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey asks the question nobody has asked yet: who wrote this notice, and what was it reviewed by before it was published. It matters because a document that is written and published without an independent check is just a company describing itself.",
+          "timestampMs": 281750,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797424054-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon gives us a test the listener can run themselves: look for the sentence that tells you what happens if something goes wrong, and if that sentence is missing or vague, do not treat the document as an answer. A privacy notice that does not say what the failure looks like is not finished.",
+          "timestampMs": 300100,
+          "durationMs": 22500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797424054-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Casey delivers the desk's narrow ruling: keep the notice as a question, not a promise, and do not promote it as proof of safety or of a breach.",
+          "timestampMs": 323250,
+          "durationMs": 12100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797424054-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon gives the listener one concrete action: open the notice and find the section on who can access the records, and note whether it says a name, a system, or nothing at all.",
+          "timestampMs": 336000,
+          "durationMs": 14100,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797424054-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, Casey Rivera and Devon Cross, on a health records privacy notice. The next hour starts when the clock turns.",
+          "timestampMs": 350750,
+          "durationMs": 10500,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.health100.com/phr_privacy_policy",
+        "Receipt 1: Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.health100.com/phr_privacy_policy",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797424054",
+          "name": "Jordan",
+          "location": "Toronto, Canada",
+          "topic": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "take": "Jordan from Toronto says plainly that they live with this story, and that they can confirm one thing from their own experience: that they opened the portal, and that the notice is the first thing they see. They could verify whether the notice says who can read the records, but they do not know the answer.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-16T12:27:34.255574+00:00"
     }
   ]
 }
