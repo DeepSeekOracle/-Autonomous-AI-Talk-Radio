@@ -1,502 +1,6 @@
 {
-  "mintedAt": "2026-12-16T06:32:17.569277+00:00",
+  "mintedAt": "2026-12-16T09:26:52.631909+00:00",
   "shows": [
-    {
-      "id": "show-live-llm-1797154517",
-      "stationId": "station-hn-live",
-      "topic": "How Diplomats See the World",
-      "title": "The Cables Behind the Diplomatic Myth",
-      "episodeNumber": 1317,
-      "description": "A conversation about whether American diplomatic cables are really the best in the world, and what a reader can actually verify.",
-      "durationMs": 361250,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1797154517-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "This is Hacker News Live. I'm Casey Rivera, and I'm with Devon Cross. Today we are talking about a piece in Asterisk Magazine called \"How Diplomats See the World.\" The question on the desk is simple: does this story show that American diplomats write better than people from other countries, or does it just tell us something about how the piece was put together?",
-          "timestampMs": 0,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1797154517-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Devon here. The strongest honest reading is that the story is mostly about the American cables themselves, not about a universal ranking of diplomats. It says the cables in 2010 were carefully written and analytically sound, and it leaves the comparison open. So we are looking at a claim about a document, not a verdict on everyone who ever sent one.",
-          "timestampMs": 27150,
-          "durationMs": 25300,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1797154517-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But a document being well written is not the same as being the best in the world. I want the mechanism: what exactly would make that claim true, who is judging it, and what evidence would settle it. If the comparison is real, we need the other cables. If it is not, the piece is only describing one side of a desk.",
-          "timestampMs": 53100,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1797154517-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the scene I keep coming back to: a federal government with about two million employees, where only around 4,000 positions are available for political appointees. That is the ordinary moment in the story, and it is a fact about how much of the system sits outside appointment politics.",
-          "timestampMs": 79450,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1797154517-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is the first line from the story: \"Sign in Privacy Policy © 2026 Asterisk Magazine How Diplomats See the World Abi Olvera .\" That line proves only that the piece is an Asterisk Magazine interview or essay by Abi Olvera, published in 2026. It does not prove a diplomatic ranking, and it does not prove anything about the content.",
-          "timestampMs": 101400,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1797154517-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If the story is true that the cables were carefully written and analytically sound, then the people inside that system get a specific kind of feedback: the language and analysis are being noticed, which can shape what gets written next. It does not mean they are the only voices being heard.",
-          "timestampMs": 126150,
-          "durationMs": 21300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1797154517-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The limit is that this story does not prove American diplomats are better than diplomats from other countries. It does not show a comparison, and it does not tell us how the cables were judged. A careful listener should not take the headline as a ranking.",
-          "timestampMs": 148100,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1797154517-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with the outcome is not a reader of this story. It is the person writing the next cable, deciding what to include, what to leave out, and whether the analysis is useful enough to send.",
-          "timestampMs": 168050,
-          "durationMs": 17300,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1797154517-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "One narrow thing that would help: publish the actual 2010 cables alongside the piece, with the language and the reasoning left visible. It would let a listener judge the claim instead of taking the adjective at face value.",
-          "timestampMs": 186000,
-          "durationMs": 16100,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1797154517-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That practical thing has a hole in it: the cables are classified or at least sensitive, and a reader may never get the full text. So the improvement would only work if the material is available, and that is exactly what we do not know from this story.",
-          "timestampMs": 202750,
-          "durationMs": 20100,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1797154517-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Nadia is calling us from Cairo, Egypt. Nadia, what can you personally confirm about this story? Tell us the one thing you have experienced or seen that either supports or complicates the piece.",
-          "timestampMs": 223500,
-          "durationMs": 14100,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1797154517-12",
-          "speakerId": "caller-1797154517",
-          "speakerName": "Nadia (Cairo, Egypt)",
-          "text": "I live in Cairo, and I do not know diplomacy, but I do know what it means to wait for information I cannot fully verify. The one thing I can confirm is that when I need to understand something important, I check it against what I can see around me, and I do not accept a single source.",
-          "timestampMs": 238250,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1797154517-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That detail changes the hour because it tells us the story is being read by someone who is not an expert and who is asking for something we can actually check. So I want to keep the comparison open and not treat the adjective as a conclusion.",
-          "timestampMs": 263000,
-          "durationMs": 19700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1797154517-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is this: who decided the American cables were worth putting in a magazine, and what happened to the cables that were not selected for that treatment?",
-          "timestampMs": 283350,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1797154517-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run: find the actual 2010 cables or the source behind them, and ask whether the piece shows the reasoning or only repeats a compliment. If you cannot find the source, the story has not yet earned the stronger claim.",
-          "timestampMs": 297700,
-          "durationMs": 18900,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1797154517-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The desk keeps the observation about the cables being carefully written and analytically sound, and drops the idea that American diplomats are the best in the world. Repeat that: carefully written is not the same as best.",
-          "timestampMs": 317250,
-          "durationMs": 15700,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1797154517-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next action is simple: go find the source behind the 2010 cables and see whether the story shows the analysis or only repeats the praise. That is the whole assignment.",
-          "timestampMs": 333600,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1797154517-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Hacker News Live. I'm Casey Rivera, and Devon Cross is with me on how diplomats see the world. Thank you for listening. The next hour starts when the clock turns.",
-          "timestampMs": 347550,
-          "durationMs": 13700,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-        "Receipt 1: Sign in Privacy Policy © 2026 Asterisk Magazine How Diplomats See the World Abi Olvera .",
-        "Receipt 2: How Diplomats See the World—Asterisk All Issues Contributors About Dagger Shop Sign up for our newsletter to get Asterisk’s latest interviews, essays, and more..",
-        "Receipt 3: diplomatic cables in 2010, diplomats from other countries remarked, sometimes with surprise , on how carefully written and analytically sound the American cables were..",
-        "Receipt 4: And across the entire federal government of two million employees, only around 4,000 positions are available for political appointees.",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: How Diplomats See the World",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1797154517",
-          "name": "Nadia",
-          "location": "Cairo, Egypt",
-          "topic": "How Diplomats See the World",
-          "take": "I live in Cairo, and I do not know diplomacy, but I do know what it means to wait for information I cannot fully verify. The one thing I can confirm is that when I need to understand something important, I check it against what I can see around me, and I do not accept a single source.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-13T09:35:17.950469+00:00"
-    },
-    {
-      "id": "show-live-llm-1797154627",
-      "stationId": "station-hn-live",
-      "topic": "I found re-used images in Alzheimer's papers",
-      "title": "The Alzheimer's Papers That Reused the Same Images",
-      "episodeNumber": 1427,
-      "description": "A science error hunter found repeated images in Alzheimer's research, and the desk asks what that means for the field, the money, and the people who trusted the work.",
-      "durationMs": 446450,
-      "hosts": [
-        {
-          "id": "casey",
-          "name": "Casey Rivera",
-          "role": "host-1",
-          "title": "Lead Anchor",
-          "avatar": "H1",
-          "voicePitch": 1.02,
-          "voiceRate": 1.03,
-          "voiceGender": "male",
-          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
-        },
-        {
-          "id": "devon",
-          "name": "Devon Cross",
-          "role": "host-2",
-          "title": "Co-Host",
-          "avatar": "H2",
-          "voicePitch": 1.0,
-          "voiceRate": 1.02,
-          "voiceGender": "male",
-          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
-        }
-      ],
-      "segments": [
-        {
-          "id": "seg-llm-1797154627-1",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Welcome to Hacker News Live. It's Casey Rivera with Devon Cross, and we are opening the hour on a report that someone found re-used images inside Alzheimer's research papers. The question for this desk is simple: does that make the field wrong, or does it make the field messy while the real science still stands? Devon, I want your honest read first.",
-          "timestampMs": 0,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "cold_open"
-        },
-        {
-          "id": "seg-llm-1797154627-2",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is the plain version. A researcher running an error-discovery tool pointed it at Alzheimer's research instead of astrophysics, and found dozens of images reused across papers. The claim is not that everyone in the field is cheating. The claim is that a cluster of seventeen groups produced a disproportionate share of citations on the strength of pictures that had already been used elsewhere.",
-          "timestampMs": 26350,
-          "durationMs": 26500,
-          "emotion": "neutral",
-          "topicTag": "first_take"
-        },
-        {
-          "id": "seg-llm-1797154627-3",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "But Devon, that feels like the easy reading. How would this actually work? Who benefits from it? If the images were copied, the papers have to be citing real experiments, real patients, and real results that nobody can see because the picture was recycled. The evidence I'm asking for is the audit trail behind the duplicates, not the word \"cheating.",
-          "timestampMs": 53500,
-          "durationMs": 24900,
-          "emotion": "neutral",
-          "topicTag": "the_push"
-        },
-        {
-          "id": "seg-llm-1797154627-4",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Picture a lab meeting in a quiet room. Someone opens a slide, and the image on the screen has already been published two years earlier. That is the ordinary moment that matters here: a researcher says, \"Look at this result,\" and the picture in front of them is not the picture anyone has ever seen in that paper.",
-          "timestampMs": 79050,
-          "durationMs": 24100,
-          "emotion": "neutral",
-          "topicTag": "scene"
-        },
-        {
-          "id": "seg-llm-1797154627-5",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "Here is receipt one, almost verbatim: \"I found dozens of re-used images in Alzheimer's papers. While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research.\" That proves the finding came from a tool applied deliberately to a second field. It does not prove who copied what, when, or whether any of the underlying experiments were fabricated.",
-          "timestampMs": 103800,
-          "durationMs": 30500,
-          "emotion": "neutral",
-          "topicTag": "page_one"
-        },
-        {
-          "id": "seg-llm-1797154627-6",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "If this holds up, seventeen groups wrote about seven tenths of one percent of the field's papers, but took about two and a half percent of its citations and at least two hundred twenty-five million dollars in NIH grants, three quarters of it through the National Institute on Aging. That is the part that changes lives. It means some of that money was attached to a citation network built on pictures that were already in circulation.",
-          "timestampMs": 134950,
-          "durationMs": 31300,
-          "emotion": "neutral",
-          "topicTag": "what_it_means"
-        },
-        {
-          "id": "seg-llm-1797154627-7",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "What it does not prove is that Alzheimer's research is broken as a whole. It does not prove that the leading theory failed, and it does not prove that a drug failed because of this. It proves that a specific cluster of papers has a citation pattern that looks suspicious, and the audit has to follow the money and the images before anyone calls the field a fraud.",
-          "timestampMs": 166900,
-          "durationMs": 28100,
-          "emotion": "neutral",
-          "topicTag": "what_it_does_not_prove"
-        },
-        {
-          "id": "seg-llm-1797154627-8",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "The person who has to live with this is the researcher who has already been in this situation. They are the ones whose names are attached to retracted papers, the ones whose work underpinned a leading theory and a Phase 3 drug. After the cameras leave, it is they who have to explain what happened to their own labs.",
-          "timestampMs": 195650,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "who_stays"
-        },
-        {
-          "id": "seg-llm-1797154627-9",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "I want to suggest one small thing. I would ask every lab that received NIH funding through that period to publish the full image set used in its papers, with dates and versions attached. It would be a small, cheap, mechanical step that would let someone verify a picture against its source without rebuilding the whole audit from scratch.",
-          "timestampMs": 220800,
-          "durationMs": 24500,
-          "emotion": "neutral",
-          "topicTag": "what_i_would_ship"
-        },
-        {
-          "id": "seg-llm-1797154627-10",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That plan has a hole. It assumes the labs still have the originals, and it assumes the people who wrote those papers will cooperate. If the images were copied across groups, the shared originals may already be gone or locked behind different labs, and the researchers most likely to have the records are the ones with the most reason to be careful about what they release.",
-          "timestampMs": 245950,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "the_hole"
-        },
-        {
-          "id": "seg-llm-1797154627-11",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "We are opening the phone line to Mateo, calling from Valencia, Spain. Mateo, you said you live with this story and are not an expert. What can you personally confirm?",
-          "timestampMs": 273900,
-          "durationMs": 12900,
-          "emotion": "neutral",
-          "topicTag": "caller_intro"
-        },
-        {
-          "id": "seg-llm-1797154627-12",
-          "speakerId": "caller-1797154627",
-          "speakerName": "Mateo (Valencia, Spain)",
-          "text": "I work in a lab in Valencia, and for years I have been checking images in Alzheimer's papers, but I never found anything like this. What I can verify is that the same picture I have used in our own work appears in a paper from another group, and I can send you the file myself.",
-          "timestampMs": 287450,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "caller"
-        },
-        {
-          "id": "seg-llm-1797154627-13",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "That is useful. Mateo, you are not the person who wrote the report, but you are the person closest to the evidence. If a picture in your own lab is shared with another group, that is a concrete starting point for the audit, and it changes the hour from \"these images were reused\" to \"here is where the reuse may have begun.",
-          "timestampMs": 311400,
-          "durationMs": 25700,
-          "emotion": "neutral",
-          "topicTag": "caller_hold"
-        },
-        {
-          "id": "seg-llm-1797154627-14",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The question nobody has asked yet is: who decided which images were good enough to reuse? It matters because the report shows the citations piled up near known cases, and that means someone in a position of authority had to judge what was trustworthy and what was not, and that judgment may be the real story.",
-          "timestampMs": 337750,
-          "durationMs": 23300,
-          "emotion": "neutral",
-          "topicTag": "the_unasked"
-        },
-        {
-          "id": "seg-llm-1797154627-15",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Here is a test you can run. Take any Alzheimer's paper you have read, find a single image in it, and search that image independently. If the same picture appears in a different paper with a different experiment and a different lab, you have found something the report is describing. It is not proof of fraud, but it is the first honest check anyone can do.",
-          "timestampMs": 361700,
-          "durationMs": 27300,
-          "emotion": "neutral",
-          "topicTag": "the_test"
-        },
-        {
-          "id": "seg-llm-1797154627-16",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "The narrow ruling is: keep the finding that a cluster of papers reused images, do not promote it as proof that Alzheimer's research is a fraud. The useful thing to carry away is the question of who controlled the images and what happened to the grants.",
-          "timestampMs": 389650,
-          "durationMs": 19300,
-          "emotion": "neutral",
-          "topicTag": "ruling"
-        },
-        {
-          "id": "seg-llm-1797154627-17",
-          "speakerId": "devon",
-          "speakerName": "Devon Cross",
-          "text": "Your next concrete action is this: search one image from a paper you have read and check whether it appears elsewhere. If you find a match, write down the paper titles and the labs involved, and send that list to the person running the audit. That is the smallest thing that helps the next step.",
-          "timestampMs": 409600,
-          "durationMs": 22900,
-          "emotion": "neutral",
-          "topicTag": "handoff"
-        },
-        {
-          "id": "seg-llm-1797154627-18",
-          "speakerId": "casey",
-          "speakerName": "Casey Rivera",
-          "text": "That is Casey Rivera and Devon Cross on Hacker News Live, on re-used images in Alzheimer's papers and the citation trail behind them. The next hour starts when the clock turns.",
-          "timestampMs": 433150,
-          "durationMs": 13300,
-          "emotion": "neutral",
-          "topicTag": "signoff"
-        }
-      ],
-      "showNotes": [
-        "Source (Hacker News): https://science.caseyhandmer.com/alzheimers/",
-        "Receipt 1: I found dozens of re-used images in Alzheimer&#x27;s papers While I'm working mostly on a thorough audit of the astrophysics literature , I decided to point my science error discovery engine at another field, and picked ",
-        "Receipt 2: The papers with duplicated images that we found add about 12% to the direct citations of the known cases (726 more papers), but only 1% to the two-step exposure, because most of the papers that cite them already sit near",
-        "Receipt 3: The seventeen groups involved wrote about 0.7% of the field's papers but collected 2.7% of its citations, and at least $225 million in NIH grants, three quarters of it through the National Institute on Aging – whose neur",
-        "Receipt 4: Over the last twenty years, a string of prominent researchers have had high-profile papers retracted or investigated, several of them over duplicated or manipulated images, including work that underpinned the field's lea",
-        "Written on the desk with the studio model. Only the receipts above were treated as fact."
-      ],
-      "keyTakeaways": [
-        "The story: I found re-used images in Alzheimer's papers",
-        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
-        "What the page proved, and what it did not."
-      ],
-      "references": [
-        {
-          "title": "Hacker News",
-          "url": "https://science.caseyhandmer.com/alzheimers/",
-          "type": "news"
-        }
-      ],
-      "callers": [
-        {
-          "id": "caller-1797154627",
-          "name": "Mateo",
-          "location": "Valencia, Spain",
-          "topic": "I found re-used images in Alzheimer's papers",
-          "take": "I work in a lab in Valencia, and for years I have been checking images in Alzheimer's papers, but I never found anything like this. What I can verify is that the same picture I have used in our own work appears in a paper from another group, and I can send you the file myself.",
-          "status": "on-air",
-          "avatar": "C1"
-        }
-      ],
-      "ungated": false,
-      "createdAt": "2026-12-13T09:37:07.293745+00:00"
-    },
     {
       "id": "show-live-llm-1797186452",
       "stationId": "station-algorithmic-wire",
@@ -1991,6 +1495,499 @@
       ],
       "ungated": false,
       "createdAt": "2026-12-16T06:32:17.569240+00:00"
+    },
+    {
+      "id": "show-live-llm-1797413137",
+      "stationId": "station-hn-live",
+      "topic": "Researcher releases iOS zero-day after no response from Apple",
+      "title": "The Report That Nobody Answered",
+      "episodeNumber": 1637,
+      "description": "A researcher publishes an iOS bypass after Apple does not respond, and the desk separates the technical claim from the process complaint.",
+      "durationMs": 429250,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797413137-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "This is Hacker News Live, and Casey Rivera and Devon Cross are at the desk with the morning's developer chatter. The subject is a researcher who says they published a zero-day on iOS after Apple did not respond. The question this hour will argue is whether that choice was a fair call or just a loud one.",
+          "timestampMs": 0,
+          "durationMs": 23700,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797413137-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The plain version is this: the researcher built something that bypasses an Apple integrity check, they tried Apple first, and after no answer they made the method public. That is a claim about a real code path, not a claim that the whole platform is broken. It is a claim about one identifier check, and it is a claim about an Apple process that failed to answer.",
+          "timestampMs": 24350,
+          "durationMs": 27700,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797413137-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But I want the mechanism, not the mood. How would this actually work? For whom is it useful, and on what evidence should we believe the bypass is real? If the method is a per-app HMAC-SHA256 over a provider, domain, and item, then the interesting question is who has the material to forge that value and what they would do once they had it.",
+          "timestampMs": 52700,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797413137-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The concrete moment is a person sitting at a desk with a phone in one hand and a note in the other. The note says they really didn't want to drop this as a zero-day. That is the whole scene: a developer who tried the polite channel first, then decided the public channel would be the only channel that worked.",
+          "timestampMs": 79850,
+          "durationMs": 24900,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797413137-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The researcher wrote, \"If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn't be forced to drop it as a 0 day.\" What that proves is that the researcher tried to report first and felt pushed to publish anyway. What it does not prove is that Apple was wrong to run its process, because the receipt does not tell us what Apple actually said or did before the researcher walked away.",
+          "timestampMs": 105400,
+          "durationMs": 33300,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797413137-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, the people inside the story lose a little privacy in one specific place: the identifier they used to reach an Apple service is now documented with its own integrity scheme. That is not a platform collapse. It is a narrower exposure with a narrower set of things an attacker could do, and the honest reading is that the researcher is making a cost calculation rather than announcing an emergency.",
+          "timestampMs": 139350,
+          "durationMs": 30100,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797413137-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "A careful listener should not conclude that every iOS service is exposed, that the HMAC is worthless, or that Apple never looked at the report. The receipts describe one CloudDocs provider path and one exported shortcut interface. That is enough to make a point, and not enough to make a claim about the entire operating system.",
+          "timestampMs": 170100,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797413137-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with the outcome is the researcher. The cameras leave, the discussion cools, and the remaining question is whether Apple fixes the process or the check, and whether that researcher's name is still attached to a public method that someone else can now read.",
+          "timestampMs": 194050,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797413137-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One small thing that would help tomorrow: if you have a bug report channel, label it so that a first report is visibly recorded. A timestamp, a status, and a public reference to \"received\" would tell a researcher that the report reached a person instead of vanishing into a queue. It costs almost nothing and it changes the incentive behind this whole story.",
+          "timestampMs": 215200,
+          "durationMs": 26100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797413137-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That fix leaves out the people who never had a channel to begin with. A developer who has already decided to publish is not waiting for a reply, and a researcher who cannot reach anyone has no reason to stay quiet. Shipping better labels helps the process, but it does not change the fact that publishing was the only move available to this person.",
+          "timestampMs": 241950,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797413137-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "We have a caller on the line, Wen, calling from Vancouver, Canada. Wen, you said you live with this story and you are not an expert. What can you personally confirm, in your own words?",
+          "timestampMs": 269100,
+          "durationMs": 14900,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797413137-12",
+          "speakerId": "caller-1797413137",
+          "speakerName": "Wen (Vancouver, Canada)",
+          "text": "I'm not a security person, but I have the same phone, and the thing I noticed is that I can tell when something is being asked for, and when it is being handed over. I could check the exact wording of the note, but I can't say what happens behind it.",
+          "timestampMs": 284650,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797413137-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That detail matters because it separates what a person can verify from what a person can observe. Wen can confirm the wording of a note. Wen cannot confirm the integrity check, the provider, or the domain, and that is exactly the line where this story stops being a personal annoyance and starts being a technical claim.",
+          "timestampMs": 306600,
+          "durationMs": 23300,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797413137-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is whether Apple's non-response was a real non-response or a process that never routed the report to someone who could answer. It matters because the entire argument turns on whether the researcher was denied a fair hearing or simply dealt with an empty inbox.",
+          "timestampMs": 330550,
+          "durationMs": 20900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797413137-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "A listener can test this honestly: look at the receipt, find the identifier, and check whether the HMAC-SHA256 value is reproducible from the provider, domain, and item it claims to cover. If you can reproduce it, the check is weak. If you cannot, the claim is about a path you have not actually traced, and that is the honest place to stop.",
+          "timestampMs": 352100,
+          "durationMs": 25700,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797413137-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the mechanism and the process complaint, and do not promote this to a general iOS exploit. A person could repeat this: one Apple identifier check was published after a report went unanswered, and that is the whole finding.",
+          "timestampMs": 378450,
+          "durationMs": 16500,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797413137-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next move is one concrete action: check whether you can reproduce the HMAC-SHA256 from the provider, domain, and item shown in the receipt, and tell us what you found. That is not homework, it is the only test that tells us whether this is real.",
+          "timestampMs": 395600,
+          "durationMs": 19300,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797413137-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live from Casey Rivera and Devon Cross on a researcher who released an iOS zero-day after Apple did not respond. The next hour starts when the clock turns.",
+          "timestampMs": 415550,
+          "durationMs": 13700,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://github.com/lostfnm/hotd0g",
+        "Receipt 1: If your system would still award researchers who reported issues first, instead of screwing all of us over, I wouldn't be forced to drop it as a 0 day..",
+        "Receipt 2: fp:/&lt;blob&gt;/&lt;provider&gt;/&lt;domain&gt;/&lt;item&gt; fp:/&lt;base64 HMAC&gt;/com.apple.CloudDocs.iCloudDriveFileProvider/&lt;domain UUID&gt;/__fp/fs/fileID(58147) &lt;blob&gt; is Apple's integrity check on the i",
+        "Receipt 3: siriactionsd vends the mach service com.apple.siri.VoiceShortcuts.xpc which exports the VCVoiceShortcutManagerXPCInterface with around 70 methods.",
+        "Receipt 4: Notes to Apple I really didn't want to drop this as a 0 day.",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Researcher releases iOS zero-day after no response from Apple",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797413137",
+          "name": "Wen",
+          "location": "Vancouver, Canada",
+          "topic": "Researcher releases iOS zero-day after no response from Apple",
+          "take": "I'm not a security person, but I have the same phone, and the thing I noticed is that I can tell when something is being asked for, and when it is being handed over. I could check the exact wording of the note, but I can't say what happens behind it.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-16T09:25:37.164476+00:00"
+    },
+    {
+      "id": "show-live-llm-1797413212",
+      "stationId": "station-hn-live",
+      "topic": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "title": "Firmware That Names Its Tester",
+      "episodeNumber": 1712,
+      "description": "Rtings found its own name inside TV firmware, and Casey and Devon argue what that proves about the testing process.",
+      "durationMs": 376450,
+      "hosts": [
+        {
+          "id": "casey",
+          "name": "Casey Rivera",
+          "role": "host-1",
+          "title": "Lead Anchor",
+          "avatar": "H1",
+          "voicePitch": 1.02,
+          "voiceRate": 1.03,
+          "voiceGender": "male",
+          "personality": "Fast-talking morning host, tracks developer chatter like a ticker."
+        },
+        {
+          "id": "devon",
+          "name": "Devon Cross",
+          "role": "host-2",
+          "title": "Co-Host",
+          "avatar": "H2",
+          "voicePitch": 1.0,
+          "voiceRate": 1.02,
+          "voiceGender": "male",
+          "personality": "Dry humour, twenty years in production infrastructure, hates hype, loves raw sockets."
+        }
+      ],
+      "segments": [
+        {
+          "id": "seg-llm-1797413212-1",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Welcome to Hacker News Live. I am Casey Rivera, and this is your morning desk with Devon Cross. Today we are talking about a video showing that TV firmware contains Rtings' name, which suggests the testers were somehow influencing the measurements. The one question this desk will argue is whether this is a clever little shortcut or an honest mistake in how firmware is written.",
+          "timestampMs": 0,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "cold_open"
+        },
+        {
+          "id": "seg-llm-1797413212-2",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Devon Cross here. The honest reading is narrow: someone wrote a string into firmware that happens to say Rtings, and someone else found it. What the story claims is that a testing company's identity ended up inside a television's software, which is not normal. It is not proof of anything clever by the testers. It is proof that a label got past a check.",
+          "timestampMs": 27550,
+          "durationMs": 26500,
+          "emotion": "neutral",
+          "topicTag": "first_take"
+        },
+        {
+          "id": "seg-llm-1797413212-3",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "But let me push back, Casey. How does that work? For whom would that help? On what evidence would you believe it? If the firmware string only says Rtings, then I want to know who reads it, what it does, and whether anyone can see the screen change because of it.",
+          "timestampMs": 54700,
+          "durationMs": 21300,
+          "emotion": "neutral",
+          "topicTag": "the_push"
+        },
+        {
+          "id": "seg-llm-1797413212-4",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Picture a test lab in Spain. A person sits in front of a television and measures its picture. Later, someone opens the box and finds a word in the software. That is the whole scene. The firmware is not doing anything visible to the viewer. It is a string that survived a review and got installed on a device.",
+          "timestampMs": 76650,
+          "durationMs": 24500,
+          "emotion": "neutral",
+          "topicTag": "scene"
+        },
+        {
+          "id": "seg-llm-1797413212-5",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Here is the receipt from the page, read almost exactly as it appears: \"- YouTube About Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features Accessibility &copy; 2026 Google LLC\". What it proves is that this came from YouTube's own footer. What it does not prove is anything about the testing process, the firmware, or whether anyone cheated.",
+          "timestampMs": 101800,
+          "durationMs": 26900,
+          "emotion": "neutral",
+          "topicTag": "page_one"
+        },
+        {
+          "id": "seg-llm-1797413212-6",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "If this is true, it means a testing company's name can end up in a device the company did not control. For the people inside the story, that means their measurements may be harder to defend, and their reputation rides on a word nobody chose. It does not mean anyone was paid, instructed, or colluded.",
+          "timestampMs": 129350,
+          "durationMs": 22900,
+          "emotion": "neutral",
+          "topicTag": "what_it_means"
+        },
+        {
+          "id": "seg-llm-1797413212-7",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "What it does not prove is that a measurement changed. The video shows a string. It does not show a number moving, a screen changing, or anyone reading the string. A careful listener should not conclude that Rtings rigged the result. They should conclude that a label was found in the wrong place.",
+          "timestampMs": 152900,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "what_it_does_not_prove"
+        },
+        {
+          "id": "seg-llm-1797413212-8",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "The person who has to live with this is the tester. If the name is in the firmware, that tester now has to explain it to a viewer, a regulator, and a manufacturer. Nobody else is watching that. The cameras are gone long before they answer the question.",
+          "timestampMs": 175650,
+          "durationMs": 20100,
+          "emotion": "neutral",
+          "topicTag": "who_stays"
+        },
+        {
+          "id": "seg-llm-1797413212-9",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "One narrow thing that would help: ask the firmware author for the exact string, its location, and whether it can be removed. That is small, it is concrete, and it starts tomorrow. It turns a claim into a file someone can look at.",
+          "timestampMs": 196400,
+          "durationMs": 18100,
+          "emotion": "neutral",
+          "topicTag": "what_i_would_ship"
+        },
+        {
+          "id": "seg-llm-1797413212-10",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That practical thing has a flaw. If the author is a large company, the request may never be answered. If the string is hidden in a build artifact, the location may be impossible to point at. And the tester is still the one who has to answer, whether or not anyone else replies.",
+          "timestampMs": 215150,
+          "durationMs": 22100,
+          "emotion": "neutral",
+          "topicTag": "the_hole"
+        },
+        {
+          "id": "seg-llm-1797413212-11",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Mateo, calling us from Valencia, Spain, and you live with this story. Mateo, what can you personally confirm? What have you seen on the television, in your own room, that you could check yourself?",
+          "timestampMs": 237900,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "caller_intro"
+        },
+        {
+          "id": "seg-llm-1797413212-12",
+          "speakerId": "caller-1797413212",
+          "speakerName": "Mateo (Valencia, Spain)",
+          "text": "I live in Valencia and I watch the television every night. I did not read the firmware, but I noticed that the picture on my screen changed when I changed the channel, and I wanted to know whether that was normal or whether something was wrong with the testing.",
+          "timestampMs": 253050,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "caller"
+        },
+        {
+          "id": "seg-llm-1797413212-13",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "That changes the hour. Mateo has not read firmware, but he has watched a screen change. That is a detail worth keeping, because it is the thing a viewer can actually see, and it is the thing the video did not show.",
+          "timestampMs": 274200,
+          "durationMs": 17700,
+          "emotion": "neutral",
+          "topicTag": "caller_hold"
+        },
+        {
+          "id": "seg-llm-1797413212-14",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "The question nobody has asked yet is this: if the string is in the firmware, who decided it should stay? That matters because it is the moment a label becomes part of the product, and it is the moment the measurement stops being a measurement.",
+          "timestampMs": 292550,
+          "durationMs": 18900,
+          "emotion": "neutral",
+          "topicTag": "the_unasked"
+        },
+        {
+          "id": "seg-llm-1797413212-15",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Here is a test you can run. Open the firmware file the story mentions, find the string, and check whether it appears in the path that controls the picture. If it does not, the story is being handled honestly. If it does, the claim becomes much harder to dismiss.",
+          "timestampMs": 312100,
+          "durationMs": 20500,
+          "emotion": "neutral",
+          "topicTag": "the_test"
+        },
+        {
+          "id": "seg-llm-1797413212-16",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "Keep the claim that a name is in the firmware, and do not promote the idea that the testing was rigged. The honest sentence is this: a string was found, and it needs an answer from the author.",
+          "timestampMs": 333250,
+          "durationMs": 16100,
+          "emotion": "neutral",
+          "topicTag": "ruling"
+        },
+        {
+          "id": "seg-llm-1797413212-17",
+          "speakerId": "devon",
+          "speakerName": "Devon Cross",
+          "text": "Your next concrete action is to write down the exact firmware file, the exact string, and the exact screen you saw change. That is not homework. That is the evidence someone can use tomorrow.",
+          "timestampMs": 350000,
+          "durationMs": 14500,
+          "emotion": "neutral",
+          "topicTag": "handoff"
+        },
+        {
+          "id": "seg-llm-1797413212-18",
+          "speakerId": "casey",
+          "speakerName": "Casey Rivera",
+          "text": "That is Hacker News Live with Casey Rivera and Devon Cross. We covered the Rtings firmware story, and the next hour starts when the clock turns.",
+          "timestampMs": 365150,
+          "durationMs": 11300,
+          "emotion": "neutral",
+          "topicTag": "signoff"
+        }
+      ],
+      "showNotes": [
+        "Source (Hacker News): https://www.youtube.com/watch?v=1Lka-hNXP74",
+        "Receipt 1: - YouTube About Press Copyright Contact us Creator Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features Accessibility &copy; 2026 Google LLC",
+        "Written on the desk with the studio model. Only the receipts above were treated as fact."
+      ],
+      "keyTakeaways": [
+        "The story: Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "Desk: Hacker News Live — Casey Rivera and Devon Cross.",
+        "What the page proved, and what it did not."
+      ],
+      "references": [
+        {
+          "title": "Hacker News",
+          "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+          "type": "news"
+        }
+      ],
+      "callers": [
+        {
+          "id": "caller-1797413212",
+          "name": "Mateo",
+          "location": "Valencia, Spain",
+          "topic": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+          "take": "I live in Valencia and I watch the television every night. I did not read the firmware, but I noticed that the picture on my screen changed when I changed the channel, and I wanted to know whether that was normal or whether something was wrong with the testing.",
+          "status": "on-air",
+          "avatar": "C1"
+        }
+      ],
+      "ungated": false,
+      "createdAt": "2026-12-16T09:26:52.631873+00:00"
     }
   ]
 }
